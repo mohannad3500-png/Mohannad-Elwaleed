@@ -27,7 +27,7 @@ cd website && python3 -m http.server 8000
 
 ## Before the full launch (task W3) — every box must be ticked
 
-- [ ] Gate 4 passed: `privacy-policy.html`, `terms.html` and their Arabic versions match the
+- [ ] Gate 3 passed: `privacy-policy.html`, `terms.html` and their Arabic versions match the
       lawyer-approved text (`../legal/05`, `../legal/06`)
 - [ ] Legal opinion applied: if visa-only help needs a MOTAC licence, remove offer B from
       `services.html`, `destinations.html`, every `*-visa.html` page and the home page, in both languages

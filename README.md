@@ -22,7 +22,7 @@ launch publicly on **15 February 2027**, and earn the first fee by **30 April 20
 
 | Folder | File | Use it for |
 |---|---|---|
-| `operations/` | `MHN-Tracker.xlsx` | The working tracker: Tasks (49, dated), Dashboard, Gates, Leads, Applications, Partners (20 institutions pre-filled), Cases, Price builder, Money. Upload to Google Drive and open as a Google Sheet |
+| `operations/` | `MHN-Tracker.xlsx` | The working tracker: Tasks (47, dated), Dashboard, Gates, Leads, Applications, Partners (20 institutions pre-filled), Cases, Price builder, Money. Upload to Google Drive and open as a Google Sheet |
 | | `build_tracker.py` | Rebuilds the tracker: `python3 operations/build_tracker.py` |
 | | `whatsapp-templates.md` | 9 quick replies in English and Arabic |
 | | `price-builder.csv` | The 14 destinations, ready for cost breakdowns |
