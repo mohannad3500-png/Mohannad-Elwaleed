@@ -1,11 +1,22 @@
 # MHN International Route — website
 
-Static site, 78 files: 29 English pages, 28 Arabic pages (right-to-left, under `ar/`), a 404 page,
+Static site, 80 files: 30 English pages, 29 Arabic pages (right-to-left, under `ar/`), a 404 page,
 shared `assets/site.css` and `assets/site.js`. No build step and no server code. Internal links
 were checked: none broken.
 
-**Do not publish before Gate 5 (15 Mar 2027).** The site describes services that are not yet
-cleared to sell.
+**Nothing is published before Gate 3 (12 Jan 2027).** The site describes services that are not
+yet cleared to sell.
+
+## Soft launch at Gate 3 — only these pages
+
+`index.html`, `about.html`, `study-in-malaysia.html`, `contact.html`, `privacy-policy.html`,
+`terms.html`, `verify-us.html` and their `ar/` versions. Before publishing them:
+
+- [ ] Company name and SSM number filled in on `verify-us.html` and `ar/verify-us.html`
+- [ ] Privacy and terms pages match the lawyer-approved text
+- [ ] Home page shows only offers the legal opinion cleared
+
+The full site follows at Gate 5 (15 Feb 2027) after the checklist below.
 
 ## Preview locally
 
@@ -14,7 +25,7 @@ cd website && python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Before publishing (task W3) — every box must be ticked
+## Before the full launch (task W3) — every box must be ticked
 
 - [ ] Gate 4 passed: `privacy-policy.html`, `terms.html` and their Arabic versions match the
       lawyer-approved text (`../legal/05`, `../legal/06`)

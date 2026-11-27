@@ -1,7 +1,7 @@
 # MHN International Route — launch kit
 
-Everything needed to take MHN from pre-launch to a public launch on **15 March 2027**, and to
-the first commission by **30 June 2027**.
+Everything needed to make MHN a registered company clients can verify by **12 January 2027**,
+launch publicly on **15 February 2027**, and earn the first fee by **30 April 2027**.
 
 - **The plan:** *MHN International Route — The Ultimate Plan* (Claude Doc):
   https://claude.ai/artifact/WrG9oRfjMAKaMu7uzHZdVu
@@ -12,28 +12,29 @@ the first commission by **30 June 2027**.
 
 | Gate | Date | Passed when |
 |---|---|---|
-| G1 Legal opinion | 11 Dec 2026 | Written opinion: may the founder work, which structure, does visa-only help need a MOTAC licence |
-| G2 Company and bank | 15 Jan 2027 | Entity or approved arrangement exists; business bank account open |
-| G3 First agreement | 6 Feb 2027 | One recruitment agreement signed with rate, payment trigger and clawback |
-| G4 Terms approved | 13 Feb 2027 | Lawyer-approved client terms and privacy notice |
-| G5 Public launch | 15 Mar 2027 | Site live in English and Arabic, forms tested, outreach booked |
+| G1 Legal opinion | 5 Dec 2026 (latest 11 Dec) | Written opinion: may the founder work, which structure, does visa-only help need a MOTAC licence |
+| G2 Registered | 8 Jan 2027 | Company registered with SSM and business bank account open |
+| G3 Open for clients | 12 Jan 2027 | Lawyer-approved terms; verify-us page live with the SSM number; waiting clients sent the link |
+| G4 First agreement | 29 Jan 2027 | One recruitment agreement signed with rate, payment trigger and clawback |
+| G5 Public launch | 15 Feb 2027 | Full site live in English and Arabic, outreach booked |
 
 ## What's in this repository
 
 | Folder | File | Use it for |
 |---|---|---|
-| `operations/` | `MHN-Tracker.xlsx` | The working tracker: Tasks (42, dated), Dashboard, Gates, Leads, Applications, Partners (20 institutions pre-filled), Cases, Price builder, Money. Upload to Google Drive and open as a Google Sheet |
+| `operations/` | `MHN-Tracker.xlsx` | The working tracker: Tasks (49, dated), Dashboard, Gates, Leads, Applications, Partners (20 institutions pre-filled), Cases, Price builder, Money. Upload to Google Drive and open as a Google Sheet |
 | | `build_tracker.py` | Rebuilds the tracker: `python3 operations/build_tracker.py` |
 | | `whatsapp-templates.md` | 9 quick replies in English and Arabic |
 | | `price-builder.csv` | The 14 destinations, ready for cost breakdowns |
 | | `weekly-review.md` | The Monday 30-minute routine |
+| | `waiting-clients-message.md` | Honest status messages (EN/AR) for clients waiting to verify MHN, and the rules until Gate 3 |
 | `legal/` | `01`–`04` | Lawyer quote request, consultation pack, MOTAC and EMGS enquiries (Gate 1) |
-| | `05`, `06` | Draft client terms and privacy notice, for lawyer review (Gate 4) |
+| | `05`, `06` | Draft client terms and privacy notice, for lawyer review (Gate 3) |
+| | `07-incorporation-checklist.md` | Fast track to an SSM number and bank account (Gate 2) |
 | `outreach/` | `01-institution-request.md` | Institution and sponsor emails, follow-up, what to log |
-| | `02-libyan-group-message.md` | Message to the Libyan group coordinator (Arabic + English) |
 | `templates/` | `case-record.md` | One-page write-up for each of the 5 past visa cases |
 | `content/` | `arabic-posts.md` | First 12 Arabic posts (drafts; nothing posted before Gate 5) |
-| `website/` | 78 files | The bilingual static site. Unpublished until Gate 5; see `website/README.md` |
+| `website/` | 80 files | The bilingual static site, incl. `verify-us.html` in both languages. Soft launch at Gate 3, full launch at Gate 5; see `website/README.md` |
 
 ## Rules that never bend
 

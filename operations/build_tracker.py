@@ -55,48 +55,54 @@ def date_cols(ws, cols, last=500):
 # ---------------------------------------------------------------- Tasks
 # ID, Task, Area, Owner, Due, Depends on, Priority, Status, Done when, Gate
 TASKS = [
-    # Phase 1 — to legal clearance (Gate 1)
-    ("L1", "Get fixed-fee quotes from 3 lawyers (immigration + corporate)", "Legal", "CEO", D(2026, 11, 28), "—", "P0", "Done when 3 written quotes received", "G1"),
+    # Phase 1 — legal clearance (Gate 1, target 5 Dec, latest 11 Dec 2026)
+    ("K1", "Reply to every waiting client with the status message; log each in Leads with consent", "Clients", "CEO", D(2026, 11, 28), "—", "P0", "Every waiting client answered and logged", "G1"),
+    ("L1", "Get fixed-fee quotes from 3 lawyers: opinion + terms review in ONE engagement, meeting this week", "Legal", "CEO", D(2026, 11, 28), "—", "P0", "3 written quotes received", "G1"),
     ("L2", "Send MOTAC enquiry on visa-only services (TOURLIST portal)", "Legal", "CEO", D(2026, 11, 28), "—", "P0", "Enquiry sent; reference kept", "G1"),
     ("L3", "Send EMGS enquiry on education-agent rules", "Legal", "CEO", D(2026, 11, 28), "—", "P1", "Enquiry sent", "G1"),
-    ("F2", "Write up the 5 past visa cases and the Atlys terms", "Visa & Travel", "CEO", D(2026, 11, 29), "—", "P0", "5 case records filed (Cases tab)", "G1"),
     ("P1", "Approve the 20-institution target list (Partners tab)", "Education", "Claude drafts, CEO approves", D(2026, 11, 29), "—", "P0", "List approved", "G1"),
-    ("P2", "Send agent-terms requests: wave 1 (8) by 30 Nov, wave 2 (12) by 7 Dec, plus 3 sponsor agencies", "Partnerships", "CEO", D(2026, 12, 7), "P1", "P0", "23 requests sent", "G1"),
-    ("F3", "Confirm status of the Libyan group, Daryl Yong and other contacts", "Partnerships", "CEO", D(2026, 12, 1), "—", "P1", "Status note in knowledge base section 8", "G1"),
-    ("L4", "Assemble the consultation pack (legal/02-consultation-pack.md)", "Legal", "CEO", D(2026, 12, 2), "F2", "P0", "Pack complete", "G1"),
-    ("O1", "Import this tracker into Google Sheets", "Operations", "CEO", D(2026, 12, 3), "—", "P1", "Sheet in use", "G1"),
+    ("F2", "Write up the 5 past visa cases and the Atlys terms", "Visa & Travel", "CEO", D(2026, 11, 30), "—", "P0", "5 case records filed (Cases tab)", "G1"),
+    ("P2", "Send agent-terms requests: wave 1 (8) by 30 Nov, wave 2 (12) by 7 Dec", "Partnerships", "CEO", D(2026, 12, 7), "P1", "P0", "20 requests sent", "G1"),
+    ("L4", "Assemble the consultation pack, incl. draft terms and privacy notice (legal/02, 05, 06)", "Legal", "CEO", D(2026, 12, 1), "F2", "P0", "Pack complete", "G1"),
+    ("O1", "Import this tracker into Google Sheets", "Operations", "CEO", D(2026, 12, 1), "—", "P1", "Sheet in use", "G1"),
+    ("C0", "Prepare incorporation: SSM name search (3 names), resident-director options, 2 company-secretary quotes (legal/07)", "Legal", "CEO", D(2026, 12, 2), "—", "P0", "Names, director option and quotes ready", "G2"),
+    ("L5", "Hold the legal consultation; ask for the oral answer to Q1–3 in the meeting", "Legal", "CEO + lawyer", D(2026, 12, 3), "L1, L4", "P0", "Meeting held", "G1"),
     ("F1", "Confirm founder details: official name spelling, city, social accounts, founder story", "Strategy", "CEO", D(2026, 12, 4), "—", "P1", "Knowledge base section 15 updated", "G1"),
     ("B1", "Send the master logo file (vector)", "Brand", "CEO", D(2026, 12, 4), "—", "P1", "Vector file in the project", "G1"),
+    ("L6", "Receive the written legal opinion — GATE 1 (latest 11 Dec)", "Legal", "Lawyer", D(2026, 12, 5), "L5", "P0", "Opinion answers questions 1–3", "G1"),
+    ("O2", "Approve message templates in English and Arabic", "Operations", "Claude drafts, CEO approves", D(2026, 12, 5), "—", "P1", "Templates approved", "G1"),
     ("O4", "Document-handling rules: 2-step verification, restricted folders", "Operations", "CEO", D(2026, 12, 5), "O1", "P1", "Checklist done", "G1"),
     ("M1", "Claim social media handles (no posting yet)", "Brand", "CEO", D(2026, 12, 5), "—", "P2", "Handles secured", "G1"),
-    ("L5", "Hold the legal consultation", "Legal", "CEO + lawyer", D(2026, 12, 9), "L1, L4", "P0", "Meeting held", "G1"),
-    ("R1", "Rebuild the price sheet with cost breakdowns (Price builder tab)", "Revenue", "Claude drafts, CEO approves", D(2026, 12, 10), "F2", "P1", "Margin known per destination", "G1"),
-    ("L6", "Receive the written legal opinion — GATE 1", "Legal", "Lawyer", D(2026, 12, 11), "L5", "P0", "Opinion answers questions 1–3", "G1"),
-    ("O2", "Approve message templates in English and Arabic", "Operations", "Claude drafts, CEO approves", D(2026, 12, 12), "—", "P1", "8 templates approved", "G1"),
-    ("L7", "Update the knowledge base and legal register from the opinion; re-plan if needed", "Legal", "Claude drafts, CEO approves", D(2026, 12, 13), "L6", "P0", "Register rows relabelled", "G1"),
-    ("P3", "Log institution replies and compare terms (Partners tab)", "Revenue", "CEO", D(2026, 12, 18), "P2", "P0", "Partner rows filled", "G1"),
-    ("O3", "Send draft client terms and privacy notice to the lawyer", "Operations", "Claude drafts, CEO approves", D(2026, 12, 18), "L6", "P1", "Drafts sent to lawyer", "G1"),
-    ("M2", "Decide brand palette from the logo file", "Brand", "CEO", D(2026, 12, 18), "B1", "P2", "Tokens fixed", "G1"),
-    # Phases 2–5 — company set-up to public launch
-    ("C1", "Set up the structure the lawyer recommends (company, partner or sponsor)", "Legal", "CEO + lawyer", D(2027, 1, 8), "L6", "P0", "Entity or arrangement in place", "G2"),
-    ("C2", "Appoint company secretary", "Legal", "CEO", D(2027, 1, 8), "C1", "P0", "Secretary appointed", "G2"),
-    ("C3", "Open the business bank account — GATE 2", "Operations", "CEO", D(2027, 1, 15), "C1", "P0", "Account open", "G2"),
-    ("R2", "Rerun the financial model with real commission terms", "Revenue", "Claude", D(2027, 1, 22), "P3", "P1", "Knowledge base section 13 updated", "G3"),
-    ("W1", "Register domain and business email", "Website", "CEO", D(2027, 1, 22), "C1", "P1", "Domain live", "G3"),
-    ("C4", "Register with LHDN as advised", "Legal", "CEO", D(2027, 1, 29), "C1", "P1", "Tax number issued", "G3"),
-    ("P5", "Line up licensed advisers for Canada and New Zealand referrals", "Partnerships", "CEO", D(2027, 1, 31), "—", "P2", "2 advisers on file", "G3"),
-    ("W0", "Keep the draft website in step with the knowledge base (unpublished)", "Website", "Claude drafts, CEO approves", D(2027, 1, 31), "—", "P1", "Draft matches the knowledge base", "G5"),
-    ("P4", "Sign the first recruitment agreement — GATE 3", "Partnerships", "CEO", D(2027, 2, 6), "C1, P3", "P0", "Signed, with rate, payment trigger and clawback", "G3"),
-    ("V1", "Day-90 review: keep, change or drop each offer", "Strategy", "CEO + Claude", D(2027, 2, 6), "—", "P0", "Review note in the knowledge base", "G3"),
-    ("O5", "Client terms and privacy notice approved — GATE 4", "Operations", "Lawyer", D(2027, 2, 13), "O3", "P0", "Approved versions filed", "G4"),
-    ("W2", "Finalise website copy in English and Arabic", "Website", "Claude drafts, CEO approves", D(2027, 2, 27), "O5, P4", "P1", "Copy approved", "G5"),
-    ("M3", "Prepare first 12 Arabic posts (content/arabic-posts.md)", "Brand", "Claude drafts, CEO approves", D(2027, 3, 6), "W2", "P1", "12 posts scheduled", "G5"),
-    ("W3", "Publish the website — GATE 5, public launch", "Website", "CEO", D(2027, 3, 15), "W1, W2, O5", "P0", "Site live, forms tested", "G5"),
-    ("M4", "Start outreach to English colleges and language centres", "Brand", "CEO", D(2027, 3, 26), "P4", "P1", "2 sessions booked", "G5"),
-    ("V2", "Launch review: leads, applications, costs", "Strategy", "CEO + Claude", D(2027, 4, 15), "W3", "P1", "Review note filed", "G5"),
+    ("L7", "Update the knowledge base and legal register from the opinion; re-plan the same day if needed", "Legal", "Claude drafts, CEO approves", D(2026, 12, 7), "L6", "P0", "Register rows relabelled", "G1"),
+    ("K2", "Send waiting clients the honest update from the opinion (expected registration date)", "Clients", "CEO", D(2026, 12, 7), "L6", "P0", "Every waiting client updated", "G1"),
+    ("R1", "Rebuild the price sheet with cost breakdowns (Price builder tab)", "Revenue", "Claude drafts, CEO approves", D(2026, 12, 8), "F2", "P1", "Margin known per destination", "G3"),
+    ("M2", "Decide brand palette from the logo file", "Brand", "CEO", D(2026, 12, 11), "B1", "P2", "Tokens fixed", "G5"),
+    # Phase 2 — registered (Gate 2, target 8 Jan 2027)
+    ("C1", "Incorporate via SSM MyCoID (or the structure the lawyer endorses)", "Legal", "CEO + secretary", D(2026, 12, 14), "L6, C0", "P0", "SSM registration number issued", "G2"),
+    ("C2", "Appoint company secretary", "Legal", "CEO", D(2026, 12, 14), "C1", "P0", "Secretary appointed", "G2"),
+    ("W1", "Register domain and business email in the company's name", "Website", "CEO", D(2026, 12, 16), "C1", "P0", "Domain and email live", "G3"),
+    ("P3", "Log institution replies and compare terms (Partners tab)", "Revenue", "CEO", D(2026, 12, 18), "P2", "P0", "Partner rows filled", "G4"),
+    ("P7", "Apply to the 2–3 institutions that accept new agents fastest (MEDIU portal, UNITEN, UOW)", "Partnerships", "CEO", D(2026, 12, 21), "C1, P3", "P0", "Applications submitted with SSM documents", "G4"),
+    ("C3", "Open the business bank account — GATE 2", "Operations", "CEO", D(2027, 1, 8), "C1", "P0", "Account open in the company's name", "G2"),
+    ("O5", "Client terms and privacy notice approved by the lawyer", "Operations", "Lawyer", D(2027, 1, 8), "L4", "P0", "Approved versions filed", "G3"),
+    # Phase 3 — open for clients (Gate 3, 12 Jan 2027)
+    ("W4", "Publish the soft-launch site: home, about, study, contact, privacy, terms, verify-us (with SSM number)", "Website", "CEO", D(2027, 1, 11), "W1, O5, C3", "P0", "Pages live on the domain; forms tested", "G3"),
+    ("K3", "OPEN FOR CLIENTS — GATE 3: send waiting clients the SSM number, verify link and terms; start consultations", "Clients", "CEO", D(2027, 1, 12), "W4", "P0", "Every waiting client has the verify link", "G3"),
+    ("C4", "Register with LHDN as advised", "Legal", "CEO", D(2027, 1, 15), "C1", "P1", "Tax number issued", "G3"),
+    ("R2", "Rerun the financial model with real commission terms", "Revenue", "Claude", D(2027, 1, 22), "P3", "P1", "Knowledge base section 13 updated", "G4"),
+    ("P4", "Sign the first recruitment agreement — GATE 4", "Partnerships", "CEO", D(2027, 1, 29), "P7", "P0", "Signed, with rate, payment trigger and clawback", "G4"),
+    ("P5", "Line up licensed advisers for Canada and New Zealand referrals", "Partnerships", "CEO", D(2027, 1, 31), "—", "P2", "2 advisers on file", "G4"),
+    ("W0", "Keep the full draft website in step with the knowledge base", "Website", "Claude drafts, CEO approves", D(2027, 2, 6), "—", "P1", "Draft matches the knowledge base", "G5"),
+    ("V1", "Day-90 review: keep, change or drop each offer", "Strategy", "CEO + Claude", D(2027, 2, 6), "—", "P0", "Review note in the knowledge base", "G5"),
+    ("W2", "Finalise full website copy in English and Arabic", "Website", "Claude drafts, CEO approves", D(2027, 2, 8), "P4", "P1", "Copy approved", "G5"),
+    ("M3", "Prepare first 12 Arabic posts (content/arabic-posts.md)", "Brand", "Claude drafts, CEO approves", D(2027, 2, 12), "W2", "P1", "12 posts scheduled", "G5"),
+    ("W3", "Publish the full website — GATE 5, public launch", "Website", "CEO", D(2027, 2, 15), "W2", "P0", "Full site live, forms tested", "G5"),
+    ("M4", "Start outreach to English colleges and language centres", "Brand", "CEO", D(2027, 2, 26), "P4", "P1", "2 sessions booked", "G5"),
+    ("S0", "Submit April 2027 intake applications for ready students", "Education", "CEO", D(2027, 3, 1), "P4", "P0", "Applications tab shows submissions", "R"),
+    ("V2", "Launch review: leads, applications, costs", "Strategy", "CEO + Claude", D(2027, 3, 15), "W3", "P1", "Review note filed", "R"),
     # Phase 6 — first revenue and the September 2027 intake
-    ("P6", "Sign agreements 2 and 3", "Partnerships", "CEO", D(2027, 6, 30), "P4", "P1", "3 agreements on file", "R"),
-    ("R3", "First commission or service fee paid into the business account", "Revenue", "CEO", D(2027, 6, 30), "P4, C3", "P0", "Invoice paid; Money tab updated", "R"),
+    ("R3", "First commission or service fee paid into the business account", "Revenue", "CEO", D(2027, 4, 30), "P4, C3", "P0", "Invoice paid; Money tab updated", "R"),
+    ("P6", "Sign agreements 2 and 3", "Partnerships", "CEO", D(2027, 5, 31), "P4", "P1", "3 agreements on file", "R"),
     ("S1", "Submit applications for the September 2027 intake", "Education", "CEO", D(2027, 7, 31), "P4", "P0", "Applications tab shows ≥5 submitted", "R"),
     ("S2", "Arrival check-ins and referral requests for Sep 2027 students", "Education", "CEO", D(2027, 9, 30), "S1", "P1", "Every enrolled student contacted", "R"),
     ("V3", "Year-one review; rerun model; decide on year-two lines", "Strategy", "CEO + Claude", D(2027, 10, 15), "S1", "P1", "Review note filed", "R"),
@@ -123,11 +129,11 @@ ws.conditional_formatting.add(
 
 # ---------------------------------------------------------------- Gates
 GATES = [
-    ("G1", "Legal opinion", D(2026, 12, 11), "Written opinion: can the founder work, which structure, does visa-only help need a MOTAC licence", "Everything that earns money"),
-    ("G2", "Company and bank account", D(2027, 1, 15), "Entity or approved arrangement exists; business bank account open", "Signing agreements, invoicing"),
-    ("G3", "First agreement", D(2027, 2, 6), "One recruitment agreement signed with rate, payment trigger and clawback in writing", "Recruiting students"),
-    ("G4", "Terms approved", D(2027, 2, 13), "Lawyer-approved client terms and privacy notice", "Taking clients, publishing"),
-    ("G5", "Public launch", D(2027, 3, 15), "Website live in English and Arabic, forms tested, first outreach booked", "—"),
+    ("G1", "Legal opinion", D(2026, 12, 5), "Written opinion (latest 11 Dec): may the founder work, which structure, does visa-only help need a MOTAC licence", "Everything that earns money"),
+    ("G2", "Registered", D(2027, 1, 8), "Company registered with SSM (number issued) and business bank account open", "Taking any client money"),
+    ("G3", "Open for clients", D(2027, 1, 12), "Lawyer-approved terms; verify-us page live on own domain with SSM number; waiting clients sent the link", "Consultations under contract, paid visa cases"),
+    ("G4", "First agreement", D(2027, 1, 29), "One recruitment agreement signed with rate, payment trigger and clawback", "Recruiting students for commission"),
+    ("G5", "Public launch", D(2027, 2, 15), "Full website live in English and Arabic; outreach booked", "—"),
 ]
 ws = sheet(
     "Gates",
@@ -139,7 +145,7 @@ dropdown(ws, "G", ["Not passed", "Passed", "Slipped"], 6)
 date_cols(ws, ["C"], 6)
 
 # ---------------------------------------------------------------- Leads
-SEGMENTS = ["1 Arabic student", "2 Group via institution", "3 Arab family in Malaysia (visa)", "4 Malaysian tourist", "Other"]
+SEGMENTS = ["0 Waiting client (pre-launch)", "1 Arabic student", "2 Group via institution", "3 Arab family in Malaysia (visa)", "4 Malaysian tourist", "Other"]
 STAGES = ["1 Enquiry", "2 Qualified", "3 Consultation", "4 Agreement", "5 Documents", "6 Application", "7 Decision", "8 Pre-departure", "9 Closed - won", "Closed - lost", "Not qualified"]
 SOURCES = ["WhatsApp", "Website form", "Referral", "Instagram", "TikTok", "Facebook", "College visit", "Email", "Other"]
 ws = sheet(
@@ -296,9 +302,9 @@ rows = [
     ("Leads with an overdue next action", '=COUNTIFS(Leads!O:O,"<"&TODAY(),Leads!A:A,"<>")', 0),
     ("", "", ""),
     ("Partners", "Count", ""),
-    ("Requests sent", '=COUNTIF(Partners!K:K,"Sent")+COUNTIF(Partners!K:K,"Replied")+COUNTIF(Partners!K:K,"No reply - chased")+COUNTIF(Partners!K:K,"Declined")', 23),
+    ("Requests sent", '=COUNTIF(Partners!K:K,"Sent")+COUNTIF(Partners!K:K,"Replied")+COUNTIF(Partners!K:K,"No reply - chased")+COUNTIF(Partners!K:K,"Declined")', 20),
     ("Replies received", '=COUNTIF(Partners!K:K,"Replied")', "≥8"),
-    ("Agreements signed", '=COUNTIF(Partners!T:T,"Signed")', "1 by 6 Feb; 3 by 30 Jun"),
+    ("Agreements signed", '=COUNTIF(Partners!T:T,"Signed")', "1 by 29 Jan; 3 by 31 May"),
     ("", "", ""),
     ("Money (RM)", "Total", ""),
     ("Money in", '=SUMIF(Money!B:B,"In",Money!F:F)', ""),
