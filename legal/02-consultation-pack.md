@@ -1,6 +1,6 @@
 # Legal consultation pack (task L4) — for the meeting by 9 Dec 2026
 
-Gate 1 closes when a written opinion answers questions 1–3. Bring this page printed, plus the
+Gate 1 closes when a written opinion answers questions 1–3 and 10–11. Bring this page printed, plus the
 items in the checklist. Show passport and pass documents **in the meeting**, never by WhatsApp.
 
 ## Bring
@@ -37,10 +37,14 @@ items in the checklist. Show passport and pass documents **in the meeting**, nev
 | 7 | C | Are commissions from Malaysian institutions a taxable service, and when must MHN register for tax and service tax? |
 | 8 | C | If MHN registers as an agent of a Canadian licensed consultant, does that trigger anything in Malaysia? |
 | 9 | C | Did the 5 past visa cases, done before any company existed, create any liability? Are there other licences this business needs? |
+| 10 | A | MHN may be incorporated outside Malaysia (e.g. a UK company). If I live in Malaysia and run it from here, is that "working" in Malaysia under my pass? If yes, what arrangement would make it lawful? |
+| 11 | A | Would that foreign company "carry on business" in Malaysia so that it must register with SSM as a foreign company? What would that require? |
+| 12 | B | Would a foreign company managed from Malaysia be tax-resident in Malaysia? |
 
 ## Write down in the meeting
 
-- The answer to each of questions 1–3, in the lawyer's words
-- Which of the five outcomes in the Ultimate Plan's decision table applies
+- The answer to each of questions 1–3 and 10–11, in the lawyer's words
+- Which of the outcomes in the Ultimate Plan's decision table applies
+- Track A (Malaysian Sdn Bhd) or Track B (international company): which one the lawyer endorses, and why
 - What the lawyer will put in writing, and by when
 - The fee for the later terms-and-privacy review (task O3/O5)

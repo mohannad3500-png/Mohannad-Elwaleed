@@ -1,4 +1,7 @@
-# Incorporation fast track (tasks C0–C3) — so clients can verify MHN
+# Track A — Malaysian Sdn Bhd fast track (tasks C0–C3)
+
+Use this track if the legal opinion says the founder may own, direct and work in a Malaysian
+company. Otherwise use Track B, `08-international-company.md`. Prepare both until the opinion arrives.
 
 Goal: a company number clients can look up themselves, and a bank account in the company's name,
 by **8 January 2027** (Gate 2). Preparation is free and starts now; nothing is filed or paid until

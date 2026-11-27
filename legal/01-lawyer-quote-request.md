@@ -25,6 +25,9 @@ followed by a short written opinion on these questions:
    online applications in the client's name, no tickets or accommodation) fall within "travel
    agency business" under section 2 of the Tourism Industry Act 1992?
 
+4. If the company is incorporated outside Malaysia (for example in the UK) and I run it while living in
+   Malaysia, is that lawful under my pass, and must it register with SSM as a foreign company?
+
 Secondary questions (if within the same fee): education-agent rules under the Private Higher
 Educational Institutions Act 1996; enforceable refund terms under the Consumer Protection Act
 1999 and Contracts Act 1950 s.75; PDPA 2010 obligations; tax registration.

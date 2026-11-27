@@ -12,7 +12,7 @@ yet cleared to sell.
 `index.html`, `about.html`, `study-in-malaysia.html`, `contact.html`, `privacy-policy.html`,
 `terms.html`, `verify-us.html` and their `ar/` versions. Before publishing them:
 
-- [ ] Company name and SSM number filled in on `verify-us.html` and `ar/verify-us.html`
+- [ ] Company name, registration number and register (SSM or the foreign register) filled in on `verify-us.html` and `ar/verify-us.html`
 - [ ] Privacy and terms pages match the lawyer-approved text
 - [ ] Home page shows only offers the legal opinion cleared
 
