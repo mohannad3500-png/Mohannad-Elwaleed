@@ -1,14 +1,19 @@
 #!/usr/bin/env bash
-# Packages rendered episodes for upload:
-#   videos/epXX.mp4             phone-friendly copy of each Short (vertical)
-#   videos/compilation_1.mp4    all episodes joined in 16:9 for long-form YouTube
-# Run after: npx remotion render epXX out/epXX.mp4 (for every episode)
+# Packages rendered episodes for upload.
+#   Usage: scripts/package.sh FIRST LAST COMPILATION_NAME
+#   e.g.   scripts/package.sh 11 20 compilation_2
+# Writes:
+#   videos/epXX.mp4               phone-friendly copy of each Short (vertical)
+#   videos/<COMPILATION_NAME>.mp4 those episodes joined in 16:9 for long-form YouTube
+# Run after: npx remotion render epXX out/epXX.mp4 (for each episode in the range)
 set -euo pipefail
 cd "$(dirname "$0")/.."
+FIRST=${1:-1}; LAST=${2:-10}; NAME=${3:-compilation_1}
 mkdir -p videos
 list=$(mktemp)
-for f in out/ep*.mp4; do
-  id=$(basename "$f" .mp4)
+for n in $(seq "$FIRST" "$LAST"); do
+  id=$(printf "ep%02d" "$n")
+  f="out/$id.mp4"
   ffmpeg -y -v error -i "$f" -c:v libx264 -preset slow -crf 24 -pix_fmt yuv420p \
     -c:a aac -b:a 128k -movflags +faststart "videos/$id.mp4"
   # 16:9 version: the vertical video in the middle over a soft blurred copy of itself.
@@ -20,6 +25,6 @@ for f in out/ep*.mp4; do
   echo "file '$PWD/out/${id}_wide.mp4'" >> "$list"
 done
 ffmpeg -y -v error -f concat -safe 0 -i "$list" -c:v libx264 -preset slow -crf 25 -pix_fmt yuv420p \
-  -c:a aac -b:a 128k -movflags +faststart videos/compilation_1.mp4
+  -c:a aac -b:a 128k -movflags +faststart "videos/$NAME.mp4"
 rm "$list"
 ls -la videos

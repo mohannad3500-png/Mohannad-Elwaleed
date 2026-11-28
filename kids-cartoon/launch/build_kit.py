@@ -34,17 +34,24 @@ def short_desc(ep):
 
 
 eps = data["episodes"]
-t, chapters = 0.0, []
-for ep in eps:
-    chapters.append(f"{ts(t)} {ep['title'].split(' | ')[0]}")
-    t += duration(ep["id"])
-comp = data["compilation"]
-comp_desc = (
-    f"{comp['intro']}\n\nStories in this video:\n" + "\n".join(chapters) +
-    f"\n\nSubscribe to {ch['handle']} for a new Poko & Tiki story every week!\n\n#kidsstories #cartoonforkids #safetyforkids #pokoandtiki"
-)
+
+
+def compilation(group, info, n):
+    t, chapters = 0.0, []
+    for ep in group:
+        chapters.append(f"{ts(t)} {ep['title'].split(' | ')[0]}")
+        t += duration(ep["id"])
+    desc = (
+        f"{info['intro']}\n\nStories in this video:\n" + "\n".join(chapters) +
+        f"\n\nSubscribe to {ch['handle']} for a new Poko & Tiki story every week!\n\n#kidsstories #cartoonforkids #safetyforkids #pokoandtiki"
+    )
+    return {"n": n, "title": info["title"], "desc": desc, "total": ts(t)}
+
+
+comps = [compilation(eps[:10], data["compilation"], 1)]
+if "compilation2" in data and len(eps) >= 20:
+    comps.append(compilation(eps[10:20], data["compilation2"], 2))
 comp_tags = "kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki"
-total = ts(t)
 
 e = html.escape
 
@@ -62,18 +69,18 @@ def copy_block(label, text, cid, rows=None):
 
 
 schedule = [
-    ("Day 1", "Set up the channel (section 1). Upload Episode 1."),
-    ("Day 2", "Upload Episode 2."),
-    ("Day 3", "Upload Episode 3. Create the Facebook Page and post Episode 1 as a Reel."),
-    ("Day 4", "Upload Episode 4."),
-    ("Day 5", "Upload Episode 5."),
-    ("Day 6", "Upload Episode 6."),
-    ("Day 7", "Upload the 10-story compilation (long video) with its thumbnail."),
-    ("Day 8", "Upload Episode 7."),
-    ("Day 9", "Upload Episode 8."),
-    ("Day 10", "Upload Episode 9."),
-    ("Day 11", "Upload Episode 10. Ask Claude for the next batch of episodes."),
-    ("After", "Keep going: 3 to 4 new Shorts a week, and a new compilation every 2 weeks."),
+    ("Done", "Channel set up. Episode 1 live. Episodes 2 to 10 and compilation 1 are uploading and go public daily until 9 Dec."),
+    ("10 Dec", "Episode 11"),
+    ("11 Dec", "Episode 12"),
+    ("12 Dec", "Episode 13"),
+    ("13 Dec", "Episode 14"),
+    ("14 Dec", "Episode 15"),
+    ("15 Dec", "Compilation 2 (long video) with its thumbnail"),
+    ("16 Dec", "Episode 16"),
+    ("17 Dec", "Episode 17"),
+    ("18 Dec", "Episode 18"),
+    ("19 Dec", "Episode 19"),
+    ("20 Dec", "Episode 20. Ask Claude for episodes 21 to 30."),
 ]
 
 ep_cards = []
@@ -88,6 +95,15 @@ for i, ep in enumerate(eps, 1):
     <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: {e(ch["playlist"])}</p>
   </div>
 </details>''')
+
+comp_html = "".join(f"""<div class="panel">
+      <h3>Compilation {c["n"]}</h3>
+      <p class="dl"><a href="{RAW}/videos/compilation_{c["n"]}.mp4" target="_blank" rel="noopener">Download compilation {c["n"]}</a> · 16:9, {c["total"]} long</p>
+      {copy_block("Title", c["title"], f"ct{c['n']}")}
+      {copy_block("Description (with chapters)", c["desc"], f"cd{c['n']}", rows=14)}
+      {copy_block("Tags", comp_tags, f"cg{c['n']}")}
+      <p class="hint">Upload as a normal video, not a Short. Thumbnail: thumb{"" if c["n"] == 1 else c["n"]}.png from Step 2. Audience: <strong>Yes, it's made for kids</strong>.</p>
+    </div>""" for c in comps)
 
 page = f'''<title>Poko &amp; Tiki Launch Kit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -173,7 +189,7 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
     <img src="logo.png" alt="Poko the blue bear and Tiki the bird">
     <div>
       <h1>Poko &amp; Tiki Launch Kit</h1>
-      <p>Everything to start the channel: art, copy-ready text for 11 uploads, a posting plan, and the steps to get paid. Tick items off as you go.</p>
+      <p>Everything to start the channel: art, copy-ready text for 22 uploads, a posting plan, and the steps to get paid. Tick items off as you go.</p>
     </div>
   </header>
 
@@ -202,7 +218,8 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
     <div class="panel art">
       <figure class="logo"><img src="logo.png" alt="Profile picture"><figcaption>Profile picture, 800×800. <a href="{RAW}/launch/logo.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="banner.png" alt="Channel banner"><figcaption>Banner, 2560×1440. The title sits in the area every device shows. <a href="{RAW}/launch/banner.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb.png" alt="Compilation thumbnail"><figcaption>Thumbnail for the long compilation video, 1280×720. <a href="{RAW}/launch/thumb.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="thumb.png" alt="Compilation 1 thumbnail"><figcaption>Thumbnail for compilation 1, 1280×720. <a href="{RAW}/launch/thumb.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="thumb2.png" alt="Compilation 2 thumbnail"><figcaption>Thumbnail for compilation 2, 1280×720. <a href="{RAW}/launch/thumb2.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <p class="note">To save an image on your phone: open it full size, then press and hold it and choose Save.</p>
     </div>
   </section>
@@ -226,14 +243,8 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
   </section>
 
   <section>
-    <h2><span class="step">Step 5</span> Upload the long compilation</h2>
-    <div class="panel">
-      <p class="dl"><a href="{RAW}/videos/compilation_1.mp4" target="_blank" rel="noopener">Download compilation</a> · 16:9, {total} long, all 10 stories</p>
-      {copy_block("Title", comp["title"], "ct")}
-      {copy_block("Description (with chapters)", comp_desc, "cd", rows=14)}
-      {copy_block("Tags", comp_tags, "cg")}
-      <p class="hint">Upload it as a normal video, not a Short. Use the compilation thumbnail from Step 2. Audience: <strong>Yes, it's made for kids</strong>. Long videos like this build the 4,000 watch hours fastest.</p>
-    </div>
+    <h2><span class="step">Step 5</span> Upload the long compilations</h2>
+    {comp_html}
   </section>
 
   <section>
@@ -300,4 +311,4 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
 </script>
 '''
 (ROOT / "launch/kit.html").write_text(page)
-print("kit.html written; compilation length", total)
+print("kit.html written;", [c["total"] for c in comps])

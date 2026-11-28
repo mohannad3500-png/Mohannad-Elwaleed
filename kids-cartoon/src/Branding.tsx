@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
-import { Bear, Bird } from "./characters";
+import { Bear, Bird, Kitten } from "./characters";
 
 const useFredoka = () => {
   const [handle] = useState(() => delayRender("font"));
@@ -102,6 +102,32 @@ export const CompilationThumb: React.FC = () => {
       <div style={{ position: "absolute", left: 470, right: 30, top: 110 }}>
         <Title size={112}>10 Safety</Title>
         <Title size={112}>Stories</Title>
+        <Title size={84} color="#FFE14D">for Kids!</Title>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const CompilationThumb2: React.FC = () => {
+  useFredoka();
+  return (
+    <AbsoluteFill>
+      <Hills w={1280} h={720} />
+      <div style={{ position: "absolute", left: 10, top: 230, transform: "scale(1.25)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood="happy" waving />
+      </div>
+      <div style={{ position: "absolute", left: 250, top: 320, transform: "scale(1.0)", transformOrigin: "0 0" }}>
+        <Bear who="bobo" mood="happy" />
+      </div>
+      <div style={{ position: "absolute", left: 160, top: 560 }}>
+        <Kitten />
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 60, transform: "scaleX(-1)" }}>
+        <Bird />
+      </div>
+      <div style={{ position: "absolute", left: 520, right: 30, top: 120 }}>
+        <Title size={104}>10 More</Title>
+        <Title size={104}>Life Lessons</Title>
         <Title size={84} color="#FFE14D">for Kids!</Title>
       </div>
     </AbsoluteFill>
