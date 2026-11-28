@@ -59,6 +59,7 @@ export const Background: React.FC<{ kind: string }> = ({ kind }) => {
   if (kind === "clinic") return <Clinic />;
   if (kind === "kitchen") return <Kitchen />;
   if (kind === "car") return <CarInside frame={frame} />;
+  if (kind === "classroom") return <Classroom />;
   const p = PALETTES[kind] ?? PALETTES.park;
   const drift = (base: number, speed: number) => ((base + frame * speed) % 1500) - 300;
   const sway = Math.sin(frame / 22) * 2.5;
@@ -412,3 +413,29 @@ const CarInside: React.FC<{ frame: number }> = ({ frame }) => {
     </Svg>
   );
 };
+
+const Classroom: React.FC = () => (
+  <Svg>
+    <rect width={1080} height={1920} fill="#FFF4D6" />
+    <rect x={120} y={360} width={840} height={420} rx={20} fill="#2F6B4F" stroke="#C98B5B" strokeWidth={24} />
+    <path d="M200 470 Q260 430 320 470 T440 470" stroke="#FFFFFF" strokeWidth={8} fill="none" opacity={0.8} />
+    <circle cx={720} cy={520} r={50} stroke="#FFFFFF" strokeWidth={8} fill="none" opacity={0.8} />
+    <path d="M560 640 L620 560 L680 640 Z" stroke="#FFFFFF" strokeWidth={8} fill="none" opacity={0.8} />
+    {["#E63946", "#FFB703", "#2A9D8F", "#4A8FE7", "#9B5DE5", "#FF7EB6", "#F77F00"].map((c, i) => (
+      <path key={i} d={`M${60 + i * 140} 220 L${130 + i * 140} 220 L${95 + i * 140} 290 Z`} fill={c} />
+    ))}
+    <path d="M40 220 L1040 220" stroke="#8A5A3B" strokeWidth={6} />
+    <rect x={0} y={1500} width={1080} height={420} fill="#A8DADC" />
+    {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 220} y={1500} width={4} height={420} fill="#8FC1C4" />)}
+    {[[60, 1250], [760, 1250]].map(([x, y], i) => (
+      <g key={i}>
+        <rect x={x} y={y} width={260} height={40} rx={8} fill="#E9C46A" />
+        <rect x={x + 20} y={y + 40} width={16} height={210} fill="#C98B5B" />
+        <rect x={x + 224} y={y + 40} width={16} height={210} fill="#C98B5B" />
+      </g>
+    ))}
+    <rect x={840} y={900} width={160} height={200} rx={12} fill="#FFFFFF" />
+    <circle cx={920} cy={960} r={30} fill="#FFB703" />
+    <path d="M860 1080 L900 1020 L940 1060 L970 1030 L990 1080 Z" fill="#2A9D8F" />
+  </Svg>
+);

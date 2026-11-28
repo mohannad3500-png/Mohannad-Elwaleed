@@ -1,0 +1,165 @@
+{
+  "id": "ep45",
+  "title": "Poko Thanks the Helpers",
+  "lesson": "Say thank you to the helpers in your community.",
+  "scenes": [
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.55
+        }
+      ],
+      "text": "Poko and Mama were walking in town. Tiki said, Poko, let's count all the helpers we see today!"
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "rosa",
+          "x": 0.7
+        }
+      ],
+      "text": "First, they saw Ranger Rosa, who keeps the park clean and safe. Poko said, Thank you, Ranger Rosa!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "helperHat",
+              "word": "Ranger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "doc",
+          "x": 0.68
+        }
+      ],
+      "text": "Next, Doctor Momo, who helps us when we are sick. Thank you, Doctor Momo!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "Doctor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.55
+        }
+      ],
+      "text": "Then they waved to the bus driver, the firefighters, and the lady at the shop. So many helpers!",
+      "props": [
+        "car"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.65,
+          "mood": "happy"
+        }
+      ],
+      "text": "At home, Poko drew a big thank you card for all the helpers. And one for Mama too!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Many people help us every day. Say thank you to the helpers around you!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "people"
+            },
+            {
+              "icon": "heart",
+              "word": "thank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -379,6 +379,19 @@ const ICONS: Record<string, React.ReactNode> = {
       <rect x={-18} y={24} width={36} height={10} rx={3} fill="white" />
     </Badge>
   ),
+  tablet: (
+    <Badge bg="#4361EE">
+      <rect x={-26} y={-34} width={52} height={68} rx={8} fill="white" />
+      <rect x={-20} y={-26} width={40} height={48} rx={4} fill="#4CC9F0" />
+      <circle cx={0} cy={28} r={3} fill="#4361EE" />
+    </Badge>
+  ),
+  umbrella: (
+    <Badge bg="#E63946">
+      <path d="M-36 0 Q-36 -36 0 -36 Q36 -36 36 0 Q27 -8 18 0 Q9 -8 0 0 Q-9 -8 -18 0 Q-27 -8 -36 0 Z" fill="white" />
+      <path d="M0 0 L0 26 Q0 34 -8 34" stroke="white" strokeWidth={5} fill="none" strokeLinecap="round" />
+    </Badge>
+  ),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
@@ -1088,6 +1101,73 @@ export const Prop: React.FC<{
         {!covered && (<g><rect x={92} y={56} width={14} height={34} rx={4} fill="#495057" /><rect x={134} y={56} width={14} height={34} rx={4} fill="#495057" /></g>)}
         {covered && <rect x={78} y={44} width={84} height={60} rx={10} fill="#FF8FA3" />}
         {!covered && (<g><path d="M30 290 Q10 200 60 180 Q100 165 90 150" stroke="#2B2D42" strokeWidth={8} fill="none" /><rect x={70} y={140} width={40} height={30} rx={6} fill="#2B2D42" /></g>)}
+      </svg>
+    );
+  }
+  if (kind === "tablet") {
+    const glow = 0.8 + Math.sin(frame / 4) * 0.2;
+    return (
+      <svg style={{ position: "absolute", left: px - 70, top: 1380 }} width={140} height={110} viewBox="0 0 140 110">
+        <rect x={0} y={0} width={140} height={100} rx={12} fill="#2B2D42" />
+        <rect x={10} y={10} width={120} height={80} rx={6} fill="#4CC9F0" opacity={glow} />
+        <circle cx={50} cy={50} r={12} fill="#FFD60A" />
+        <rect x={74} y={40} width={36} height={20} rx={6} fill="#FF7EB6" />
+      </svg>
+    );
+  }
+  if (kind === "umbrella") {
+    return (
+      <svg style={{ position: "absolute", left: px - 40, top: 1040 }} width={520} height={360} viewBox="0 0 520 360">
+        <path d="M20 160 Q20 20 260 20 Q500 20 500 160 Q440 130 380 160 Q320 130 260 160 Q200 130 140 160 Q80 130 20 160 Z" fill="#E63946" />
+        <path d="M140 160 Q160 60 260 20 M380 160 Q360 60 260 20" stroke="#B71C1C" strokeWidth={6} fill="none" />
+        <path d="M260 160 L260 330 Q260 350 240 350" stroke="#2B2D42" strokeWidth={10} fill="none" strokeLinecap="round" />
+      </svg>
+    );
+  }
+  if (kind === "puddle") {
+    const r = (frame % 30) / 30;
+    return (
+      <svg style={{ position: "absolute", left: 560, top: 1560 }} width={420} height={160} viewBox="0 0 420 160">
+        <ellipse cx={210} cy={80} rx={200} ry={60} fill="#5C7A99" opacity={0.85} />
+        <ellipse cx={210} cy={80} rx={60 + r * 120} ry={18 + r * 36} stroke="#CFE3FF" strokeWidth={4} fill="none" opacity={1 - r} />
+      </svg>
+    );
+  }
+  if (kind === "teddy" || kind === "teddyGround") {
+    const ground = kind === "teddyGround";
+    return (
+      <svg style={{ position: "absolute", left: ground ? 700 : px + 70, top: ground ? 1700 : 1460, transform: ground ? "rotate(80deg)" : "none" }} width={120} height={140} viewBox="0 0 120 140">
+        <circle cx={30} cy={22} r={16} fill="#C98B5B" />
+        <circle cx={90} cy={22} r={16} fill="#C98B5B" />
+        <circle cx={60} cy={44} r={34} fill="#D9A066" />
+        <ellipse cx={60} cy={104} rx={40} ry={36} fill="#D9A066" />
+        <circle cx={48} cy={40} r={4} fill="#2B1B2E" />
+        <circle cx={72} cy={40} r={4} fill="#2B1B2E" />
+        <ellipse cx={60} cy={54} rx={10} ry={7} fill="#F4D58D" />
+        {ground && <ellipse cx={60} cy={110} rx={30} ry={14} fill="#7A5230" opacity={0.6} />}
+      </svg>
+    );
+  }
+  if (kind === "seed" || kind === "sprout" || kind === "flowerGrow") {
+    const grow = kind === "flowerGrow" ? Math.min(1, frame / 60) : kind === "sprout" ? 0.25 : 0;
+    const h = 20 + grow * 220;
+    return (
+      <svg style={{ position: "absolute", left: px + 120, top: 1350 }} width={240} height={360} viewBox="0 0 240 360">
+        <ellipse cx={120} cy={330} rx={100} ry={30} fill="#7A5230" />
+        {grow > 0 && (
+          <g>
+            <rect x={116} y={320 - h} width={8} height={h} fill="#2A9D8F" />
+            <ellipse cx={100} cy={320 - h * 0.5} rx={22} ry={10} fill="#52B788" transform={`rotate(-30 100 ${320 - h * 0.5})`} />
+            <ellipse cx={140} cy={320 - h * 0.6} rx={22} ry={10} fill="#52B788" transform={`rotate(30 140 ${320 - h * 0.6})`} />
+          </g>
+        )}
+        {grow >= 0.9 && (
+          <g transform={`translate(120 ${320 - h})`}>
+            {[0, 60, 120, 180, 240, 300].map((r) => <ellipse key={r} rx={14} ry={26} transform={`rotate(${r}) translate(0 -22)`} fill="#FF7EB6" />)}
+            <circle r={16} fill="#FFD60A" />
+          </g>
+        )}
+        {grow === 0 && <ellipse cx={120} cy={312} rx={10} ry={7} fill="#E9C46A" />}
       </svg>
     );
   }

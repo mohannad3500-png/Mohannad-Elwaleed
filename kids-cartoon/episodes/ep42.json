@@ -1,0 +1,168 @@
+{
+  "id": "ep42",
+  "title": "Poko Visits the Dentist",
+  "lesson": "The dentist helps keep your teeth healthy. Visit twice a year.",
+  "scenes": [
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "mama",
+          "x": 0.65
+        }
+      ],
+      "text": "Today, Poko was going to the dentist for the very first time. He felt a little nervous."
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "doc",
+          "x": 0.68,
+          "speaking": true
+        }
+      ],
+      "text": "Doctor Momo smiled. Hello Poko! Today I will count your teeth, and make sure they are strong and healthy.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "toothbrush",
+              "word": "teeth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "doc",
+          "x": 0.68,
+          "speaking": true
+        }
+      ],
+      "text": "Poko sat in the big chair. Open wide! Doctor Momo used a tiny mirror to look at every tooth. One, two, three..."
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "doc",
+          "x": 0.68,
+          "speaking": true
+        }
+      ],
+      "text": "Wonderful! Your teeth are shiny and strong. Keep brushing two times a day, and don't eat too many sweets.",
+      "props": [
+        "sparkles",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "two"
+            },
+            {
+              "icon": "moon",
+              "word": "day"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "doc",
+          "x": 0.68,
+          "action": "wave"
+        }
+      ],
+      "text": "Poko got a sticker and a new toothbrush. Going to the dentist was easy!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Visit the dentist to keep your smile healthy, and brush your teeth every day!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "dentist"
+            },
+            {
+              "icon": "toothbrush",
+              "word": "brush"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

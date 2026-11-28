@@ -252,6 +252,66 @@
       "title": "Be a Good Sport | Poko & Tiki Winning and Losing",
       "lesson": "Win or lose, say good game, and have fun playing together.",
       "tags": "good sport for kids, winning and losing, sportsmanship, friendship story"
+    },
+    {
+      "id": "ep41",
+      "title": "Ask Before You Borrow | Poko & Tiki Manners for Kids",
+      "lesson": "Always ask before you borrow, and give things back when you are done.",
+      "tags": "manners for kids, asking permission, borrowing, sharing story"
+    },
+    {
+      "id": "ep42",
+      "title": "Visiting the Dentist | Poko & Tiki Healthy Teeth",
+      "lesson": "Visit the dentist to keep your smile healthy, and brush your teeth every day.",
+      "tags": "dentist for kids, first dentist visit, healthy teeth, dental health kids"
+    },
+    {
+      "id": "ep43",
+      "title": "Say Excuse Me! | Poko & Tiki Don't Interrupt",
+      "lesson": "Don't interrupt. Wait for a pause, and say excuse me.",
+      "tags": "manners for kids, don't interrupt, excuse me, polite kids"
+    },
+    {
+      "id": "ep44",
+      "title": "Screen Time Breaks | Poko & Tiki Healthy Habits",
+      "lesson": "Screens are fun, but take breaks. Go outside, move your body, and rest your eyes.",
+      "tags": "screen time for kids, healthy habits, tablet time, play outside"
+    },
+    {
+      "id": "ep45",
+      "title": "Thank You, Helpers! | Poko & Tiki Community Helpers",
+      "lesson": "Many people help us every day. Say thank you to the helpers around you.",
+      "tags": "community helpers for kids, gratitude, thank you, preschool lessons"
+    },
+    {
+      "id": "ep46",
+      "title": "Rainy Day Safety | Poko & Tiki Umbrella Story",
+      "lesson": "On rainy days, use an umbrella or raincoat, walk carefully, and stay away from deep water.",
+      "tags": "rainy day for kids, rain safety, puddle safety, weather for kids"
+    },
+    {
+      "id": "ep47",
+      "title": "Stand Up for a Friend | Poko & Tiki Kindness Story",
+      "lesson": "If someone is being teased, stand by them, say stop, and tell a grown-up.",
+      "tags": "anti bullying for kids, stand up for friends, kindness story, be brave"
+    },
+    {
+      "id": "ep48",
+      "title": "First Day of School | Poko & Tiki Brave Story",
+      "lesson": "New things can feel scary. Take a breath, say hello, and you will make new friends.",
+      "tags": "first day of school, starting school, kindergarten, making friends"
+    },
+    {
+      "id": "ep49",
+      "title": "Look After Your Things | Poko & Tiki Responsibility",
+      "lesson": "Look after your things. Put them away, and handle them gently.",
+      "tags": "responsibility for kids, look after toys, tidy up, teddy bear story"
+    },
+    {
+      "id": "ep50",
+      "title": "Plant a Seed! | Poko & Tiki Nature Story for Kids",
+      "lesson": "Plants need water and sunshine. Let's take care of nature together.",
+      "tags": "planting for kids, how plants grow, nature for kids, gardening kids"
     }
   ],
   "compilation": {
@@ -269,5 +329,9 @@
   "compilation4": {
     "title": "10 Safety Lessons for Kids | Poko & Tiki Cartoon Compilation 4",
     "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 safety, feelings and kindness, with read-along subtitles."
+  },
+  "compilation5": {
+    "title": "10 Kind Habits for Kids | Poko & Tiki Cartoon Compilation 5",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 manners, kindness and good habits, with read-along subtitles."
   }
 }
