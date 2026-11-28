@@ -1,0 +1,500 @@
+<title>Poko &amp; Tiki Launch Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+  /* Layout: single column checklist, one section per launch step, cards collapse so it reads on a phone. */
+  :root {
+    --bg: #EEF6FF;
+    --surface: #FFFFFF;
+    --ink: #24163A;
+    --muted: #5E5675;
+    --line: #D6E2F2;
+    --brand: #3B1F5C;
+    --sun: #FFC53D;
+    --sky: #4A8FE7;
+    --ok: #2E9E62;
+    --field: #F6F9FE;
+    --display: "Fredoka", "Nunito", system-ui, sans-serif;
+    --body: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141022; --surface: #1F1933; --ink: #F1ECFA; --muted: #B5ABCB; --line: #342B4D;
+      --brand: #CDB8F2; --sun: #FFD36B; --sky: #7FB2F5; --ok: #5CCB8E; --field: #181329; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141022; --surface: #1F1933; --ink: #F1ECFA; --muted: #B5ABCB; --line: #342B4D;
+    --brand: #CDB8F2; --sun: #FFD36B; --sky: #7FB2F5; --ok: #5CCB8E; --field: #181329; color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.55;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 20px 48px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+  h1, h2, h3 { font-family: var(--display); color: var(--brand); text-wrap: balance; margin: 0; line-height: 1.15; }
+  h1 { font-size: clamp(30px, 7vw, 44px); }
+  h2 { font-size: 24px; display: flex; gap: 10px; align-items: baseline; }
+  h2 .step { font-size: 14px; font-family: var(--body); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  p { margin: 0; }
+  a { color: var(--sky); font-weight: 700; }
+  .hero { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; }
+  .hero img { width: 96px; height: 96px; border-radius: 50%; }
+  .hero p { color: var(--muted); }
+  section { display: flex; flex-direction: column; gap: 14px; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  ol.checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  ol.checks li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; }
+  ol.checks input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--ok); }
+  ol.checks label { min-width: 0; }
+  .copy { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .copy-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .copy label { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .copy input, .copy textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 15px; color: var(--ink); background: var(--field); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; resize: vertical; }
+  button { font: inherit; font-weight: 700; font-size: 14px; border: 0; border-radius: 999px; padding: 6px 16px; background: var(--sun); color: #24163A; cursor: pointer; }
+  button:focus-visible, summary:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
+  button.done { background: var(--ok); color: #FFFFFF; }
+  .art { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .art figure { margin: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .art img { width: 100%; max-width: 100%; border-radius: 12px; border: 1px solid var(--line); }
+  .art figcaption { font-size: 14px; color: var(--muted); }
+  .art .logo img { width: 160px; border-radius: 50%; }
+  .sched { display: grid; grid-template-columns: 72px 1fr; gap: 8px 14px; margin: 0; }
+  .sched dt { font-family: var(--display); font-weight: 600; color: var(--brand); }
+  .sched dd { margin: 0; min-width: 0; }
+  details.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
+  details.card summary { list-style: none; cursor: pointer; padding: 14px 16px; display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: center; font-weight: 700; }
+  details.card summary::-webkit-details-marker { display: none; }
+  .num { font-family: var(--display); color: var(--sky); font-variant-numeric: tabular-nums; }
+  .sum-title { min-width: 0; }
+  .card-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 14px; }
+  .dl, .hint { font-size: 14px; color: var(--muted); }
+  .note { border-left: 4px solid var(--sun); padding: 4px 0 4px 12px; color: var(--muted); }
+  .cards { display: flex; flex-direction: column; gap: 10px; }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <img src="logo.png" alt="Poko the blue bear and Tiki the bird">
+    <div>
+      <h1>Poko &amp; Tiki Launch Kit</h1>
+      <p>Everything to start the channel: art, copy-ready text for 11 uploads, a posting plan, and the steps to get paid. Tick items off as you go.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2><span class="step">Step 1</span> Set up the YouTube channel</h2>
+    <div class="panel">
+      <ol class="checks">
+        <li><input type="checkbox" id="c1"><label for="c1">In the YouTube app, tap your picture → <strong>Create a channel</strong>. Use the name below.</label></li>
+        <li><input type="checkbox" id="c2"><label for="c2">Set the handle to <strong>@PokoAndTiki</strong> (backups if taken: @PokoAndTikiKids, @PokoTikiStories, @PokoBearStories).</label></li>
+        <li><input type="checkbox" id="c3"><label for="c3">Upload the profile picture and banner from Step 2.</label></li>
+        <li><input type="checkbox" id="c4"><label for="c4">Paste the channel description and keywords below.</label></li>
+        <li><input type="checkbox" id="c5"><label for="c5">On a computer, open YouTube Studio → <strong>Settings → Channel → Advanced</strong>: set Country to <strong>Malaysia</strong> and choose <strong>"Yes, set this channel as made for kids"</strong>.</label></li>
+        <li><input type="checkbox" id="c6"><label for="c6">Verify your phone number at youtube.com/verify. This unlocks custom thumbnails and long videos.</label></li>
+        <li><input type="checkbox" id="c7"><label for="c7">Turn on 2-Step Verification for your Google account. YouTube requires it before you can get paid.</label></li>
+        <li><input type="checkbox" id="c8"><label for="c8">Create a playlist called <strong>Poko &amp; Tiki Safety Stories</strong> and add every episode to it.</label></li>
+      </ol>
+      <div class="copy">
+  <div class="copy-head"><label for="chname">Channel name</label><button type="button" data-copy="chname">Copy</button></div>
+  <input id="chname" type="text" value="Poko &amp; Tiki - Kids Stories" readonly>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="chdesc">Channel description</label><button type="button" data-copy="chdesc">Copy</button></div>
+  <textarea id="chdesc" rows="10" readonly>Hello friends! Meet Poko the little blue bear and Tiki, his best bird friend.
+
+Poko &amp; Tiki are short, happy cartoon stories for children aged 4 to 7. Every episode teaches one important life or safety skill, like what to do if you get lost, how to cross the road, washing hands, brushing teeth, sharing, saying sorry, and staying calm when you feel angry.
+
+Each story has gentle narration and read-along subtitles, so little ones can follow every word while they learn.
+
+New stories every week. Subscribe and learn with Poko and Tiki!
+
+For parents and teachers: watch together and talk about the lesson at the end of each story.</textarea>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="chkeys">Channel keywords</label><button type="button" data-copy="chkeys">Copy</button></div>
+  <input id="chkeys" type="text" value="kids stories, cartoon for kids, safety for kids, kids learning, preschool, kindergarten, bedtime stories, moral stories, toddler learning, life skills for kids, Poko and Tiki" readonly>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="pldesc">Playlist description</label><button type="button" data-copy="pldesc">Copy</button></div>
+  <textarea id="pldesc" rows="3" readonly>Short cartoon stories that teach kids important safety and life skills. Watch them all with Poko the bear and Tiki the bird!</textarea>
+</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 2</span> Channel art</h2>
+    <div class="panel art">
+      <figure class="logo"><img src="logo.png" alt="Profile picture"><figcaption>Profile picture, 800×800. <a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/logo.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="banner.png" alt="Channel banner"><figcaption>Banner, 2560×1440. The title sits in the area every device shows. <a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/banner.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="thumb.png" alt="Compilation thumbnail"><figcaption>Thumbnail for the long compilation video, 1280×720. <a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <p class="note">To save an image on your phone: open it full size, then press and hold it and choose Save.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 3</span> Posting plan</h2>
+    <div class="panel">
+      <dl class="sched">
+        <dt>Day 1</dt><dd>Set up the channel (section 1). Upload Episode 1.</dd><dt>Day 2</dt><dd>Upload Episode 2.</dd><dt>Day 3</dt><dd>Upload Episode 3. Create the Facebook Page and post Episode 1 as a Reel.</dd><dt>Day 4</dt><dd>Upload Episode 4.</dd><dt>Day 5</dt><dd>Upload Episode 5.</dd><dt>Day 6</dt><dd>Upload Episode 6.</dd><dt>Day 7</dt><dd>Upload the 10-story compilation (long video) with its thumbnail.</dd><dt>Day 8</dt><dd>Upload Episode 7.</dd><dt>Day 9</dt><dd>Upload Episode 8.</dd><dt>Day 10</dt><dd>Upload Episode 9.</dd><dt>Day 11</dt><dd>Upload Episode 10. Ask Claude for the next batch of episodes.</dd><dt>After</dt><dd>Keep going: 3 to 4 new Shorts a week, and a new compilation every 2 weeks.</dd>
+      </dl>
+      <p class="note">Post at the same time each day. Late afternoon Malaysia time (4 to 6 pm) works well, when parents and kids are home.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 4</span> Upload the Shorts</h2>
+    <p>For each one: upload in the YouTube app as a Short, paste the title, description and tags, and pick <strong>Yes, it's made for kids</strong>.</p>
+    <div class="cards">
+      <details class="card">
+  <summary><span class="num">01</span><span class="sum-title">What To Do If You Get Lost</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep01.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t1">Title</label><button type="button" data-copy="t1">Copy</button></div>
+  <input id="t1" type="text" value="What To Do If You Get Lost | Poko &amp; Tiki Safety Story for Kids" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d1">Description</label><button type="button" data-copy="d1">Copy</button></div>
+  <textarea id="d1" rows="8" readonly>If you get lost: stop and stay, find a helper, and say your name.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g1">Tags</label><button type="button" data-copy="g1">Copy</button></div>
+  <input id="g1" type="text" value="lost child safety, what to do if you get lost, stranger danger, safety for kids, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">02</span><span class="sum-title">How To Cross the Road Safely</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep02.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t2">Title</label><button type="button" data-copy="t2">Copy</button></div>
+  <input id="t2" type="text" value="How To Cross the Road Safely | Poko &amp; Tiki Kids Cartoon" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d2">Description</label><button type="button" data-copy="d2">Copy</button></div>
+  <textarea id="d2" rows="8" readonly>Stop at the edge, look left and right, hold a grown-up&#x27;s hand, and cross on green.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g2">Tags</label><button type="button" data-copy="g2">Copy</button></div>
+  <input id="g2" type="text" value="road safety for kids, crossing the road, traffic light for kids, look left and right, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">03</span><span class="sum-title">Wash Your Hands!</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep03.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t3">Title</label><button type="button" data-copy="t3">Copy</button></div>
+  <input id="t3" type="text" value="Wash Your Hands! | Poko &amp; Tiki Healthy Habits for Kids" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d3">Description</label><button type="button" data-copy="d3">Copy</button></div>
+  <textarea id="d3" rows="8" readonly>Wet your hands, use soap, scrub for a whole song, rinse and dry.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g3">Tags</label><button type="button" data-copy="g3">Copy</button></div>
+  <input id="g3" type="text" value="hand washing for kids, germs for kids, healthy habits, wash your hands song, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">04</span><span class="sum-title">Saying Sorry</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep04.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t4">Title</label><button type="button" data-copy="t4">Copy</button></div>
+  <input id="t4" type="text" value="Saying Sorry | Poko &amp; Tiki Kindness Story for Kids" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d4">Description</label><button type="button" data-copy="d4">Copy</button></div>
+  <textarea id="d4" rows="8" readonly>When we make a mistake, we say sorry and help fix it.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g4">Tags</label><button type="button" data-copy="g4">Copy</button></div>
+  <input id="g4" type="text" value="saying sorry for kids, manners for kids, kindness story, social skills, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">05</span><span class="sum-title">Sharing Is Fun!</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep05.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t5">Title</label><button type="button" data-copy="t5">Copy</button></div>
+  <input id="t5" type="text" value="Sharing Is Fun! | Poko &amp; Tiki Story About Sharing" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d5">Description</label><button type="button" data-copy="d5">Copy</button></div>
+  <textarea id="d5" rows="8" readonly>Sharing and taking turns makes playing more fun for everyone.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g5">Tags</label><button type="button" data-copy="g5">Copy</button></div>
+  <input id="g5" type="text" value="sharing for kids, taking turns, friendship story, preschool lessons, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">06</span><span class="sum-title">Brush Your Teeth Before Bed</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep06.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t6">Title</label><button type="button" data-copy="t6">Copy</button></div>
+  <input id="t6" type="text" value="Brush Your Teeth Before Bed | Poko &amp; Tiki Bedtime Story" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d6">Description</label><button type="button" data-copy="d6">Copy</button></div>
+  <textarea id="d6" rows="8" readonly>Brush your teeth two times a day, in the morning and before bed.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g6">Tags</label><button type="button" data-copy="g6">Copy</button></div>
+  <input id="g6" type="text" value="brushing teeth for kids, bedtime routine, dental health kids, healthy habits, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">07</span><span class="sum-title">Fire Safety for Kids</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep07.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t7">Title</label><button type="button" data-copy="t7">Copy</button></div>
+  <input id="t7" type="text" value="Fire Safety for Kids | Poko &amp; Tiki and the Smoke Alarm" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d7">Description</label><button type="button" data-copy="d7">Copy</button></div>
+  <textarea id="d7" rows="8" readonly>If the smoke alarm beeps: get out fast, stay low, never hide, go to your meeting spot and call 999.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g7">Tags</label><button type="button" data-copy="g7">Copy</button></div>
+  <input id="g7" type="text" value="fire safety for kids, smoke alarm, fire drill kids, emergency 999, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">08</span><span class="sum-title">Say NO to Strangers</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep08.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t8">Title</label><button type="button" data-copy="t8">Copy</button></div>
+  <input id="t8" type="text" value="Say NO to Strangers | Poko &amp; Tiki Safety Story" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d8">Description</label><button type="button" data-copy="d8">Copy</button></div>
+  <textarea id="d8" rows="8" readonly>Never go with a stranger. Say no, run to your grown-up, and tell them.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g8">Tags</label><button type="button" data-copy="g8">Copy</button></div>
+  <input id="g8" type="text" value="stranger safety for kids, stranger danger, child safety, personal safety, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">09</span><span class="sum-title">Hot Sunny Day Safety</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep09.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t9">Title</label><button type="button" data-copy="t9">Copy</button></div>
+  <input id="t9" type="text" value="Hot Sunny Day Safety | Poko &amp; Tiki Drink Water!" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d9">Description</label><button type="button" data-copy="d9">Copy</button></div>
+  <textarea id="d9" rows="8" readonly>On hot days, drink water, play in the shade, and wear a hat.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g9">Tags</label><button type="button" data-copy="g9">Copy</button></div>
+  <input id="g9" type="text" value="sun safety for kids, drink water, hot weather kids, summer safety, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details><details class="card">
+  <summary><span class="num">10</span><span class="sum-title">When You Feel Angry</span></summary>
+  <div class="card-body">
+    <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep10.mp4" target="_blank" rel="noopener">Download video</a> · vertical Short</p>
+    <div class="copy">
+  <div class="copy-head"><label for="t10">Title</label><button type="button" data-copy="t10">Copy</button></div>
+  <input id="t10" type="text" value="When You Feel Angry | Poko &amp; Tiki Calm Down Story" readonly>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="d10">Description</label><button type="button" data-copy="d10">Copy</button></div>
+  <textarea id="d10" rows="8" readonly>When you feel angry, stop, smell the flower, and blow out the candle.
+
+Poko the little blue bear and Tiki the bird learn an important lesson in this short cartoon story for children aged 4 to 7. Watch together, and ask your child: what would you do?
+
+More Poko &amp; Tiki stories: subscribe to @PokoAndTiki for a new story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki #shorts</textarea>
+</div>
+    <div class="copy">
+  <div class="copy-head"><label for="g10">Tags</label><button type="button" data-copy="g10">Copy</button></div>
+  <input id="g10" type="text" value="feelings for kids, calm down for kids, anger management kids, deep breathing, kids stories, cartoon for kids, Poko and Tiki" readonly>
+</div>
+    <p class="hint">Audience: <strong>Yes, it's made for kids</strong> · Playlist: Poko &amp; Tiki Safety Stories</p>
+  </div>
+</details>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 5</span> Upload the long compilation</h2>
+    <div class="panel">
+      <p class="dl"><a href="https://github.com/mohannad3500-png/Mohannad-Elwaleed/raw/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_1.mp4" target="_blank" rel="noopener">Download compilation</a> · 16:9, 9:43 long, all 10 stories</p>
+      <div class="copy">
+  <div class="copy-head"><label for="ct">Title</label><button type="button" data-copy="ct">Copy</button></div>
+  <input id="ct" type="text" value="10 Safety Stories for Kids | Poko &amp; Tiki Cartoon Compilation" readonly>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="cd">Description (with chapters)</label><button type="button" data-copy="cd">Copy</button></div>
+  <textarea id="cd" rows="14" readonly>Watch 10 Poko &amp; Tiki stories in a row! Each short cartoon teaches children aged 4 to 7 an important safety or life skill, with read-along subtitles.
+
+Stories in this video:
+0:00 What To Do If You Get Lost
+1:19 How To Cross the Road Safely
+2:20 Wash Your Hands!
+3:26 Saying Sorry
+4:20 Sharing Is Fun!
+5:08 Brush Your Teeth Before Bed
+6:04 Fire Safety for Kids
+7:03 Say NO to Strangers
+7:56 Hot Sunny Day Safety
+8:45 When You Feel Angry
+
+Subscribe to @PokoAndTiki for a new Poko &amp; Tiki story every week!
+
+#kidsstories #cartoonforkids #safetyforkids #pokoandtiki</textarea>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="cg">Tags</label><button type="button" data-copy="cg">Copy</button></div>
+  <input id="cg" type="text" value="kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki" readonly>
+</div>
+      <p class="hint">Upload it as a normal video, not a Short. Use the compilation thumbnail from Step 2. Audience: <strong>Yes, it's made for kids</strong>. Long videos like this build the 4,000 watch hours fastest.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 6</span> Facebook Page</h2>
+    <div class="panel">
+      <ol class="checks">
+        <li><input type="checkbox" id="f1"><label for="f1">Create a Page named <strong>Poko &amp; Tiki</strong>, category <strong>Education</strong>. Use the same profile picture and banner.</label></li>
+        <li><input type="checkbox" id="f2"><label for="f2">Post each episode as a Reel, a day after it goes on YouTube. Write captions for parents, like the one below.</label></li>
+        <li><input type="checkbox" id="f3"><label for="f3">Put your YouTube channel link in the Page bio so parents can find the full series.</label></li>
+      </ol>
+      <div class="copy">
+  <div class="copy-head"><label for="fbbio">Page bio</label><button type="button" data-copy="fbbio">Copy</button></div>
+  <textarea id="fbbio" rows="3" readonly>Short cartoon stories that teach kids aged 4 to 7 important safety and life skills. New Poko &amp; Tiki story every week!</textarea>
+</div>
+      <div class="copy">
+  <div class="copy-head"><label for="fbcap">Example Reel caption</label><button type="button" data-copy="fbcap">Copy</button></div>
+  <textarea id="fbcap" rows="4" readonly>Does your child know what to do if they get lost? Poko the bear learns 3 easy steps: stop and stay, find a helper, say your name. Watch together and practise! 🐻</textarea>
+</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Step 7</span> Get paid</h2>
+    <div class="panel">
+      <ol class="checks">
+        <li><input type="checkbox" id="p1"><label for="p1">Reach <strong>1,000 subscribers</strong> plus either <strong>4,000 watch hours</strong> on long videos or <strong>10 million Shorts views</strong> in 90 days. YouTube Studio → Earn shows your progress.</label></li>
+        <li><input type="checkbox" id="p2"><label for="p2">Apply in YouTube Studio → <strong>Earn</strong>, accept the terms, and link or create an <strong>AdSense</strong> account.</label></li>
+        <li><input type="checkbox" id="p3"><label for="p3">Get your Malaysian tax number (TIN) from LHDN at <strong>mytax.hasil.gov.my → e-Daftar</strong>.</label></li>
+        <li><input type="checkbox" id="p4"><label for="p4">In AdSense → Payments → Manage settings → <strong>United States tax info</strong>, fill in the <strong>W-8BEN</strong> as an individual in Malaysia with your TIN.</label></li>
+        <li><input type="checkbox" id="p5"><label for="p5">Add your Malaysian bank account in AdSense. Google pays monthly once you reach US$100.</label></li>
+        <li><input type="checkbox" id="p6"><label for="p6">Every year, declare the income on LHDN e-Filing if your total income is above the tax limit.</label></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="step">Rules</span> Keep the channel safe</h2>
+    <div class="panel">
+      <ol class="checks">
+        <li><input type="checkbox" id="r1"><label for="r1">Always mark videos <strong>made for kids</strong>. It's required by law, and YouTube can penalize channels that don't.</label></li>
+        <li><input type="checkbox" id="r2"><label for="r2">Only use music you have the rights to. The episodes have no music, so you're safe as they are.</label></li>
+        <li><input type="checkbox" id="r3"><label for="r3">Never buy views, likes or subscribers. YouTube removes channels for it.</label></li>
+        <li><input type="checkbox" id="r4"><label for="r4">Keep making new, different stories. Re-uploading the same video or copying other channels breaks the rules for getting paid.</label></li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+<script>
+  document.querySelectorAll("[data-copy]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const field = document.getElementById(btn.dataset.copy);
+      const done = () => { btn.textContent = "Copied"; btn.classList.add("done"); setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1600); };
+      const fallback = () => { field.focus(); field.select(); try { document.execCommand("copy"); done(); } catch (e) { btn.textContent = "Select and copy"; } };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(field.value).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+  const KEY = "poko-kit-checks";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { saved = {}; }
+  document.querySelectorAll(".checks input[type=checkbox]").forEach((box) => {
+    box.checked = !!saved[box.id];
+    box.addEventListener("change", () => {
+      saved[box.id] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    });
+  });
+</script>
