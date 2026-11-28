@@ -2,26 +2,144 @@
   "channel": {
     "name": "Poko & Tiki - Kids Stories",
     "handle": "@PokoAndTiki",
-    "handleBackups": ["@PokoAndTikiKids", "@PokoTikiStories", "@PokoBearStories"],
+    "handleBackups": [
+      "@PokoAndTikiKids",
+      "@PokoTikiStories",
+      "@PokoBearStories"
+    ],
     "description": "Hello friends! Meet Poko the little blue bear and Tiki, his best bird friend.\n\nPoko & Tiki are short, happy cartoon stories for children aged 4 to 7. Every episode teaches one important life or safety skill, like what to do if you get lost, how to cross the road, washing hands, brushing teeth, sharing, saying sorry, and staying calm when you feel angry.\n\nEach story has gentle narration and read-along subtitles, so little ones can follow every word while they learn.\n\nNew stories every week. Subscribe and learn with Poko and Tiki!\n\nFor parents and teachers: watch together and talk about the lesson at the end of each story.",
     "keywords": "kids stories, cartoon for kids, safety for kids, kids learning, preschool, kindergarten, bedtime stories, moral stories, toddler learning, life skills for kids, Poko and Tiki",
     "playlist": "Poko & Tiki Safety Stories",
     "playlistDescription": "Short cartoon stories that teach kids important safety and life skills. Watch them all with Poko the bear and Tiki the bird!"
   },
   "episodes": [
-    {"id": "ep01", "title": "What To Do If You Get Lost | Poko & Tiki Safety Story for Kids", "lesson": "If you get lost: stop and stay, find a helper, and say your name.", "tags": "lost child safety, what to do if you get lost, stranger danger, safety for kids"},
-    {"id": "ep02", "title": "How To Cross the Road Safely | Poko & Tiki Kids Cartoon", "lesson": "Stop at the edge, look left and right, hold a grown-up's hand, and cross on green.", "tags": "road safety for kids, crossing the road, traffic light for kids, look left and right"},
-    {"id": "ep03", "title": "Wash Your Hands! | Poko & Tiki Healthy Habits for Kids", "lesson": "Wet your hands, use soap, scrub for a whole song, rinse and dry.", "tags": "hand washing for kids, germs for kids, healthy habits, wash your hands song"},
-    {"id": "ep04", "title": "Saying Sorry | Poko & Tiki Kindness Story for Kids", "lesson": "When we make a mistake, we say sorry and help fix it.", "tags": "saying sorry for kids, manners for kids, kindness story, social skills"},
-    {"id": "ep05", "title": "Sharing Is Fun! | Poko & Tiki Story About Sharing", "lesson": "Sharing and taking turns makes playing more fun for everyone.", "tags": "sharing for kids, taking turns, friendship story, preschool lessons"},
-    {"id": "ep06", "title": "Brush Your Teeth Before Bed | Poko & Tiki Bedtime Story", "lesson": "Brush your teeth two times a day, in the morning and before bed.", "tags": "brushing teeth for kids, bedtime routine, dental health kids, healthy habits"},
-    {"id": "ep07", "title": "Fire Safety for Kids | Poko & Tiki and the Smoke Alarm", "lesson": "If the smoke alarm beeps: get out fast, stay low, never hide, go to your meeting spot and call 999.", "tags": "fire safety for kids, smoke alarm, fire drill kids, emergency 999"},
-    {"id": "ep08", "title": "Say NO to Strangers | Poko & Tiki Safety Story", "lesson": "Never go with a stranger. Say no, run to your grown-up, and tell them.", "tags": "stranger safety for kids, stranger danger, child safety, personal safety"},
-    {"id": "ep09", "title": "Hot Sunny Day Safety | Poko & Tiki Drink Water!", "lesson": "On hot days, drink water, play in the shade, and wear a hat.", "tags": "sun safety for kids, drink water, hot weather kids, summer safety"},
-    {"id": "ep10", "title": "When You Feel Angry | Poko & Tiki Calm Down Story", "lesson": "When you feel angry, stop, smell the flower, and blow out the candle.", "tags": "feelings for kids, calm down for kids, anger management kids, deep breathing"}
+    {
+      "id": "ep01",
+      "title": "What To Do If You Get Lost | Poko & Tiki Safety Story for Kids",
+      "lesson": "If you get lost: stop and stay, find a helper, and say your name.",
+      "tags": "lost child safety, what to do if you get lost, stranger danger, safety for kids"
+    },
+    {
+      "id": "ep02",
+      "title": "How To Cross the Road Safely | Poko & Tiki Kids Cartoon",
+      "lesson": "Stop at the edge, look left and right, hold a grown-up's hand, and cross on green.",
+      "tags": "road safety for kids, crossing the road, traffic light for kids, look left and right"
+    },
+    {
+      "id": "ep03",
+      "title": "Wash Your Hands! | Poko & Tiki Healthy Habits for Kids",
+      "lesson": "Wet your hands, use soap, scrub for a whole song, rinse and dry.",
+      "tags": "hand washing for kids, germs for kids, healthy habits, wash your hands song"
+    },
+    {
+      "id": "ep04",
+      "title": "Saying Sorry | Poko & Tiki Kindness Story for Kids",
+      "lesson": "When we make a mistake, we say sorry and help fix it.",
+      "tags": "saying sorry for kids, manners for kids, kindness story, social skills"
+    },
+    {
+      "id": "ep05",
+      "title": "Sharing Is Fun! | Poko & Tiki Story About Sharing",
+      "lesson": "Sharing and taking turns makes playing more fun for everyone.",
+      "tags": "sharing for kids, taking turns, friendship story, preschool lessons"
+    },
+    {
+      "id": "ep06",
+      "title": "Brush Your Teeth Before Bed | Poko & Tiki Bedtime Story",
+      "lesson": "Brush your teeth two times a day, in the morning and before bed.",
+      "tags": "brushing teeth for kids, bedtime routine, dental health kids, healthy habits"
+    },
+    {
+      "id": "ep07",
+      "title": "Fire Safety for Kids | Poko & Tiki and the Smoke Alarm",
+      "lesson": "If the smoke alarm beeps: get out fast, stay low, never hide, go to your meeting spot and call 999.",
+      "tags": "fire safety for kids, smoke alarm, fire drill kids, emergency 999"
+    },
+    {
+      "id": "ep08",
+      "title": "Say NO to Strangers | Poko & Tiki Safety Story",
+      "lesson": "Never go with a stranger. Say no, run to your grown-up, and tell them.",
+      "tags": "stranger safety for kids, stranger danger, child safety, personal safety"
+    },
+    {
+      "id": "ep09",
+      "title": "Hot Sunny Day Safety | Poko & Tiki Drink Water!",
+      "lesson": "On hot days, drink water, play in the shade, and wear a hat.",
+      "tags": "sun safety for kids, drink water, hot weather kids, summer safety"
+    },
+    {
+      "id": "ep10",
+      "title": "When You Feel Angry | Poko & Tiki Calm Down Story",
+      "lesson": "When you feel angry, stop, smell the flower, and blow out the candle.",
+      "tags": "feelings for kids, calm down for kids, anger management kids, deep breathing"
+    },
+    {
+      "id": "ep11",
+      "title": "Water Safety at the Beach | Poko & Tiki Kids Cartoon",
+      "lesson": "Only swim when a grown-up is watching, wear your floats, and stay where you can touch the ground.",
+      "tags": "water safety for kids, beach safety, swimming safety kids, pool safety"
+    },
+    {
+      "id": "ep12",
+      "title": "Going to the Doctor | Poko & Tiki Brave Check-Up Story",
+      "lesson": "Doctors are our helpers. A check-up keeps us healthy and strong.",
+      "tags": "going to the doctor for kids, doctor visit, not scared of doctor, check up kids"
+    },
+    {
+      "id": "ep13",
+      "title": "Please and Thank You | Poko & Tiki Manners for Kids",
+      "lesson": "Say please when you ask, and thank you when someone helps you.",
+      "tags": "manners for kids, please and thank you, polite words, kindness for kids"
+    },
+    {
+      "id": "ep14",
+      "title": "Scared of the Dark? | Poko & Tiki Bedtime Story",
+      "lesson": "The dark is just your room with the lights off. A night light and a deep breath help you feel brave.",
+      "tags": "scared of the dark, bedtime story for kids, night light, bedtime fears"
+    },
+    {
+      "id": "ep15",
+      "title": "Tidy Up Your Toys | Poko & Tiki Clean Up Story",
+      "lesson": "When you finish playing, put your toys back in their home.",
+      "tags": "clean up for kids, tidy up toys, responsibility for kids, clean up song"
+    },
+    {
+      "id": "ep16",
+      "title": "Eat Your Vegetables! | Poko & Tiki Healthy Food Story",
+      "lesson": "Eat lots of colorful vegetables. They help you grow big and strong.",
+      "tags": "healthy eating for kids, eat your vegetables, picky eater, healthy food kids"
+    },
+    {
+      "id": "ep17",
+      "title": "Always Tell the Truth | Poko & Tiki Honesty Story",
+      "lesson": "Always tell the truth, even when it feels hard. It is the brave thing to do.",
+      "tags": "honesty for kids, telling the truth, moral story for kids, being honest"
+    },
+    {
+      "id": "ep18",
+      "title": "Thunderstorm Safety for Kids | Poko & Tiki",
+      "lesson": "When there is thunder, go inside, stay away from windows, and stay close to a grown-up.",
+      "tags": "thunderstorm safety kids, lightning safety, weather safety for kids, storm"
+    },
+    {
+      "id": "ep19",
+      "title": "Be Gentle With Animals | Poko & Tiki Meet a Kitten",
+      "lesson": "Ask first, move slowly, and use soft, gentle hands with animals.",
+      "tags": "kindness to animals, pet safety for kids, gentle with pets, kitten story"
+    },
+    {
+      "id": "ep20",
+      "title": "Making a New Friend | Poko & Tiki Friendship Story",
+      "lesson": "Say hello, ask a new friend to play, and include everyone.",
+      "tags": "making friends for kids, friendship story, including others, kindness"
+    }
   ],
   "compilation": {
     "title": "10 Safety Stories for Kids | Poko & Tiki Cartoon Compilation",
     "intro": "Watch 10 Poko & Tiki stories in a row! Each short cartoon teaches children aged 4 to 7 an important safety or life skill, with read-along subtitles."
+  },
+  "compilation2": {
+    "title": "10 More Life Lessons for Kids | Poko & Tiki Cartoon Compilation 2",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 good habits, kindness and safety, with read-along subtitles."
   }
 }

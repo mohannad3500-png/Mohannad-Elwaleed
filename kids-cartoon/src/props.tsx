@@ -181,6 +181,86 @@ const ICONS: Record<string, React.ReactNode> = {
       <path d="M0 -36 Q12 -20 0 -10 Q-12 -20 0 -36 Z" fill="#FFE066" />
     </Badge>
   ),
+  floats: (
+    <Badge bg="#FB8500">
+      <rect x={-34} y={-20} width={28} height={40} rx={12} fill="white" />
+      <rect x={6} y={-20} width={28} height={40} rx={12} fill="white" />
+      <rect x={-34} y={-4} width={28} height={8} fill="#FFB703" />
+      <rect x={6} y={-4} width={28} height={8} fill="#FFB703" />
+    </Badge>
+  ),
+  ear: (
+    <Badge bg="#C77DFF">
+      <path d="M-6 -30 Q24 -32 24 0 Q24 18 8 24 Q0 36 -12 30" stroke="white" strokeWidth={10} fill="none" strokeLinecap="round" />
+      <path d="M-2 -10 Q10 -10 8 4" stroke="white" strokeWidth={7} fill="none" strokeLinecap="round" />
+    </Badge>
+  ),
+  doctor: (
+    <Badge bg="#2EC4B6">
+      <path d="M-24 -30 L-24 -4 Q-24 14 0 14 Q24 14 24 -4 L24 -30" stroke="white" strokeWidth={7} fill="none" strokeLinecap="round" />
+      <path d="M0 14 L0 26 Q0 34 12 34" stroke="white" strokeWidth={7} fill="none" strokeLinecap="round" />
+      <circle cx={20} cy={30} r={9} fill="white" />
+    </Badge>
+  ),
+  please: (
+    <Badge bg="#FFB4A2">
+      <path d="M-4 34 L-4 -10 Q-4 -34 -18 -36 Q-26 -36 -26 -24 L-22 10 Q-24 28 -4 34 Z" fill="white" />
+      <path d="M4 34 L4 -10 Q4 -34 18 -36 Q26 -36 26 -24 L22 10 Q24 28 4 34 Z" fill="white" />
+    </Badge>
+  ),
+  carrot: (
+    <Badge bg="#FB8500">
+      <path d="M-6 -16 L18 -16 L4 36 Z" fill="white" />
+      <path d="M2 -16 L-8 -36 M6 -16 L8 -38 M10 -16 L22 -34" stroke="#2A9D8F" strokeWidth={6} strokeLinecap="round" />
+    </Badge>
+  ),
+  broccoli: (
+    <Badge bg="#2A9D8F">
+      <rect x={-8} y={0} width={16} height={34} rx={6} fill="white" />
+      <circle cx={-16} cy={-8} r={16} fill="white" />
+      <circle cx={16} cy={-8} r={16} fill="white" />
+      <circle cx={0} cy={-22} r={18} fill="white" />
+    </Badge>
+  ),
+  star: (
+    <Badge bg="#FFB703">
+      <path d="M0 -36 L10 -12 L36 -12 L16 4 L24 30 L0 14 L-24 30 L-16 4 L-36 -12 L-10 -12 Z" fill="white" />
+    </Badge>
+  ),
+  toyBox: (
+    <Badge bg="#E76F51">
+      <rect x={-34} y={-4} width={68} height={38} rx={6} fill="white" />
+      <circle cx={-14} cy={-14} r={12} fill="#FFE066" />
+      <rect x={4} y={-28} width={22} height={22} rx={4} fill="#8ECAE6" />
+    </Badge>
+  ),
+  house: (
+    <Badge bg="#4A8FE7">
+      <path d="M-34 0 L0 -32 L34 0 Z" fill="white" />
+      <rect x={-24} y={-2} width={48} height={36} fill="white" />
+      <rect x={-8} y={12} width={16} height={22} fill="#4A8FE7" />
+    </Badge>
+  ),
+  window: (
+    <Badge bg="#6C757D">
+      <rect x={-30} y={-30} width={60} height={60} rx={6} fill="white" />
+      <path d="M0 -30 L0 30 M-30 0 L30 0" stroke="#6C757D" strokeWidth={6} />
+      <path d="M-44 -44 L44 44" stroke="#E8434F" strokeWidth={9} strokeLinecap="round" />
+    </Badge>
+  ),
+  wave: (
+    <Badge bg="#FFB703">
+      <path d={HAND} fill="white" transform="rotate(-18)" />
+      <path d="M34 -30 Q44 -18 36 -6 M42 -40 Q58 -20 44 0" stroke="white" strokeWidth={5} fill="none" strokeLinecap="round" />
+    </Badge>
+  ),
+  friends: (
+    <Badge bg="#9B5DE5">
+      <circle cx={-18} cy={-8} r={16} fill="white" />
+      <circle cx={18} cy={-8} r={16} fill="white" />
+      <path d="M-40 34 Q-18 6 4 34 Z M-4 34 Q18 6 40 34 Z" fill="white" />
+    </Badge>
+  ),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
@@ -492,6 +572,179 @@ export const Prop: React.FC<{
           return <div key={i} style={{ position: "absolute", left: x, top: 1230 + i * 26, width: 46, height: 14, borderRadius: 7, background: "rgba(255,255,255,0.85)", opacity: 1 - Math.abs(u - 0.5) }} />;
         })}
       </>
+    );
+  }
+  if (kind === "waves") {
+    return (
+      <>
+        {Array.from({ length: 8 }).map((_, i) => {
+          const t = ((frame + i * 11) % 50) / 50;
+          return <div key={i} style={{ position: "absolute", left: 80 + i * 125, top: 1390 - Math.sin(t * Math.PI) * 60, width: 18, height: 18, borderRadius: "50%", background: "rgba(255,255,255,0.9)", opacity: 1 - t }} />;
+        })}
+      </>
+    );
+  }
+  if (kind === "crayons") {
+    return (
+      <svg style={{ position: "absolute", left: 380, top: 1580 }} width={320} height={120} viewBox="0 0 320 120">
+        <rect x={0} y={40} width={320} height={80} rx={10} fill="#FFFFFF" />
+        {["#E63946", "#FFB703", "#2A9D8F", "#4A8FE7", "#9B5DE5"].map((c, i) => (
+          <g key={i} transform={`translate(${30 + i * 58} 10) rotate(${-10 + i * 5})`}>
+            <rect x={0} y={10} width={22} height={70} rx={4} fill={c} />
+            <path d="M0 10 L11 -8 L22 10 Z" fill={c} />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "shadow") {
+    const wob = Math.sin(frame / 10) * 6;
+    return (
+      <svg style={{ position: "absolute", left: 60, top: 820 }} width={360} height={560} viewBox="0 0 360 560">
+        <path d={`M180 40 Q${260 + wob} 60 280 200 L320 520 L40 520 L80 200 Q${100 - wob} 60 180 40 Z`} fill="#141236" opacity={0.75} />
+        <circle cx={140} cy={180} r={14} fill="#FFF3B0" opacity={0.85} />
+        <circle cx={220} cy={180} r={14} fill="#FFF3B0" opacity={0.85} />
+      </svg>
+    );
+  }
+  if (kind === "nightlight") {
+    return (
+      <>
+        <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 18% 62%, rgba(255,214,102,0.45) 0%, rgba(255,214,102,0.12) 35%, rgba(0,0,0,0) 60%)" }} />
+        <svg style={{ position: "absolute", left: 120, top: 1100 }} width={120} height={180} viewBox="0 0 120 180">
+          <rect x={30} y={100} width={60} height={60} rx={10} fill="#FFFFFF" />
+          <path d="M60 10 Q100 40 92 80 Q86 106 60 106 Q34 106 28 80 Q20 40 60 10 Z" fill="#FFE066" />
+        </svg>
+        <svg style={{ position: "absolute", left: 90, top: 1060 }} width={200} height={380} viewBox="0 0 200 380">
+          <rect x={60} y={120} width={20} height={240} fill="#8A5A3B" />
+          <rect x={140} y={120} width={20} height={240} fill="#8A5A3B" />
+          <rect x={50} y={110} width={120} height={24} rx={8} fill="#8A5A3B" />
+          <path d="M70 0 Q110 -10 140 10 L160 120 L50 120 Z" fill="#E76F51" />
+        </svg>
+      </>
+    );
+  }
+  if (kind === "toys" || kind === "toysTidy") {
+    const tidy = kind === "toysTidy";
+    const p = Math.min(1, frame / 60);
+    const toys = [
+      { x: 120, y: 1700, c: "#E63946", t: "ball" },
+      { x: 300, y: 1800, c: "#FFB703", t: "block" },
+      { x: 760, y: 1760, c: "#2A9D8F", t: "car" },
+      { x: 900, y: 1640, c: "#4A8FE7", t: "block" },
+      { x: 560, y: 1850, c: "#9B5DE5", t: "ball" },
+      { x: 200, y: 1600, c: "#FF7EB6", t: "car" },
+    ];
+    const box = { x: 860, y: 1560 };
+    return (
+      <svg style={{ position: "absolute", left: 0, top: 0 }} width={1080} height={1920}>
+        {tidy && <rect x={box.x - 110} y={box.y} width={220} height={150} rx={16} fill="#E76F51" />}
+        {toys.map((t, i) => {
+          const x = tidy ? t.x + (box.x - 60 + (i % 3) * 50 - t.x) * Math.min(1, Math.max(0, p * 6 - i)) : t.x;
+          const y = tidy ? t.y + (box.y - 10 - t.y) * Math.min(1, Math.max(0, p * 6 - i)) : t.y;
+          if (t.t === "ball") return <circle key={i} cx={x} cy={y} r={34} fill={t.c} stroke="white" strokeWidth={5} />;
+          if (t.t === "block") return <rect key={i} x={x - 32} y={y - 32} width={64} height={64} rx={8} fill={t.c} stroke="white" strokeWidth={5} />;
+          return (
+            <g key={i} transform={`translate(${x} ${y})`}>
+              <rect x={-50} y={-24} width={100} height={36} rx={12} fill={t.c} />
+              <rect x={-26} y={-44} width={52} height={24} rx={8} fill={t.c} />
+              <circle cx={-28} cy={14} r={12} fill="#2B2D42" />
+              <circle cx={28} cy={14} r={12} fill="#2B2D42" />
+            </g>
+          );
+        })}
+        {tidy && <rect x={box.x - 120} y={box.y + 40} width={240} height={110} rx={16} fill="#F4A261" />}
+      </svg>
+    );
+  }
+  if (kind === "veggies") {
+    return (
+      <svg style={{ position: "absolute", left: 300, top: 1150 }} width={480} height={160} viewBox="0 0 480 160">
+        <ellipse cx={240} cy={110} rx={230} ry={46} fill="#FFFFFF" stroke="#E0E0E0" strokeWidth={6} />
+        <path d="M90 100 L170 70 L170 92 Z" fill="#FB8500" />
+        <path d="M120 96 L200 66 L200 88 Z" fill="#FB8500" />
+        <g transform="translate(260 70)">
+          <rect x={-8} y={10} width={16} height={30} rx={6} fill="#76C893" />
+          <circle cx={-14} cy={4} r={16} fill="#2A9D8F" />
+          <circle cx={14} cy={4} r={16} fill="#2A9D8F" />
+          <circle cx={0} cy={-8} r={18} fill="#34A0A4" />
+        </g>
+        {[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={340 + (i % 3) * 22} cy={88 + Math.floor(i / 3) * 18} r={10} fill="#FFD60A" />)}
+      </svg>
+    );
+  }
+  if (kind === "vase" || kind === "vaseBroken") {
+    const broken = kind === "vaseBroken";
+    return (
+      <svg style={{ position: "absolute", left: 760, top: broken ? 1560 : 1080 }} width={220} height={260} viewBox="0 0 220 260">
+        {!broken && (
+          <g>
+            <rect x={40} y={200} width={140} height={60} rx={8} fill="#7A4A2A" />
+            <path d="M80 200 Q50 140 90 100 L130 100 Q170 140 140 200 Z" fill="#4CC9F0" />
+            {[0, 1, 2].map((i) => (
+              <g key={i} transform={`translate(${90 + i * 20} ${60 - (i % 2) * 20})`}>
+                <circle r={16} fill={["#FF7EB6", "#FFD54A", "#FF8C42"][i]} />
+                <circle r={6} fill="#FFFFFF" />
+              </g>
+            ))}
+          </g>
+        )}
+        {broken && (
+          <g>
+            <path d="M20 200 L60 170 L70 210 Z" fill="#4CC9F0" />
+            <path d="M90 210 L120 180 L140 215 Z" fill="#4CC9F0" />
+            <path d="M150 205 L190 190 L180 225 Z" fill="#4CC9F0" />
+            <circle cx={60} cy={230} r={14} fill="#FF7EB6" />
+            <circle cx={170} cy={240} r={14} fill="#FFD54A" />
+          </g>
+        )}
+      </svg>
+    );
+  }
+  if (kind === "clouds" || kind === "rain" || kind === "lightning") {
+    return (
+      <>
+        <div style={{ position: "absolute", inset: 0, background: "rgba(40,48,72,0.35)" }} />
+        {Array.from({ length: 6 }).map((_, i) => (
+          <div key={i} style={{ position: "absolute", left: -120 + i * 220 + Math.sin(frame / 30 + i) * 30, top: 60 + (i % 2) * 120, width: 360, height: 200, borderRadius: "50%", background: "rgba(90,98,120,0.9)", filter: "blur(6px)" }} />
+        ))}
+        {kind !== "clouds" && Array.from({ length: 40 }).map((_, i) => {
+          const y = ((frame * 28 + i * 211) % 1900);
+          return <div key={i} style={{ position: "absolute", left: (i * 97) % 1080, top: y, width: 5, height: 60, borderRadius: 3, background: "rgba(200,225,255,0.8)", transform: "rotate(12deg)" }} />;
+        })}
+        {kind === "lightning" && frame % 45 < 5 && <div style={{ position: "absolute", inset: 0, background: "rgba(255,255,255,0.55)" }} />}
+        {kind === "lightning" && frame % 45 < 8 && (
+          <svg style={{ position: "absolute", left: 640, top: 200 }} width={200} height={600} viewBox="0 0 200 600">
+            <path d="M120 0 L40 260 L110 260 L30 600 L180 220 L110 220 L170 0 Z" fill="#FFE066" />
+          </svg>
+        )}
+      </>
+    );
+  }
+  if (kind === "windowRain") {
+    return (
+      <svg style={{ position: "absolute", left: 120, top: 480 }} width={360} height={420} viewBox="0 0 360 420">
+        <rect width={360} height={420} fill="#5C677D" opacity={0.85} />
+        {Array.from({ length: 24 }).map((_, i) => {
+          const y = (frame * 14 + i * 53) % 440 - 20;
+          return <rect key={i} x={(i * 37) % 360} y={y} width={4} height={30} rx={2} fill="#CFE3FF" />;
+        })}
+        <rect x={174} y={0} width={12} height={420} fill="#FFFFFF" />
+        <rect x={0} y={204} width={360} height={12} fill="#FFFFFF" />
+      </svg>
+    );
+  }
+  if (kind === "rainbow") {
+    const s2 = Math.min(1, frame / 30);
+    return (
+      <svg style={{ position: "absolute", left: 120, top: 480, opacity: s2 }} width={360} height={420} viewBox="0 0 360 420">
+        <rect width={360} height={420} fill="#9ED8FF" />
+        {["#E63946", "#FB8500", "#FFD60A", "#2A9D8F", "#4A8FE7", "#9B5DE5"].map((c, i) => (
+          <path key={i} d={`M${20 + i * 18} 380 A${160 - i * 18} ${160 - i * 18} 0 0 1 ${340 - i * 18} 380`} stroke={c} strokeWidth={18} fill="none" />
+        ))}
+        <rect x={174} y={0} width={12} height={420} fill="#FFFFFF" />
+        <rect x={0} y={204} width={360} height={12} fill="#FFFFFF" />
+      </svg>
     );
   }
   return null;

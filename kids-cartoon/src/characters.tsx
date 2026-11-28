@@ -2,7 +2,7 @@ import { useCurrentFrame } from "remotion";
 
 export type Mood = "happy" | "sad" | "surprised" | "thinking" | "brave";
 
-type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string; bow?: boolean; cap?: boolean };
+type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string; bow?: boolean; cap?: boolean; coat?: boolean };
 
 export const BEARS: Record<string, BearLook> = {
   poko: { fur: "#4A8FE7", belly: "#BFD9FF", size: 1, scarf: "#FFC53D" },
@@ -10,6 +10,8 @@ export const BEARS: Record<string, BearLook> = {
   rosa: { fur: "#B77B4E", belly: "#F1D3B3", size: 1.28, hat: true },
   lulu: { fur: "#F78FBF", belly: "#FFD9EA", size: 0.95, bow: true },
   stranger: { fur: "#8E9AAF", belly: "#D9DEE7", size: 1.3, cap: true },
+  bobo: { fur: "#5DBB63", belly: "#CDEFC4", size: 1.0, scarf: "#FF8C42" },
+  doc: { fur: "#E9A58C", belly: "#FCE3D6", size: 1.28, coat: true },
 };
 
 const blinkScale = (frame: number, seed: number) => {
@@ -68,6 +70,16 @@ export const Bear: React.FC<{
       <g transform={`rotate(${waving ? wave : step * 18} 152 170)`}>
         <ellipse cx={158} cy={192} rx={16} ry={30} fill={look.fur} />
       </g>
+      {look.coat && (
+        <g>
+          <path d="M40 150 Q100 130 160 150 L168 244 L112 244 L100 180 L88 244 L32 244 Z" fill="#FFFFFF" />
+          <path d="M100 150 L100 244" stroke="#DDE3EA" strokeWidth={4} />
+          <path d="M74 150 Q70 196 92 206 M126 150 Q132 196 110 206" stroke="#4A5568" strokeWidth={5} fill="none" />
+          <circle cx={101} cy={210} r={9} fill="#A0AEC0" />
+          <rect x={118} y={176} width={26} height={8} rx={3} fill="#E8434F" />
+          <rect x={127} y={167} width={8} height={26} rx={3} fill="#E8434F" />
+        </g>
+      )}
       {look.scarf && <path d="M58 140 Q100 162 142 140 L140 156 Q100 176 60 156 Z" fill={look.scarf} />}
       {/* head */}
       <circle cx={52} cy={42} r={22} fill={look.fur} />
@@ -157,6 +169,33 @@ export const Bird: React.FC<{ talking?: boolean }> = ({ talking = false }) => {
       <path d={`M118 74 L140 ${80 - beakOpen / 2} L118 ${80}`} fill="#FF8C1A" />
       <path d={`M118 ${82} L138 ${82 + beakOpen / 2} L118 ${88 + beakOpen / 3}`} fill="#E06A00" />
       <circle cx={112} cy={86} r={6} fill="#FF8FA3" opacity={0.6} />
+    </svg>
+  );
+};
+
+export const Kitten: React.FC<{ mood?: Mood }> = ({ mood = "happy" }) => {
+  const frame = useCurrentFrame();
+  const tail = Math.sin(frame / 8) * 16;
+  const blink = blinkScale(frame, 5);
+  return (
+    <svg viewBox="0 0 200 180" width={220} height={198} style={{ overflow: "visible" }}>
+      <g transform={`rotate(${tail} 160 140)`}>
+        <path d="M160 140 Q200 110 186 60" stroke="#F4A259" strokeWidth={16} fill="none" strokeLinecap="round" />
+      </g>
+      <ellipse cx={110} cy={140} rx={58} ry={36} fill="#F4A259" />
+      <ellipse cx={80} cy={170} rx={12} ry={9} fill="#F4A259" />
+      <ellipse cx={130} cy={170} rx={12} ry={9} fill="#F4A259" />
+      <circle cx={76} cy={86} r={48} fill="#F4A259" />
+      <path d="M38 66 L40 18 L74 46 Z" fill="#F4A259" />
+      <path d="M114 66 L112 18 L80 46 Z" fill="#F4A259" />
+      <path d="M46 56 L47 32 L64 46 Z" fill="#FFC8DD" />
+      <path d="M106 56 L105 32 L88 46 Z" fill="#FFC8DD" />
+      <path d="M60 52 L64 66 M76 48 L76 64 M92 52 L88 66" stroke="#E07A2F" strokeWidth={5} strokeLinecap="round" />
+      <g transform={`translate(58 86) scale(1 ${blink})`}><ellipse rx={8} ry={10} fill="#2B1B2E" /><circle cx={2} cy={-3} r={3} fill="white" /></g>
+      <g transform={`translate(94 86) scale(1 ${blink})`}><ellipse rx={8} ry={10} fill="#2B1B2E" /><circle cx={2} cy={-3} r={3} fill="white" /></g>
+      <path d="M72 102 L80 102 L76 107 Z" fill="#FF7EB6" />
+      {mood === "surprised" ? <ellipse cx={76} cy={116} rx={5} ry={6} fill="#5A1F2B" /> : <path d="M68 110 Q76 118 84 110" stroke="#5A1F2B" strokeWidth={3} fill="none" />}
+      <path d="M40 100 L14 94 M40 106 L14 110 M112 100 L138 94 M112 106 L138 110" stroke="#7A4A2A" strokeWidth={2} />
     </svg>
   );
 };

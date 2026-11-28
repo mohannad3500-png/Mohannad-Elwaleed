@@ -12,7 +12,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Background } from "./backgrounds";
-import { Bear, Bird, BEARS, Mood } from "./characters";
+import { Bear, Bird, BEARS, Kitten, Mood } from "./characters";
 import { Prop } from "./props";
 import { SubtitleLine, Word, buildChunks } from "./Subtitles";
 
@@ -33,7 +33,7 @@ export type Timing = { duration: number; scenes: { start: number; end: number; w
 
 export const FPS = 30;
 const CHAR_GROUND = 1650;
-const BEHIND = ["car", "trafficLight", "trafficLightGreen", "tower", "towerFallen"];
+const BEHIND = ["car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies"];
 
 const useFont = () => {
   const [handle] = useState(() => delayRender("Loading Fredoka"));
@@ -75,6 +75,15 @@ const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; s
     return (
       <div style={{ position: "absolute", left: fx * 1080 - 100, top: y - 88, transform: `scaleX(-1)` }}>
         <Bird talking={talking} />
+      </div>
+    );
+  }
+
+  if (c.who === "mimi") {
+    const hop = walking ? -Math.abs(Math.sin(frame * 0.5)) * 20 : 0;
+    return (
+      <div style={{ position: "absolute", left: fx * 1080 - 110, top: CHAR_GROUND - 198 + hop, transform: `scaleX(${-flip})` }}>
+        <Kitten mood={c.mood} />
       </div>
     );
   }

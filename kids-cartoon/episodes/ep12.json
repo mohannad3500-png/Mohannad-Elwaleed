@@ -1,0 +1,181 @@
+{
+  "id": "ep12",
+  "title": "Poko Visits the Doctor",
+  "lesson": "Doctors help us stay healthy; a check-up is nothing to be scared of.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "sad"
+        },
+        {
+          "who": "mama",
+          "x": 0.65
+        }
+      ],
+      "text": "Poko had a cough. Cough, cough! Mama said, Let's visit the doctor today."
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "At the doctor's office, Poko felt a little nervous. What will the doctor do?"
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "doc",
+          "x": 0.7,
+          "toX": 0.65,
+          "action": "walk"
+        }
+      ],
+      "text": "Then Doctor Momo came in with a big, kind smile. Hello Poko! I am here to help you feel better."
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "doc",
+          "x": 0.65,
+          "speaking": true
+        }
+      ],
+      "text": "First, Doctor Momo listened to Poko's heart with a stethoscope. Boom boom, boom boom. A strong heart!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "heart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "doc",
+          "x": 0.65,
+          "speaking": true
+        }
+      ],
+      "text": "Then she looked in his ears and said, Say ahh! Poko opened wide. Ahhh!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "ear",
+              "word": "ears"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "doc",
+          "x": 0.65,
+          "action": "wave"
+        }
+      ],
+      "text": "Doctor Momo said, You were so brave, Poko! Take your medicine, rest, and you will feel better soon.",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Doctors are our helpers. They keep us healthy and strong!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "Doctors"
+            },
+            {
+              "icon": "heart",
+              "word": "healthy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}
