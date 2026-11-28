@@ -2,7 +2,7 @@ import { useCurrentFrame } from "remotion";
 
 export type Mood = "happy" | "sad" | "surprised" | "thinking" | "brave";
 
-type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string; bow?: boolean; cap?: boolean; coat?: boolean };
+type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string; bow?: boolean; cap?: boolean; coat?: boolean; glasses?: boolean; bun?: boolean };
 
 export const BEARS: Record<string, BearLook> = {
   poko: { fur: "#4A8FE7", belly: "#BFD9FF", size: 1, scarf: "#FFC53D" },
@@ -12,6 +12,8 @@ export const BEARS: Record<string, BearLook> = {
   stranger: { fur: "#8E9AAF", belly: "#D9DEE7", size: 1.3, cap: true },
   bobo: { fur: "#5DBB63", belly: "#CDEFC4", size: 1.0, scarf: "#FF8C42" },
   doc: { fur: "#E9A58C", belly: "#FCE3D6", size: 1.28, coat: true },
+  grandma: { fur: "#CFC6DE", belly: "#F3EEF8", size: 1.2, glasses: true, bun: true, scarf: "#B5838D" },
+  baby: { fur: "#8DBDF7", belly: "#DCEBFF", size: 0.6 },
 };
 
 const blinkScale = (frame: number, seed: number) => {
@@ -116,6 +118,14 @@ export const Bear: React.FC<{
           <circle r={7} fill="#FFD54A" />
         </g>
       )}
+      {look.glasses && (
+        <g fill="none" stroke="#5A4A6B" strokeWidth={4}>
+          <circle cx={78} cy={78} r={16} />
+          <circle cx={122} cy={78} r={16} />
+          <path d="M94 78 L106 78" />
+        </g>
+      )}
+      {look.bun && <circle cx={100} cy={22} r={22} fill="#E8E3F0" />}
       {look.bow && (
         <g transform="translate(150 30)">
           <path d="M0 0 L-26 -16 L-26 16 Z M0 0 L26 -16 L26 16 Z" fill="#FF4F9A" />

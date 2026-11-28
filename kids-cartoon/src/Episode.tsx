@@ -34,7 +34,7 @@ export type Timing = { duration: number; scenes: { start: number; end: number; w
 
 export const FPS = 30;
 const CHAR_GROUND = 1650;
-const BEHIND = ["medicine", "socket", "socketCovered", "houseNumber", "paperStars", "hotStove", "slide", "bins", "picnic", "table", "breakfast", "car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
+const BEHIND = ["crib", "pail", "pailCovered", "sweets", "fruits", "cookies", "medicine", "socket", "socketCovered", "houseNumber", "paperStars", "hotStove", "slide", "bins", "picnic", "table", "breakfast", "car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
 
 const useFont = () => {
   const [handle] = useState(() => delayRender("Loading Fredoka"));

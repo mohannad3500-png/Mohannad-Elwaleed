@@ -392,6 +392,17 @@ const ICONS: Record<string, React.ReactNode> = {
       <path d="M0 0 L0 26 Q0 34 -8 34" stroke="white" strokeWidth={5} fill="none" strokeLinecap="round" />
     </Badge>
   ),
+  apple: (
+    <Badge bg="#E63946">
+      <circle cx={-10} cy={6} r={22} fill="white" />
+      <circle cx={10} cy={6} r={22} fill="white" />
+      <path d="M0 -16 Q4 -30 14 -34" stroke="white" strokeWidth={5} fill="none" />
+    </Badge>
+  ),
+  dotRed: (<Badge bg="#E63946"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
+  dotBlue: (<Badge bg="#4A8FE7"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
+  dotYellow: (<Badge bg="#FFD60A"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
+  dotGreen: (<Badge bg="#2EB872"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
@@ -1168,6 +1179,135 @@ export const Prop: React.FC<{
           </g>
         )}
         {grow === 0 && <ellipse cx={120} cy={312} rx={10} ry={7} fill="#E9C46A" />}
+      </svg>
+    );
+  }
+  if (kind === "sweets") {
+    return (
+      <svg style={{ position: "absolute", left: 640, top: 1120 }} width={260} height={140} viewBox="0 0 260 140">
+        <path d="M40 130 L60 30 L200 30 L220 130 Z" fill="#FF7EB6" />
+        {[["#FFD60A", 90, 20], ["#4CC9F0", 130, 10], ["#90EE90", 170, 22], ["#F77F00", 110, 0]].map(([c, x, y], i) => (
+          <g key={i} transform={`translate(${x} ${y})`}>
+            <circle r={14} fill={c as string} />
+            <path d="M-14 0 L-26 -8 L-26 8 Z M14 0 L26 -8 L26 8 Z" fill={c as string} />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "fruits") {
+    return (
+      <svg style={{ position: "absolute", left: 600, top: 1150 }} width={320} height={130} viewBox="0 0 320 130">
+        <ellipse cx={160} cy={100} rx={150} ry={30} fill="#FFFFFF" stroke="#E0E0E0" strokeWidth={5} />
+        <path d="M40 80 Q100 40 170 70 Q100 60 50 92 Z" fill="#FFD60A" />
+        {[0, 1, 2, 3].map((i) => <path key={i} d={`M${190 + i * 28} 92 a18 18 0 0 1 24 0 Z`} fill="#F1FAEE" stroke="#E63946" strokeWidth={4} />)}
+      </svg>
+    );
+  }
+  if (kind === "mosquito") {
+    const a = frame / 6;
+    const x = px + Math.cos(a) * 140;
+    const y = 1240 + Math.sin(a * 1.7) * 90;
+    return (
+      <svg style={{ position: "absolute", left: x - 40, top: y - 30 }} width={80} height={60} viewBox="-40 -30 80 60">
+        <ellipse cx={0} cy={0} rx={16} ry={8} fill="#3A3A4A" />
+        <ellipse cx={-6} cy={-12} rx={12} ry={7} fill="#DDE6F0" opacity={0.8} transform={`rotate(${Math.sin(frame) * 30} -6 -6)`} />
+        <ellipse cx={6} cy={-12} rx={12} ry={7} fill="#DDE6F0" opacity={0.8} transform={`rotate(${-Math.sin(frame) * 30} 6 -6)`} />
+        <path d="M14 0 L32 6" stroke="#3A3A4A" strokeWidth={3} />
+        <path d="M-6 6 L-14 22 M2 6 L0 24 M8 6 L14 22" stroke="#3A3A4A" strokeWidth={2} />
+      </svg>
+    );
+  }
+  if (kind === "pail" || kind === "pailCovered") {
+    const covered = kind === "pailCovered";
+    return (
+      <svg style={{ position: "absolute", left: 760, top: 1480 }} width={220} height={200} viewBox="0 0 220 200">
+        <path d="M40 60 L180 60 L160 190 L60 190 Z" fill="#4A8FE7" />
+        <ellipse cx={110} cy={60} rx={70} ry={16} fill={covered ? "#2B2D42" : "#5C7A99"} />
+        {covered && <rect x={36} y={40} width={148} height={20} rx={8} fill="#2B2D42" />}
+        <path d="M40 60 Q110 -20 180 60" stroke="#ADB5BD" strokeWidth={6} fill="none" />
+      </svg>
+    );
+  }
+  if (kind === "bags") {
+    return (
+      <svg style={{ position: "absolute", left: 820, top: 1480 }} width={220} height={180} viewBox="0 0 220 180">
+        {[{ x: 10, c: "#F4A261" }, { x: 110, c: "#90BE6D" }].map((b) => (
+          <g key={b.x}>
+            <rect x={b.x} y={60} width={90} height={110} rx={10} fill={b.c} />
+            <path d={`M${b.x + 20} 60 Q${b.x + 45} 20 ${b.x + 70} 60`} stroke={b.c} strokeWidth={10} fill="none" />
+            <circle cx={b.x + 30} cy={58} r={14} fill="#E63946" />
+            <rect x={b.x + 50} y={36} width={16} height={30} fill="#FFD60A" />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "crib") {
+    return (
+      <svg style={{ position: "absolute", left: 380, top: 1300 }} width={320} height={300} viewBox="0 0 320 300">
+        <rect x={0} y={120} width={320} height={20} rx={8} fill="#E9C46A" />
+        <rect x={0} y={240} width={320} height={20} rx={8} fill="#E9C46A" />
+        {Array.from({ length: 9 }).map((_, i) => <rect key={i} x={10 + i * 36} y={120} width={10} height={140} fill="#F4D58D" />)}
+        <rect x={0} y={60} width={16} height={240} rx={6} fill="#C98B5B" />
+        <rect x={304} y={60} width={16} height={240} rx={6} fill="#C98B5B" />
+      </svg>
+    );
+  }
+  if (kind.startsWith("clothes")) {
+    const piles = [
+      { c: "#E63946", show: kind !== "clothes" },
+      { c: "#4A8FE7", show: kind === "clothesBlue" || kind === "clothesMore" },
+      { c: "#FFD60A", show: kind === "clothesMore" },
+      { c: "#2EB872", show: kind === "clothesMore" },
+    ];
+    return (
+      <svg style={{ position: "absolute", left: 40, top: 1560 }} width={1000} height={260} viewBox="0 0 1000 260">
+        <path d="M40 120 L200 120 L180 250 L60 250 Z" fill="#C98B5B" />
+        {["#E63946", "#4A8FE7", "#FFD60A", "#2EB872"].map((c, i) => <ellipse key={i} cx={80 + i * 30} cy={115 - (i % 2) * 10} rx={34} ry={18} fill={c} />)}
+        {piles.map((p, i) => p.show && (
+          <g key={i} transform={`translate(${520 + (i % 2) * 220} ${i < 2 ? 40 : 150})`}>
+            <rect x={-70} y={0} width={140} height={30} rx={10} fill={p.c} />
+            <rect x={-60} y={-24} width={120} height={28} rx={10} fill={p.c} opacity={0.85} />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "apples" || kind === "apples10" || kind === "applesCount") {
+    const nums = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+    const now = sceneStart + frame / fps;
+    let n = kind === "apples10" ? 10 : 0;
+    if (kind !== "apples10") {
+      n = words.filter((w) => nums.includes(norm(w.w)) && w.s <= now).length;
+      if (kind === "apples") n = Math.min(5, n);
+      n = Math.min(10, n);
+    }
+    return (
+      <svg style={{ position: "absolute", left: 140, top: 820 }} width={800} height={330} viewBox="0 0 800 330">
+        {Array.from({ length: n }).map((_, i) => (
+          <g key={i} transform={`translate(${80 + (i % 5) * 160} ${80 + Math.floor(i / 5) * 160})`}>
+            <circle cx={-14} cy={6} r={36} fill="#E63946" />
+            <circle cx={14} cy={6} r={36} fill="#E63946" />
+            <path d="M0 -26 Q6 -48 20 -54" stroke="#6D4C41" strokeWidth={6} fill="none" />
+            <ellipse cx={22} cy={-44} rx={14} ry={7} fill="#52B788" />
+            <circle cx={-18} cy={-8} r={8} fill="#FFFFFF" opacity={0.4} />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "cookies") {
+    return (
+      <svg style={{ position: "absolute", left: 620, top: 1150 }} width={320} height={130} viewBox="0 0 320 130">
+        <ellipse cx={160} cy={100} rx={150} ry={30} fill="#FFFFFF" stroke="#E0E0E0" strokeWidth={5} />
+        {[[80, 80], [130, 70], [180, 82], [230, 72], [150, 50], [200, 48]].map(([x, y], i) => (
+          <g key={i}>
+            <circle cx={x} cy={y} r={26} fill="#D9A066" />
+            <circle cx={x - 8} cy={y - 6} r={4} fill="#5C3D2E" />
+            <circle cx={x + 8} cy={y + 4} r={4} fill="#5C3D2E" />
+          </g>
+        ))}
       </svg>
     );
   }

@@ -312,6 +312,66 @@
       "title": "Plant a Seed! | Poko & Tiki Nature Story for Kids",
       "lesson": "Plants need water and sunshine. Let's take care of nature together.",
       "tags": "planting for kids, how plants grow, nature for kids, gardening kids"
+    },
+    {
+      "id": "ep51",
+      "title": "Healthy Snacks for Kids | Poko & Tiki Fruit Story",
+      "lesson": "Choose healthy snacks like fruit, and keep sweets for a little treat.",
+      "tags": "healthy snacks for kids, fruit for kids, healthy eating, sweets"
+    },
+    {
+      "id": "ep52",
+      "title": "Greeting Grandma | Poko & Tiki Respect for Elders",
+      "lesson": "Greet your grandparents and elders kindly, and show them respect.",
+      "tags": "respect elders, grandparents story, manners for kids, greeting"
+    },
+    {
+      "id": "ep53",
+      "title": "Mosquito Safety for Kids | Poko & Tiki Stop the Bites",
+      "lesson": "Empty still water, cover containers, and wear long sleeves to stop mosquito bites.",
+      "tags": "mosquito safety for kids, dengue prevention, stop mosquitoes, health for kids"
+    },
+    {
+      "id": "ep54",
+      "title": "Helping a Neighbour | Poko & Tiki Kindness Story",
+      "lesson": "Look for ways to help others. Even small helpers can make a big difference.",
+      "tags": "helping others, kindness for kids, good neighbour, community"
+    },
+    {
+      "id": "ep55",
+      "title": "Poko Becomes a Big Brother | New Baby Story for Kids",
+      "lesson": "Babies need gentle hands and quiet voices. Big brothers and sisters are special helpers.",
+      "tags": "new baby sibling, big brother story, new sibling for kids, family story"
+    },
+    {
+      "id": "ep56",
+      "title": "Climbing Safely | Poko & Tiki Playground Safety",
+      "lesson": "Climb only where it's safe, not too high, and with a grown-up watching.",
+      "tags": "climbing safety for kids, playground safety, tree climbing, safety for kids"
+    },
+    {
+      "id": "ep57",
+      "title": "Surprises vs Secrets | Poko & Tiki Safety Story",
+      "lesson": "Happy surprises are fun to keep. But if a secret makes you worried, always tell a grown-up.",
+      "tags": "surprises and secrets, child safety, tell a grown up, safe secrets"
+    },
+    {
+      "id": "ep58",
+      "title": "Learn Colours With Poko! | Red, Blue, Yellow, Green",
+      "lesson": "Learn your colours: red, blue, yellow and green!",
+      "tags": "learn colours for kids, colors for toddlers, preschool learning, colours song"
+    },
+    {
+      "id": "ep59",
+      "title": "Count to 10 With Poko! | Counting Apples for Kids",
+      "lesson": "Let's count from one to ten together!",
+      "tags": "counting for kids, count to 10, numbers for toddlers, preschool math"
+    },
+    {
+      "id": "ep60",
+      "title": "Sharing With Neighbours | Poko & Tiki Cookie Story",
+      "lesson": "When we share what we have, everyone feels happy and close together.",
+      "tags": "sharing for kids, kindness story, neighbours, giving"
     }
   ],
   "compilation": {
@@ -333,5 +393,9 @@
   "compilation5": {
     "title": "10 Kind Habits for Kids | Poko & Tiki Cartoon Compilation 5",
     "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 manners, kindness and good habits, with read-along subtitles."
+  },
+  "compilation6": {
+    "title": "10 Learning Stories for Kids | Poko & Tiki Cartoon Compilation 6",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 colours, counting, kindness and safety, with read-along subtitles."
   }
 }

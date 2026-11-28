@@ -1,0 +1,186 @@
+{
+  "id": "ep58",
+  "title": "Poko Learns Colours",
+  "lesson": "Learn your colours: red, blue, yellow and green!",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.68
+        }
+      ],
+      "text": "It was laundry day! Mama asked Poko to help sort the clean clothes by colour.",
+      "props": [
+        "clothes"
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "First, Poko found everything red. A red shirt, red socks, and a red hat. Red!",
+      "props": [
+        "clothesRed",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotRed",
+              "word": "Red!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Next, blue! Blue like the sky, and blue like Poko! A blue towel and blue shorts.",
+      "props": [
+        "clothesBlue",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotBlue",
+              "word": "blue!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.42,
+          "action": "fly"
+        }
+      ],
+      "text": "Then yellow, like the sun, and green, like the grass. Yellow! Green!",
+      "props": [
+        "clothesMore",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotYellow",
+              "word": "Yellow!"
+            },
+            {
+              "icon": "dotGreen",
+              "word": "Green!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.68,
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, Great job, Poko! You know all your colours, and you are a big helper too!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's say them together, friends. Red! Blue! Yellow! Green! Can you find something red near you?",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotRed",
+              "word": "Red!"
+            },
+            {
+              "icon": "dotBlue",
+              "word": "Blue!"
+            },
+            {
+              "icon": "dotYellow",
+              "word": "Yellow!"
+            },
+            {
+              "icon": "dotGreen",
+              "word": "Green!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}
