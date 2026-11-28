@@ -1,0 +1,109 @@
+import { useEffect, useState } from "react";
+import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
+import { Bear, Bird } from "./characters";
+
+const useFredoka = () => {
+  const [handle] = useState(() => delayRender("font"));
+  useEffect(() => {
+    const face = new FontFace("Fredoka", `url(${staticFile("fonts/Fredoka.ttf")})`, { weight: "300 700" });
+    face.load().then((f) => { document.fonts.add(f); continueRender(handle); }).catch(() => continueRender(handle));
+  }, [handle]);
+};
+
+const Title: React.FC<{ size: number; children: React.ReactNode; color?: string }> = ({ size, children, color = "white" }) => (
+  <div
+    style={{
+      fontFamily: "Fredoka, sans-serif",
+      fontWeight: 700,
+      fontSize: size,
+      lineHeight: 1.05,
+      color,
+      WebkitTextStroke: `${size * 0.16}px #3B1F5C`,
+      paintOrder: "stroke fill",
+      textShadow: `0 ${size * 0.08}px 0 rgba(59,31,92,0.4)`,
+      textAlign: "center",
+    }}
+  >
+    {children}
+  </div>
+);
+
+const Hills: React.FC<{ w: number; h: number }> = ({ w, h }) => (
+  <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} style={{ position: "absolute", inset: 0 }}>
+    <defs>
+      <linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#7CC8FF" />
+        <stop offset="1" stopColor="#DDF3FF" />
+      </linearGradient>
+    </defs>
+    <rect width={w} height={h} fill="url(#bsky)" />
+    <circle cx={w * 0.85} cy={h * 0.2} r={h * 0.12} fill="#FFD84D" />
+    {[0.12, 0.45, 0.7].map((x, i) => (
+      <g key={i} transform={`translate(${w * x} ${h * (0.15 + i * 0.07)}) scale(${h / 1440})`}>
+        <ellipse cx={0} cy={0} rx={150} ry={70} fill="white" />
+        <ellipse cx={110} cy={-30} rx={110} ry={80} fill="white" />
+        <ellipse cx={220} cy={6} rx={130} ry={66} fill="white" />
+      </g>
+    ))}
+    <ellipse cx={w * 0.2} cy={h * 0.95} rx={w * 0.55} ry={h * 0.35} fill="#8FD47A" />
+    <ellipse cx={w * 0.85} cy={h * 0.98} rx={w * 0.5} ry={h * 0.33} fill="#8FD47A" />
+    <rect x={0} y={h * 0.82} width={w} height={h * 0.2} fill="#5BB04B" />
+  </svg>
+);
+
+export const Logo: React.FC = () => {
+  useFredoka();
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 40%, #FFE66D 0%, #FFB703 70%)" }}>
+      <div style={{ position: "absolute", left: 62, top: 150, transform: "scale(2.6)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood="happy" />
+      </div>
+      <div style={{ position: "absolute", left: 540, top: 190, transform: "scale(0.95) scaleX(-1)" }}>
+        <Bird />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Banner: React.FC = () => {
+  useFredoka();
+  // YouTube shows only the middle 1546x423 on every device, so everything important sits there.
+  return (
+    <AbsoluteFill>
+      <Hills w={2560} h={1440} />
+      <div style={{ position: "absolute", left: 507, top: 520, width: 1546, height: 423, display: "flex", alignItems: "center", justifyContent: "center", gap: 40 }}>
+        <div style={{ transform: "scale(1.2)" }}>
+          <Bear who="poko" mood="happy" waving />
+        </div>
+        <div>
+          <Title size={180}>Poko &amp; Tiki</Title>
+          <Title size={66} color="#FFE14D">Fun stories that teach kids</Title>
+          <Title size={66} color="#FFE14D">life &amp; safety skills</Title>
+        </div>
+        <div style={{ transform: "scale(1.1) scaleX(-1)" }}>
+          <Bird />
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const CompilationThumb: React.FC = () => {
+  useFredoka();
+  return (
+    <AbsoluteFill>
+      <Hills w={1280} h={720} />
+      <div style={{ position: "absolute", left: 40, top: 150, transform: "scale(1.5)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood="happy" waving />
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 70, transform: "scaleX(-1)" }}>
+        <Bird />
+      </div>
+      <div style={{ position: "absolute", left: 470, right: 30, top: 110 }}>
+        <Title size={112}>10 Safety</Title>
+        <Title size={112}>Stories</Title>
+        <Title size={84} color="#FFE14D">for Kids!</Title>
+      </div>
+    </AbsoluteFill>
+  );
+};

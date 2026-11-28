@@ -24,13 +24,16 @@ export type CastMember = {
   mood?: Mood;
   action?: "walk" | "wave" | "jump" | "fly";
   speaking?: boolean;
+  hat?: boolean;
 };
-export type SceneScript = { bg: string; cast: CastMember[]; props?: string[]; text: string };
+export type IconsProp = { kind: "icons"; items: { icon: string; word: string }[] };
+export type SceneScript = { bg: string; cast: CastMember[]; props?: (string | IconsProp)[]; text: string };
 export type EpisodeScript = { id: string; title: string; scenes: SceneScript[] };
 export type Timing = { duration: number; scenes: { start: number; end: number; words: Word[] }[] };
 
 export const FPS = 30;
 const CHAR_GROUND = 1650;
+const BEHIND = ["car", "trafficLight", "trafficLightGreen", "tower", "towerFallen"];
 
 const useFont = () => {
   const [handle] = useState(() => delayRender("Loading Fredoka"));
@@ -90,7 +93,7 @@ const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; s
         transform: `scaleX(${flip})`,
       }}
     >
-      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave"} talking={talking} seed={seed} />
+      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave"} talking={talking} seed={seed} sunHat={c.hat} />
     </div>
   );
 };
@@ -100,15 +103,24 @@ const Scene: React.FC<{ s: SceneScript; t: Timing["scenes"][number]; frames: num
   const fade = interpolate(frame, [0, 8], [0, 1], { extrapolateRight: "clamp" });
   const zoom = 1 + (frame / frames) * 0.04;
   // Draw characters standing further back first.
+  // Props that belong in the scenery are drawn behind the characters.
+  const isBehind = (p: string | IconsProp) => typeof p === "string" && BEHIND.includes(p);
+  const behind = (s.props ?? []).filter(isBehind);
+  const front = (s.props ?? []).filter((p) => !isBehind(p));
+  const poko = s.cast.find((c) => c.who === "poko");
+  const pokoX = poko ? (poko.toX ?? poko.x) : 0.5;
   const cast = [...s.cast].sort((a, b) => (a.who === "tiki" ? 1 : 0) - (b.who === "tiki" ? 1 : 0));
   return (
     <AbsoluteFill style={{ opacity: fade, transform: `scale(${zoom})`, transformOrigin: "50% 80%" }}>
       <Background kind={s.bg} />
+      {behind.map((p, i) => (
+        <Prop key={`b${i}`} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} />
+      ))}
       {cast.map((c, i) => (
         <Character key={c.who} c={c} sceneFrames={frames} words={t.words} sceneStart={t.start} seed={i * 2} />
       ))}
-      {(s.props ?? []).map((p) => (
-        <Prop key={p} kind={p} words={t.words} sceneStart={t.start} sceneFrames={frames} />
+      {front.map((p, i) => (
+        <Prop key={i} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} />
       ))}
     </AbsoluteFill>
   );

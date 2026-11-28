@@ -1,0 +1,218 @@
+{
+  "id": "ep03",
+  "title": "Poko Washes His Hands",
+  "lesson": "Wet, soap, scrub for a whole song, rinse, dry.",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko had so much fun playing in the park. He dug in the sand and climbed the slide."
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.65,
+          "speaking": true
+        }
+      ],
+      "text": "At home, Mama said, Poko, it is time to eat. But first, please wash your hands."
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko looked at his paws. They looked clean. But tiny germs are too small to see, and they can make us sick.",
+      "props": [
+        "germs"
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.45,
+          "mood": "happy"
+        }
+      ],
+      "text": "So Poko went to the sink. First, he made his hands wet with water.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "water",
+              "word": "water"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.45,
+          "mood": "happy"
+        }
+      ],
+      "text": "Next, he used soap and scrubbed and scrubbed. The front, the back, between the fingers, and under the nails.",
+      "props": [
+        "bubbles"
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.45,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.75,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "Tiki sang, Scrub, scrub, scrub, all the germs away! Scrubbing for a whole song makes hands really clean.",
+      "props": [
+        "bubbles"
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.45,
+          "mood": "happy"
+        }
+      ],
+      "text": "Then Poko rinsed off all the bubbles, and dried his hands with a soft towel.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "towel",
+              "word": "dried"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.65
+        }
+      ],
+      "text": "Now Poko's hands were super clean, and he was ready to eat. Yummy!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Wet your hands. Use soap. Scrub for a whole song. Rinse and dry!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "water",
+              "word": "Wet"
+            },
+            {
+              "icon": "soap",
+              "word": "soap"
+            },
+            {
+              "icon": "music",
+              "word": "song"
+            },
+            {
+              "icon": "towel",
+              "word": "dry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

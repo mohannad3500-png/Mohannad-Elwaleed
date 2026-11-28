@@ -50,6 +50,10 @@ const Walker: React.FC<{ x: number; color: string; s: number; t: number }> = ({ 
 
 export const Background: React.FC<{ kind: string }> = ({ kind }) => {
   const frame = useCurrentFrame();
+  if (kind === "street") return <Street frame={frame} />;
+  if (kind === "home") return <Home />;
+  if (kind === "bathroom") return <Bathroom />;
+  if (kind === "bedroom") return <Bedroom frame={frame} />;
   const p = PALETTES[kind] ?? PALETTES.park;
   const drift = (base: number, speed: number) => ((base + frame * speed) % 1500) - 300;
   const sway = Math.sin(frame / 22) * 2.5;
@@ -104,3 +108,147 @@ export const Background: React.FC<{ kind: string }> = ({ kind }) => {
     </svg>
   );
 };
+
+const Svg: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+    {children}
+  </svg>
+);
+
+const Window: React.FC<{ x: number; y: number; w: number; h: number; sky: string; children?: React.ReactNode }> = ({ x, y, w, h, sky, children }) => (
+  <g>
+    <rect x={x - 14} y={y - 14} width={w + 28} height={h + 28} rx={18} fill="#FFFFFF" />
+    <rect x={x} y={y} width={w} height={h} rx={8} fill={sky} />
+    {children}
+    <rect x={x + w / 2 - 6} y={y} width={12} height={h} fill="#FFFFFF" />
+    <rect x={x} y={y + h / 2 - 6} width={w} height={12} fill="#FFFFFF" />
+  </g>
+);
+
+const Street: React.FC<{ frame: number }> = ({ frame }) => {
+  const drift = (base: number, speed: number) => ((base + frame * speed) % 1500) - 300;
+  const buildings = [
+    { x: -20, w: 260, h: 520, c: "#F6AE8B" },
+    { x: 230, w: 220, h: 640, c: "#9FC5E8" },
+    { x: 440, w: 240, h: 470, c: "#FFD580" },
+    { x: 670, w: 230, h: 600, c: "#B4A7D6" },
+    { x: 890, w: 220, h: 500, c: "#A8D8B9" },
+  ];
+  return (
+    <Svg>
+      <defs>
+        <linearGradient id="sky-street" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#7CC8FF" />
+          <stop offset="1" stopColor="#DDF3FF" />
+        </linearGradient>
+      </defs>
+      <rect width={1080} height={1920} fill="url(#sky-street)" />
+      <circle cx={170} cy={250} r={100} fill="#FFD84D" />
+      <Cloud x={drift(300, 0.5)} y={300} s={0.9} />
+      <Cloud x={drift(1000, 0.35)} y={150} s={0.7} />
+      {buildings.map((b, i) => (
+        <g key={i}>
+          <rect x={b.x} y={1270 - b.h} width={b.w} height={b.h} rx={10} fill={b.c} />
+          {Array.from({ length: Math.floor((b.h - 120) / 130) }).map((_, r) =>
+            [0, 1].map((col) => (
+              <rect key={`${r}-${col}`} x={b.x + 40 + col * (b.w / 2 - 10)} y={1270 - b.h + 50 + r * 130} width={b.w / 2 - 70} height={80} rx={8} fill="#FFFBEA" opacity={0.85} />
+            )),
+          )}
+        </g>
+      ))}
+      <rect x={0} y={1270} width={1080} height={70} fill="#D9D3C7" />
+      <rect x={0} y={1340} width={1080} height={200} fill="#555B6E" />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <rect key={i} x={300 + i * 70} y={1350} width={40} height={180} fill="#FFFFFF" opacity={0.9} />
+      ))}
+      <rect x={0} y={1436} width={1080} height={8} fill="#FFD54A" opacity={0.0} />
+      <rect x={0} y={1540} width={1080} height={380} fill="#CFC8BB" />
+      {[0, 1, 2, 3, 4, 5].map((i) => (
+        <rect key={i} x={i * 200} y={1540} width={4} height={380} fill="#BDB5A6" />
+      ))}
+      <rect x={0} y={1540} width={1080} height={14} fill="#B8B0A1" />
+    </Svg>
+  );
+};
+
+const Home: React.FC = () => (
+  <Svg>
+    <rect width={1080} height={1920} fill="#FFE8C7" />
+    {Array.from({ length: 12 }).map((_, i) => (
+      <rect key={i} x={i * 95} y={0} width={40} height={1500} fill="#FFDDB0" opacity={0.6} />
+    ))}
+    <Window x={120} y={480} w={360} h={420} sky="#9ED8FF">
+      <circle cx={400} cy={560} r={40} fill="#FFD84D" />
+    </Window>
+    <rect x={640} y={520} width={300} height={220} rx={12} fill="#FFFFFF" />
+    <rect x={660} y={540} width={260} height={180} rx={6} fill="#A8D8B9" />
+    <path d="M660 720 L740 610 L800 680 L850 630 L920 720 Z" fill="#6CC05A" />
+    <circle cx={870} cy={580} r={22} fill="#FFD84D" />
+    <rect x={0} y={1500} width={1080} height={420} fill="#C98B5B" />
+    {[0, 1, 2, 3, 4, 5].map((i) => (
+      <rect key={i} x={0} y={1500 + i * 70} width={1080} height={4} fill="#A8703F" />
+    ))}
+    <rect x={0} y={1490} width={1080} height={20} fill="#B07A4F" />
+    <g>
+      <rect x={560} y={1180} width={480} height={200} rx={40} fill="#E8505B" />
+      <rect x={540} y={1300} width={520} height={160} rx={30} fill="#F2727C" />
+      <rect x={580} y={1450} width={30} height={60} fill="#7A4A2A" />
+      <rect x={990} y={1450} width={30} height={60} fill="#7A4A2A" />
+    </g>
+    <g>
+      <rect x={70} y={1060} width={14} height={440} fill="#6D6875" />
+      <path d="M20 1060 L134 1060 L110 960 L44 960 Z" fill="#FFD166" />
+      <ellipse cx={77} cy={1500} rx={60} ry={14} fill="#6D6875" />
+    </g>
+  </Svg>
+);
+
+const Bathroom: React.FC = () => (
+  <Svg>
+    <rect width={1080} height={1920} fill="#DFF3F7" />
+    {Array.from({ length: 12 }).map((_, r) =>
+      Array.from({ length: 9 }).map((__, c) => (
+        <rect key={`${r}-${c}`} x={c * 122 + 4} y={700 + r * 122 + 4} width={114} height={114} rx={10} fill="#C4E8EF" />
+      )),
+    )}
+    <rect x={330} y={300} width={420} height={480} rx={210} fill="#FFFFFF" />
+    <rect x={350} y={320} width={380} height={440} rx={190} fill="#B9E4F0" />
+    <path d="M420 400 Q470 360 520 420" stroke="#FFFFFF" strokeWidth={14} fill="none" strokeLinecap="round" opacity={0.7} />
+    <rect x={300} y={1230} width={480} height={90} rx={30} fill="#FFFFFF" />
+    <path d="M330 1320 L750 1320 Q740 1440 640 1460 L440 1460 Q340 1440 330 1320 Z" fill="#F4F7F8" />
+    <rect x={505} y={1150} width={70} height={90} rx={12} fill="#AEB8C2" />
+    <rect x={505} y={1150} width={140} height={34} rx={14} fill="#AEB8C2" />
+    <rect x={60} y={860} width={14} height={300} fill="#AEB8C2" />
+    <rect x={30} y={880} width={150} height={260} rx={20} fill="#FF9F80" />
+    <rect x={30} y={960} width={150} height={18} fill="#FFFFFF" opacity={0.7} />
+    <rect x={0} y={1600} width={1080} height={320} fill="#9BC9D4" />
+    <rect x={850} y={1150} width={120} height={140} rx={30} fill="#FFD3E0" />
+    <rect x={880} y={1110} width={60} height={50} rx={12} fill="#FF7EB6" />
+  </Svg>
+);
+
+const Bedroom: React.FC<{ frame: number }> = ({ frame }) => (
+  <Svg>
+    <rect width={1080} height={1920} fill="#3B3A7A" />
+    <Window x={330} y={360} w={420} h={460} sky="#1E1C4F">
+      <circle cx={640} cy={460} r={60} fill="#FFF3B0" />
+      <circle cx={665} cy={445} r={55} fill="#1E1C4F" />
+      {[[400, 450], [480, 560], [560, 420], [420, 700], [690, 680], [600, 620]].map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r={5 + (Math.sin(frame / 8 + i) + 1) * 2} fill="#FFFFFF" />
+      ))}
+    </Window>
+    <rect x={0} y={1500} width={1080} height={420} fill="#5B4B8A" />
+    <ellipse cx={540} cy={1700} rx={360} ry={90} fill="#7A68B0" />
+    <g>
+      <rect x={640} y={1080} width={60} height={440} rx={20} fill="#C98B5B" />
+      <rect x={640} y={1280} width={440} height={180} rx={20} fill="#FFFFFF" />
+      <rect x={640} y={1320} width={440} height={170} rx={20} fill="#6FB1FC" />
+      <rect x={720} y={1230} width={180} height={80} rx={40} fill="#FFFFFF" />
+    </g>
+    <g>
+      <rect x={60} y={1260} width={180} height={240} rx={16} fill="#C98B5B" />
+      <rect x={110} y={1170} width={80} height={100} rx={10} fill="#FFD166" opacity={0.9} />
+      <circle cx={150} cy={1150} r={70} fill="#FFD166" opacity={0.18} />
+    </g>
+  </Svg>
+);

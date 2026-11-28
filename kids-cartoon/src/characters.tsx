@@ -2,17 +2,19 @@ import { useCurrentFrame } from "remotion";
 
 export type Mood = "happy" | "sad" | "surprised" | "thinking" | "brave";
 
-type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string };
+type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string; bow?: boolean; cap?: boolean };
 
 export const BEARS: Record<string, BearLook> = {
   poko: { fur: "#4A8FE7", belly: "#BFD9FF", size: 1, scarf: "#FFC53D" },
   mama: { fur: "#3569B8", belly: "#B5CCF2", size: 1.32, flower: true },
   rosa: { fur: "#B77B4E", belly: "#F1D3B3", size: 1.28, hat: true },
+  lulu: { fur: "#F78FBF", belly: "#FFD9EA", size: 0.95, bow: true },
+  stranger: { fur: "#8E9AAF", belly: "#D9DEE7", size: 1.3, cap: true },
 };
 
 const blinkScale = (frame: number, seed: number) => {
   const cycle = (frame + seed * 37) % 110;
-  return cycle < 4 ? 0.12 : 1;
+  return cycle >= 104 ? 0.12 : 1;
 };
 
 const Mouth: React.FC<{ mood: Mood; talking: boolean; frame: number }> = ({ mood, talking, frame }) => {
@@ -41,14 +43,15 @@ export const Bear: React.FC<{
   waving?: boolean;
   talking?: boolean;
   seed?: number;
-}> = ({ who, mood = "happy", walking, waving, talking = false, seed = 0 }) => {
+  sunHat?: boolean;
+}> = ({ who, mood = "happy", walking, waving, talking = false, seed = 0, sunHat = false }) => {
   const frame = useCurrentFrame();
   const look = BEARS[who];
   const step = walking ? Math.sin(frame * 0.45) : 0;
   const wave = waving ? -40 + Math.sin(frame * 0.35) * 30 : 0;
   const blink = blinkScale(frame, seed);
   const lookUp = mood === "thinking" ? -6 : 0;
-  const brow = mood === "sad" ? "M70 66 L88 72 M130 66 L112 72" : mood === "brave" ? "M70 70 L88 66 M130 70 L112 66" : null;
+  const brow = mood === "sad" ? "M68 70 L88 62 M132 70 L112 62" : mood === "brave" ? "M70 64 L88 68 M130 64 L112 68" : null;
 
   return (
     <svg viewBox="0 0 200 260" width={260 * look.size} height={338 * look.size} style={{ overflow: "visible" }}>
@@ -98,6 +101,25 @@ export const Bear: React.FC<{
             <ellipse key={r} rx={8} ry={14} transform={`rotate(${r}) translate(0 -10)`} fill="#FF7EB6" />
           ))}
           <circle r={7} fill="#FFD54A" />
+        </g>
+      )}
+      {look.bow && (
+        <g transform="translate(150 30)">
+          <path d="M0 0 L-26 -16 L-26 16 Z M0 0 L26 -16 L26 16 Z" fill="#FF4F9A" />
+          <circle r={8} fill="#FF7EB6" />
+        </g>
+      )}
+      {look.cap && (
+        <g>
+          <path d="M48 44 Q52 -4 100 -6 Q148 -4 152 44 Z" fill="#5C677D" />
+          <path d="M140 40 Q190 40 196 52 L140 52 Z" fill="#3E4A61" />
+        </g>
+      )}
+      {sunHat && (
+        <g>
+          <ellipse cx={100} cy={34} rx={92} ry={18} fill="#F4C95D" />
+          <path d="M54 34 Q58 -14 100 -16 Q142 -14 146 34 Z" fill="#FFDE7A" />
+          <rect x={56} y={20} width={88} height={10} fill="#E8505B" />
         </g>
       )}
       {look.hat && (
