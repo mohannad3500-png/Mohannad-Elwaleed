@@ -28,14 +28,16 @@ followed by a short written opinion on these questions:
 4. If the company is incorporated outside Malaysia (for example in the UK) and I run it while living in
    Malaysia, is that lawful under my pass, and must it register with SSM as a foreign company?
 
+In the same engagement, please also review my draft client terms and privacy notice.
+
 Secondary questions (if within the same fee): education-agent rules under the Private Higher
 Educational Institutions Act 1996; enforceable refund terms under the Consumer Protection Act
 1999 and Contracts Act 1950 s.75; PDPA 2010 obligations; tax registration.
 
 Could you please send:
 
-- a fixed fee for the consultation and written opinion;
-- the earliest meeting date (I am hoping for 4–9 December 2026);
+- a fixed fee for the consultation, written opinion and terms review;
+- the earliest meeting date (I am hoping for 1–3 December 2026);
 - how long the written opinion would take after the meeting.
 
 I would be grateful for a reply by **1 December 2026**.

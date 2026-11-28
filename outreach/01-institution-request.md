@@ -18,8 +18,7 @@ Chase once after 7 days with the follow-up below. Log replies by **18 Dec 2026**
 
 Dear [Name / International Office team],
 
-I am the founder of MHN International Route, a student recruitment business being set up in
-Malaysia. We focus on Arabic-speaking students and their families, mainly from North Africa,
+I am the founder of MHN International Route, a student recruitment business being set up now. We focus on Arabic-speaking students and their families, mainly from North Africa,
 Yemen, the Levant and Arab families resident in the Gulf, who are considering Malaysian private
 higher education.
 
@@ -32,7 +31,7 @@ Before we apply to represent any institution, I would be grateful if you could t
 4. Your rules for agents' marketing and use of your name.
 5. Your 2027 intake dates and the international fee schedule.
 
-We are setting up our company registration now and will provide all documents when we apply.
+We are completing our company registration now and will provide all documents when we apply.
 Thank you for your time.
 
 Kind regards,

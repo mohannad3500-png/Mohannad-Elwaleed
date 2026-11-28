@@ -8,6 +8,10 @@ launch publicly on **15 February 2027**, and earn the first fee by **30 April 20
 - **The facts:** *MHN International Route — Master Knowledge Base* (Claude Doc):
   https://claude.ai/artifact/Fx4YEMgZaX5SK2MmKMU49V
 
+- **On your phone:** Google Drive folder *MHN Launch Kit* — Tasks and Universities sheets, and a
+  *Messages to send* doc with this week's messages ready to copy:
+  https://drive.google.com/drive/folders/1CXLQeRi6Nfo-u_MKt-ZV8U8NOqxFehbj
+
 ## Five gates
 
 | Gate | Date | Passed when |
