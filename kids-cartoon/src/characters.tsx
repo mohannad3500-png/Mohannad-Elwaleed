@@ -1,0 +1,140 @@
+import { useCurrentFrame } from "remotion";
+
+export type Mood = "happy" | "sad" | "surprised" | "thinking" | "brave";
+
+type BearLook = { fur: string; belly: string; size: number; hat?: boolean; flower?: boolean; scarf?: string };
+
+export const BEARS: Record<string, BearLook> = {
+  poko: { fur: "#4A8FE7", belly: "#BFD9FF", size: 1, scarf: "#FFC53D" },
+  mama: { fur: "#3569B8", belly: "#B5CCF2", size: 1.32, flower: true },
+  rosa: { fur: "#B77B4E", belly: "#F1D3B3", size: 1.28, hat: true },
+};
+
+const blinkScale = (frame: number, seed: number) => {
+  const cycle = (frame + seed * 37) % 110;
+  return cycle < 4 ? 0.12 : 1;
+};
+
+const Mouth: React.FC<{ mood: Mood; talking: boolean; frame: number }> = ({ mood, talking, frame }) => {
+  if (talking) {
+    const open = 4 + Math.abs(Math.sin(frame * 0.55)) * 12;
+    return <ellipse cx={100} cy={112} rx={11} ry={open} fill="#5A1F2B" />;
+  }
+  switch (mood) {
+    case "sad":
+      return <path d="M86 118 Q100 106 114 118" stroke="#3A2230" strokeWidth={5} fill="none" strokeLinecap="round" />;
+    case "surprised":
+      return <ellipse cx={100} cy={114} rx={8} ry={10} fill="#5A1F2B" />;
+    case "thinking":
+      return <path d="M90 114 L110 111" stroke="#3A2230" strokeWidth={5} strokeLinecap="round" />;
+    case "brave":
+      return <path d="M86 110 Q100 120 114 110" stroke="#3A2230" strokeWidth={5} fill="none" strokeLinecap="round" />;
+    default:
+      return <path d="M84 108 Q100 128 116 108 Z" fill="#5A1F2B" />;
+  }
+};
+
+export const Bear: React.FC<{
+  who: string;
+  mood?: Mood;
+  walking?: boolean;
+  waving?: boolean;
+  talking?: boolean;
+  seed?: number;
+}> = ({ who, mood = "happy", walking, waving, talking = false, seed = 0 }) => {
+  const frame = useCurrentFrame();
+  const look = BEARS[who];
+  const step = walking ? Math.sin(frame * 0.45) : 0;
+  const wave = waving ? -40 + Math.sin(frame * 0.35) * 30 : 0;
+  const blink = blinkScale(frame, seed);
+  const lookUp = mood === "thinking" ? -6 : 0;
+  const brow = mood === "sad" ? "M70 66 L88 72 M130 66 L112 72" : mood === "brave" ? "M70 70 L88 66 M130 70 L112 66" : null;
+
+  return (
+    <svg viewBox="0 0 200 260" width={260 * look.size} height={338 * look.size} style={{ overflow: "visible" }}>
+      {/* legs */}
+      <ellipse cx={78} cy={238 + step * 6} rx={22} ry={18} fill={look.fur} />
+      <ellipse cx={122} cy={238 - step * 6} rx={22} ry={18} fill={look.fur} />
+      {/* body */}
+      <ellipse cx={100} cy={190} rx={62} ry={58} fill={look.fur} />
+      <ellipse cx={100} cy={198} rx={40} ry={40} fill={look.belly} />
+      {/* arms */}
+      <g transform={`rotate(${-step * 18} 48 170)`}>
+        <ellipse cx={42} cy={192} rx={16} ry={30} fill={look.fur} />
+      </g>
+      <g transform={`rotate(${waving ? wave : step * 18} 152 170)`}>
+        <ellipse cx={158} cy={192} rx={16} ry={30} fill={look.fur} />
+      </g>
+      {look.scarf && <path d="M58 140 Q100 162 142 140 L140 156 Q100 176 60 156 Z" fill={look.scarf} />}
+      {/* head */}
+      <circle cx={52} cy={42} r={22} fill={look.fur} />
+      <circle cx={148} cy={42} r={22} fill={look.fur} />
+      <circle cx={52} cy={42} r={11} fill={look.belly} />
+      <circle cx={148} cy={42} r={11} fill={look.belly} />
+      <circle cx={100} cy={88} r={62} fill={look.fur} />
+      <ellipse cx={100} cy={108} rx={30} ry={24} fill={look.belly} />
+      <ellipse cx={100} cy={96} rx={10} ry={7} fill="#2B1B2E" />
+      {/* eyes */}
+      <g transform={`translate(0 ${lookUp})`}>
+        <g transform={`translate(78 76) scale(1 ${blink})`}>
+          <circle r={9} fill="#2B1B2E" />
+          <circle cx={3} cy={-3} r={3} fill="white" />
+        </g>
+        <g transform={`translate(122 76) scale(1 ${blink})`}>
+          <circle r={9} fill="#2B1B2E" />
+          <circle cx={3} cy={-3} r={3} fill="white" />
+        </g>
+      </g>
+      {brow && <path d={brow} stroke="#2B1B2E" strokeWidth={4} strokeLinecap="round" />}
+      <circle cx={64} cy={104} r={8} fill="#FF8FA3" opacity={0.55} />
+      <circle cx={136} cy={104} r={8} fill="#FF8FA3" opacity={0.55} />
+      <Mouth mood={mood} talking={talking} frame={frame} />
+      {mood === "sad" && (
+        <ellipse cx={70} cy={92 + ((frame % 40) / 40) * 30} rx={5} ry={8} fill="#7CC7FF" opacity={1 - (frame % 40) / 40} />
+      )}
+      {look.flower && (
+        <g transform="translate(140 34)">
+          {[0, 72, 144, 216, 288].map((r) => (
+            <ellipse key={r} rx={8} ry={14} transform={`rotate(${r}) translate(0 -10)`} fill="#FF7EB6" />
+          ))}
+          <circle r={7} fill="#FFD54A" />
+        </g>
+      )}
+      {look.hat && (
+        <g>
+          <ellipse cx={100} cy={36} rx={78} ry={14} fill="#2F7D4A" />
+          <path d="M58 36 Q62 -8 100 -10 Q138 -8 142 36 Z" fill="#3D9A5C" />
+          <rect x={60} y={24} width={80} height={10} fill="#245F38" />
+          <circle cx={100} cy={10} r={9} fill="#FFD54A" />
+        </g>
+      )}
+    </svg>
+  );
+};
+
+export const Bird: React.FC<{ talking?: boolean }> = ({ talking = false }) => {
+  const frame = useCurrentFrame();
+  const flap = Math.sin(frame * 0.7) * 28;
+  const blink = blinkScale(frame, 3);
+  const beakOpen = talking ? 3 + Math.abs(Math.sin(frame * 0.6)) * 9 : 2;
+  return (
+    <svg viewBox="0 0 160 140" width={200} height={175} style={{ overflow: "visible" }}>
+      <g transform={`rotate(${-flap} 70 70)`}>
+        <ellipse cx={42} cy={58} rx={34} ry={16} fill="#FFB020" />
+      </g>
+      <ellipse cx={80} cy={78} rx={46} ry={40} fill="#FFD23F" />
+      <ellipse cx={86} cy={92} rx={26} ry={20} fill="#FFF1B8" />
+      <g transform={`rotate(${flap} 90 70)`}>
+        <ellipse cx={116} cy={62} rx={30} ry={14} fill="#FFB020" />
+      </g>
+      <path d="M62 38 Q70 18 80 36 Q86 16 94 38" fill="#FF7A45" />
+      <g transform={`translate(96 66) scale(1 ${blink})`}>
+        <circle r={8} fill="#2B1B2E" />
+        <circle cx={2.5} cy={-2.5} r={2.5} fill="white" />
+      </g>
+      <path d={`M118 74 L140 ${80 - beakOpen / 2} L118 ${80}`} fill="#FF8C1A" />
+      <path d={`M118 ${82} L138 ${82 + beakOpen / 2} L118 ${88 + beakOpen / 3}`} fill="#E06A00" />
+      <circle cx={112} cy={86} r={6} fill="#FF8FA3" opacity={0.6} />
+    </svg>
+  );
+};
