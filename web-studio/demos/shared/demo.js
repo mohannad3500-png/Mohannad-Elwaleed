@@ -47,10 +47,33 @@
         var val = f.tagName === 'SELECT' ? f.options[f.selectedIndex].text : f.value;
         lines.push(label + ': ' + val);
       });
+      var url = 'https://wa.me/' + (form.getAttribute('data-whatsapp') || '') +
+        '?text=' + encodeURIComponent(lines.join('\n'));
       var note = form.querySelector('[data-sent]');
-      if (note) note.hidden = false;
-      window.open('https://wa.me/' + (form.getAttribute('data-whatsapp') || '') +
-        '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+      if (note) {
+        /* A real link as well, in case the browser blocks the new window. */
+        var a = note.querySelector('a[data-wa]');
+        if (!a) {
+          a = document.createElement('a');
+          a.setAttribute('data-wa', '');
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.style.cssText = 'display:inline-block;margin-top:8px;font-weight:700;text-decoration:underline';
+          note.appendChild(document.createElement('br'));
+          note.appendChild(a);
+        }
+        a.href = url;
+        a.textContent = ar ? 'افتح واتساب ←' : 'Open WhatsApp →';
+        note.hidden = false;
+      }
+      try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+    });
+  });
+
+  /* "See all demos" goes back to the gallery page when there is history. */
+  document.querySelectorAll('[data-back]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (history.length > 1) { e.preventDefault(); history.back(); }
     });
   });
 

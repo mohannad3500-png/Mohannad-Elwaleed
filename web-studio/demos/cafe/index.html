@@ -91,8 +91,8 @@ footer{border-top:1px solid var(--line);padding:32px 0 90px;color:var(--muted);f
 <body>
 <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
 <div class="demo-ribbon">
-  <span lang="en">Demo website — fictional café. <a href="../index.html">See all demos</a></span>
-  <span lang="ar">موقع تجريبي — مقهى غير حقيقي. <a href="../index.html">كل النماذج</a></span>
+  <span lang="en">Demo website — fictional café. <a href="../index.html" data-back>See all demos</a></span>
+  <span lang="ar">موقع تجريبي — مقهى غير حقيقي. <a href="../index.html" data-back>كل النماذج</a></span>
 </div>
 
 <header class="top">
@@ -219,7 +219,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 90px;color:var(--muted);f
           <div class="field full"><label for="o-items"><span lang="en">Your order</span><span lang="ar">طلبك</span></label><textarea id="o-items" name="items" rows="3" required data-label-en="Order" data-label-ar="الطلب" data-ph-en="e.g. 2 Spanish lattes, 1 kunafa cheesecake" data-ph-ar="مثال: ٢ سبانش لاتيه، ١ تشيز كيك بالكنافة"></textarea></div>
         </div>
         <p style="margin-top:18px"><button class="btn btn-solid" type="submit"><span lang="en">Send on WhatsApp</span><span lang="ar">أرسل عبر واتساب</span></button></p>
-        <div class="sent" data-sent hidden><span lang="en">WhatsApp opened with your order. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
+        <div class="sent" data-sent hidden role="status"><span lang="en">WhatsApp opened with your order. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
       </form>
     </div>
   </section>

@@ -120,8 +120,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);f
 <body>
 <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
 <div class="demo-ribbon">
-  <span lang="en">Demo website — fictional restaurant. <a href="../index.html">See all demos</a></span>
-  <span lang="ar">موقع تجريبي — مطعم غير حقيقي. <a href="../index.html">كل النماذج</a></span>
+  <span lang="en">Demo website — fictional restaurant. <a href="../index.html" data-back>See all demos</a></span>
+  <span lang="ar">موقع تجريبي — مطعم غير حقيقي. <a href="../index.html" data-back>كل النماذج</a></span>
 </div>
 
 <header class="top">
@@ -260,7 +260,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);f
         </div>
         <p style="margin-top:18px"><button class="btn btn-solid" type="submit"><span lang="en">Request booking</span><span lang="ar">أرسل طلب الحجز</span></button></p>
         <p class="note"><span lang="en">Your request opens in WhatsApp. Nothing is booked until we reply.</span><span lang="ar">يُفتح طلبك في واتساب. لا يُعتمد الحجز إلا بعد ردّنا.</span></p>
-        <div class="sent" data-sent hidden><span lang="en">WhatsApp opened with your request. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
+        <div class="sent" data-sent hidden role="status"><span lang="en">WhatsApp opened with your request. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
       </form>
     </div>
   </section>
