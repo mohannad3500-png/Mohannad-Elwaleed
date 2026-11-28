@@ -39,6 +39,13 @@ cd website && python3 -m http.server 8000
 - [ ] Business email replaces the Gmail address if one is set up
 - [ ] Analytics: replace `G-XXXXXXXXXX` with the real Google Analytics ID (57 pages). Until then
       `site.js` loads no analytics at all, even if a visitor accepts cookies
+- [ ] Booking: create a free Calendly or Google Calendar appointment page and paste its URL into
+      `BOOKING` at the top of `assets/site.js`. Until then every "Book a time" button opens the contact form
+- [ ] Click-test every link in the "Book your next step" blocks (38 guide pages). The tourism-board
+      links were chosen from known official sites but could not be opened from the build environment.
+      Bahrain and Canada have no tourism link yet: add their official tourism-board sites if wanted
+- [ ] Campus visits: only offer them once you can actually accompany students; never arrange or charge
+      for transport or accommodation (that needs a MOTAC licence)
 - [ ] Contact form tested on phone and desktop in both languages (it prepares a WhatsApp or email
       message; nothing is stored on a server)
 

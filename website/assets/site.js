@@ -1,5 +1,9 @@
 (function(){
 var M = window.MHN || {};
+/* Booking link: paste your Calendly or Google Calendar appointment-page URL here.
+   While it is empty, "Book a time" buttons open the contact form instead. */
+var BOOKING = "";
+if (BOOKING) document.querySelectorAll("[data-book]").forEach(function(el){ el.href = BOOKING; el.target = "_blank"; el.rel = "noopener"; });
 function $(id){ return document.getElementById(id); }
 /* Mobile menu */
 var mb = $("menu-btn"), nav = $("nav");
