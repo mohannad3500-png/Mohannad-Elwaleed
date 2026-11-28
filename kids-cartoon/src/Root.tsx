@@ -61,6 +61,26 @@ import ep29 from "../episodes/ep29.json";
 import ep29Timing from "./episodes/ep29.timing.json";
 import ep30 from "../episodes/ep30.json";
 import ep30Timing from "./episodes/ep30.timing.json";
+import ep31 from "../episodes/ep31.json";
+import ep31Timing from "./episodes/ep31.timing.json";
+import ep32 from "../episodes/ep32.json";
+import ep32Timing from "./episodes/ep32.timing.json";
+import ep33 from "../episodes/ep33.json";
+import ep33Timing from "./episodes/ep33.timing.json";
+import ep34 from "../episodes/ep34.json";
+import ep34Timing from "./episodes/ep34.timing.json";
+import ep35 from "../episodes/ep35.json";
+import ep35Timing from "./episodes/ep35.timing.json";
+import ep36 from "../episodes/ep36.json";
+import ep36Timing from "./episodes/ep36.timing.json";
+import ep37 from "../episodes/ep37.json";
+import ep37Timing from "./episodes/ep37.timing.json";
+import ep38 from "../episodes/ep38.json";
+import ep38Timing from "./episodes/ep38.timing.json";
+import ep39 from "../episodes/ep39.json";
+import ep39Timing from "./episodes/ep39.timing.json";
+import ep40 from "../episodes/ep40.json";
+import ep40Timing from "./episodes/ep40.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -94,6 +114,16 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep28 as EpisodeScript, timing: ep28Timing as Timing },
   { script: ep29 as EpisodeScript, timing: ep29Timing as Timing },
   { script: ep30 as EpisodeScript, timing: ep30Timing as Timing },
+  { script: ep31 as EpisodeScript, timing: ep31Timing as Timing },
+  { script: ep32 as EpisodeScript, timing: ep32Timing as Timing },
+  { script: ep33 as EpisodeScript, timing: ep33Timing as Timing },
+  { script: ep34 as EpisodeScript, timing: ep34Timing as Timing },
+  { script: ep35 as EpisodeScript, timing: ep35Timing as Timing },
+  { script: ep36 as EpisodeScript, timing: ep36Timing as Timing },
+  { script: ep37 as EpisodeScript, timing: ep37Timing as Timing },
+  { script: ep38 as EpisodeScript, timing: ep38Timing as Timing },
+  { script: ep39 as EpisodeScript, timing: ep39Timing as Timing },
+  { script: ep40 as EpisodeScript, timing: ep40Timing as Timing },
 ];
 
 export const RemotionRoot: React.FC = () => (

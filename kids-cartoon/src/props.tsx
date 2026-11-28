@@ -1041,7 +1041,7 @@ export const Prop: React.FC<{
   }
   if (kind === "houseNumber") {
     return (
-      <svg style={{ position: "absolute", left: 650, top: 980 }} width={320} height={320} viewBox="0 0 320 320">
+      <svg style={{ position: "absolute", left: 660, top: 800 }} width={320} height={320} viewBox="0 0 320 320">
         <path d="M20 150 L160 30 L300 150 Z" fill="#E76F51" />
         <rect x={50} y={150} width={220} height={160} fill="#FFE8C7" stroke="#E76F51" strokeWidth={6} />
         <rect x={130} y={210} width={60} height={100} rx={6} fill="#8A5A3B" />
@@ -1083,7 +1083,7 @@ export const Prop: React.FC<{
   if (kind === "socket" || kind === "socketCovered") {
     const covered = kind === "socketCovered";
     return (
-      <svg style={{ position: "absolute", left: 780, top: 1260 }} width={240} height={300} viewBox="0 0 240 300">
+      <svg style={{ position: "absolute", left: 120, top: 1220 }} width={240} height={300} viewBox="0 0 240 300">
         <rect x={60} y={20} width={120} height={120} rx={16} fill="#FFFFFF" stroke="#CED4DA" strokeWidth={6} />
         {!covered && (<g><rect x={92} y={56} width={14} height={34} rx={4} fill="#495057" /><rect x={134} y={56} width={14} height={34} rx={4} fill="#495057" /></g>)}
         {covered && <rect x={78} y={44} width={84} height={60} rx={10} fill="#FF8FA3" />}
