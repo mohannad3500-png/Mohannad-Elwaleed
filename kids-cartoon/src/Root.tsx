@@ -1,6 +1,6 @@
 import { Composition } from "remotion";
 import { Episode, EpisodeScript, FPS, Timing } from "./Episode";
-import { Banner, CompilationThumb, CompilationThumb2, Logo } from "./Branding";
+import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, Logo } from "./Branding";
 import ep01 from "../episodes/ep01.json";
 import ep01Timing from "./episodes/ep01.timing.json";
 import ep02 from "../episodes/ep02.json";
@@ -84,5 +84,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="banner" component={Banner} durationInFrames={1} fps={FPS} width={2560} height={1440} />
     <Composition id="thumb" component={CompilationThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb2" component={CompilationThumb2} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb3" component={CompilationThumb3} durationInFrames={1} fps={FPS} width={1280} height={720} />
   </>
 );

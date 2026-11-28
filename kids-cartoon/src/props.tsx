@@ -261,6 +261,81 @@ const ICONS: Record<string, React.ReactNode> = {
       <path d="M-40 34 Q-18 6 4 34 Z M-4 34 Q18 6 40 34 Z" fill="white" />
     </Badge>
   ),
+  helmet: (
+    <Badge bg="#E63946">
+      <path d="M-34 10 Q-34 -32 0 -34 Q34 -32 34 10 Z" fill="white" />
+      <rect x={-38} y={6} width={76} height={10} rx={5} fill="white" />
+      <path d="M-14 -28 L-10 4 M14 -28 L10 4" stroke="#E63946" strokeWidth={5} />
+    </Badge>
+  ),
+  bikeIcon: (
+    <Badge bg="#4A8FE7">
+      <circle cx={-22} cy={14} r={16} stroke="white" strokeWidth={6} fill="none" />
+      <circle cx={22} cy={14} r={16} stroke="white" strokeWidth={6} fill="none" />
+      <path d="M-22 14 L-4 -12 L14 -12 L22 14 M-4 -12 L4 14 L-22 14 M10 -22 L20 -22" stroke="white" strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </Badge>
+  ),
+  recycle: (
+    <Badge bg="#2EB872">
+      {[0, 120, 240].map((r) => (
+        <g key={r} transform={`rotate(${r})`}>
+          <path d="M-8 -30 L14 -30 L22 -14" stroke="white" strokeWidth={8} fill="none" strokeLinecap="round" />
+          <path d="M14 -20 L26 -10 L28 -24 Z" fill="white" />
+        </g>
+      ))}
+    </Badge>
+  ),
+  bin: (
+    <Badge bg="#3A86FF">
+      <rect x={-22} y={-18} width={44} height={52} rx={6} fill="white" />
+      <rect x={-28} y={-28} width={56} height={10} rx={4} fill="white" />
+      <path d="M-10 -10 L-10 26 M0 -10 L0 26 M10 -10 L10 26" stroke="#3A86FF" strokeWidth={4} />
+    </Badge>
+  ),
+  tapIcon: (
+    <Badge bg="#3FA9F5">
+      <rect x={-30} y={-24} width={40} height={14} rx={6} fill="white" />
+      <rect x={-2} y={-24} width={14} height={30} rx={4} fill="white" />
+      <rect x={-16} y={-36} width={18} height={14} rx={4} fill="white" />
+      <path d="M5 14 Q12 24 5 30 Q-2 24 5 14 Z" fill="white" />
+    </Badge>
+  ),
+  shirt: (
+    <Badge bg="#FF8C42">
+      <path d="M-14 -30 L-36 -16 L-26 0 L-18 -6 L-18 32 L18 32 L18 -6 L26 0 L36 -16 L14 -30 Q0 -20 -14 -30 Z" fill="white" />
+    </Badge>
+  ),
+  bag: (
+    <Badge bg="#9B5DE5">
+      <rect x={-26} y={-18} width={52} height={52} rx={12} fill="white" />
+      <path d="M-14 -18 Q-14 -36 0 -36 Q14 -36 14 -18" stroke="white" strokeWidth={7} fill="none" />
+      <rect x={-16} y={4} width={32} height={14} rx={4} fill="#9B5DE5" />
+    </Badge>
+  ),
+  elbow: (
+    <Badge bg="#00B4D8">
+      <path d="M-30 -24 L4 10 L-8 34" stroke="white" strokeWidth={16} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={22} cy={-12} r={5} fill="white" />
+      <circle cx={30} cy={2} r={4} fill="white" />
+      <circle cx={18} cy={6} r={3} fill="white" />
+    </Badge>
+  ),
+  tissue: (
+    <Badge bg="#B5838D">
+      <rect x={-30} y={-2} width={60} height={34} rx={6} fill="white" />
+      <path d="M-14 -2 Q-18 -30 0 -36 Q16 -26 12 -2 Z" fill="white" />
+    </Badge>
+  ),
+  bandage: (
+    <Badge bg="#FF7EB6">
+      <g transform="rotate(-35)">
+        <rect x={-38} y={-14} width={76} height={28} rx={14} fill="white" />
+        <rect x={-14} y={-14} width={28} height={28} fill="#FFD6E8" />
+        <circle cx={-6} cy={-5} r={2.5} fill="#FF7EB6" />
+        <circle cx={6} cy={5} r={2.5} fill="#FF7EB6" />
+      </g>
+    </Badge>
+  ),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
@@ -306,7 +381,8 @@ export const Prop: React.FC<{
   sceneStart: number;
   sceneFrames: number;
   pokoX: number;
-}> = ({ prop, words, sceneStart, sceneFrames, pokoX }) => {
+  pokoFrom?: number;
+}> = ({ prop, words, sceneStart, sceneFrames, pokoX, pokoFrom }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (typeof prop !== "string") return <Icons items={prop.items} words={words} sceneStart={sceneStart} />;
@@ -745,6 +821,131 @@ export const Prop: React.FC<{
         <rect x={174} y={0} width={12} height={420} fill="#FFFFFF" />
         <rect x={0} y={204} width={360} height={12} fill="#FFFFFF" />
       </svg>
+    );
+  }
+  if (kind === "bike" || kind === "bikeRide") {
+    let bx = px + 120;
+    let by = 1470;
+    if (kind === "bikeRide") {
+      const from = (pokoFrom ?? pokoX) * 1080;
+      const t = Math.min(1, frame / Math.max(1, sceneFrames * 0.6));
+      const e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      bx = from + (px - from) * e - 130;
+      by = 1490;
+    }
+    const spin = kind === "bikeRide" ? frame * 12 : 0;
+    return (
+      <svg style={{ position: "absolute", left: bx, top: by }} width={260} height={170} viewBox="0 0 260 170">
+        {[50, 210].map((cx) => (
+          <g key={cx} transform={`translate(${cx} 120) rotate(${spin})`}>
+            <circle r={46} stroke="#2B2D42" strokeWidth={10} fill="none" />
+            <path d="M-40 0 L40 0 M0 -40 L0 40" stroke="#8D99AE" strokeWidth={4} />
+          </g>
+        ))}
+        <path d="M50 120 L105 50 L180 50 L210 120 M105 50 L130 120 L50 120 M175 30 L200 30 M180 50 L172 30" stroke="#4A8FE7" strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <rect x={86} y={34} width={46} height={14} rx={7} fill="#2B2D42" />
+      </svg>
+    );
+  }
+  if (kind === "picnic") {
+    return (
+      <svg style={{ position: "absolute", left: 240, top: 1600 }} width={600} height={220} viewBox="0 0 600 220">
+        <path d="M40 60 L560 60 L600 200 L0 200 Z" fill="#E63946" />
+        {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${40 + i * 87} 60 L${i * 100} 200`} stroke="#FFFFFF" strokeWidth={10} opacity={0.6} />)}
+        <circle cx={200} cy={120} r={22} fill="#E63946" stroke="#FFFFFF" strokeWidth={4} />
+        <rect x={320} y={96} width={70} height={40} rx={8} fill="#F4D58D" />
+        <rect x={430} y={80} width={36} height={56} rx={6} fill="#4CC9F0" />
+      </svg>
+    );
+  }
+  if (kind === "litter") {
+    return (
+      <svg style={{ position: "absolute", left: px + 140, top: 1720 }} width={90} height={110} viewBox="0 0 90 110">
+        <g transform="rotate(25 45 55)">
+          <rect x={20} y={20} width={50} height={80} rx={6} fill="#FFB703" />
+          <rect x={20} y={46} width={50} height={22} fill="#FB8500" />
+          <rect x={52} y={2} width={6} height={24} fill="#FFFFFF" />
+        </g>
+      </svg>
+    );
+  }
+  if (kind === "bins") {
+    return (
+      <svg style={{ position: "absolute", left: 800, top: 1340 }} width={260} height={260} viewBox="0 0 260 260">
+        {[{ x: 10, c: "#3A86FF" }, { x: 135, c: "#2EB872" }].map((b) => (
+          <g key={b.x}>
+            <rect x={b.x} y={50} width={110} height={190} rx={14} fill={b.c} />
+            <rect x={b.x - 6} y={30} width={122} height={30} rx={10} fill={b.c} />
+            <path d={`M${b.x + 30} 90 L${b.x + 30} 210 M${b.x + 55} 90 L${b.x + 55} 210 M${b.x + 80} 90 L${b.x + 80} 210`} stroke="#FFFFFF" strokeWidth={6} opacity={0.5} />
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "slide") {
+    return (
+      <svg style={{ position: "absolute", left: 640, top: 1040 }} width={440} height={620} viewBox="0 0 440 620">
+        <rect x={40} y={60} width={18} height={560} fill="#FFB703" />
+        <rect x={150} y={60} width={18} height={560} fill="#FFB703" />
+        {[0, 1, 2, 3, 4, 5].map((i) => <rect key={i} x={40} y={120 + i * 85} width={128} height={12} rx={6} fill="#FB8500" />)}
+        <rect x={30} y={40} width={150} height={30} rx={10} fill="#E63946" />
+        <path d="M168 60 Q300 120 330 400 Q350 560 440 600 L440 620 Q330 600 300 420 Q270 150 168 92 Z" fill="#4CC9F0" />
+      </svg>
+    );
+  }
+  if (kind === "tapOn" || kind === "tapOff") {
+    const on = kind === "tapOn";
+    const drip = ((frame % 40) / 40);
+    return (
+      <svg style={{ position: "absolute", left: 590, top: 1180 }} width={60} height={160} viewBox="0 0 60 160">
+        {on && Array.from({ length: 6 }).map((_, i) => (
+          <rect key={i} x={20 + Math.sin(frame / 3 + i) * 3} y={((frame * 9 + i * 26) % 150)} width={14} height={22} rx={7} fill="#4FC3F7" />
+        ))}
+        {on && <rect x={22} y={0} width={10} height={160} fill="#81D4FA" opacity={0.7} />}
+        {!on && <ellipse cx={27} cy={10 + drip * 120} rx={6} ry={9} fill="#4FC3F7" opacity={1 - drip} />}
+      </svg>
+    );
+  }
+  if (kind === "clock") {
+    const shake = Math.sin(frame * 1.5) * 8;
+    return (
+      <svg style={{ position: "absolute", left: 120, top: 1040, transform: `rotate(${shake}deg)` }} width={180} height={190} viewBox="-90 -100 180 190">
+        <circle cx={-46} cy={-62} r={22} fill="#FFB703" />
+        <circle cx={46} cy={-62} r={22} fill="#FFB703" />
+        <circle r={70} fill="#E63946" />
+        <circle r={56} fill="#FFFFFF" />
+        <path d="M0 0 L0 -40 M0 0 L28 10" stroke="#2B2D42" strokeWidth={7} strokeLinecap="round" />
+        <path d="M-50 70 L-60 86 M50 70 L60 86" stroke="#2B2D42" strokeWidth={8} strokeLinecap="round" />
+        <path d="M-96 -20 Q-110 0 -96 20 M96 -20 Q110 0 96 20" stroke="#FFB703" strokeWidth={6} fill="none" />
+      </svg>
+    );
+  }
+  if (kind === "breakfast" || kind === "table") {
+    const isTable = kind === "table";
+    const n = isTable ? Math.min(3, 1 + Math.floor(frame / 25)) : 3;
+    return (
+      <svg style={{ position: "absolute", left: 160, top: 1140 }} width={760} height={170} viewBox="0 0 760 170">
+        {isTable && <rect x={0} y={110} width={760} height={40} rx={10} fill="#8A5A3B" />}
+        {Array.from({ length: n }).map((_, i) => (
+          <g key={i} transform={`translate(${130 + i * 240} 80)`}>
+            <ellipse rx={80} ry={24} fill="#FFFFFF" stroke="#E0E0E0" strokeWidth={5} />
+            {!isTable && i === 0 && <rect x={-36} y={-24} width={60} height={34} rx={8} fill="#E9C46A" />}
+            {!isTable && i === 1 && (<g><ellipse cx={0} cy={-6} rx={36} ry={16} fill="#FFFFFF" /><circle cx={0} cy={-8} r={12} fill="#FFB703" /></g>)}
+            {!isTable && i === 2 && <rect x={-20} y={-60} width={40} height={64} rx={8} fill="#F1FAEE" stroke="#A8DADC" strokeWidth={4} />}
+            {isTable && <rect x={96} y={-50} width={30} height={52} rx={6} fill="#A8DADC" />}
+          </g>
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "sneeze") {
+    const t = Math.min(1, (frame % 45) / 20);
+    return (
+      <>
+        {Array.from({ length: 14 }).map((_, i) => (
+          <div key={i} style={{ position: "absolute", left: px + 60 + t * (120 + (i % 5) * 50), top: 1330 + ((i * 37) % 120) - 60 * t, width: 14, height: 14, borderRadius: "50%", background: "rgba(173,232,244,0.9)", opacity: 1 - t * 0.7 }} />
+        ))}
+      </>
     );
   }
   return null;

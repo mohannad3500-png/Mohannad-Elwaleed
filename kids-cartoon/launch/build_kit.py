@@ -51,6 +51,8 @@ def compilation(group, info, n):
 comps = [compilation(eps[:10], data["compilation"], 1)]
 if "compilation2" in data and len(eps) >= 20:
     comps.append(compilation(eps[10:20], data["compilation2"], 2))
+if "compilation3" in data and len(eps) >= 30:
+    comps.append(compilation(eps[20:30], data["compilation3"], 3))
 comp_tags = "kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki"
 
 e = html.escape
@@ -69,18 +71,18 @@ def copy_block(label, text, cid, rows=None):
 
 
 schedule = [
-    ("Done", "Channel set up. Episode 1 live. Episodes 2 to 10 and compilation 1 are uploading and go public daily until 9 Dec."),
-    ("10 Dec", "Episode 11"),
-    ("11 Dec", "Episode 12"),
-    ("12 Dec", "Episode 13"),
-    ("13 Dec", "Episode 14"),
-    ("14 Dec", "Episode 15"),
-    ("15 Dec", "Compilation 2 (long video) with its thumbnail"),
-    ("16 Dec", "Episode 16"),
-    ("17 Dec", "Episode 17"),
-    ("18 Dec", "Episode 18"),
-    ("19 Dec", "Episode 19"),
-    ("20 Dec", "Episode 20. Ask Claude for episodes 21 to 30."),
+    ("Done", "Episodes 1 to 20 and compilations 1 and 2 are uploaded or scheduled, going public daily until 20 Dec."),
+    ("21 Dec", "Episode 21"),
+    ("22 Dec", "Episode 22"),
+    ("23 Dec", "Episode 23"),
+    ("24 Dec", "Episode 24"),
+    ("25 Dec", "Episode 25"),
+    ("26 Dec", "Compilation 3 (long video) with its thumbnail"),
+    ("27 Dec", "Episode 26"),
+    ("28 Dec", "Episode 27"),
+    ("29 Dec", "Episode 28"),
+    ("30 Dec", "Episode 29"),
+    ("31 Dec", "Episode 30. Ask Claude for episodes 31 to 40."),
 ]
 
 ep_cards = []
@@ -189,7 +191,7 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
     <img src="logo.png" alt="Poko the blue bear and Tiki the bird">
     <div>
       <h1>Poko &amp; Tiki Launch Kit</h1>
-      <p>Everything to start the channel: art, copy-ready text for 22 uploads, a posting plan, and the steps to get paid. Tick items off as you go.</p>
+      <p>Everything to start the channel: art, copy-ready text for 33 uploads, a posting plan, and the steps to get paid. Tick items off as you go.</p>
     </div>
   </header>
 
@@ -220,6 +222,7 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
       <figure><img src="banner.png" alt="Channel banner"><figcaption>Banner, 2560×1440. The title sits in the area every device shows. <a href="{RAW}/launch/banner.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="thumb.png" alt="Compilation 1 thumbnail"><figcaption>Thumbnail for compilation 1, 1280×720. <a href="{RAW}/launch/thumb.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="thumb2.png" alt="Compilation 2 thumbnail"><figcaption>Thumbnail for compilation 2, 1280×720. <a href="{RAW}/launch/thumb2.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="thumb3.png" alt="Compilation 3 thumbnail"><figcaption>Thumbnail for compilation 3, 1280×720. <a href="{RAW}/launch/thumb3.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <p class="note">To save an image on your phone: open it full size, then press and hold it and choose Save.</p>
     </div>
   </section>

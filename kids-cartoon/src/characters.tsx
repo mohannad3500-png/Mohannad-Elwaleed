@@ -46,7 +46,8 @@ export const Bear: React.FC<{
   talking?: boolean;
   seed?: number;
   sunHat?: boolean;
-}> = ({ who, mood = "happy", walking, waving, talking = false, seed = 0, sunHat = false }) => {
+  helmet?: boolean;
+}> = ({ who, mood = "happy", walking, waving, talking = false, seed = 0, sunHat = false, helmet = false }) => {
   const frame = useCurrentFrame();
   const look = BEARS[who];
   const step = walking ? Math.sin(frame * 0.45) : 0;
@@ -125,6 +126,14 @@ export const Bear: React.FC<{
         <g>
           <path d="M48 44 Q52 -4 100 -6 Q148 -4 152 44 Z" fill="#5C677D" />
           <path d="M140 40 Q190 40 196 52 L140 52 Z" fill="#3E4A61" />
+        </g>
+      )}
+      {helmet && (
+        <g>
+          <path d="M40 60 Q40 -6 100 -8 Q160 -6 160 60 Z" fill="#E63946" />
+          <path d="M60 14 L70 52 M100 4 L100 50 M140 14 L130 52" stroke="#FFFFFF" strokeWidth={7} strokeLinecap="round" />
+          <rect x={36} y={52} width={128} height={12} rx={6} fill="#B71C1C" />
+          <path d="M46 64 Q60 120 86 124 M154 64 Q140 120 114 124" stroke="#2B2D42" strokeWidth={4} fill="none" />
         </g>
       )}
       {sunHat && (

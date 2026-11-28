@@ -1,0 +1,195 @@
+{
+  "id": "ep25",
+  "title": "Poko's Morning Routine",
+  "lesson": "A morning routine: get up, wash, dress, eat breakfast, and pack your bag.",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        }
+      ],
+      "text": "Ring, ring! The alarm clock rang. Good morning, Poko! Time to get ready for school.",
+      "props": [
+        "clock"
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.45,
+          "mood": "happy"
+        }
+      ],
+      "text": "First, Poko washed his face and brushed his teeth. Fresh and clean!",
+      "props": [
+        "bubbles",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "toothbrush",
+              "word": "brushed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "Next, he put on his clothes. Shirt, shorts, socks, and shoes!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "shirt",
+              "word": "clothes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.65
+        }
+      ],
+      "text": "Then Poko ate a healthy breakfast with Mama. Toast, eggs, and a glass of milk. Yum!",
+      "props": [
+        "breakfast"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Last, Poko packed his school bag with his books and his water bottle.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bag",
+              "word": "bag"
+            },
+            {
+              "icon": "waterBottle",
+              "word": "water"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "toX": 0.6,
+          "mood": "happy",
+          "action": "walk"
+        },
+        {
+          "who": "mama",
+          "x": 0.15,
+          "toX": 0.4,
+          "action": "walk"
+        }
+      ],
+      "text": "Poko was ready, and not late at all! Off to school, holding Mama's hand."
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Get up, wash, get dressed, eat breakfast, and pack your bag!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "Get"
+            },
+            {
+              "icon": "shirt",
+              "word": "dressed"
+            },
+            {
+              "icon": "carrot",
+              "word": "breakfast"
+            },
+            {
+              "icon": "bag",
+              "word": "bag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

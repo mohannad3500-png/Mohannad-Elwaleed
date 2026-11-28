@@ -25,6 +25,7 @@ export type CastMember = {
   action?: "walk" | "wave" | "jump" | "fly";
   speaking?: boolean;
   hat?: boolean;
+  helmet?: boolean;
 };
 export type IconsProp = { kind: "icons"; items: { icon: string; word: string }[] };
 export type SceneScript = { bg: string; cast: CastMember[]; props?: (string | IconsProp)[]; text: string };
@@ -33,7 +34,7 @@ export type Timing = { duration: number; scenes: { start: number; end: number; w
 
 export const FPS = 30;
 const CHAR_GROUND = 1650;
-const BEHIND = ["car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
+const BEHIND = ["slide", "bins", "picnic", "table", "breakfast", "car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
 
 const useFont = () => {
   const [handle] = useState(() => delayRender("Loading Fredoka"));
@@ -102,7 +103,7 @@ const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; s
         transform: `scaleX(${flip})`,
       }}
     >
-      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave"} talking={talking} seed={seed} sunHat={c.hat} />
+      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave"} talking={talking} seed={seed} sunHat={c.hat} helmet={c.helmet} />
     </div>
   );
 };
@@ -123,13 +124,13 @@ const Scene: React.FC<{ s: SceneScript; t: Timing["scenes"][number]; frames: num
     <AbsoluteFill style={{ opacity: fade, transform: `scale(${zoom})`, transformOrigin: "50% 80%" }}>
       <Background kind={s.bg} />
       {behind.map((p, i) => (
-        <Prop key={`b${i}`} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} />
+        <Prop key={`b${i}`} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} pokoFrom={poko ? poko.x : 0.5} />
       ))}
       {cast.map((c, i) => (
         <Character key={c.who} c={c} sceneFrames={frames} words={t.words} sceneStart={t.start} seed={i * 2} />
       ))}
       {front.map((p, i) => (
-        <Prop key={i} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} />
+        <Prop key={i} prop={p} words={t.words} sceneStart={t.start} sceneFrames={frames} pokoX={pokoX} pokoFrom={poko ? poko.x : 0.5} />
       ))}
     </AbsoluteFill>
   );

@@ -132,6 +132,66 @@
       "title": "Making a New Friend | Poko & Tiki Friendship Story",
       "lesson": "Say hello, ask a new friend to play, and include everyone.",
       "tags": "making friends for kids, friendship story, including others, kindness"
+    },
+    {
+      "id": "ep21",
+      "title": "Wear Your Helmet! | Poko & Tiki Bike Safety for Kids",
+      "lesson": "Every time you ride a bike or a scooter, wear your helmet.",
+      "tags": "bike safety for kids, wear a helmet, scooter safety, cycling kids"
+    },
+    {
+      "id": "ep22",
+      "title": "Don't Litter! | Poko & Tiki Recycling Story for Kids",
+      "lesson": "Put your trash in the bin, and recycle when you can. Keep our world clean.",
+      "tags": "recycling for kids, don't litter, keep clean, environment for kids"
+    },
+    {
+      "id": "ep23",
+      "title": "Wait Your Turn | Poko & Tiki Playground Story",
+      "lesson": "Stand in line and wait for your turn. Everyone gets a go.",
+      "tags": "waiting your turn, patience for kids, playground manners, taking turns"
+    },
+    {
+      "id": "ep24",
+      "title": "Save Water! | Poko & Tiki Turn Off the Tap",
+      "lesson": "Turn off the tap while you brush your teeth, and save water every day.",
+      "tags": "save water for kids, turn off the tap, water conservation, environment"
+    },
+    {
+      "id": "ep25",
+      "title": "Morning Routine for Kids | Poko & Tiki Get Ready for School",
+      "lesson": "Get up, wash, get dressed, eat breakfast, and pack your bag.",
+      "tags": "morning routine for kids, getting ready for school, daily routine, preschool"
+    },
+    {
+      "id": "ep26",
+      "title": "Helping at Home | Poko & Tiki Family Story",
+      "lesson": "Helping at home makes your family happy. Ask, how can I help?",
+      "tags": "helping at home, chores for kids, family story, kindness for kids"
+    },
+    {
+      "id": "ep27",
+      "title": "Cover Your Sneeze! | Poko & Tiki Healthy Habits",
+      "lesson": "Cover your cough or sneeze with your elbow or a tissue, then wash your hands.",
+      "tags": "cover your cough, sneeze into elbow, germs for kids, healthy habits"
+    },
+    {
+      "id": "ep28",
+      "title": "Tell a Grown-Up When You're Hurt | Poko & Tiki",
+      "lesson": "If you get hurt, tell a grown-up right away. They are there to help you.",
+      "tags": "first aid for kids, getting hurt, tell a grown up, safety for kids"
+    },
+    {
+      "id": "ep29",
+      "title": "Why Sleep Is Important | Poko & Tiki Bedtime Story",
+      "lesson": "Go to bed on time, turn off screens, and get lots of sleep to grow big and strong.",
+      "tags": "bedtime routine, sleep for kids, bedtime story, healthy habits"
+    },
+    {
+      "id": "ep30",
+      "title": "Never Give Up! | Poko & Tiki Try Again Story",
+      "lesson": "When something is hard, don't give up. Take a breath, try again, and keep practicing.",
+      "tags": "never give up, growth mindset for kids, try again, perseverance"
     }
   ],
   "compilation": {
@@ -140,6 +200,10 @@
   },
   "compilation2": {
     "title": "10 More Life Lessons for Kids | Poko & Tiki Cartoon Compilation 2",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 good habits, kindness and safety, with read-along subtitles."
+  },
+  "compilation3": {
+    "title": "10 Good Habits for Kids | Poko & Tiki Cartoon Compilation 3",
     "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 good habits, kindness and safety, with read-along subtitles."
   }
 }
