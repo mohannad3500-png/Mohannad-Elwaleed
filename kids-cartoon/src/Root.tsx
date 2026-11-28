@@ -1,6 +1,6 @@
 import { Composition } from "remotion";
 import { Episode, EpisodeScript, FPS, Timing } from "./Episode";
-import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, Logo } from "./Branding";
+import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, Logo } from "./Branding";
 import ep01 from "../episodes/ep01.json";
 import ep01Timing from "./episodes/ep01.timing.json";
 import ep02 from "../episodes/ep02.json";
@@ -121,6 +121,26 @@ import ep59 from "../episodes/ep59.json";
 import ep59Timing from "./episodes/ep59.timing.json";
 import ep60 from "../episodes/ep60.json";
 import ep60Timing from "./episodes/ep60.timing.json";
+import ep61 from "../episodes/ep61.json";
+import ep61Timing from "./episodes/ep61.timing.json";
+import ep62 from "../episodes/ep62.json";
+import ep62Timing from "./episodes/ep62.timing.json";
+import ep63 from "../episodes/ep63.json";
+import ep63Timing from "./episodes/ep63.timing.json";
+import ep64 from "../episodes/ep64.json";
+import ep64Timing from "./episodes/ep64.timing.json";
+import ep65 from "../episodes/ep65.json";
+import ep65Timing from "./episodes/ep65.timing.json";
+import ep66 from "../episodes/ep66.json";
+import ep66Timing from "./episodes/ep66.timing.json";
+import ep67 from "../episodes/ep67.json";
+import ep67Timing from "./episodes/ep67.timing.json";
+import ep68 from "../episodes/ep68.json";
+import ep68Timing from "./episodes/ep68.timing.json";
+import ep69 from "../episodes/ep69.json";
+import ep69Timing from "./episodes/ep69.timing.json";
+import ep70 from "../episodes/ep70.json";
+import ep70Timing from "./episodes/ep70.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -184,6 +204,16 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep58 as EpisodeScript, timing: ep58Timing as Timing },
   { script: ep59 as EpisodeScript, timing: ep59Timing as Timing },
   { script: ep60 as EpisodeScript, timing: ep60Timing as Timing },
+  { script: ep61 as EpisodeScript, timing: ep61Timing as Timing },
+  { script: ep62 as EpisodeScript, timing: ep62Timing as Timing },
+  { script: ep63 as EpisodeScript, timing: ep63Timing as Timing },
+  { script: ep64 as EpisodeScript, timing: ep64Timing as Timing },
+  { script: ep65 as EpisodeScript, timing: ep65Timing as Timing },
+  { script: ep66 as EpisodeScript, timing: ep66Timing as Timing },
+  { script: ep67 as EpisodeScript, timing: ep67Timing as Timing },
+  { script: ep68 as EpisodeScript, timing: ep68Timing as Timing },
+  { script: ep69 as EpisodeScript, timing: ep69Timing as Timing },
+  { script: ep70 as EpisodeScript, timing: ep70Timing as Timing },
 ];
 
 export const RemotionRoot: React.FC = () => (
@@ -208,5 +238,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb4" component={CompilationThumb4} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb5" component={CompilationThumb5} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb6" component={CompilationThumb6} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb7" component={CompilationThumb7} durationInFrames={1} fps={FPS} width={1280} height={720} />
   </>
 );

@@ -402,13 +402,34 @@ const ICONS: Record<string, React.ReactNode> = {
   dotRed: (<Badge bg="#E63946"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
   dotBlue: (<Badge bg="#4A8FE7"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
   dotYellow: (<Badge bg="#FFD60A"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
+  shapeCircle: (<Badge bg="#E63946"><circle r={30} fill="white" /></Badge>),
+  shapeSquare: (<Badge bg="#4A8FE7"><rect x={-28} y={-28} width={56} height={56} rx={4} fill="white" /></Badge>),
+  shapeTriangle: (<Badge bg="#2EB872"><path d="M0 -32 L34 26 L-34 26 Z" fill="white" strokeLinejoin="round" /></Badge>),
+  tooth: (
+    <Badge bg="#48CAE4">
+      <path d="M-26 -22 Q-26 -36 -12 -36 Q-4 -36 0 -30 Q4 -36 12 -36 Q26 -36 26 -22 Q26 -4 18 10 L14 32 Q12 38 8 32 L2 14 Q0 10 -2 14 L-8 32 Q-12 38 -14 32 L-18 10 Q-26 -4 -26 -22 Z" fill="white" />
+    </Badge>
+  ),
+  up: (
+    <Badge bg="#2A9D8F">
+      <path d="M0 34 L0 -26 M-22 -6 L0 -30 L22 -6" stroke="white" strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+    </Badge>
+  ),
+  big: (<Badge bg="#9B5DE5"><circle r={40} fill="white" /></Badge>),
+  small: (<Badge bg="#F15BB5"><circle r={13} fill="white" /></Badge>),
+  clock2: (
+    <Badge bg="#E76F51">
+      <circle r={34} fill="white" />
+      <path d="M0 0 L0 -24 M0 0 L16 8" stroke="#2B2D42" strokeWidth={6} strokeLinecap="round" />
+    </Badge>
+  ),
   dotGreen: (<Badge bg="#2EB872"><circle r={26} fill="#FFFFFF" opacity={0.25} /></Badge>),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
   const { fps } = useVideoConfig();
   const n = items.length;
-  const gap = n <= 3 ? 280 : 240;
+  const gap = n <= 3 ? 280 : n === 4 ? 240 : 205;
   return (
     <>
       {items.map((it, i) => (
@@ -970,6 +991,19 @@ export const Prop: React.FC<{
         ))}
         {on && <rect x={22} y={0} width={10} height={160} fill="#81D4FA" opacity={0.7} />}
         {!on && <ellipse cx={27} cy={10 + drip * 120} rx={6} ry={9} fill="#4FC3F7" opacity={1 - drip} />}
+      </svg>
+    );
+  }
+  if (kind === "knock") {
+    // Front door at the right edge, with knock lines that pulse.
+    const k = (frame % 30) < 15;
+    return (
+      <svg style={{ position: "absolute", left: 800, top: 1010 }} width={280} height={650} viewBox="0 0 280 650">
+        <rect x={40} y={0} width={240} height={650} rx={10} fill="#8A5A3B" stroke="#5E3B24" strokeWidth={10} />
+        <rect x={80} y={50} width={160} height={220} rx={8} fill="#A0704C" />
+        <rect x={80} y={320} width={160} height={260} rx={8} fill="#A0704C" />
+        <circle cx={90} cy={340} r={14} fill="#FFD54A" />
+        {k && <path d="M20 250 Q-10 290 20 330 M0 220 Q-40 290 0 360" stroke="#FFD54A" strokeWidth={9} fill="none" strokeLinecap="round" />}
       </svg>
     );
   }

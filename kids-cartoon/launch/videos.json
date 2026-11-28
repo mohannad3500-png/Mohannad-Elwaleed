@@ -372,6 +372,66 @@
       "title": "Sharing With Neighbours | Poko & Tiki Cookie Story",
       "lesson": "When we share what we have, everyone feels happy and close together.",
       "tags": "sharing for kids, kindness story, neighbours, giving"
+    },
+    {
+      "id": "ep61",
+      "title": "Don't Open the Door! | Poko & Tiki Stranger Safety at Home",
+      "lesson": "Never open the door on your own. Always get a grown-up first.",
+      "tags": "door safety for kids, stranger danger, home safety, safety for kids"
+    },
+    {
+      "id": "ep62",
+      "title": "Waiting Patiently | Poko & Tiki Patience Story for Kids",
+      "lesson": "Waiting can be hard, but being patient makes good things even better.",
+      "tags": "patience for kids, waiting your turn, self control, cookies"
+    },
+    {
+      "id": "ep63",
+      "title": "Learn Shapes With Poko! | Circle, Square, Triangle, Star",
+      "lesson": "Learn your shapes: circle, square, triangle, star and heart!",
+      "tags": "learn shapes for kids, shapes for toddlers, preschool learning, circle square triangle"
+    },
+    {
+      "id": "ep64",
+      "title": "Use Kind Words | Poko & Tiki Kindness Story",
+      "lesson": "Kind words make friends feel happy. Unkind words can hurt.",
+      "tags": "kind words, kindness for kids, no teasing, friendship"
+    },
+    {
+      "id": "ep65",
+      "title": "Hold Hands in the Car Park | Poko & Tiki Safety Story",
+      "lesson": "In a car park, always hold a grown-up's hand and stay close.",
+      "tags": "car park safety, parking lot safety for kids, hold hands, road safety"
+    },
+    {
+      "id": "ep66",
+      "title": "It's Okay to Ask for Help | Poko & Tiki Feelings Story",
+      "lesson": "It's okay to ask for help. Everyone needs help sometimes.",
+      "tags": "asking for help, feelings for kids, frustration, growth mindset"
+    },
+    {
+      "id": "ep67",
+      "title": "Good Listening | Poko & Tiki School Story",
+      "lesson": "Good listeners look, stay still, and listen with their ears.",
+      "tags": "listening skills for kids, good listener, school story, classroom manners"
+    },
+    {
+      "id": "ep68",
+      "title": "Poko's Wobbly Tooth | Losing a Baby Tooth Story for Kids",
+      "lesson": "Losing a baby tooth is normal. A new big tooth will grow, so keep brushing!",
+      "tags": "wobbly tooth, losing baby teeth, loose tooth story, brushing teeth"
+    },
+    {
+      "id": "ep69",
+      "title": "Saying Thank You for Dinner | Poko & Tiki Gratitude Story",
+      "lesson": "Say thank you to the people who cook for you and help you.",
+      "tags": "gratitude for kids, saying thank you, manners for kids, family dinner"
+    },
+    {
+      "id": "ep70",
+      "title": "Opposites With Poko! | Up and Down, Big and Small",
+      "lesson": "Learn opposites: up and down, big and small, day and night!",
+      "tags": "opposites for kids, learn opposites, preschool learning, big and small"
     }
   ],
   "compilation": {
@@ -397,5 +457,9 @@
   "compilation6": {
     "title": "10 Learning Stories for Kids | Poko & Tiki Cartoon Compilation 6",
     "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 colours, counting, kindness and safety, with read-along subtitles."
+  },
+  "compilation7": {
+    "title": "10 Fun Lessons for Kids | Poko & Tiki Cartoon Compilation 7",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 shapes, opposites, kindness and safety, with read-along subtitles."
   }
 }

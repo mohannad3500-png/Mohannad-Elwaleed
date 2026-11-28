@@ -59,6 +59,8 @@ if "compilation5" in data and len(eps) >= 50:
     comps.append(compilation(eps[40:50], data["compilation5"], 5))
 if "compilation6" in data and len(eps) >= 60:
     comps.append(compilation(eps[50:60], data["compilation6"], 6))
+if "compilation7" in data and len(eps) >= 70:
+    comps.append(compilation(eps[60:70], data["compilation7"], 7))
 comp_tags = "kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki"
 
 e = html.escape
@@ -77,18 +79,18 @@ def copy_block(label, text, cid, rows=None):
 
 
 schedule = [
-    ("Done", "Episodes 1 to 50 and compilations 1 to 5 are uploaded or scheduled, going public daily until 22 Jan."),
-    ("23 Jan", "Episode 51"),
-    ("24 Jan", "Episode 52"),
-    ("25 Jan", "Episode 53"),
-    ("26 Jan", "Episode 54"),
-    ("27 Jan", "Episode 55"),
-    ("28 Jan", "Compilation 6 (long video) with its thumbnail"),
-    ("29 Jan", "Episode 56"),
-    ("30 Jan", "Episode 57"),
-    ("31 Jan", "Episode 58"),
-    ("1 Feb", "Episode 59"),
-    ("2 Feb", "Episode 60. Ask Claude for episodes 61 to 70."),
+    ("Done", "Episodes 1 to 60 and compilations 1 to 6 are uploaded or scheduled, going public daily until 2 Feb."),
+    ("3 Feb", "Episode 61"),
+    ("4 Feb", "Episode 62"),
+    ("5 Feb", "Episode 63"),
+    ("6 Feb", "Episode 64"),
+    ("7 Feb", "Episode 65"),
+    ("8 Feb", "Compilation 7 (long video) with its thumbnail"),
+    ("9 Feb", "Episode 66"),
+    ("10 Feb", "Episode 67"),
+    ("11 Feb", "Episode 68"),
+    ("12 Feb", "Episode 69"),
+    ("13 Feb", "Episode 70. Ask Claude for episodes 71 to 80."),
 ]
 
 ep_cards = []
@@ -232,6 +234,7 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
       <figure><img src="thumb4.png" alt="Compilation 4 thumbnail"><figcaption>Thumbnail for compilation 4, 1280×720. <a href="{RAW}/launch/thumb4.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="thumb5.png" alt="Compilation 5 thumbnail"><figcaption>Thumbnail for compilation 5, 1280×720. <a href="{RAW}/launch/thumb5.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="thumb6.png" alt="Compilation 6 thumbnail"><figcaption>Thumbnail for compilation 6, 1280×720. <a href="{RAW}/launch/thumb6.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+      <figure><img src="thumb7.png" alt="Compilation 7 thumbnail"><figcaption>Thumbnail for compilation 7, 1280×720. <a href="{RAW}/launch/thumb7.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <p class="note">To save an image on your phone: open it full size, then press and hold it and choose Save.</p>
     </div>
   </section>

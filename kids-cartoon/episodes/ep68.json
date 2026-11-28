@@ -1,0 +1,170 @@
+{
+  "id": "ep68",
+  "title": "Poko's Wobbly Tooth",
+  "lesson": "Losing a baby tooth is normal. A new big tooth will grow, so keep brushing!",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "mama",
+          "x": 0.65
+        }
+      ],
+      "text": "Poko was eating an apple, when he felt something funny. His tooth was wobbly!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "apple",
+              "word": "apple"
+            },
+            {
+              "icon": "tooth",
+              "word": "tooth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko said, Oh no! Is my tooth broken? Am I hurt?"
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.65,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama smiled. Don't worry, Poko. This is a baby tooth. It is ready to come out.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "tooth",
+              "word": "tooth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, And a new, big tooth will grow in its place! You are growing up!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "bathroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, I will keep brushing my teeth, so my new tooth stays strong!",
+      "props": [
+        "brushing"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Losing a baby tooth is normal. A new big tooth will grow, so keep brushing!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "tooth",
+              "word": "tooth"
+            },
+            {
+              "icon": "toothbrush",
+              "word": "brushing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}
