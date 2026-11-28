@@ -192,6 +192,66 @@
       "title": "Never Give Up! | Poko & Tiki Try Again Story",
       "lesson": "When something is hard, don't give up. Take a breath, try again, and keep practicing.",
       "tags": "never give up, growth mindset for kids, try again, perseverance"
+    },
+    {
+      "id": "ep31",
+      "title": "Happy New Year! | Poko & Tiki New Year Wish for Kids",
+      "lesson": "A new year is a fresh start. Make a kind wish, and try a little bit every day.",
+      "tags": "new year for kids, new year story, goals for kids, happy new year cartoon"
+    },
+    {
+      "id": "ep32",
+      "title": "Medicine Is Not Candy | Poko & Tiki Safety Story",
+      "lesson": "Medicine is not candy. Never take it by yourself. Only a grown-up can give it to you.",
+      "tags": "medicine safety for kids, poison safety, home safety kids, child safety"
+    },
+    {
+      "id": "ep33",
+      "title": "Hot Stove Safety | Poko & Tiki Kitchen Safety for Kids",
+      "lesson": "Stay away from hot stoves and ovens. Let a grown-up do the cooking.",
+      "tags": "kitchen safety for kids, hot stove, burn safety, home safety kids"
+    },
+    {
+      "id": "ep34",
+      "title": "Learn Your Address! | Poko & Tiki Safety Story",
+      "lesson": "Learn your full name, your address, and a grown-up's phone number.",
+      "tags": "learn your address, phone number for kids, child safety, lost child"
+    },
+    {
+      "id": "ep35",
+      "title": "It's Okay to Feel Sad | Poko & Tiki Feelings Story",
+      "lesson": "All feelings are okay. When you feel sad or scared, talk to someone you love.",
+      "tags": "feelings for kids, it's okay to be sad, emotions for kids, social emotional learning"
+    },
+    {
+      "id": "ep36",
+      "title": "Buckle Up! | Poko & Tiki Car Seat Safety for Kids",
+      "lesson": "Always sit in your car seat and buckle your seatbelt, every single ride.",
+      "tags": "car seat safety, seatbelt for kids, car safety kids, buckle up"
+    },
+    {
+      "id": "ep37",
+      "title": "Scissors Safety | Poko & Tiki Craft Time Story",
+      "lesson": "Sit down when you use scissors, cut away from you, and never run with sharp things.",
+      "tags": "scissors safety for kids, craft safety, sharp things, preschool safety"
+    },
+    {
+      "id": "ep38",
+      "title": "Everyone Is Special | Poko & Tiki Kindness Story",
+      "lesson": "Everyone is different, and everyone is special. Be kind to everyone.",
+      "tags": "everyone is special, diversity for kids, kindness story, self esteem kids"
+    },
+    {
+      "id": "ep39",
+      "title": "Don't Touch the Plug! | Poko & Tiki Electricity Safety",
+      "lesson": "Never touch sockets, plugs, or wires. Ask a grown-up for help.",
+      "tags": "electricity safety for kids, plug safety, home safety kids, electrical safety"
+    },
+    {
+      "id": "ep40",
+      "title": "Be a Good Sport | Poko & Tiki Winning and Losing",
+      "lesson": "Win or lose, say good game, and have fun playing together.",
+      "tags": "good sport for kids, winning and losing, sportsmanship, friendship story"
     }
   ],
   "compilation": {
@@ -205,5 +265,9 @@
   "compilation3": {
     "title": "10 Good Habits for Kids | Poko & Tiki Cartoon Compilation 3",
     "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 good habits, kindness and safety, with read-along subtitles."
+  },
+  "compilation4": {
+    "title": "10 Safety Lessons for Kids | Poko & Tiki Cartoon Compilation 4",
+    "intro": "10 more Poko & Tiki stories in a row! Short cartoons that teach children aged 4 to 7 safety, feelings and kindness, with read-along subtitles."
   }
 }

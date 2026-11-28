@@ -156,3 +156,26 @@ export const CompilationThumb3: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+export const CompilationThumb4: React.FC = () => {
+  useFredoka();
+  return (
+    <AbsoluteFill>
+      <Hills w={1280} h={720} />
+      <div style={{ position: "absolute", left: 20, top: 200, transform: "scale(1.35)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood="brave" waving />
+      </div>
+      <div style={{ position: "absolute", left: 300, top: 320, transform: "scale(1.0)", transformOrigin: "0 0" }}>
+        <Bear who="bobo" mood="happy" />
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 50, transform: "scaleX(-1)" }}>
+        <Bird />
+      </div>
+      <div style={{ position: "absolute", left: 540, right: 30, top: 130 }}>
+        <Title size={108}>10 Safety</Title>
+        <Title size={108}>Lessons</Title>
+        <Title size={84} color="#FFE14D">for Kids!</Title>
+      </div>
+    </AbsoluteFill>
+  );
+};

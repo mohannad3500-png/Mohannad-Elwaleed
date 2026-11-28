@@ -336,6 +336,49 @@ const ICONS: Record<string, React.ReactNode> = {
       </g>
     </Badge>
   ),
+  pill: (
+    <Badge bg="#9B5DE5">
+      <rect x={-18} y={-30} width={36} height={60} rx={10} fill="white" />
+      <rect x={-22} y={-38} width={44} height={14} rx={4} fill="white" />
+      <rect x={-18} y={-6} width={36} height={14} fill="#9B5DE5" opacity={0.5} />
+    </Badge>
+  ),
+  fire: (
+    <Badge bg="#E63946">
+      <path d="M0 -36 Q26 -8 18 14 Q14 34 0 34 Q-14 34 -18 14 Q-26 -8 0 -36 Z" fill="white" />
+      <path d="M0 4 Q10 14 6 24 Q0 30 -6 24 Q-10 14 0 4 Z" fill="#E63946" />
+    </Badge>
+  ),
+  seatbelt: (
+    <Badge bg="#2A9D8F">
+      <path d="M-30 -30 L30 30" stroke="white" strokeWidth={14} strokeLinecap="round" />
+      <rect x={-14} y={-10} width={28} height={20} rx={4} fill="#2A9D8F" stroke="white" strokeWidth={5} />
+    </Badge>
+  ),
+  scissorsIcon: (
+    <Badge bg="#F77F00">
+      <circle cx={-16} cy={20} r={11} stroke="white" strokeWidth={6} fill="none" />
+      <circle cx={16} cy={20} r={11} stroke="white" strokeWidth={6} fill="none" />
+      <path d="M-10 10 L18 -34 M10 10 L-18 -34" stroke="white" strokeWidth={7} strokeLinecap="round" />
+    </Badge>
+  ),
+  plug: (
+    <Badge bg="#FFB703">
+      <rect x={-20} y={-14} width={40} height={36} rx={8} fill="white" />
+      <rect x={-12} y={-34} width={7} height={22} fill="white" />
+      <rect x={5} y={-34} width={7} height={22} fill="white" />
+      <path d="M0 22 L0 36" stroke="white" strokeWidth={7} />
+      <path d="M4 -6 L-6 6 L2 6 L-4 16" stroke="#FFB703" strokeWidth={4} fill="none" />
+    </Badge>
+  ),
+  trophy: (
+    <Badge bg="#FFB703">
+      <path d="M-22 -30 L22 -30 L18 4 Q0 16 -18 4 Z" fill="white" />
+      <path d="M-22 -24 Q-38 -24 -34 -8 Q-30 2 -18 0 M22 -24 Q38 -24 34 -8 Q30 2 18 0" stroke="white" strokeWidth={5} fill="none" />
+      <rect x={-6} y={10} width={12} height={14} fill="white" />
+      <rect x={-18} y={24} width={36} height={10} rx={3} fill="white" />
+    </Badge>
+  ),
 };
 
 const Icons: React.FC<{ items: IconsProp["items"]; words: Word[]; sceneStart: number }> = ({ items, words, sceneStart }) => {
@@ -946,6 +989,106 @@ export const Prop: React.FC<{
           <div key={i} style={{ position: "absolute", left: px + 60 + t * (120 + (i % 5) * 50), top: 1330 + ((i * 37) % 120) - 60 * t, width: 14, height: 14, borderRadius: "50%", background: "rgba(173,232,244,0.9)", opacity: 1 - t * 0.7 }} />
         ))}
       </>
+    );
+  }
+  if (kind === "fireworks") {
+    return (
+      <>
+        {[0, 1, 2, 3].map((i) => {
+          const t = ((frame + i * 17) % 50) / 50;
+          const cx = 380 + (i % 2) * 300 + (i > 1 ? 40 : -20);
+          const cy = 470 + (i % 2 ? 120 : 0) + (i > 1 ? 160 : 0);
+          const c = ["#FFE066", "#FF7EB6", "#4CC9F0", "#90EE90"][i];
+          return (
+            <svg key={i} style={{ position: "absolute", left: cx - 120, top: cy - 120, opacity: 1 - t }} width={240} height={240} viewBox="-120 -120 240 240">
+              {Array.from({ length: 12 }).map((_, k) => {
+                const a = (k / 12) * Math.PI * 2;
+                return <circle key={k} cx={Math.cos(a) * t * 100} cy={Math.sin(a) * t * 100} r={8 - t * 4} fill={c} />;
+              })}
+            </svg>
+          );
+        })}
+      </>
+    );
+  }
+  if (kind === "medicine") {
+    return (
+      <svg style={{ position: "absolute", left: 760, top: 1300 }} width={260} height={260} viewBox="0 0 260 260">
+        <rect x={0} y={160} width={260} height={30} rx={8} fill="#8A5A3B" />
+        <rect x={40} y={190} width={20} height={70} fill="#8A5A3B" />
+        <rect x={200} y={190} width={20} height={70} fill="#8A5A3B" />
+        <rect x={90} y={70} width={70} height={92} rx={12} fill="#F4A261" opacity={0.9} />
+        <rect x={84} y={50} width={82} height={26} rx={6} fill="#FFFFFF" />
+        {[["#E63946", 110, 110], ["#4CC9F0", 136, 128], ["#FFD60A", 116, 140], ["#90EE90", 142, 102]].map(([c, x, y], i) => (
+          <ellipse key={i} cx={x as number} cy={y as number} rx={9} ry={6} fill={c as string} />
+        ))}
+      </svg>
+    );
+  }
+  if (kind === "hotStove") {
+    const glow = 0.55 + Math.sin(frame / 5) * 0.2;
+    return (
+      <svg style={{ position: "absolute", left: 700, top: 1000 }} width={260} height={260} viewBox="0 0 260 260">
+        <ellipse cx={120} cy={238} rx={80} ry={14} fill="#FF4D4D" opacity={glow} />
+        <rect x={60} y={160} width={120} height={70} rx={14} fill="#6C757D" />
+        <rect x={170} y={174} width={70} height={14} rx={7} fill="#495057" />
+        {[0, 1, 2].map((i) => {
+          const t = ((frame + i * 15) % 45) / 45;
+          return <path key={i} d={`M${90 + i * 30} ${150 - t * 120} q-14 -20 0 -40 q14 -20 0 -40`} stroke="#FFFFFF" strokeWidth={8} fill="none" strokeLinecap="round" opacity={(1 - t) * 0.8} />;
+        })}
+      </svg>
+    );
+  }
+  if (kind === "houseNumber") {
+    return (
+      <svg style={{ position: "absolute", left: 650, top: 980 }} width={320} height={320} viewBox="0 0 320 320">
+        <path d="M20 150 L160 30 L300 150 Z" fill="#E76F51" />
+        <rect x={50} y={150} width={220} height={160} fill="#FFE8C7" stroke="#E76F51" strokeWidth={6} />
+        <rect x={130} y={210} width={60} height={100} rx={6} fill="#8A5A3B" />
+        <circle cx={160} cy={110} r={34} fill="#FFFFFF" stroke="#3B1F5C" strokeWidth={6} />
+        <text x={160} y={126} textAnchor="middle" fontFamily="Fredoka, sans-serif" fontWeight={700} fontSize={46} fill="#3B1F5C">5</text>
+      </svg>
+    );
+  }
+  if (kind === "seatbelt") {
+    return (
+      <svg style={{ position: "absolute", left: px - 140, top: 1380 }} width={280} height={260} viewBox="0 0 280 260">
+        <path d="M40 0 L250 250" stroke="#2B2D42" strokeWidth={26} strokeLinecap="round" opacity={0.9} />
+        <rect x={190} y={190} width={46} height={30} rx={6} fill="#ADB5BD" transform="rotate(48 213 205)" />
+      </svg>
+    );
+  }
+  if (kind === "scissors") {
+    return (
+      <svg style={{ position: "absolute", left: px + 70, top: 1440 }} width={110} height={110} viewBox="-55 -55 110 110">
+        <g transform="rotate(30)">
+          <circle cx={-16} cy={26} r={13} stroke="#F77F00" strokeWidth={8} fill="none" />
+          <circle cx={16} cy={26} r={13} stroke="#F77F00" strokeWidth={8} fill="none" />
+          <path d="M-10 14 L16 -44 M10 14 L-16 -44" stroke="#ADB5BD" strokeWidth={8} strokeLinecap="round" />
+        </g>
+      </svg>
+    );
+  }
+  if (kind === "paperStars") {
+    return (
+      <>
+        {[[640, 840], [760, 760], [880, 860], [700, 960], [840, 990]].map(([x, y], i) => (
+          <svg key={i} style={{ position: "absolute", left: x, top: y + Math.sin(frame / 15 + i) * 6 }} width={90} height={90} viewBox="-45 -45 90 90">
+            <path d="M0 -40 L12 -12 L40 -12 L18 6 L26 36 L0 18 L-26 36 L-18 6 L-40 -12 L-12 -12 Z" fill={["#FFD60A", "#FF7EB6", "#4CC9F0", "#90EE90", "#F77F00"][i]} />
+          </svg>
+        ))}
+      </>
+    );
+  }
+  if (kind === "socket" || kind === "socketCovered") {
+    const covered = kind === "socketCovered";
+    return (
+      <svg style={{ position: "absolute", left: 780, top: 1260 }} width={240} height={300} viewBox="0 0 240 300">
+        <rect x={60} y={20} width={120} height={120} rx={16} fill="#FFFFFF" stroke="#CED4DA" strokeWidth={6} />
+        {!covered && (<g><rect x={92} y={56} width={14} height={34} rx={4} fill="#495057" /><rect x={134} y={56} width={14} height={34} rx={4} fill="#495057" /></g>)}
+        {covered && <rect x={78} y={44} width={84} height={60} rx={10} fill="#FF8FA3" />}
+        {!covered && (<g><path d="M30 290 Q10 200 60 180 Q100 165 90 150" stroke="#2B2D42" strokeWidth={8} fill="none" /><rect x={70} y={140} width={40} height={30} rx={6} fill="#2B2D42" /></g>)}
+      </svg>
     );
   }
   return null;

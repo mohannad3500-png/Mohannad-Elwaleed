@@ -58,6 +58,7 @@ export const Background: React.FC<{ kind: string }> = ({ kind }) => {
   if (kind === "beach") return <Beach frame={frame} />;
   if (kind === "clinic") return <Clinic />;
   if (kind === "kitchen") return <Kitchen />;
+  if (kind === "car") return <CarInside frame={frame} />;
   const p = PALETTES[kind] ?? PALETTES.park;
   const drift = (base: number, speed: number) => ((base + frame * speed) % 1500) - 300;
   const sway = Math.sin(frame / 22) * 2.5;
@@ -378,3 +379,36 @@ const DayBedroom: React.FC = () => (
     </g>
   </Svg>
 );
+
+const CarInside: React.FC<{ frame: number }> = ({ frame }) => {
+  const off = (frame * 9) % 600;
+  return (
+    <Svg>
+      <rect width={1080} height={1920} fill="#46516B" />
+      <rect x={60} y={360} width={960} height={620} rx={90} fill="#2E3648" />
+      <defs>
+        <clipPath id="carwin"><rect x={100} y={400} width={880} height={540} rx={70} /></clipPath>
+      </defs>
+      <g clipPath="url(#carwin)">
+        <rect x={100} y={400} width={880} height={540} fill="#8ED1FC" />
+        <circle cx={820} cy={500} r={60} fill="#FFD84D" />
+        <rect x={100} y={800} width={880} height={140} fill="#6CC05A" />
+        {[0, 1, 2, 3].map((i) => {
+          const x = 1100 - ((off + i * 300) % 1200);
+          return (
+            <g key={i} transform={`translate(${x} 820)`}>
+              <rect x={-12} y={-90} width={24} height={100} fill="#8A5A3B" />
+              <circle cx={0} cy={-130} r={70} fill="#2F8C45" />
+            </g>
+          );
+        })}
+      </g>
+      <rect x={530} y={400} width={20} height={540} fill="#2E3648" />
+      <rect x={0} y={1000} width={1080} height={920} fill="#5C677D" />
+      <path d="M300 1060 Q540 1000 780 1060 L820 1700 L260 1700 Z" fill="#E76F51" />
+      <path d="M330 1100 Q540 1050 750 1100 L770 1640 L310 1640 Z" fill="#F4A261" />
+      <rect x={250} y={1640} width={580} height={120} rx={30} fill="#E76F51" />
+      <rect x={0} y={1760} width={1080} height={160} fill="#3E4A61" />
+    </Svg>
+  );
+};
