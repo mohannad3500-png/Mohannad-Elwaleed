@@ -36,6 +36,7 @@ launch publicly on **15 February 2027**, and earn the first fee by **30 April 20
 | `templates/` | `case-record.md` | One-page write-up for each of the 5 past visa cases |
 | `content/` | `arabic-posts.md` | First 12 Arabic posts (drafts; nothing posted before Gate 5) |
 | `website/` | 80 files | The bilingual static site, incl. `verify-us.html` in both languages. Soft launch at Gate 3, full launch at Gate 5; see `website/README.md` |
+| `web-studio/` | `demos/` | Side business: three bilingual demo websites (café, restaurant, clinic) to show local businesses; see `web-studio/README.md` |
 
 ## Rules that never bend
 

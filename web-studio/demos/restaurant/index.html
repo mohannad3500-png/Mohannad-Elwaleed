@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bayt Sufra — Arabic Grill &amp; Kitchen (Demo)</title>
+<meta name="description" content="Demo website for a restaurant: menu, table reservations, delivery links, catering and location. Fictional business.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;700&family=Almarai:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/base.css">
+<style>
+:root{
+  --bg:#14110f;--ink:#f3ece2;--muted:#b8ab99;--card:#1f1a16;--line:#3a3129;--field:#17130f;
+  --accent:#d4a24c;--accent-ink:#1a1206;--ember:#c2452d;
+  --font:"Manrope",system-ui,sans-serif;--font-head:"Cormorant Garamond",Georgia,serif;--font-ar:"Almarai";
+}
+body{background:var(--bg);color:var(--ink);font-family:var(--font)}
+h1,h2,h3{font-family:var(--font-head);font-weight:700;line-height:1.1;margin:0 0 .45em;letter-spacing:.01em}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);letter-spacing:0}
+
+header.top{position:sticky;top:0;z-index:40;background:rgba(20,17,15,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px}
+.brand{font:700 1.5rem var(--font-head);text-decoration:none;color:var(--accent);letter-spacing:.04em}
+html[dir="rtl"] .brand{font-family:var(--font-ar);font-size:1.3rem}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:24px}
+.nav ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+.nav ul a:hover{color:var(--ink)}
+.nav .right{display:flex;gap:10px;align-items:center}
+.lang{border:1px solid var(--line);background:transparent;border-radius:8px;padding:7px 12px;cursor:pointer;font-weight:600}
+@media (min-width:860px){.nav ul{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:8px;font-weight:700;text-decoration:none;border:1px solid var(--accent);cursor:pointer;letter-spacing:.02em}
+.btn-solid{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:transparent;color:var(--accent)}
+.btn-sm{padding:8px 14px;font-size:.9rem}
+
+.hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;padding:80px 0 56px;overflow:hidden;
+  background:
+   radial-gradient(ellipse 60% 50% at 75% 35%,rgba(194,69,45,.55),transparent 70%),
+   radial-gradient(ellipse 40% 40% at 20% 80%,rgba(212,162,76,.25),transparent 70%),
+   linear-gradient(180deg,#1d1713,#14110f)}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.025) 46px 47px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .eyebrow{color:var(--accent);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem}
+html[dir="rtl"] .hero .eyebrow{letter-spacing:0}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);max-width:11ch;margin-top:14px}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:36em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;color:var(--muted);font-size:.95rem}
+.hero-meta b{color:var(--ink)}
+
+section{padding:76px 0}
+.section-head{max-width:640px;margin-bottom:32px}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+html[dir="rtl"] .section-head .kicker{letter-spacing:0}
+.section-head h2{font-size:clamp(2rem,5vw,3rem);margin-top:6px}
+.section-head p{color:var(--muted)}
+
+.signatures{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dish .art{aspect-ratio:4/3;display:grid;place-items:center}
+.dish .art svg{width:58%}
+.dish .body{padding:18px 20px 22px}
+.dish h3{font-size:1.5rem;margin:0 0 4px}
+.dish p{margin:0;color:var(--muted);font-size:.94rem}
+.dish .price{display:block;margin-top:10px;color:var(--accent);font-weight:700}
+.art-1{background:radial-gradient(circle at 50% 60%,#7a2e1d,#2a130c)}
+.art-2{background:radial-gradient(circle at 50% 60%,#6b5422,#221a0c)}
+.art-3{background:radial-gradient(circle at 50% 60%,#3d5a2a,#121b0d)}
+
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.tabs button{border:0;background:none;padding:12px 16px;font-weight:700;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent)}
+.menu-cols{display:grid;gap:4px 48px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.row{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.row h3{font-family:var(--font);font-size:1.05rem;margin:0}
+html[dir="rtl"] .row h3{font-family:var(--font-ar)}
+.row .dots{border-bottom:1px dotted var(--line);transform:translateY(-4px)}
+.row .price{color:var(--accent);font-weight:700;white-space:nowrap}
+.row p{grid-column:1/-1;margin:0;color:var(--muted);font-size:.9rem}
+.tag{font-size:.7rem;font-weight:700;color:var(--ember);border:1px solid var(--ember);border-radius:4px;padding:1px 6px;margin-inline-start:6px;vertical-align:middle}
+
+.delivery{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px;padding:20px;border:1px dashed var(--line);border-radius:12px}
+.delivery span.label{color:var(--muted);margin-inline-end:6px}
+
+.book{background:linear-gradient(180deg,#1b1612,#14110f)}
+.book-grid{display:grid;gap:32px}
+@media (min-width:900px){.book-grid{grid-template-columns:.9fr 1.1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.note{color:var(--muted);font-size:.9rem}
+.sent{background:rgba(212,162,76,.12);border:1px solid var(--accent);border-radius:10px;padding:10px 14px;margin-top:14px}
+.perks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.perks li{display:flex;gap:12px;align-items:flex-start}
+.perks li::before{content:"";flex:0 0 8px;height:8px;margin-top:9px;border-radius:50%;background:var(--accent)}
+
+.reviews{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.review{border-inline-start:3px solid var(--accent);padding:6px 0 6px 18px}
+html[dir="rtl"] .review{padding:6px 18px 6px 0}
+.review blockquote{margin:0 0 10px;font:600 1.3rem/1.35 var(--font-head)}
+html[dir="rtl"] .review blockquote{font-family:var(--font-ar);font-size:1.1rem}
+.review cite{color:var(--muted);font-style:normal;font-size:.9rem}
+
+.info{display:grid;gap:24px}
+@media (min-width:860px){.info{grid-template-columns:1fr 1fr 1.3fr}}
+.info h3{font-size:1.4rem}
+.info p,.info li{color:var(--muted)}
+.info ul{list-style:none;padding:0;margin:0}
+.info li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.info li b{color:var(--ink);font-weight:600}
+.map{border-radius:14px;overflow:hidden;border:1px solid var(--line);min-height:280px}
+.map iframe{width:100%;height:100%;min-height:280px;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+
+footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot a{color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
+<div class="demo-ribbon">
+  <span lang="en">Demo website — fictional restaurant. <a href="../index.html">See all demos</a></span>
+  <span lang="ar">موقع تجريبي — مطعم غير حقيقي. <a href="../index.html">كل النماذج</a></span>
+</div>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#"><span lang="en">BAYT SUFRA</span><span lang="ar">بيت السُّفرة</span></a>
+    <ul>
+      <li><a href="#signatures"><span lang="en">Signatures</span><span lang="ar">أطباقنا</span></a></li>
+      <li><a href="#menu"><span lang="en">Menu</span><span lang="ar">القائمة</span></a></li>
+      <li><a href="#book"><span lang="en">Reservations</span><span lang="ar">الحجز</span></a></li>
+      <li><a href="#find"><span lang="en">Find us</span><span lang="ar">موقعنا</span></a></li>
+    </ul>
+    <div class="right">
+      <button class="lang" type="button" data-lang-toggle><span lang="en">العربية</span><span lang="ar">English</span></button>
+      <a class="btn btn-solid btn-sm" href="#book"><span lang="en">Book</span><span lang="ar">احجز</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><span lang="en">Arabic grill &amp; kitchen · Kuala Lumpur</span><span lang="ar">مشويات ومطبخ عربي · كوالالمبور</span></span>
+      <h1><span lang="en">Charcoal, spice and a full table.</span><span lang="ar">فحم، بهارات، وسفرة عامرة.</span></h1>
+      <p><span lang="en">Mixed grills, slow-cooked lamb and fresh bread from our clay oven, made for sharing with family and friends.</span><span lang="ar">مشاوي مشكّلة، لحم ضأن مطهو على مهل، وخبز طازج من فرن الطين، لنتشاركها مع الأهل والأصدقاء.</span></p>
+      <div class="cta">
+        <a class="btn btn-solid" href="#book"><span lang="en">Reserve a table</span><span lang="ar">احجز طاولة</span></a>
+        <a class="btn btn-ghost" href="#menu"><span lang="en">View menu</span><span lang="ar">القائمة</span></a>
+      </div>
+      <div class="hero-meta">
+        <span><b>4.7 ★</b> <span lang="en">1,200+ reviews</span><span lang="ar">أكثر من ١٢٠٠ تقييم</span></span>
+        <span><b><span lang="en">Halal</span><span lang="ar">حلال</span></b></span>
+        <span><b><span lang="en">Family rooms</span><span lang="ar">غرف عائلية</span></b> · <span lang="en">up to 40 guests</span><span lang="ar">حتى ٤٠ ضيفًا</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="signatures">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker"><span lang="en">From the fire</span><span lang="ar">من على النار</span></span>
+        <h2><span lang="en">Our signature dishes</span><span lang="ar">أطباقنا المميزة</span></h2>
+      </div>
+      <div class="signatures">
+        <article class="dish">
+          <div class="art art-1"><svg viewBox="0 0 120 90" aria-hidden="true"><path d="M10 45h100" stroke="#d4a24c" stroke-width="3"/><g fill="#a3462c"><rect x="22" y="36" width="16" height="18" rx="5"/><rect x="44" y="36" width="16" height="18" rx="5"/><rect x="66" y="36" width="16" height="18" rx="5"/></g><g fill="#6a8f3a"><circle cx="41" cy="45" r="3"/><circle cx="63" cy="45" r="3"/></g><path d="M20 70c10-6 20 6 30 0s20 6 30 0 20 6 30 0" stroke="#c2452d" stroke-width="3" fill="none" opacity=".7"/></svg></div>
+          <div class="body"><h3><span lang="en">Mixed grill platter</span><span lang="ar">مشاوي مشكّلة</span></h3><p><span lang="en">Lamb kofta, shish tawook and lamb chops for 3–4, with rice and grilled vegetables.</span><span lang="ar">كفتة ضأن، شيش طاووق وريش ضأن لـ٣–٤ أشخاص، مع الأرز والخضار المشوية.</span></p><span class="price">RM 128</span></div>
+        </article>
+        <article class="dish">
+          <div class="art art-2"><svg viewBox="0 0 120 90" aria-hidden="true"><ellipse cx="60" cy="58" rx="46" ry="16" fill="#3a2a10"/><ellipse cx="60" cy="52" rx="40" ry="14" fill="#d4a24c"/><path d="M40 46c6-10 34-10 40 0" fill="#8a4a24"/><g fill="#f3ece2" opacity=".8"><circle cx="48" cy="56" r="1.6"/><circle cx="56" cy="58" r="1.6"/><circle cx="66" cy="57" r="1.6"/><circle cx="74" cy="55" r="1.6"/></g></svg></div>
+          <div class="body"><h3><span lang="en">Lamb mandi</span><span lang="ar">مندي لحم</span></h3><p><span lang="en">Lamb shoulder slow-cooked for 6 hours over spiced rice.</span><span lang="ar">كتف ضأن مطهو ٦ ساعات على أرز متبّل.</span></p><span class="price">RM 58</span></div>
+        </article>
+        <article class="dish">
+          <div class="art art-3"><svg viewBox="0 0 120 90" aria-hidden="true"><circle cx="60" cy="48" r="32" fill="#f3e2c0"/><circle cx="60" cy="48" r="24" fill="#e9cf9a"/><g fill="#4f7a2c"><circle cx="52" cy="42" r="3"/><circle cx="66" cy="40" r="3"/><circle cx="60" cy="54" r="3"/></g><path d="M44 48c8 4 24 4 32 0" stroke="#c2452d" stroke-width="2.5" fill="none"/></svg></div>
+          <div class="body"><h3><span lang="en">Clay-oven bread &amp; mezze</span><span lang="ar">خبز فرن الطين ومقبلات</span></h3><p><span lang="en">Hummus, mutabbal, tabbouleh and muhammara with bread from the oven.</span><span lang="ar">حمص، متبّل، تبولة ومحمّرة مع خبز طازج من الفرن.</span></p><span class="price">RM 42</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" style="padding-top:20px">
+    <div class="wrap" data-tabs>
+      <div class="section-head">
+        <span class="kicker"><span lang="en">Menu</span><span lang="ar">القائمة</span></span>
+        <h2><span lang="en">Something for everyone</span><span lang="ar">لكل ذوق طبق</span></h2>
+        <p><span lang="en">Prices in RM. Tell us about any allergies when you order.</span><span lang="ar">الأسعار بالرينغيت. أخبرنا عن أي حساسية عند الطلب.</span></p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" data-tab="grill" aria-selected="true"><span lang="en">Grills</span><span lang="ar">المشاوي</span></button>
+        <button type="button" role="tab" data-tab="mains" aria-selected="false"><span lang="en">Mains</span><span lang="ar">الأطباق الرئيسية</span></button>
+        <button type="button" role="tab" data-tab="mezze" aria-selected="false"><span lang="en">Mezze &amp; sides</span><span lang="ar">مقبلات وجانبية</span></button>
+        <button type="button" role="tab" data-tab="sweet" aria-selected="false"><span lang="en">Desserts &amp; drinks</span><span lang="ar">حلويات ومشروبات</span></button>
+      </div>
+
+      <div class="menu-cols" data-panel="grill" role="tabpanel">
+        <div class="row"><h3><span lang="en">Shish tawook</span><span lang="ar">شيش طاووق</span></h3><span class="dots"></span><span class="price">RM 32</span><p><span lang="en">Marinated chicken, garlic sauce, pickles.</span><span lang="ar">دجاج متبّل، ثومية، ومخلل.</span></p></div>
+        <div class="row"><h3><span lang="en">Lamb kofta</span><span lang="ar">كفتة ضأن</span></h3><span class="dots"></span><span class="price">RM 36</span><p><span lang="en">Hand-minced lamb, parsley, sumac onions.</span><span lang="ar">لحم ضأن مفروم يدويًا، بقدونس، وبصل بالسماق.</span></p></div>
+        <div class="row"><h3><span lang="en">Lamb chops</span><span lang="ar">ريش ضأن</span><span class="tag"><span lang="en">Chef's pick</span><span lang="ar">اختيار الشيف</span></span></h3><span class="dots"></span><span class="price">RM 68</span><p><span lang="en">Four chops, charcoal-grilled to order.</span><span lang="ar">أربع قطع مشوية على الفحم حسب الطلب.</span></p></div>
+        <div class="row"><h3><span lang="en">Grilled hammour</span><span lang="ar">هامور مشوي</span></h3><span class="dots"></span><span class="price">RM 54</span><p><span lang="en">Whole fillet, tahini and lemon.</span><span lang="ar">فيليه كامل مع الطحينة والليمون.</span></p></div>
+      </div>
+      <div class="menu-cols" data-panel="mains" role="tabpanel" hidden>
+        <div class="row"><h3><span lang="en">Chicken mandi</span><span lang="ar">مندي دجاج</span></h3><span class="dots"></span><span class="price">RM 34</span><p><span lang="en">Half chicken over smoked rice.</span><span lang="ar">نصف دجاجة على أرز مدخّن.</span></p></div>
+        <div class="row"><h3><span lang="en">Lamb mandi</span><span lang="ar">مندي لحم</span></h3><span class="dots"></span><span class="price">RM 58</span><p><span lang="en">Slow-cooked lamb shoulder.</span><span lang="ar">كتف ضأن مطهو على مهل.</span></p></div>
+        <div class="row"><h3><span lang="en">Mulukhiyah with chicken</span><span lang="ar">ملوخية بالدجاج</span></h3><span class="dots"></span><span class="price">RM 30</span><p><span lang="en">With vermicelli rice.</span><span lang="ar">مع أرز بالشعيرية.</span></p></div>
+        <div class="row"><h3><span lang="en">Fattah</span><span lang="ar">فتّة</span></h3><span class="dots"></span><span class="price">RM 28</span><p><span lang="en">Crisp bread, chickpeas, yoghurt, pine nuts.</span><span lang="ar">خبز مقرمش، حمص، لبن، وصنوبر.</span></p></div>
+      </div>
+      <div class="menu-cols" data-panel="mezze" role="tabpanel" hidden>
+        <div class="row"><h3><span lang="en">Hummus</span><span lang="ar">حمص</span></h3><span class="dots"></span><span class="price">RM 14</span><p><span lang="en">With olive oil and paprika.</span><span lang="ar">بزيت الزيتون والبابريكا.</span></p></div>
+        <div class="row"><h3><span lang="en">Fattoush</span><span lang="ar">فتوش</span></h3><span class="dots"></span><span class="price">RM 16</span><p><span lang="en">Crisp bread, pomegranate molasses.</span><span lang="ar">خبز مقرمش ودبس الرمان.</span></p></div>
+        <div class="row"><h3><span lang="en">Falafel (6)</span><span lang="ar">فلافل (٦)</span></h3><span class="dots"></span><span class="price">RM 15</span><p><span lang="en">With tahini.</span><span lang="ar">مع الطحينة.</span></p></div>
+        <div class="row"><h3><span lang="en">Clay-oven bread</span><span lang="ar">خبز فرن الطين</span></h3><span class="dots"></span><span class="price">RM 4</span><p><span lang="en">Baked to order.</span><span lang="ar">يُخبز عند الطلب.</span></p></div>
+      </div>
+      <div class="menu-cols" data-panel="sweet" role="tabpanel" hidden>
+        <div class="row"><h3><span lang="en">Kunafa</span><span lang="ar">كنافة</span></h3><span class="dots"></span><span class="price">RM 22</span><p><span lang="en">Hot, with Nabulsi cheese.</span><span lang="ar">ساخنة بالجبنة النابلسية.</span></p></div>
+        <div class="row"><h3><span lang="en">Umm Ali</span><span lang="ar">أم علي</span></h3><span class="dots"></span><span class="price">RM 18</span><p><span lang="en">Baked pastry pudding, nuts, cream.</span><span lang="ar">عجين مخبوز بالحليب والمكسرات والقشطة.</span></p></div>
+        <div class="row"><h3><span lang="en">Fresh mint lemonade</span><span lang="ar">ليمون بالنعناع</span></h3><span class="dots"></span><span class="price">RM 10</span><p><span lang="en">Jug for the table RM 28.</span><span lang="ar">إبريق للطاولة ٢٨ رينغيت.</span></p></div>
+        <div class="row"><h3><span lang="en">Adeni tea</span><span lang="ar">شاي عدني</span></h3><span class="dots"></span><span class="price">RM 7</span><p><span lang="en">Spiced milk tea.</span><span lang="ar">شاي بالحليب والبهارات.</span></p></div>
+      </div>
+
+      <div class="delivery">
+        <span class="label"><span lang="en">Eat at home:</span><span lang="ar">اطلب للبيت:</span></span>
+        <a class="btn btn-ghost btn-sm" href="#">GrabFood</a>
+        <a class="btn btn-ghost btn-sm" href="#">foodpanda</a>
+        <a class="btn btn-ghost btn-sm" href="#">ShopeeFood</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap book-grid">
+      <div>
+        <div class="section-head">
+          <span class="kicker"><span lang="en">Reservations</span><span lang="ar">الحجوزات</span></span>
+          <h2><span lang="en">Book your table</span><span lang="ar">احجز طاولتك</span></h2>
+          <p><span lang="en">We confirm every booking on WhatsApp within 30 minutes during opening hours.</span><span lang="ar">نؤكد كل حجز عبر واتساب خلال ٣٠ دقيقة في ساعات العمل.</span></p>
+        </div>
+        <ul class="perks">
+          <li><span><span lang="en">Private family rooms for groups of 8–40</span><span lang="ar">غرف عائلية خاصة للمجموعات من ٨ إلى ٤٠</span></span></li>
+          <li><span><span lang="en">Birthday and graduation set menus from RM 65 per person</span><span lang="ar">قوائم خاصة لأعياد الميلاد والتخرج من ٦٥ رينغيت للشخص</span></span></li>
+          <li><span><span lang="en">Catering for events and offices, 20 people and up</span><span lang="ar">تموين للمناسبات والمكاتب، من ٢٠ شخصًا فأكثر</span></span></li>
+        </ul>
+      </div>
+      <form class="panel" data-whatsapp="" data-title-en="Table reservation request — Bayt Sufra" data-title-ar="طلب حجز طاولة — بيت السُّفرة">
+        <div class="form-grid">
+          <div class="field"><label for="r-name"><span lang="en">Name</span><span lang="ar">الاسم</span></label><input id="r-name" name="name" required autocomplete="name" data-label-en="Name" data-label-ar="الاسم"></div>
+          <div class="field"><label for="r-phone"><span lang="en">Phone</span><span lang="ar">الهاتف</span></label><input id="r-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel" data-label-en="Phone" data-label-ar="الهاتف" data-ph-en="+60 …" data-ph-ar="+60 …"></div>
+          <div class="field"><label for="r-date"><span lang="en">Date</span><span lang="ar">التاريخ</span></label><input id="r-date" name="date" type="date" required data-label-en="Date" data-label-ar="التاريخ"></div>
+          <div class="field"><label for="r-time"><span lang="en">Time</span><span lang="ar">الوقت</span></label><input id="r-time" name="time" type="time" min="12:00" max="23:30" required data-label-en="Time" data-label-ar="الوقت"></div>
+          <div class="field"><label for="r-guests"><span lang="en">Guests</span><span lang="ar">عدد الضيوف</span></label><input id="r-guests" name="guests" type="number" min="1" max="40" value="2" required data-label-en="Guests" data-label-ar="الضيوف"></div>
+          <div class="field"><label for="r-area"><span lang="en">Seating</span><span lang="ar">الجلسة</span></label>
+            <select id="r-area" name="area" data-label-en="Seating" data-label-ar="الجلسة">
+              <option data-en="Main hall" data-ar="الصالة الرئيسية">Main hall</option>
+              <option data-en="Family room" data-ar="غرفة عائلية">Family room</option>
+              <option data-en="Outdoor terrace" data-ar="التراس الخارجي">Outdoor terrace</option>
+            </select></div>
+          <div class="field full"><label for="r-notes"><span lang="en">Occasion or requests (optional)</span><span lang="ar">المناسبة أو الطلبات (اختياري)</span></label><textarea id="r-notes" name="notes" rows="2" data-label-en="Notes" data-label-ar="ملاحظات" data-ph-en="Birthday, high chair, allergies…" data-ph-ar="عيد ميلاد، كرسي أطفال، حساسية…"></textarea></div>
+        </div>
+        <p style="margin-top:18px"><button class="btn btn-solid" type="submit"><span lang="en">Request booking</span><span lang="ar">أرسل طلب الحجز</span></button></p>
+        <p class="note"><span lang="en">Your request opens in WhatsApp. Nothing is booked until we reply.</span><span lang="ar">يُفتح طلبك في واتساب. لا يُعتمد الحجز إلا بعد ردّنا.</span></p>
+        <div class="sent" data-sent hidden><span lang="en">WhatsApp opened with your request. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
+      </form>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><span class="kicker"><span lang="en">Guests say</span><span lang="ar">قالوا عنّا</span></span><h2><span lang="en">Reviews</span><span lang="ar">آراء الضيوف</span></h2><p><span lang="en">Sample reviews for the demo. A client site shows real Google reviews.</span><span lang="ar">آراء نموذجية للعرض. موقع العميل يعرض تقييمات Google الحقيقية.</span></p></div>
+      <div class="reviews">
+        <div class="review"><blockquote><span lang="en">"The mandi tastes like home."</span><span lang="ar">«المندي طعمه طعم البيت.»</span></blockquote><cite><span lang="en">Sample review</span><span lang="ar">رأي نموذجي</span></cite></div>
+        <div class="review"><blockquote><span lang="en">"We booked the family room for 25 people. Perfect."</span><span lang="ar">«حجزنا الغرفة العائلية لـ٢٥ شخصًا. كانت ممتازة.»</span></blockquote><cite><span lang="en">Sample review</span><span lang="ar">رأي نموذجي</span></cite></div>
+        <div class="review"><blockquote><span lang="en">"Best kunafa in KL, and it comes out hot."</span><span lang="ar">«أفضل كنافة في كوالالمبور، وتصل ساخنة.»</span></blockquote><cite><span lang="en">Sample review</span><span lang="ar">رأي نموذجي</span></cite></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="find" style="border-top:1px solid var(--line)">
+    <div class="wrap info">
+      <div>
+        <h3><span lang="en">Hours</span><span lang="ar">ساعات العمل</span></h3>
+        <ul>
+          <li><span lang="en">Sat – Thu</span><span lang="ar">السبت – الخميس</span><b><span lang="en">12 pm – 12 am</span><span lang="ar">١٢ ظ – ١٢ ص</span></b></li>
+          <li><span lang="en">Friday</span><span lang="ar">الجمعة</span><b><span lang="en">2:30 pm – 1 am</span><span lang="ar">٢:٣٠ م – ١ ص</span></b></li>
+        </ul>
+      </div>
+      <div>
+        <h3><span lang="en">Contact</span><span lang="ar">التواصل</span></h3>
+        <p><span lang="en">[Client address], Jalan Ampang, Kuala Lumpur</span><span lang="ar">[عنوان العميل]، جالان أمبانغ، كوالالمبور</span><br><span lang="en">Parking behind the building.</span><span lang="ar">مواقف سيارات خلف المبنى.</span></p>
+        <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=Jalan+Ampang+Kuala+Lumpur" target="_blank" rel="noopener"><span lang="en">Directions</span><span lang="ar">الاتجاهات</span></a>
+      </div>
+      <div class="map"><iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Jalan%20Ampang%2C%20Kuala%20Lumpur&z=14&output=embed"></iframe></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span data-year></span> <span lang="en">Bayt Sufra (demo)</span><span lang="ar">بيت السُّفرة (نموذج)</span></div>
+    <div style="display:flex;gap:14px"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Google</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#book" aria-label="Book on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+
+<script src="../shared/demo.js"></script>
+</body>
+</html>

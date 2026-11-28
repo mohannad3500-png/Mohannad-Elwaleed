@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Website Demos</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{--ink:#17181c;--muted:#5d6270;--line:#e2e4ea;--accent:#2f5bea;--font-ar:"Tahoma"}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f6f7f9;color:var(--ink)}
+header{padding:48px 0 24px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.lang{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px;cursor:pointer;font-weight:600}
+h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 8px}
+header p{color:var(--muted);max-width:40em;margin:0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));padding-bottom:56px}
+a.card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.sw{height:140px;display:flex;align-items:flex-end;padding:16px;color:#fff;font:700 1.3rem Georgia,serif}
+.c1{background:radial-gradient(circle at 30% 25%,#e7a46d,#b5541c 50%,#5b2a10)}
+.c2{background:radial-gradient(ellipse at 75% 35%,#c2452d,#14110f 70%);color:#d4a24c}
+.c3{background:linear-gradient(160deg,#0f766e,#0f2a33)}
+.body{padding:16px 18px 20px}
+.body h2{font-size:1.1rem;margin:0 0 4px}
+.body p{margin:0;color:var(--muted);font-size:.93rem}
+.body ul{margin:10px 0 0;padding-inline-start:18px;color:var(--muted);font-size:.88rem}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="bar"><b><span lang="en">Website demos</span><span lang="ar">نماذج المواقع</span></b><button class="lang" type="button" data-lang-toggle><span lang="en">العربية</span><span lang="ar">English</span></button></div>
+  <h1><span lang="en">Websites for cafés, restaurants and clinics</span><span lang="ar">مواقع للمقاهي والمطاعم والعيادات</span></h1>
+  <p><span lang="en">Three sample sites with fictional businesses. Each works on phones, switches between English and Arabic, and sends orders, bookings or appointment requests to WhatsApp.</span><span lang="ar">ثلاثة مواقع نموذجية لأنشطة غير حقيقية. كل موقع يعمل على الجوال، ويتنقل بين العربية والإنجليزية، ويرسل الطلبات أو الحجوزات أو المواعيد إلى واتساب.</span></p>
+</header>
+<main class="wrap grid">
+  <a class="card" href="cafe/index.html"><div class="sw c1"><span lang="en">Dalla &amp; Bean</span><span lang="ar">دلّة وبن</span></div><div class="body"><h2><span lang="en">Café</span><span lang="ar">مقهى</span></h2><p><span lang="en">Menu, opening hours, map, pickup orders on WhatsApp.</span><span lang="ar">قائمة، ساعات العمل، خريطة، وطلبات استلام عبر واتساب.</span></p></div></a>
+  <a class="card" href="restaurant/index.html"><div class="sw c2"><span lang="en">Bayt Sufra</span><span lang="ar">بيت السُّفرة</span></div><div class="body"><h2><span lang="en">Restaurant</span><span lang="ar">مطعم</span></h2><p><span lang="en">Signature dishes, full menu, table reservations, delivery links, reviews.</span><span lang="ar">أطباق مميزة، قائمة كاملة، حجز طاولات، روابط التوصيل، وآراء الضيوف.</span></p></div></a>
+  <a class="card" href="clinic/index.html"><div class="sw c3"><span lang="en">Sakina Family Clinic</span><span lang="ar">عيادة سكينة</span></div><div class="body"><h2><span lang="en">Clinic</span><span lang="ar">عيادة</span></h2><p><span lang="en">Services and fees, doctors, appointment requests, emergency info, FAQ.</span><span lang="ar">الخدمات والرسوم، الأطباء، طلب المواعيد، معلومات الطوارئ، وأسئلة شائعة.</span></p></div></a>
+</main>
+<script src="shared/demo.js"></script>
+</body>
+</html>
