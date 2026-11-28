@@ -1107,7 +1107,7 @@ export const Prop: React.FC<{
   if (kind === "tablet") {
     const glow = 0.8 + Math.sin(frame / 4) * 0.2;
     return (
-      <svg style={{ position: "absolute", left: px - 70, top: 1380 }} width={140} height={110} viewBox="0 0 140 110">
+      <svg style={{ position: "absolute", left: px - 70, top: 1490 }} width={140} height={110} viewBox="0 0 140 110">
         <rect x={0} y={0} width={140} height={100} rx={12} fill="#2B2D42" />
         <rect x={10} y={10} width={120} height={80} rx={6} fill="#4CC9F0" opacity={glow} />
         <circle cx={50} cy={50} r={12} fill="#FFD60A" />
