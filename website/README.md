@@ -1,6 +1,6 @@
 # MHN International Route — website
 
-Static site, 80 files: 30 English pages, 29 Arabic pages (right-to-left, under `ar/`), a 404 page,
+Static site, 84 files: 32 English pages, 31 Arabic pages (right-to-left, under `ar/`), a 404 page,
 shared `assets/site.css` and `assets/site.js`. No build step and no server code. Internal links
 were checked: none broken.
 
@@ -46,6 +46,13 @@ cd website && python3 -m http.server 8000
       Bahrain and Canada have no tourism link yet: add their official tourism-board sites if wanted
 - [ ] Campus visits: only offer them once you can actually accompany students; never arrange or charge
       for transport or accommodation (that needs a MOTAC licence)
+- [ ] Founder photo: replace the gold "M" circle on the home page with a real photo, and confirm the
+      founder story is accurate in every detail (task F1)
+- [ ] Family travel page (`family-travel.html`): keep it only if the legal opinion clears paid visa help
+      (offer B); otherwise remove it and its menu and footer links
+- [ ] "Can I get in?" checker (`can-i-get-in.html`): review its wording against the real entry rules
+      from signed universities; it gives general guidance only
+- [ ] Real photos of campuses and students (with written permission) to replace the illustrations
 - [ ] Contact form tested on phone and desktop in both languages (it prepares a WhatsApp or email
       message; nothing is stored on a server)
 
