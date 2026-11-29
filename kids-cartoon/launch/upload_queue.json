@@ -1,5 +1,5 @@
 {
- "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done. Before publishing an item with musicSwapped=false: import its videoUrl with vidiq_video_upload, then call vidiq_social_post_draft_update with media=[that uploadId], publishAt=<date>T17:00:00+08:00, and for compilations upload thumbUrl with vidiq_upload_image and pass destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, thumbnailImageId, publishAt}] in the same call. Set musicSwapped=true. Skip items with hold=true until the user approves them.",
+ "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done. Before publishing an item with musicSwapped=false: import its videoUrl with vidiq_video_upload, then call vidiq_social_post_draft_update with media=[that uploadId], publishAt=<date>T17:00:00+08:00, and for compilations upload thumbUrl with vidiq_upload_image and pass destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, thumbnailImageId, publishAt}] in the same call. Set musicSwapped=true. Skip items with hold=true until the user approves them. Song items release at their publishTime (10:00 MYT), already set on the draft.",
  "items": [
   {
    "label": "season_1",
@@ -18,6 +18,76 @@
    "done": false,
    "musicSwapped": true,
    "hold": false
+  },
+  {
+   "label": "song01",
+   "postId": "dba82aaf-f95b-4cea-b220-77768e872387",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-06",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "song02",
+   "postId": "102e61f5-3f38-4588-8063-07ccfbcb0b03",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-10",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "song03",
+   "postId": "1a0003af-020c-4062-b468-cc9343fdd58d",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-13",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "song04",
+   "postId": "2f10b528-2244-4b13-b09e-1b1b62e4c91c",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-17",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "song05",
+   "postId": "aea206c1-c637-4679-8354-67503eafc4a4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-20",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "song06",
+   "postId": "f109df74-e90b-4747-beb3-00ba5cbc1358",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-24",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "songs_compilation_1",
+   "postId": "71a3de38-eff5-4201-a233-e5dde56baa0f",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-27",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
   },
   {
    "label": "ep05",
