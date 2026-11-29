@@ -162,6 +162,26 @@ import ep79 from "../episodes/ep79.json";
 import ep79Timing from "./episodes/ep79.timing.json";
 import ep80 from "../episodes/ep80.json";
 import ep80Timing from "./episodes/ep80.timing.json";
+import ep81 from "../episodes/ep81.json";
+import ep81Timing from "./episodes/ep81.timing.json";
+import ep82 from "../episodes/ep82.json";
+import ep82Timing from "./episodes/ep82.timing.json";
+import ep83 from "../episodes/ep83.json";
+import ep83Timing from "./episodes/ep83.timing.json";
+import ep84 from "../episodes/ep84.json";
+import ep84Timing from "./episodes/ep84.timing.json";
+import ep85 from "../episodes/ep85.json";
+import ep85Timing from "./episodes/ep85.timing.json";
+import ep86 from "../episodes/ep86.json";
+import ep86Timing from "./episodes/ep86.timing.json";
+import ep87 from "../episodes/ep87.json";
+import ep87Timing from "./episodes/ep87.timing.json";
+import ep88 from "../episodes/ep88.json";
+import ep88Timing from "./episodes/ep88.timing.json";
+import ep89 from "../episodes/ep89.json";
+import ep89Timing from "./episodes/ep89.timing.json";
+import ep90 from "../episodes/ep90.json";
+import ep90Timing from "./episodes/ep90.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -245,6 +265,16 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep78 as EpisodeScript, timing: ep78Timing as Timing },
   { script: ep79 as EpisodeScript, timing: ep79Timing as Timing },
   { script: ep80 as EpisodeScript, timing: ep80Timing as Timing },
+  { script: ep81 as EpisodeScript, timing: ep81Timing as Timing },
+  { script: ep82 as EpisodeScript, timing: ep82Timing as Timing },
+  { script: ep83 as EpisodeScript, timing: ep83Timing as Timing },
+  { script: ep84 as EpisodeScript, timing: ep84Timing as Timing },
+  { script: ep85 as EpisodeScript, timing: ep85Timing as Timing },
+  { script: ep86 as EpisodeScript, timing: ep86Timing as Timing },
+  { script: ep87 as EpisodeScript, timing: ep87Timing as Timing },
+  { script: ep88 as EpisodeScript, timing: ep88Timing as Timing },
+  { script: ep89 as EpisodeScript, timing: ep89Timing as Timing },
+  { script: ep90 as EpisodeScript, timing: ep90Timing as Timing },
 ];
 
 export const RemotionRoot: React.FC = () => (
@@ -276,6 +306,15 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb9" component={CompilationThumbX} defaultProps={{"line1": "10 Safety", "line2": "Rules", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb10" component={CompilationThumbX} defaultProps={{"line1": "10 Healthy", "line2": "Body Tips", "guest": "doc"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb11" component={CompilationThumbX} defaultProps={{"line1": "10 Clever", "line2": "Lessons", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb12" component={CompilationThumbX} defaultProps={{"line1": "10 Good", "line2": "Manners", "guest": "mama"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb13" component={CompilationThumbX} defaultProps={{"line1": "10 Nature", "line2": "Adventures", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb14" component={CompilationThumbX} defaultProps={{"line1": "10 Family", "line2": "Stories", "guest": "grandpa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb15" component={CompilationThumbX} defaultProps={{"line1": "10 School", "line2": "Stories", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb16" component={CompilationThumbX} defaultProps={{"line1": "10 Smart", "line2": "Stories", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb17" component={CompilationThumbX} defaultProps={{"line1": "10 Stay Safe", "line2": "Stories", "guest": "mama"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb18" component={CompilationThumbX} defaultProps={{"line1": "10 Kindness", "line2": "Stories", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb19" component={CompilationThumbX} defaultProps={{"line1": "10 Fun", "line2": "Days Out", "guest": "grandma"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb20" component={CompilationThumbX} defaultProps={{"line1": "10 Happy", "line2": "Stories", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* end generated thumbs */}
   </>
 );
