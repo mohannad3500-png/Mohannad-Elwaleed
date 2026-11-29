@@ -2,238 +2,394 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dalla &amp; Bean — Specialty Café (Demo)</title>
-<meta name="description" content="Demo website for a specialty café: menu, opening hours, location and order on WhatsApp. Fictional business.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dalla &amp; Bean — Café</title>
+<meta name="description" content="Demo café website: menu with WhatsApp ordering, QR table ordering, live opening status, digital stamp card. English, Arabic and Malay.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/base.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/kit.css">
 <style>
+/* Layout: split hero with an illustrated pour, then a sticky category bar over a dense, scannable menu. */
 :root{
-  --bg:#f7f1e8;--ink:#2b1d14;--muted:#6f5a4a;--card:#fffaf3;--line:#e3d5c3;--field:#fff;
-  --accent:#b5541c;--accent-ink:#fff;--dark:#2b1d14;
-  --font:"Inter",system-ui,sans-serif;--font-head:"Fraunces",Georgia,serif;--font-ar:"Tajawal";
+  --cardamom:#173d2e; --cardamom-2:#245441; --saffron:#f2b23a; --brass:#c48a2c; --milk:#fbf8f1; --bean:#3b2418;
+  --bg:var(--milk); --surface:#fff; --ink:#14261e; --muted:#5b6b63; --line:#e5e1d6; --field:#fff;
+  --accent:var(--cardamom); --accent-ink:#fff; --soft:#e7f0ea;
+  --font:"Readex Pro",system-ui,sans-serif; --font-display:"Bricolage Grotesque","Readex Pro",system-ui,sans-serif; --font-ar:"Readex Pro",system-ui,sans-serif;
 }
-body{background:var(--bg);color:var(--ink);font-family:var(--font)}
-h1,h2,h3{font-family:var(--font-head);line-height:1.15;margin:0 0 .5em}
-html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);font-weight:700}
+h1,h2,h3{font-family:var(--font-display);line-height:1.05;margin:0 0 .4em;letter-spacing:-.02em}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);letter-spacing:0;line-height:1.3}
 
-header.top{position:sticky;top:0;z-index:40;background:rgba(247,241,232,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
-.brand{display:flex;align-items:center;gap:10px;font:700 1.2rem var(--font-head);text-decoration:none}
-.brand svg{width:34px;height:34px}
-.nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
-.nav ul a{text-decoration:none;font-weight:600;color:var(--muted)}
-.nav ul a:hover{color:var(--accent)}
-.lang{border:1px solid var(--ink);background:transparent;border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600}
-@media (min-width:760px){.nav ul{display:flex}}
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.2rem var(--font-display);letter-spacing:-.02em;margin-inline-end:auto}
+html[dir="rtl"] .brand{font-family:var(--font-ar)}
+.brand svg{width:36px;height:36px}
+.nav .links{display:none;gap:22px}
+.nav .links a{text-decoration:none;font-weight:600;color:var(--muted)}
+.nav .links a:hover{color:var(--ink)}
+.nav .status{display:none}
+@media (min-width:980px){.nav .links{display:flex}.nav .status{display:inline-flex}}
 
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--accent);cursor:pointer}
-.btn-solid{background:var(--accent);color:var(--accent-ink)}
-.btn-ghost{color:var(--accent);background:transparent}
+.table-banner{background:var(--saffron);color:var(--bean);font-weight:700;text-align:center;padding:10px 16px}
 
-.hero{padding:56px 0 40px}
-.hero-grid{display:grid;gap:36px;align-items:center}
-@media (min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr}}
-.eyebrow{display:inline-block;font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
-.hero h1{font-size:clamp(2.3rem,6vw,3.8rem)}
-.hero p{font-size:1.1rem;color:var(--muted);max-width:34em}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-.open-now{display:flex;align-items:center;gap:8px;margin-top:22px;font-weight:600;font-size:.95rem}
-.open-now i{width:10px;height:10px;border-radius:50%;background:#2e9d5b;box-shadow:0 0 0 4px rgba(46,157,91,.2)}
-.hero-art{aspect-ratio:1;border-radius:32px;background:radial-gradient(circle at 30% 25%,#e7a46d 0,#b5541c 45%,#5b2a10 100%);display:grid;place-items:center;position:relative;overflow:hidden}
-.hero-art svg{width:62%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
-.hero-art .tag{position:absolute;bottom:18px;inset-inline-start:18px;background:var(--card);border-radius:14px;padding:10px 14px;font-size:.9rem;box-shadow:0 8px 20px rgba(0,0,0,.15)}
-.hero-art .tag b{display:block;font-size:1.1rem}
+.hero{background:var(--cardamom);color:#f3efe4;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.2px);background-size:22px 22px}
+.hero .wrap{position:relative;display:grid;gap:12px;align-items:center;padding-block:48px 0}
+@media (min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding-block:64px 24px}}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
+html[dir="rtl"] .kicker{letter-spacing:0}
+.hero h1{font-size:clamp(2.6rem,7.4vw,5.4rem);margin-top:16px;color:#fff}
+.hero h1 em{font-style:normal;color:var(--saffron)}
+.hero p.lead{font-size:1.12rem;max-width:32em;color:#d6e2da}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn-primary{background:var(--saffron);border-color:var(--saffron);color:var(--bean)}
+.hero .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-size:.93rem;color:#c8d6cd}
+.hero-facts b{color:#fff;font-size:1.05rem}
+.hero .status{color:#fff}
+.pour{max-width:460px;margin-inline:auto;width:100%}
+.pour .stream{stroke-dasharray:160;stroke-dashoffset:160;animation:pour 2.6s .4s ease-in-out infinite}
+@keyframes pour{0%{stroke-dashoffset:160}35%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-160}}
+.pour .steam path{animation:steam 3s ease-in-out infinite;opacity:.0}
+.pour .steam path:nth-child(2){animation-delay:.8s}
+@keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.pour .stream{stroke-dashoffset:0}.pour .steam path{opacity:.6}}
 
-section{padding:64px 0}
-.section-head{max-width:640px;margin-bottom:28px}
-.section-head p{color:var(--muted)}
+section{padding-block:72px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px}
+.head h2{font-size:clamp(2rem,5vw,3.2rem);margin:0}
+.head p{margin:0;color:var(--muted);max-width:34em}
 
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.tabs button{border:1px solid var(--line);background:var(--card);padding:9px 18px;border-radius:999px;font-weight:600;cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--dark);color:#fff;border-color:var(--dark)}
-.menu-list{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.item{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;grid-template-columns:1fr auto;gap:4px 12px}
-.item h3{font-size:1.1rem;margin:0}
-.item .price{font-weight:700;color:var(--accent);white-space:nowrap}
-.item p{grid-column:1/-1;margin:0;color:var(--muted);font-size:.93rem}
-.badge{display:inline-block;font:600 .72rem var(--font);background:#f0dcc6;color:#7a3a12;padding:2px 8px;border-radius:999px;margin-inline-start:6px;vertical-align:middle}
+.catbar{position:sticky;top:66px;z-index:40;background:var(--bg);padding-block:10px;margin-bottom:10px;border-bottom:1px solid var(--line)}
+.catbar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.catbar .chips a{flex:none;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem}
+.catbar .chips a:hover{border-color:var(--ink)}
+.cat{padding-top:18px}
+.cat h3{font-size:1.5rem;display:flex;align-items:center;gap:10px}
+.cat h3 svg{width:30px;height:30px;color:var(--brass)}
+.items{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.it{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start;transition:border-color .15s,transform .15s}
+.it:hover{border-color:#cfc8b6;transform:translateY(-1px)}
+.it h4{margin:0;font-size:1.05rem;font-weight:700}
+.it p{margin:0;color:var(--muted);font-size:.9rem;grid-column:1/-1}
+.it .price{font-weight:800;font-variant-numeric:tabular-nums}
+.it .foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:999px;background:#f6ecd5;color:#7a5512}
+.tag.v{background:var(--soft);color:var(--cardamom-2)}
 
-.band{background:var(--dark);color:#f7f1e8}
-.band .section-head p{color:#d6c3b0}
-.features{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.feature{border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px}
-.feature svg{width:34px;height:34px;color:#e7a46d;margin-bottom:10px}
-.feature h3{font-size:1.15rem}
-.feature p{margin:0;color:#d6c3b0}
+.stamp-band{background:var(--saffron);color:var(--bean)}
+.stamp-grid{display:grid;gap:34px;align-items:center}
+@media (min-width:900px){.stamp-grid{grid-template-columns:1fr 1fr}}
+.stamp-grid>*,.hero .wrap>*,.visit>*{min-width:0}
+.stamp-band h2{font-size:clamp(1.9rem,5vw,3.2rem);overflow-wrap:break-word}
+.stamp-band p{max-width:30em}
+.card-stamp{background:var(--bean);color:#f3e6cf;border-radius:24px;padding:24px;box-shadow:0 24px 50px rgba(59,36,24,.35);max-width:480px;width:100%;margin-inline:auto}
+.card-stamp .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.card-stamp b{font-family:var(--font-display);font-size:1.25rem}
+html[dir="rtl"] .card-stamp b{font-family:var(--font-ar)}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stamps span{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(243,230,207,.35);display:grid;place-items:center}
+.stamps span.on{border:0;background:var(--saffron);color:var(--bean);animation:stamp .3s ease-out}
+.stamps span.on svg{width:56%}
+.stamps span.free{border-color:var(--saffron);color:var(--saffron);font-weight:800;font-size:.7rem;text-align:center;line-height:1.1}
+@keyframes stamp{from{transform:scale(1.4);opacity:0}}
+.card-stamp .btn{border-color:rgba(243,230,207,.5);color:#f3e6cf;margin-top:18px;padding:10px 16px}
 
-.visit{display:grid;gap:24px}
-@media (min-width:860px){.visit{grid-template-columns:1fr 1.2fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
-.hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:end;font-weight:600}
-.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:320px}
-.map iframe{width:100%;height:100%;min-height:320px;border:0}
+.reviews{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.rv{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.rv .stars{color:var(--brass);letter-spacing:2px}
+.rv q{display:block;margin:8px 0 12px;font-size:1.05rem}
+.rv small{color:var(--muted)}
 
-.order{text-align:center}
-.order .card{max-width:720px;margin-inline:auto;text-align:start}
-.sent{background:#e6f4ea;color:#1d5e33;border-radius:10px;padding:10px 14px;margin-top:14px}
+.visit{display:grid;gap:18px}
+@media (min-width:900px){.visit{grid-template-columns:1fr 1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px}
+.panel h3{font-size:1.3rem}
+.mapcard{display:grid;place-items:center;text-align:center;gap:10px;min-height:260px;border-radius:22px;text-decoration:none;background:
+  linear-gradient(0deg,rgba(23,61,46,.85),rgba(23,61,46,.85)),
+  repeating-linear-gradient(30deg,#fff 0 2px,transparent 2px 44px),repeating-linear-gradient(-60deg,#fff 0 2px,transparent 2px 60px),#2c6b52;color:#fff;padding:24px}
+.mapcard svg{width:42px;height:42px;color:var(--saffron)}
+.mapcard b{font-size:1.15rem}
 
-footer{border-top:1px solid var(--line);padding:32px 0 90px;color:var(--muted);font-size:.92rem}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
-.social{display:flex;gap:14px}
+footer{background:var(--cardamom);color:#c8d6cd;padding-block:34px 110px;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
 </style>
 </head>
 <body>
-<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="ar">انتقل إلى المحتوى</span></a>
-<div class="demo-ribbon">
-  <span lang="en">Demo website — fictional café. <a href="../index.html" data-back>See all demos</a></span>
-  <span lang="ar">موقع تجريبي — مقهى غير حقيقي. <a href="../index.html" data-back>كل النماذج</a></span>
-</div>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<div class="ribbon"><span data-t="ribbon">Demo website · fictional café.</span> <a href="../index.html" data-back data-t="all_demos">See all demos</a></div>
 
 <header class="top">
-  <nav class="wrap nav" aria-label="Main">
+  <div class="wrap nav">
     <a class="brand" href="#">
-      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#b5541c"/><path d="M12 15h14v7a7 7 0 0 1-14 0zM26 17h2.5a3 3 0 0 1 0 6H26" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M16 9c0 2 2 2 2 4M21 9c0 2 2 2 2 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
-      <span lang="en">Dalla &amp; Bean</span><span lang="ar">دلّة وبن</span>
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#173d2e"/><path d="M15 31h12M17 15h8l2 12H15z" fill="none" stroke="#f2b23a" stroke-width="2.2" stroke-linejoin="round"/><path d="M19 15c0-3 4-3 4-6M17 21c-3-1-6-3-6-6" fill="none" stroke="#f2b23a" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span data-t="brand">Dalla &amp; Bean</span>
     </a>
-    <ul>
-      <li><a href="#menu"><span lang="en">Menu</span><span lang="ar">القائمة</span></a></li>
-      <li><a href="#about"><span lang="en">Why us</span><span lang="ar">لماذا نحن</span></a></li>
-      <li><a href="#visit"><span lang="en">Visit</span><span lang="ar">زورونا</span></a></li>
-      <li><a href="#order"><span lang="en">Order</span><span lang="ar">اطلب</span></a></li>
-    </ul>
-    <button class="lang" type="button" data-lang-toggle><span lang="en">العربية</span><span lang="ar">English</span></button>
-  </nav>
+    <nav class="links" aria-label="Main">
+      <a href="#menu" data-t="nav_menu">Menu</a><a href="#stamps" data-t="nav_rewards">Rewards</a><a href="#visit" data-t="nav_visit">Visit</a>
+    </nav>
+    <span class="status" data-open-status><i></i><span data-open-text></span></span>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ms">BM</button><button type="button" data-set-lang="ar">عربي</button></div>
+  </div>
 </header>
+<div class="table-banner" data-table-banner hidden></div>
 
 <main id="main">
-  <section class="hero">
-    <div class="wrap hero-grid">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
       <div>
-        <span class="eyebrow"><span lang="en">Specialty coffee · Bangsar</span><span lang="ar">قهوة مختصة · بنغسار</span></span>
-        <h1><span lang="en">Slow coffee, warm dates, good company.</span><span lang="ar">قهوة على مهل، تمر دافئ، وصحبة طيبة.</span></h1>
-        <p><span lang="en">Single-origin espresso, Arabic coffee poured from the dalla, and pastries baked every morning. Sit in, take away, or order on WhatsApp.</span><span lang="ar">إسبريسو من محصول واحد، قهوة عربية من الدلّة، ومعجنات تُخبز كل صباح. اجلس معنا، خذها معك، أو اطلب عبر واتساب.</span></p>
+        <span class="kicker" data-t="kicker">Specialty coffee · Bangsar, KL</span>
+        <h1 data-t="h1">Arabic coffee, <em>poured slow.</em></h1>
+        <p class="lead" data-t="lead">Cardamom coffee from the dalla, single-origin espresso, and pastries baked every morning. Order ahead on WhatsApp and skip the queue.</p>
         <div class="cta">
-          <a class="btn btn-solid" href="#menu"><span lang="en">See the menu</span><span lang="ar">شاهد القائمة</span></a>
-          <a class="btn btn-ghost" href="#order"><span lang="en">Order on WhatsApp</span><span lang="ar">اطلب عبر واتساب</span></a>
+          <a class="btn btn-primary" href="#menu" data-t="cta_order">Order ahead</a>
+          <a class="btn btn-ghost" href="#visit" data-t="cta_visit">Find us</a>
         </div>
-        <div class="open-now"><i></i><span lang="en">Open today 8:00 am – 11:00 pm</span><span lang="ar">مفتوح اليوم ٨:٠٠ ص – ١١:٠٠ م</span></div>
+        <div class="hero-facts">
+          <span class="status" data-open-status><i></i><span data-open-text></span></span>
+          <span><b>4.8★</b> <span data-t="fact_reviews">on Google</span></span>
+          <span><b data-t="fact_halal">Halal</b> <span data-t="fact_halal_sub">kitchen</span></span>
+        </div>
       </div>
-      <div class="hero-art" role="img" aria-label="Illustration of a coffee cup">
-        <svg viewBox="0 0 200 200" aria-hidden="true">
-          <ellipse cx="96" cy="166" rx="70" ry="12" fill="#3a1a08" opacity=".5"/>
-          <path d="M40 80h112v40a56 56 0 0 1-112 0z" fill="#fffaf3"/>
-          <path d="M152 92h12a18 18 0 0 1 0 36h-14" fill="none" stroke="#fffaf3" stroke-width="10"/>
-          <ellipse cx="96" cy="80" rx="56" ry="10" fill="#6b3416"/>
-          <path d="M80 30c-8 12 8 16 0 30M100 22c-8 14 8 18 0 34M120 30c-8 12 8 16 0 30" stroke="#fffaf3" stroke-width="5" stroke-linecap="round" fill="none" opacity=".75"/>
-        </svg>
-        <div class="tag"><b>4.8 ★</b><span lang="en">Google reviews</span><span lang="ar">تقييمات Google</span></div>
-      </div>
+      <svg class="pour" viewBox="0 0 400 400" role="img" aria-label="A dalla pouring Arabic coffee into a small cup">
+        <circle cx="210" cy="200" r="168" fill="#f2b23a"/>
+        <circle cx="210" cy="200" r="168" fill="none" stroke="#173d2e" stroke-width="2" stroke-dasharray="2 10" opacity=".4"/>
+        <g transform="rotate(-28 230 170)">
+          <path d="M262 132 C318 150 300 214 268 226" fill="none" stroke="#7a5512" stroke-width="9" stroke-linecap="round"/>
+          <path d="M200 150 Q160 142 136 102 L148 96 Q170 126 206 132 Z" fill="#c48a2c"/>
+          <path d="M202 122 C178 166 176 222 196 254 L266 254 C286 222 284 166 260 122 Z" fill="#d9a441"/>
+          <path d="M248 128 C266 170 266 222 254 250 L266 254 C286 222 284 166 260 122 Z" fill="#b07a22"/>
+          <path d="M196 254 L266 254 L262 266 L200 266 Z" fill="#7a5512"/>
+          <path d="M212 122 L250 122 L243 86 L219 86 Z" fill="#c48a2c"/>
+          <path d="M214 86 Q231 52 248 86 Z" fill="#d9a441"/>
+          <circle cx="231" cy="52" r="7" fill="#7a5512"/>
+          <path d="M206 180 H256" stroke="#7a5512" stroke-width="3" opacity=".5"/>
+        </g>
+        <path class="stream" d="M121 157 C118 200 125 240 126 286" fill="none" stroke="#5a321c" stroke-width="5" stroke-linecap="round"/>
+        <g class="steam" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M108 268 c-6 -8 6 -12 0 -22"/><path d="M146 268 c-6 -8 6 -12 0 -22"/></g>
+        <ellipse cx="128" cy="334" rx="56" ry="9" fill="#173d2e" opacity=".25"/>
+        <path d="M94 284 L160 284 L152 322 Q127 334 102 322 Z" fill="#fbf8f1"/>
+        <path d="M98 296 H156" stroke="#173d2e" stroke-width="3" opacity=".8"/>
+        <ellipse cx="127" cy="285" rx="33" ry="5" fill="#5a321c"/>
+        <ellipse cx="282" cy="330" rx="64" ry="12" fill="#fbf8f1"/>
+        <g fill="#6a3a1c"><ellipse cx="262" cy="320" rx="13" ry="7" transform="rotate(-15 262 320)"/><ellipse cx="288" cy="316" rx="13" ry="7" transform="rotate(10 288 316)"/><ellipse cx="306" cy="324" rx="13" ry="7" transform="rotate(-8 306 324)"/></g>
+      </svg>
     </div>
   </section>
 
   <section id="menu">
-    <div class="wrap" data-tabs>
-      <div class="section-head">
-        <h2><span lang="en">Menu</span><span lang="ar">القائمة</span></h2>
-        <p><span lang="en">Prices in RM, including service. Ask us about oat or almond milk.</span><span lang="ar">الأسعار بالرينغيت وتشمل الخدمة. اسألنا عن حليب الشوفان أو اللوز.</span></p>
+    <div class="wrap">
+      <div class="head">
+        <h2 data-t="menu_title">Menu</h2>
+        <p data-t="menu_sub">Tap + to build your order. It goes straight to our WhatsApp, and we'll tell you when it's ready.</p>
       </div>
-      <div class="tabs" role="tablist">
-        <button type="button" role="tab" data-tab="coffee" aria-selected="true"><span lang="en">Coffee</span><span lang="ar">القهوة</span></button>
-        <button type="button" role="tab" data-tab="cold" aria-selected="false"><span lang="en">Cold drinks</span><span lang="ar">مشروبات باردة</span></button>
-        <button type="button" role="tab" data-tab="food" aria-selected="false"><span lang="en">Food &amp; sweets</span><span lang="ar">أكل وحلويات</span></button>
-      </div>
+      <div class="catbar"><div class="chips" data-cats></div></div>
+      <div data-menu></div>
+    </div>
+  </section>
 
-      <div class="menu-list" data-panel="coffee" role="tabpanel">
-        <div class="item"><h3><span lang="en">Arabic coffee pot</span><span lang="ar">دلّة قهوة عربية</span><span class="badge"><span lang="en">Signature</span><span lang="ar">مميّز</span></span></h3><span class="price">RM 18</span><p><span lang="en">Cardamom and saffron, served with dates. For 2–3 people.</span><span lang="ar">بالهيل والزعفران، تُقدّم مع التمر. لشخصين أو ثلاثة.</span></p></div>
-        <div class="item"><h3><span lang="en">Flat white</span><span lang="ar">فلات وايت</span></h3><span class="price">RM 13</span><p><span lang="en">Double shot of our house Ethiopian blend.</span><span lang="ar">جرعتان من خلطتنا الإثيوبية.</span></p></div>
-        <div class="item"><h3><span lang="en">Spanish latte</span><span lang="ar">سبانش لاتيه</span></h3><span class="price">RM 14</span><p><span lang="en">Espresso, milk and condensed milk.</span><span lang="ar">إسبريسو مع حليب وحليب مكثّف.</span></p></div>
-        <div class="item"><h3><span lang="en">V60 pour-over</span><span lang="ar">V60 مقطّرة</span></h3><span class="price">RM 16</span><p><span lang="en">Rotating single origin. Ask what's on today.</span><span lang="ar">محصول يتغيّر أسبوعيًا. اسألنا عن محصول اليوم.</span></p></div>
+  <section id="stamps" class="stamp-band">
+    <div class="wrap stamp-grid">
+      <div>
+        <h2 data-t="stamp_title">Ninth coffee? The tenth is on us.</h2>
+        <p data-t="stamp_body">No paper card to lose. Show your phone at the counter and we stamp your digital card. Try it on the right.</p>
       </div>
-
-      <div class="menu-list" data-panel="cold" role="tabpanel" hidden>
-        <div class="item"><h3><span lang="en">Iced latte</span><span lang="ar">آيس لاتيه</span></h3><span class="price">RM 13</span><p><span lang="en">Add vanilla or hazelnut +RM 2.</span><span lang="ar">أضف الفانيلا أو البندق +٢ رينغيت.</span></p></div>
-        <div class="item"><h3><span lang="en">Cold brew</span><span lang="ar">كولد برو</span></h3><span class="price">RM 14</span><p><span lang="en">Steeped for 18 hours. Smooth, low acid.</span><span lang="ar">منقوعة ١٨ ساعة. ناعمة وقليلة الحموضة.</span></p></div>
-        <div class="item"><h3><span lang="en">Mint lemonade</span><span lang="ar">ليمون بالنعناع</span></h3><span class="price">RM 10</span><p><span lang="en">Fresh lemon, mint, crushed ice.</span><span lang="ar">ليمون طازج، نعناع، وثلج مجروش.</span></p></div>
-        <div class="item"><h3><span lang="en">Karak iced tea</span><span lang="ar">شاي كرك مثلّج</span></h3><span class="price">RM 9</span><p><span lang="en">Spiced tea with evaporated milk.</span><span lang="ar">شاي بالبهارات مع الحليب المبخّر.</span></p></div>
-      </div>
-
-      <div class="menu-list" data-panel="food" role="tabpanel" hidden>
-        <div class="item"><h3><span lang="en">Za'atar croissant</span><span lang="ar">كرواسون بالزعتر</span><span class="badge"><span lang="en">New</span><span lang="ar">جديد</span></span></h3><span class="price">RM 12</span><p><span lang="en">Butter croissant, za'atar and labneh.</span><span lang="ar">كرواسون بالزبدة مع الزعتر واللبنة.</span></p></div>
-        <div class="item"><h3><span lang="en">Kunafa cheesecake</span><span lang="ar">تشيز كيك بالكنافة</span></h3><span class="price">RM 16</span><p><span lang="en">Baked cheesecake on a crisp kunafa base.</span><span lang="ar">تشيز كيك مخبوز على قاعدة كنافة مقرمشة.</span></p></div>
-        <div class="item"><h3><span lang="en">Shakshuka</span><span lang="ar">شكشوكة</span></h3><span class="price">RM 22</span><p><span lang="en">Until 1 pm. With sourdough toast.</span><span lang="ar">حتى الساعة ١ ظهرًا. مع خبز العجين المخمّر.</span></p></div>
-        <div class="item"><h3><span lang="en">Date & walnut cake</span><span lang="ar">كيكة التمر والجوز</span></h3><span class="price">RM 11</span><p><span lang="en">Warm, with toffee sauce.</span><span lang="ar">تُقدّم دافئة مع صوص التوفي.</span></p></div>
+      <div class="card-stamp">
+        <div class="row"><b data-t="stamp_card">Dalla Club</b><span data-stamp-count></span></div>
+        <div class="stamps" data-stamps></div>
+        <button class="btn" type="button" data-stamp-add data-t="stamp_try">Add a stamp (demo)</button>
       </div>
     </div>
   </section>
 
-  <section id="about" class="band">
+  <section>
     <div class="wrap">
-      <div class="section-head">
-        <h2><span lang="en">Why people keep coming back</span><span lang="ar">لماذا يعود إلينا الناس</span></h2>
-        <p><span lang="en">A quiet place to work in the morning, and a busy one for friends at night.</span><span lang="ar">مكان هادئ للعمل صباحًا، ومكان مليء بالحياة للأصدقاء مساءً.</span></p>
-      </div>
-      <div class="features">
-        <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0v5H5z"/><path d="M3 17h18"/></svg><h3><span lang="en">Roasted locally</span><span lang="ar">تحميص محلي</span></h3><p><span lang="en">Beans from a Klang Valley roaster, never more than two weeks old.</span><span lang="ar">حبوب من محمصة في وادي كلانغ، لا يتجاوز عمرها أسبوعين.</span></p></div>
-        <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></svg><h3><span lang="en">Fast Wi-Fi & plugs</span><span lang="ar">إنترنت سريع ومقابس</span></h3><p><span lang="en">Laptop-friendly tables until 6 pm.</span><span lang="ar">طاولات مناسبة للعمل حتى ٦ مساءً.</span></p></div>
-        <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg><h3><span lang="en">Halal kitchen</span><span lang="ar">مطبخ حلال</span></h3><p><span lang="en">All ingredients from halal-certified suppliers.</span><span lang="ar">جميع المكونات من موردين حاصلين على شهادة حلال.</span></p></div>
-        <div class="feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/></svg><h3><span lang="en">QR menu at every table</span><span lang="ar">قائمة QR على كل طاولة</span></h3><p><span lang="en">Scan, read in English or Arabic, call us over.</span><span lang="ar">امسح الرمز، اقرأ بالعربية أو الإنجليزية، ونادِنا.</span></p></div>
+      <div class="head"><h2 data-t="rev_title">What regulars say</h2><p data-t="rev_sub">Sample reviews for this demo. A real site pulls in your Google reviews.</p></div>
+      <div class="reviews">
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev1">The cardamom coffee tastes like my grandmother's. I come every Friday.</q><small data-t="rev_sample">Sample review</small></div>
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev2">Ordered on WhatsApp from the LRT, picked up hot. No queue.</q><small data-t="rev_sample">Sample review</small></div>
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev3">Quiet in the morning, good Wi-Fi, and the za'atar croissant is a must.</q><small data-t="rev_sample">Sample review</small></div>
       </div>
     </div>
   </section>
 
-  <section id="visit">
+  <section id="visit" style="padding-top:0">
     <div class="wrap">
-      <div class="section-head"><h2><span lang="en">Visit us</span><span lang="ar">زورونا</span></h2></div>
+      <div class="head"><h2 data-t="visit_title">Visit us</h2><span class="status" data-open-status><i></i><span data-open-text></span></span></div>
       <div class="visit">
-        <div class="card">
-          <h3><span lang="en">Opening hours</span><span lang="ar">ساعات العمل</span></h3>
-          <table class="hours">
-            <tr><td><span lang="en">Monday – Thursday</span><span lang="ar">الإثنين – الخميس</span></td><td><span lang="en">8 am – 11 pm</span><span lang="ar">٨ ص – ١١ م</span></td></tr>
-            <tr><td><span lang="en">Friday</span><span lang="ar">الجمعة</span></td><td><span lang="en">2 pm – 12 am</span><span lang="ar">٢ م – ١٢ ص</span></td></tr>
-            <tr><td><span lang="en">Saturday – Sunday</span><span lang="ar">السبت – الأحد</span></td><td><span lang="en">8 am – 12 am</span><span lang="ar">٨ ص – ١٢ ص</span></td></tr>
-          </table>
-          <h3 style="margin-top:22px"><span lang="en">Address</span><span lang="ar">العنوان</span></h3>
-          <p style="margin-top:0"><span lang="en">[Client address goes here], Bangsar, Kuala Lumpur</span><span lang="ar">[عنوان العميل هنا]، بنغسار، كوالالمبور</span></p>
-          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Bangsar+Kuala+Lumpur" target="_blank" rel="noopener"><span lang="en">Get directions</span><span lang="ar">الاتجاهات</span></a>
+        <div class="panel">
+          <h3 data-t="hours_title">Opening hours</h3>
+          <table class="hours"><tbody data-hours></tbody></table>
+          <p style="color:var(--muted);margin-bottom:0" data-t="hours_note">Times are Malaysia time. Today is highlighted.</p>
         </div>
-        <div class="map">
-          <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Bangsar%2C%20Kuala%20Lumpur&z=14&output=embed"></iframe>
-        </div>
+        <a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Bangsar+Kuala+Lumpur" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <b data-t="map_cta">Open in Google Maps</b>
+          <span data-t="address">[Client address], Bangsar, Kuala Lumpur · 3 min from Bangsar LRT</span>
+        </a>
       </div>
-    </div>
-  </section>
-
-  <section id="order" class="order">
-    <div class="wrap">
-      <div class="section-head" style="margin-inline:auto"><h2><span lang="en">Order for pickup</span><span lang="ar">اطلب واستلم</span></h2><p><span lang="en">Send your order on WhatsApp. We'll confirm the pickup time.</span><span lang="ar">أرسل طلبك عبر واتساب وسنؤكد وقت الاستلام.</span></p></div>
-      <form class="card" data-whatsapp="" data-title-en="New pickup order — Dalla & Bean" data-title-ar="طلب استلام جديد — دلّة وبن">
-        <div class="form-grid">
-          <div class="field"><label for="o-name"><span lang="en">Your name</span><span lang="ar">الاسم</span></label><input id="o-name" name="name" required autocomplete="name" data-label-en="Name" data-label-ar="الاسم"></div>
-          <div class="field"><label for="o-time"><span lang="en">Pickup time</span><span lang="ar">وقت الاستلام</span></label><input id="o-time" name="time" type="time" required data-label-en="Pickup" data-label-ar="الاستلام"></div>
-          <div class="field full"><label for="o-items"><span lang="en">Your order</span><span lang="ar">طلبك</span></label><textarea id="o-items" name="items" rows="3" required data-label-en="Order" data-label-ar="الطلب" data-ph-en="e.g. 2 Spanish lattes, 1 kunafa cheesecake" data-ph-ar="مثال: ٢ سبانش لاتيه، ١ تشيز كيك بالكنافة"></textarea></div>
-        </div>
-        <p style="margin-top:18px"><button class="btn btn-solid" type="submit"><span lang="en">Send on WhatsApp</span><span lang="ar">أرسل عبر واتساب</span></button></p>
-        <div class="sent" data-sent hidden role="status"><span lang="en">WhatsApp opened with your order. Press send there.</span><span lang="ar">فُتح واتساب وفيه طلبك. اضغط إرسال هناك.</span></div>
-      </form>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <div>© <span data-year></span> <span lang="en">Dalla &amp; Bean (demo)</span><span lang="ar">دلّة وبن (نموذج)</span></div>
-    <div class="social"><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Google</a></div>
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="brand">Dalla &amp; Bean</span> · <span data-t="demo_note">demo</span></span><span><a href="#">Instagram</a> · <a href="#">TikTok</a></span></div></footer>
+
+<div class="cart-bar" data-cart-bar hidden><button type="button" data-cart-open><span data-cart-summary></span><span data-t="view_order">View order →</span></button></div>
+
+<div class="drawer" data-cart hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cart-h">
+    <div class="sheet-head"><h2 id="cart-h" data-t="your_order">Your order</h2><button class="x" type="button" data-cart-close data-ta="close">✕</button></div>
+    <ul class="lines" data-cart-lines></ul>
+    <div class="total"><span data-t="total">Total</span><span data-cart-total></span></div>
+    <form data-wa-form="wa_title" id="order-form">
+      <div class="grid2">
+        <div class="field full"><span class="label" data-t="how">How do you want it?</span>
+          <div class="chips" data-chips data-label="how" id="o-how"><button type="button" aria-pressed="true" data-t="pickup">Pickup</button><button type="button" aria-pressed="false" data-t="dinein">At my table</button></div></div>
+        <div class="field" data-table-field hidden><label for="o-table" data-t="table_no">Table number</label><input id="o-table" inputmode="numeric" data-label="table_no"></div>
+        <div class="field"><label for="o-name" data-t="name">Name</label><input id="o-name" required autocomplete="name" data-label="name"></div>
+        <div class="field" data-pickup-field><label for="o-time" data-t="pickup_time">Pickup time</label><input id="o-time" type="time" data-label="pickup_time"></div>
+        <div class="field full"><label for="o-notes" data-t="notes">Notes</label><input id="o-notes" data-label="notes" data-tp="notes_ph"></div>
+      </div>
+      <p style="margin:18px 0 0"><button class="btn btn-primary btn-block" type="submit" data-t="send_wa">Send order on WhatsApp</button></p>
+      <div class="sent" data-sent hidden role="status"><span data-t="sent">WhatsApp is ready with your order. Press send there.</span><br></div>
+    </form>
   </div>
-</footer>
+</div>
 
-<a class="wa-float" href="#order" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+<script>
+window.SITE = {
+  whatsapp: "",
+  titleKey: "doc_title",
+  hours: {0:[["08:00","24:00"]],1:[["08:00","23:00"]],2:[["08:00","23:00"]],3:[["08:00","23:00"]],4:[["08:00","23:00"]],5:[["14:00","24:00"]],6:[["08:00","24:00"]]},
+  cats: [
+    {id:"hot", name:{en:"Hot coffee",ar:"قهوة ساخنة",ms:"Kopi panas"}, icon:'<path d="M5 9h12v5a6 6 0 0 1-12 0zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/>'},
+    {id:"cold", name:{en:"Cold drinks",ar:"مشروبات باردة",ms:"Minuman sejuk"}, icon:'<path d="M6 4h12l-1.5 16h-9zM6.5 9h11M14 2l-2 7"/>'},
+    {id:"bake", name:{en:"Bakery & sweets",ar:"مخبوزات وحلويات",ms:"Pastri & pencuci mulut"}, icon:'<path d="M3 15c0-5 4-9 9-9s9 4 9 9c-2 2-5 2-6 0-1 2-5 2-6 0-1 2-4 2-6 0zM8 10l1 4M12 8v6M16 10l-1 4"/>'},
+    {id:"food", name:{en:"All-day food",ar:"أطباق طوال اليوم",ms:"Makanan sepanjang hari"}, icon:'<path d="M3 12h18a9 9 0 0 1-18 0zM12 3v4M8 5l1 3M16 5l-1 3"/>'}
+  ],
+  menu: [
+    {id:"dalla",cat:"hot",price:18,tags:["sig"],name:{en:"Dalla of Arabic coffee",ar:"دلّة قهوة عربية",ms:"Dalla kopi Arab"},desc:{en:"Cardamom & saffron, with dates. Serves 2–3.",ar:"بالهيل والزعفران مع التمر. لشخصين أو ثلاثة.",ms:"Buah pelaga & kunyit, bersama kurma. Untuk 2–3 orang."}},
+    {id:"flat",cat:"hot",price:13,name:{en:"Flat white",ar:"فلات وايت",ms:"Flat white"},desc:{en:"Double shot, house Ethiopian blend.",ar:"جرعتان من خلطتنا الإثيوبية.",ms:"Dua shot, adunan Ethiopia kami."}},
+    {id:"spanish",cat:"hot",price:14,tags:["pop"],name:{en:"Spanish latte",ar:"سبانش لاتيه",ms:"Spanish latte"},desc:{en:"Espresso, milk and condensed milk.",ar:"إسبريسو مع الحليب والحليب المكثّف.",ms:"Espresso, susu dan susu pekat."}},
+    {id:"v60",cat:"hot",price:16,name:{en:"V60 pour-over",ar:"V60 مقطّرة",ms:"V60 pour-over"},desc:{en:"Single origin that changes weekly.",ar:"محصول واحد يتغيّر كل أسبوع.",ms:"Asal tunggal, bertukar setiap minggu."}},
+    {id:"iced",cat:"cold",price:13,name:{en:"Iced latte",ar:"آيس لاتيه",ms:"Latte ais"},desc:{en:"Add vanilla or hazelnut for RM 2.",ar:"أضف الفانيلا أو البندق بـ٢ رينغيت.",ms:"Tambah vanila atau hazelnut, RM 2."}},
+    {id:"coldbrew",cat:"cold",price:14,name:{en:"Cold brew",ar:"كولد برو",ms:"Cold brew"},desc:{en:"Steeped 18 hours. Smooth, low acid.",ar:"منقوعة ١٨ ساعة. ناعمة وقليلة الحموضة.",ms:"Direndam 18 jam. Lembut, kurang masam."}},
+    {id:"mint",cat:"cold",price:10,tags:["veg"],name:{en:"Mint lemonade",ar:"ليمون بالنعناع",ms:"Limau pudina"},desc:{en:"Fresh lemon, mint, crushed ice.",ar:"ليمون طازج ونعناع وثلج مجروش.",ms:"Limau segar, pudina, ais hancur."}},
+    {id:"karak",cat:"cold",price:9,name:{en:"Iced karak tea",ar:"شاي كرك مثلّج",ms:"Teh karak ais"},desc:{en:"Spiced tea with evaporated milk.",ar:"شاي بالبهارات مع الحليب المبخّر.",ms:"Teh berempah dengan susu sejat."}},
+    {id:"zaatar",cat:"bake",price:12,tags:["new","veg"],name:{en:"Za'atar croissant",ar:"كرواسون بالزعتر",ms:"Croissant za'atar"},desc:{en:"Butter croissant, za'atar and labneh.",ar:"كرواسون بالزبدة مع الزعتر واللبنة.",ms:"Croissant mentega, za'atar dan labneh."}},
+    {id:"kunafa",cat:"bake",price:16,tags:["sig"],name:{en:"Kunafa cheesecake",ar:"تشيز كيك بالكنافة",ms:"Kek keju kunafa"},desc:{en:"Baked cheesecake on crisp kunafa.",ar:"تشيز كيك مخبوز على كنافة مقرمشة.",ms:"Kek keju bakar atas kunafa rangup."}},
+    {id:"date",cat:"bake",price:11,tags:["veg"],name:{en:"Date & walnut cake",ar:"كيكة التمر والجوز",ms:"Kek kurma & walnut"},desc:{en:"Served warm with toffee sauce.",ar:"تُقدّم دافئة مع صوص التوفي.",ms:"Dihidang panas dengan sos toffee."}},
+    {id:"shak",cat:"food",price:22,name:{en:"Shakshuka",ar:"شكشوكة",ms:"Shakshuka"},desc:{en:"Until 1 pm. With sourdough.",ar:"حتى ١ ظهرًا، مع خبز العجين المخمّر.",ms:"Sehingga 1 tengah hari. Dengan roti sourdough."}},
+    {id:"halloumi",cat:"food",price:24,tags:["veg"],name:{en:"Halloumi bowl",ar:"طبق الحلومي",ms:"Mangkuk halloumi"},desc:{en:"Grilled halloumi, grains, herbs, tahini.",ar:"حلومي مشوي مع الحبوب والأعشاب والطحينة.",ms:"Halloumi panggang, bijirin, herba, tahini."}}
+  ],
+  dict: {
+    en:{doc_title:"Dalla & Bean — Café",skip:"Skip to content",ribbon:"Demo website · fictional café.",all_demos:"See all demos",brand:"Dalla &amp; Bean",nav_menu:"Menu",nav_rewards:"Rewards",nav_visit:"Visit",
+      kicker:"Specialty coffee · Bangsar, KL",h1:"Arabic coffee, <em>poured slow.</em>",lead:"Cardamom coffee from the dalla, single-origin espresso, and pastries baked every morning. Order ahead on WhatsApp and skip the queue.",
+      cta_order:"Order ahead",cta_visit:"Find us",fact_reviews:"on Google",fact_halal:"Halal",fact_halal_sub:"kitchen",
+      menu_title:"Menu",menu_sub:"Tap + to build your order. It goes straight to our WhatsApp, and we'll tell you when it's ready.",add:"Add",
+      tag_sig:"Signature",tag_new:"New",tag_veg:"Vegetarian",tag_pop:"Most ordered",
+      stamp_title:"Ninth coffee? The tenth is on us.",stamp_body:"No paper card to lose. Show your phone at the counter and we stamp your digital card. Try it on the right.",stamp_card:"Dalla Club",stamp_try:"Add a stamp (demo)",stamp_count:"{n} of 9",stamp_free:"FREE",stamp_done:"Free drink unlocked",
+      rev_title:"What regulars say",rev_sub:"Sample reviews for this demo. A real site pulls in your Google reviews.",rev1:"The cardamom coffee tastes like my grandmother's. I come every Friday.",rev2:"Ordered on WhatsApp from the LRT, picked up hot. No queue.",rev3:"Quiet in the morning, good Wi-Fi, and the za'atar croissant is a must.",rev_sample:"Sample review",
+      visit_title:"Visit us",hours_title:"Opening hours",hours_note:"Times are Malaysia time. Today is highlighted.",map_cta:"Open in Google Maps",address:"[Client address], Bangsar, Kuala Lumpur · 3 min from Bangsar LRT",demo_note:"demo",
+      open_until:"Open now · until {time}",closed_opens:"Closed · opens {when}",closed:"Closed",tomorrow:"tomorrow",
+      cart_items:"{n} items",view_order:"View order →",your_order:"Your order",close:"Close",total:"Total",how:"How do you want it?",pickup:"Pickup",dinein:"At my table",table_no:"Table number",name:"Name",pickup_time:"Pickup time",notes:"Notes",notes_ph:"Oat milk, less sugar…",
+      send_wa:"Send order on WhatsApp",sent:"WhatsApp is ready with your order. Press send there.",open_whatsapp:"Open WhatsApp →",wa_title:"New order — Dalla & Bean",table_banner:"You're at table {n}. Add items and we'll bring them to you."},
+    ar:{doc_title:"دلّة وبن — مقهى",skip:"انتقل إلى المحتوى",ribbon:"موقع تجريبي · مقهى غير حقيقي.",all_demos:"كل النماذج",brand:"دلّة وبن",nav_menu:"القائمة",nav_rewards:"المكافآت",nav_visit:"زورونا",
+      kicker:"قهوة مختصة · بنغسار، كوالالمبور",h1:"قهوة عربية، <em>تُصبّ على مهل.</em>",lead:"قهوة بالهيل من الدلّة، إسبريسو من محصول واحد، ومعجنات تُخبز كل صباح. اطلب مسبقًا عبر واتساب ولا تنتظر في الطابور.",
+      cta_order:"اطلب مسبقًا",cta_visit:"موقعنا",fact_reviews:"على Google",fact_halal:"حلال",fact_halal_sub:"مطبخ",
+      menu_title:"القائمة",menu_sub:"اضغط + لتكوين طلبك. يصلنا مباشرة على واتساب ونخبرك عندما يجهز.",add:"أضف",
+      tag_sig:"مميّز",tag_new:"جديد",tag_veg:"نباتي",tag_pop:"الأكثر طلبًا",
+      stamp_title:"القهوة التاسعة؟ العاشرة علينا.",stamp_body:"لا بطاقة ورقية تضيع. أظهر هاتفك عند الكاشير ونختم بطاقتك الرقمية. جرّبها هنا.",stamp_card:"نادي الدلّة",stamp_try:"أضف ختمًا (تجربة)",stamp_count:"{n} من ٩",stamp_free:"مجانًا",stamp_done:"حصلت على مشروب مجاني",
+      rev_title:"ماذا يقول زبائننا",rev_sub:"آراء نموذجية للعرض. الموقع الحقيقي يعرض تقييماتك على Google.",rev1:"قهوة الهيل طعمها مثل قهوة جدتي. آتي كل جمعة.",rev2:"طلبت عبر واتساب من القطار واستلمتها ساخنة. بدون طابور.",rev3:"هادئ في الصباح، الإنترنت ممتاز، وكرواسون الزعتر لا يُفوّت.",rev_sample:"رأي نموذجي",
+      visit_title:"زورونا",hours_title:"ساعات العمل",hours_note:"الأوقات بتوقيت ماليزيا. اليوم مميّز باللون.",map_cta:"افتح في خرائط Google",address:"[عنوان العميل]، بنغسار، كوالالمبور · ٣ دقائق من محطة بنغسار",demo_note:"نموذج",
+      open_until:"مفتوح الآن · حتى {time}",closed_opens:"مغلق · يفتح {when}",closed:"مغلق",tomorrow:"غدًا",
+      cart_items:"{n} أصناف",view_order:"عرض الطلب ←",your_order:"طلبك",close:"إغلاق",total:"المجموع",how:"كيف تريد طلبك؟",pickup:"استلام",dinein:"على طاولتي",table_no:"رقم الطاولة",name:"الاسم",pickup_time:"وقت الاستلام",notes:"ملاحظات",notes_ph:"حليب الشوفان، سكر أقل…",
+      send_wa:"أرسل الطلب عبر واتساب",sent:"واتساب جاهز وفيه طلبك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_title:"طلب جديد — دلّة وبن",table_banner:"أنت على الطاولة رقم {n}. أضف طلبك وسنحضره إليك."},
+    ms:{doc_title:"Dalla & Bean — Kafe",skip:"Langkau ke kandungan",ribbon:"Laman web demo · kafe rekaan.",all_demos:"Lihat semua demo",brand:"Dalla &amp; Bean",nav_menu:"Menu",nav_rewards:"Ganjaran",nav_visit:"Lokasi",
+      kicker:"Kopi spesialti · Bangsar, KL",h1:"Kopi Arab, <em>dituang perlahan.</em>",lead:"Kopi buah pelaga dari dalla, espresso asal tunggal, dan pastri yang dibakar setiap pagi. Pesan awal melalui WhatsApp, tak perlu beratur.",
+      cta_order:"Pesan awal",cta_visit:"Cari kami",fact_reviews:"di Google",fact_halal:"Halal",fact_halal_sub:"dapur",
+      menu_title:"Menu",menu_sub:"Tekan + untuk buat pesanan. Ia terus ke WhatsApp kami, dan kami maklumkan bila siap.",add:"Tambah",
+      tag_sig:"Istimewa",tag_new:"Baharu",tag_veg:"Vegetarian",tag_pop:"Paling laris",
+      stamp_title:"Kopi kesembilan? Yang kesepuluh percuma.",stamp_body:"Tiada kad kertas untuk hilang. Tunjuk telefon di kaunter dan kami cop kad digital anda. Cuba di sebelah.",stamp_card:"Kelab Dalla",stamp_try:"Tambah cop (demo)",stamp_count:"{n} daripada 9",stamp_free:"PERCUMA",stamp_done:"Minuman percuma dibuka",
+      rev_title:"Kata pelanggan tetap",rev_sub:"Ulasan contoh untuk demo ini. Laman sebenar memaparkan ulasan Google anda.",rev1:"Kopi pelaga di sini rasa macam kopi nenek saya. Saya datang setiap Jumaat.",rev2:"Pesan melalui WhatsApp dari LRT, ambil masih panas. Tak beratur.",rev3:"Tenang waktu pagi, Wi-Fi laju, dan croissant za'atar wajib cuba.",rev_sample:"Ulasan contoh",
+      visit_title:"Kunjungi kami",hours_title:"Waktu operasi",hours_note:"Waktu Malaysia. Hari ini ditonjolkan.",map_cta:"Buka di Google Maps",address:"[Alamat pelanggan], Bangsar, Kuala Lumpur · 3 minit dari LRT Bangsar",demo_note:"demo",
+      open_until:"Dibuka sekarang · hingga {time}",closed_opens:"Tutup · dibuka {when}",closed:"Tutup",tomorrow:"esok",
+      cart_items:"{n} item",view_order:"Lihat pesanan →",your_order:"Pesanan anda",close:"Tutup",total:"Jumlah",how:"Bagaimana anda mahu?",pickup:"Ambil sendiri",dinein:"Di meja saya",table_no:"Nombor meja",name:"Nama",pickup_time:"Masa ambil",notes:"Nota",notes_ph:"Susu oat, kurang manis…",
+      send_wa:"Hantar pesanan melalui WhatsApp",sent:"WhatsApp sedia dengan pesanan anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_title:"Pesanan baharu — Dalla & Bean",table_banner:"Anda di meja {n}. Tambah item dan kami hantar ke meja."}
+  }
+};
+</script>
+<script src="../shared/kit.js"></script>
+<script>
+(function () {
+  var S = window.SITE, K = window.Kit;
+  var tagClass = {veg:"tag v"};
+  function renderMenu() {
+    var cats = document.querySelector('[data-cats]'), wrap = document.querySelector('[data-menu]');
+    cats.innerHTML = ''; wrap.innerHTML = '';
+    S.cats.forEach(function (c) {
+      var a = document.createElement('a'); a.href = '#cat-' + c.id; a.textContent = K.L(c.name); cats.appendChild(a);
+      var sec = document.createElement('div'); sec.className = 'cat'; sec.id = 'cat-' + c.id;
+      sec.innerHTML = '<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + c.icon + '</svg><span></span></h3><div class="items"></div>';
+      sec.querySelector('h3 span').textContent = K.L(c.name);
+      var grid = sec.querySelector('.items');
+      S.menu.filter(function (m) { return m.cat === c.id; }).forEach(function (m) {
+        var el = document.createElement('article'); el.className = 'it';
+        el.innerHTML = '<h4></h4><span class="price"></span><p></p><div class="foot"><div class="tags"></div>' +
+          '<div class="stepper" data-stepper><button type="button" data-dec="' + m.id + '" aria-label="−">−</button><span class="qty" data-qty-for="' + m.id + '">0</span>' +
+          '<button type="button" data-inc="' + m.id + '" aria-label="+">+</button><span class="add-label"></span></div></div>';
+        el.querySelector('h4').textContent = K.L(m.name);
+        el.querySelector('.price').textContent = K.money(m.price);
+        el.querySelector('p').textContent = K.L(m.desc);
+        el.querySelector('.add-label').textContent = K.t('add');
+        el.querySelector('.add-label').setAttribute('data-inc', m.id);
+        (m.tags || []).forEach(function (tg) { var s = document.createElement('span'); s.className = tagClass[tg] || 'tag'; s.textContent = K.t('tag_' + tg); el.querySelector('.tags').appendChild(s); });
+        grid.appendChild(el);
+      });
+      wrap.appendChild(sec);
+    });
+    K.renderCart();
+  }
 
-<script src="../shared/demo.js"></script>
+  /* stamp card */
+  var stamps = 6;
+  function renderStamps() {
+    var box = document.querySelector('[data-stamps]'); box.innerHTML = '';
+    for (var i = 1; i <= 10; i++) {
+      var s = document.createElement('span');
+      if (i === 10) { s.className = stamps >= 9 ? 'on' : 'free'; s.textContent = stamps >= 9 ? '★' : K.t('stamp_free'); }
+      else if (i <= stamps) { s.className = 'on'; s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 10h10v3a5 5 0 0 1-10 0zM16 11h1.5a2 2 0 0 1 0 4H16"/></svg>'; }
+      box.appendChild(s);
+    }
+    document.querySelector('[data-stamp-count]').textContent = stamps >= 9 ? K.t('stamp_done') : K.t('stamp_count', {n: stamps});
+  }
+  document.querySelector('[data-stamp-add]').addEventListener('click', function () { stamps = stamps >= 9 ? 0 : stamps + 1; renderStamps(); });
+
+  /* order type + QR table mode (#table-5) */
+  var how = document.getElementById('o-how');
+  function syncHow() {
+    var dine = how.querySelectorAll('button')[1].getAttribute('aria-pressed') === 'true';
+    document.querySelector('[data-table-field]').hidden = !dine;
+    document.querySelector('[data-pickup-field]').hidden = dine;
+  }
+  how.addEventListener('kit:chip', syncHow);
+  function tableMode() {
+    var m = /^#table-(\d{1,3})$/.exec(location.hash), b = document.querySelector('[data-table-banner]');
+    if (!m) { b.hidden = true; return; }
+    b.textContent = K.t('table_banner', {n: m[1]}); b.hidden = false;
+    document.getElementById('o-table').value = m[1];
+    how.querySelectorAll('button').forEach(function (x, i) { x.setAttribute('aria-pressed', i === 1); });
+    syncHow();
+  }
+  window.addEventListener('hashchange', tableMode);
+  document.getElementById('order-form').extraLines = function () { return ['', ].concat(K.cartLines()); };
+
+  document.addEventListener('kit:lang', function () { renderMenu(); renderStamps(); tableMode(); });
+})();
+</script>
 </body>
 </html>

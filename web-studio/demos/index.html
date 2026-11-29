@@ -2,42 +2,360 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Website Demos</title>
-<meta name="robots" content="noindex">
-<link rel="stylesheet" href="shared/base.css">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mohannad Web Studio</title>
+<meta name="description" content="Websites for cafés, restaurants and clinics in Malaysia that take orders, bookings and appointments on WhatsApp, in English, Bahasa Melayu and Arabic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800;62..125,900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/kit.css">
 <style>
-:root{--ink:#17181c;--muted:#5d6270;--line:#e2e4ea;--accent:#2f5bea;--font-ar:"Tahoma"}
-body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#f6f7f9;color:var(--ink)}
-header{padding:48px 0 24px}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
-.lang{border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px;cursor:pointer;font-weight:600}
-h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 8px}
-header p{color:var(--muted);max-width:40em;margin:0}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));padding-bottom:56px}
-a.card{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
-a.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
-.sw{height:140px;display:flex;align-items:flex-end;padding:16px;color:#fff;font:700 1.3rem Georgia,serif}
-.c1{background:radial-gradient(circle at 30% 25%,#e7a46d,#b5541c 50%,#5b2a10)}
-.c2{background:radial-gradient(ellipse at 75% 35%,#c2452d,#14110f 70%);color:#d4a24c}
-.c3{background:linear-gradient(160deg,#0f766e,#0f2a33)}
-.body{padding:16px 18px 20px}
-.body h2{font-size:1.1rem;margin:0 0 4px}
-.body p{margin:0;color:var(--muted);font-size:.93rem}
-.body ul{margin:10px 0 0;padding-inline-start:18px;color:var(--muted);font-size:.88rem}
+/* Layout: a sales page. Wide-set headline beside a fan of three real phone screenshots; outcomes, packages, process, FAQ, then one WhatsApp call to action. */
+:root{
+  --paper:#f7f6f2; --cobalt:#2443d6; --cobalt-2:#1b33a8; --butter:#ffe27a; --ink:#121417;
+  --bg:var(--paper); --surface:#fff; --muted:#585e6b; --line:#e3e1da; --field:#fff;
+  --accent:var(--cobalt); --accent-ink:#fff; --soft:#e6ebff;
+  --font:"Archivo",system-ui,sans-serif; --font-display:"Archivo",system-ui,sans-serif; --font-ar:"Tajawal",system-ui,sans-serif;
+}
+h1,h2,h3{font-family:var(--font-display);font-stretch:118%;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0 0 .4em}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);font-stretch:normal;letter-spacing:0;line-height:1.3}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(247,246,242,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-stretch:118%;letter-spacing:-.02em;margin-inline-end:auto}
+html[dir="rtl"] .brand{font-stretch:normal;letter-spacing:0}
+.brand svg{width:34px;height:34px;flex:none}
+.nav .links{display:none;gap:22px}
+.nav .links a{text-decoration:none;font-weight:600;color:var(--muted)}
+.nav .links a:hover{color:var(--ink)}
+.nav .cta-top{display:none}
+@media (min-width:1000px){.nav .links{display:flex}.nav .cta-top{display:inline-flex;padding:10px 16px;border-radius:12px}}
+
+.hero{overflow:hidden}
+.hero .wrap{display:grid;gap:40px;padding-block:56px 40px}
+@media (min-width:1000px){.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:center;padding-block:80px 64px}}
+.hero .wrap>*{min-width:0}
+.tagline{display:inline-flex;flex-wrap:wrap;gap:6px}
+.tagline span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:700}
+.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);margin-top:18px;overflow-wrap:break-word}
+.hero h1 mark{background:linear-gradient(transparent 58%,var(--butter) 58%);color:inherit;padding:0 .05em}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:33em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .proof{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-size:.92rem;color:var(--muted)}
+.hero .proof b{color:var(--ink)}
+.fan{position:relative;height:clamp(380px,62vw,560px);max-width:560px;width:100%;margin-inline:auto}
+.phone{position:absolute;top:0;width:46%;aspect-ratio:9/18;border-radius:28px;background:#0f1115;padding:7px;box-shadow:0 30px 60px rgba(18,20,23,.25);transition:transform .3s}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:22px;display:block}
+.phone.p1{left:0;top:8%;transform:rotate(-7deg)}
+.phone.p2{left:27%;z-index:2}
+.phone.p3{right:0;top:8%;transform:rotate(7deg)}
+.fan:hover .p1{transform:rotate(-9deg) translateX(-8px)}
+.fan:hover .p3{transform:rotate(9deg) translateX(8px)}
+.phone .lbl{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);background:var(--butter);color:var(--ink);font-weight:800;font-size:.78rem;padding:4px 10px;border-radius:999px;white-space:nowrap}
+
+.strip{background:var(--ink);color:#fff}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;padding-block:20px;font-weight:700}
+.strip span{display:inline-flex;align-items:center;gap:10px}
+.strip i{width:8px;height:8px;border-radius:50%;background:var(--butter)}
+
+section{padding-block:80px}
+.head{max-width:720px;margin-bottom:34px}
+.head .k{color:var(--cobalt);font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em}
+html[dir="rtl"] .head .k{letter-spacing:0}
+.head h2{font-size:clamp(2rem,5vw,3.3rem);margin-top:8px}
+.head p{color:var(--muted);margin:0;font-size:1.05rem}
+
+.demos{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.demo:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(18,20,23,.1)}
+.demo .shot{height:260px;overflow:hidden;background:#eee}
+.demo .shot img{width:100%;height:auto;display:block}
+.demo .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.demo h3{font-size:1.4rem;margin:0}
+.demo p{margin:0;color:var(--muted)}
+.demo .try{margin-top:auto;padding-top:10px;font-weight:800;color:var(--cobalt)}
+.demo .try small{display:block;font-weight:600;color:var(--muted);font-size:.85rem}
+
+.outcomes{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.oc{background:var(--surface);padding:26px}
+.oc svg{width:30px;height:30px;color:var(--cobalt);margin-bottom:12px}
+.oc h3{font-size:1.2rem;font-stretch:100%;letter-spacing:-.01em}
+.oc p{margin:0;color:var(--muted)}
+
+.prices{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));align-items:stretch}
+.plan{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.plan.star{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+.plan .badge{align-self:flex-start;background:var(--butter);color:var(--ink);font-weight:800;font-size:.75rem;padding:4px 10px;border-radius:999px}
+.plan h3{font-size:1.25rem;font-stretch:100%;margin:0}
+.plan .amt{font:900 2.4rem/1 var(--font-display);font-stretch:118%;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+html[dir="rtl"] .plan .amt{font-family:var(--font-ar);font-stretch:normal}
+.plan .amt small{font-size:.9rem;font-weight:700;letter-spacing:0;opacity:.75}
+.plan .for{color:var(--muted);font-size:.93rem;margin:0}
+.plan.star .for,.plan.star li{color:#dfe5ff}
+.plan ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px;font-size:.94rem}
+.plan li{display:flex;gap:10px;align-items:flex-start}
+.plan li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5 7 11l5-6' fill='none' stroke='%232443d6' stroke-width='2'/%3E%3C/svg%3E") center/12px no-repeat}
+.plan.star li::before{background-color:#fff}
+.plan .btn{margin-top:auto}
+.plan.star .btn{background:var(--butter);border-color:var(--butter);color:var(--ink)}
+.terms{color:var(--muted);font-size:.9rem;margin-top:16px}
+
+.offer{background:var(--butter)}
+.offer .wrap{display:grid;gap:28px}
+@media (min-width:960px){.offer .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.offer .wrap>*{min-width:0}
+.offer h2{font-size:clamp(2rem,5vw,3.2rem)}
+.offer p{font-size:1.05rem;max-width:34em}
+.form{background:var(--surface);border-radius:24px;padding:24px;box-shadow:0 24px 50px rgba(18,20,23,.12)}
+
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:12px}
+.steps b{display:block;font-size:1.1rem;margin-bottom:4px}
+.steps span{color:var(--muted)}
+
+.ramadan{background:var(--ink);color:#f1efe8;border-radius:28px;padding:28px;display:grid;gap:16px;margin-top:22px}
+@media (min-width:860px){.ramadan{grid-template-columns:auto 1fr auto;align-items:center}}
+.ramadan svg{width:54px;height:54px}
+.ramadan h3{font-size:1.4rem;margin:0}
+.ramadan p{margin:4px 0 0;color:#b9bcc6}
+.ramadan .btn{border-color:var(--butter);color:var(--butter)}
+
+details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:800}
+details p{color:var(--muted);margin:10px 0 0}
+
+footer{border-top:1px solid var(--line);padding-block:30px 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.wa-big{display:inline-flex;align-items:center;gap:10px}
+.wa-big svg{width:22px;height:22px}
 </style>
 </head>
 <body>
-<header class="wrap">
-  <div class="bar"><b><span lang="en">Website demos</span><span lang="ar">نماذج المواقع</span></b><button class="lang" type="button" data-lang-toggle><span lang="en">العربية</span><span lang="ar">English</span></button></div>
-  <h1><span lang="en">Websites for cafés, restaurants and clinics</span><span lang="ar">مواقع للمقاهي والمطاعم والعيادات</span></h1>
-  <p><span lang="en">Three sample sites with fictional businesses. Each works on phones, switches between English and Arabic, and sends orders, bookings or appointment requests to WhatsApp.</span><span lang="ar">ثلاثة مواقع نموذجية لأنشطة غير حقيقية. كل موقع يعمل على الجوال، ويتنقل بين العربية والإنجليزية، ويرسل الطلبات أو الحجوزات أو المواعيد إلى واتساب.</span></p>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2443d6"/><path d="M11 27V13l9 9 9-9v14" fill="none" stroke="#ffe27a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span data-t="studio">Mohannad Web Studio</span>
+    </a>
+    <nav class="links" aria-label="Main"><a href="#demos" data-t="nav_demos">Demos</a><a href="#why" data-t="nav_why">Why it works</a><a href="#prices" data-t="nav_prices">Prices</a><a href="#faq" data-t="nav_faq">FAQ</a></nav>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ms">BM</button><button type="button" data-set-lang="ar">عربي</button></div>
+    <a class="btn btn-primary cta-top" href="#mockup" data-t="cta_free">Free mock-up</a>
+  </div>
 </header>
-<main class="wrap grid">
-  <a class="card" href="cafe/index.html"><div class="sw c1"><span lang="en">Dalla &amp; Bean</span><span lang="ar">دلّة وبن</span></div><div class="body"><h2><span lang="en">Café</span><span lang="ar">مقهى</span></h2><p><span lang="en">Menu, opening hours, map, pickup orders on WhatsApp.</span><span lang="ar">قائمة، ساعات العمل، خريطة، وطلبات استلام عبر واتساب.</span></p></div></a>
-  <a class="card" href="restaurant/index.html"><div class="sw c2"><span lang="en">Bayt Sufra</span><span lang="ar">بيت السُّفرة</span></div><div class="body"><h2><span lang="en">Restaurant</span><span lang="ar">مطعم</span></h2><p><span lang="en">Signature dishes, full menu, table reservations, delivery links, reviews.</span><span lang="ar">أطباق مميزة، قائمة كاملة، حجز طاولات، روابط التوصيل، وآراء الضيوف.</span></p></div></a>
-  <a class="card" href="clinic/index.html"><div class="sw c3"><span lang="en">Sakina Family Clinic</span><span lang="ar">عيادة سكينة</span></div><div class="body"><h2><span lang="en">Clinic</span><span lang="ar">عيادة</span></h2><p><span lang="en">Services and fees, doctors, appointment requests, emergency info, FAQ.</span><span lang="ar">الخدمات والرسوم، الأطباء، طلب المواعيد، معلومات الطوارئ، وأسئلة شائعة.</span></p></div></a>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <div class="tagline"><span data-t="tag1">Cafés</span><span data-t="tag2">Restaurants</span><span data-t="tag3">Clinics</span><span data-t="tag4">Klang Valley</span></div>
+        <h1 data-t="h1">Websites that bring you <mark>orders, bookings and patients</mark> on WhatsApp.</h1>
+        <p class="lead" data-t="lead">Your customers find you on Google Maps. Then they need a page that answers their questions and lets them order, book or make an appointment in one tap, in English, Bahasa Melayu or Arabic.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#mockup" data-t="cta_free_long">Get a free mock-up of your business</a>
+          <a class="btn" href="#demos" data-t="cta_demos">Try the live demos</a>
+        </div>
+        <div class="proof"><span><b data-t="p1b">3 languages</b> <span data-t="p1">on every site</span></span><span><b data-t="p2b">7 days</b> <span data-t="p2">from yes to live</span></span><span><b data-t="p3b">0%</b> <span data-t="p3">commission on your orders</span></span></div>
+      </div>
+      <div class="fan" aria-hidden="true">
+        <div class="phone p1"><img src="shared/img/cafe-en.webp" alt="" width="540" height="1080"><span class="lbl">English</span></div>
+        <div class="phone p2"><img src="shared/img/restaurant-ar.webp" alt="" width="540" height="1080"><span class="lbl">العربية</span></div>
+        <div class="phone p3"><img src="shared/img/clinic-ms.webp" alt="" width="540" height="1080"><span class="lbl">Bahasa Melayu</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap"><span><i></i><span data-t="s1">WhatsApp ordering</span></span><span><i></i><span data-t="s2">Table &amp; appointment booking</span></span><span><i></i><span data-t="s3">Google Maps &amp; reviews</span></span><span><i></i><span data-t="s4">Ramadan mode</span></span><span><i></i><span data-t="s5">QR table menus</span></span></div></div>
+
+  <section id="demos">
+    <div class="wrap">
+      <div class="head"><span class="k" data-t="demos_k">Live demos</span><h2 data-t="demos_title">Don't take my word for it. Tap around.</h2><p data-t="demos_sub">These are working sites for three made-up businesses. Open one on your phone and try the thing your customers would do.</p></div>
+      <div class="demos">
+        <a class="demo" href="cafe/index.html"><div class="shot"><img src="shared/img/cafe-cart.webp" alt="" width="540" height="1080" loading="lazy"></div><div class="body"><h3 data-t="d1">Café · Dalla &amp; Bean</h3><p data-t="d1p">Menu, live "open now", digital stamp card, and ordering straight to WhatsApp.</p><span class="try"><span data-t="d1try">Try: add two drinks and send the order →</span><small data-t="d1tip">Tip: add #table-7 to the link to see QR table mode.</small></span></div></a>
+        <a class="demo" href="restaurant/index.html"><div class="shot"><img src="shared/img/restaurant-ar.webp" alt="" width="540" height="1080" loading="lazy"></div><div class="body"><h3 data-t="d2">Restaurant · Bayt Sufra</h3><p data-t="d2p">Table booking with times, group menu price calculator, pickup and delivery orders.</p><span class="try"><span data-t="d2try">Try: switch on Ramadan mode →</span><small data-t="d2tip">The whole site changes for iftar season.</small></span></div></a>
+        <a class="demo" href="clinic/index.html"><div class="shot"><img src="shared/img/clinic-ms.webp" alt="" width="540" height="1080" loading="lazy"></div><div class="body"><h3 data-t="d3">Clinic · Sakina</h3><p data-t="d3p">Services with fees, doctor filters, a 7-day appointment picker and payment guide.</p><span class="try"><span data-t="d3try">Try: find a female doctor who speaks Arabic →</span><small data-t="d3tip">Then book her in three steps.</small></span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><span class="k" data-t="why_k">Why it works</span><h2 data-t="why_title">Built to make money, not just to look nice.</h2></div>
+      <div class="outcomes">
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 3h2l2.4 12h11.2L21 7H6.2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><h3 data-t="o1">Orders without the app cut</h3><p data-t="o1p">Customers build their order on your site and it lands in your WhatsApp with the total. Keep delivery apps for new customers; let regulars order from you directly.</p></div>
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><h3 data-t="o2">Three languages, one tap</h3><p data-t="o2p">Malay families, Arab tourists and students, expats. Each reads your menu in their own language, with Arabic laid out right to left as it should be.</p></div>
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14h3"/></svg><h3 data-t="o3">Fewer calls, more bookings</h3><p data-t="o3p">Customers pick a day and time themselves. You get a tidy WhatsApp message to confirm, not a phone ringing during service.</p></div>
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><h3 data-t="o4">Ready for the busy seasons</h3><p data-t="o4p">Ramadan, Hari Raya, Chinese New Year, Christmas. Your site switches to the season's offer, then back again.</p></div>
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><h3 data-t="o5">Found on Google Maps</h3><p data-t="o5p">I set up or tidy your Google Business Profile: hours, photos, menu link, and a simple way to ask happy customers for reviews.</p></div>
+        <div class="oc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><h3 data-t="o6">Fast on any phone, yours to keep</h3><p data-t="o6p">Light pages that open quickly on mobile data. Your own domain in your name. No lock-in contract.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" style="background:var(--surface);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="head"><span class="k" data-t="pr_k">Prices</span><h2 data-t="pr_title">Clear prices. No surprises.</h2><p data-t="pr_sub">One-time build fee, then an optional care plan. Domain included for the first year.</p></div>
+      <div class="prices">
+        <div class="plan"><h3 data-t="pl1">Starter</h3><div class="amt">RM 990</div><p class="for" data-t="pl1for">A one-page site to get found and contacted.</p>
+          <ul><li data-t="pl1a">One page: menu or services, hours, map</li><li data-t="pl1b">WhatsApp button</li><li data-t="pl1c">Two languages</li><li data-t="pl1d">Google Business Profile setup</li><li data-t="pl1e">Live in 5 days</li></ul>
+          <a class="btn" href="#mockup" data-t="choose">Start with this</a></div>
+        <div class="plan star"><span class="badge" data-t="popular">Most popular</span><h3 data-t="pl2">Orders &amp; Bookings</h3><div class="amt">RM 2,490</div><p class="for" data-t="pl2for">For cafés and restaurants that want orders and bookings without app fees.</p>
+          <ul><li data-t="pl2a">Up to 6 pages, three languages</li><li data-t="pl2b">WhatsApp order cart with totals</li><li data-t="pl2c">Table booking or QR table menu</li><li data-t="pl2d">Seasonal mode (e.g. Ramadan)</li><li data-t="pl2e">Live in 7 days</li></ul>
+          <a class="btn" href="#mockup" data-t="choose">Start with this</a></div>
+        <div class="plan"><h3 data-t="pl3">Clinic</h3><div class="amt">RM 2,990</div><p class="for" data-t="pl3for">For GP and dental clinics that want appointments, not phone calls.</p>
+          <ul><li data-t="pl3a">Services and fees, doctor profiles</li><li data-t="pl3b">Appointment picker on WhatsApp</li><li data-t="pl3c">Three languages</li><li data-t="pl3d">Privacy notice page and consent</li><li data-t="pl3e">Live in 10 days</li></ul>
+          <a class="btn" href="#mockup" data-t="choose">Start with this</a></div>
+        <div class="plan"><h3 data-t="pl4">Care plan</h3><div class="amt">RM 149 <small data-t="pm">/ month</small></div><p class="for" data-t="pl4for">I keep it running and up to date, so you don't have to.</p>
+          <ul><li data-t="pl4a">Hosting, domain and security</li><li data-t="pl4b">Menu and price changes each month</li><li data-t="pl4c">Seasonal switch-overs</li><li data-t="pl4d">Small fixes within 2 working days</li><li data-t="pl4e">Cancel any time</li></ul>
+          <a class="btn" href="#mockup" data-t="ask">Ask about it</a></div>
+      </div>
+      <p class="terms" data-t="terms">Payment: 50% to start, 50% when you're happy and the site goes live. Photography is extra if you need it.</p>
+      <div class="ramadan">
+        <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M30 6a21 21 0 1 0 18 31A17 17 0 1 1 30 6z" fill="#ffe27a"/><path d="M40 10l1.6 4.4L46 16l-4.4 1.6L40 22l-1.6-4.4L34 16l4.4-1.6z" fill="#fff"/></svg>
+        <div><h3 data-t="ram_h">Ramadan 2027 starts around 8 February.</h3><p data-t="ram_p">Book by 15 January and your iftar booking page is live before the first fast.</p></div>
+        <a class="btn" href="#mockup" data-t="ram_cta">Reserve my slot</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head"><span class="k" data-t="how_k">How it works</span><h2 data-t="how_title">From first message to live site.</h2></div>
+      <ol class="steps">
+        <li><b data-t="h1s">Free mock-up</b><span data-t="h1p">Send me your business name. Within 48 hours you get a homepage design with your name, colours and menu. No payment, no obligation.</span></li>
+        <li><b data-t="h2s">Say yes</b><span data-t="h2p">Pick a package and pay 50%. Send photos, prices and hours on WhatsApp.</span></li>
+        <li><b data-t="h3s">Go live</b><span data-t="h3p">I build, you check it on your phone, we fix anything, and it goes live on your domain.</span></li>
+        <li><b data-t="h4s">Grow</b><span data-t="h4p">I set up Google Maps and a QR code for your counter, and keep things updated on the care plan.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="mockup" class="offer">
+    <div class="wrap">
+      <div>
+        <h2 data-t="of_title">See your own website before you pay anything.</h2>
+        <p data-t="of_p">Tell me a little about your business. I'll design your homepage and send it to you on WhatsApp within 48 hours. If you don't like it, you owe nothing.</p>
+      </div>
+      <form class="form" data-wa-form="wa_title">
+        <div class="grid2">
+          <div class="field full"><label for="m-biz" data-t="f_biz">Business name</label><input id="m-biz" required data-label="f_biz"></div>
+          <div class="field full"><span class="label" data-t="f_type">Type of business</span><div class="chips" data-chips data-label="f_type"><button type="button" aria-pressed="true" data-t="t_cafe">Café</button><button type="button" aria-pressed="false" data-t="t_rest">Restaurant</button><button type="button" aria-pressed="false" data-t="t_clinic">Clinic</button><button type="button" aria-pressed="false" data-t="t_other">Other</button></div></div>
+          <div class="field"><label for="m-area" data-t="f_area">Area</label><input id="m-area" data-label="f_area" data-tp="area_ph"></div>
+          <div class="field"><label for="m-link" data-t="f_link">Google Maps or Instagram link</label><input id="m-link" dir="ltr" data-label="f_link" placeholder="https://"></div>
+        </div>
+        <p style="margin:18px 0 0"><button class="btn btn-primary btn-block wa-big" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z"/></svg><span data-t="send">Send on WhatsApp</span></button></p>
+        <div class="sent" data-sent hidden role="status"><span data-t="sent">WhatsApp is ready with your message. Press send there.</span><br></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap" style="max-width:860px">
+      <div class="head"><span class="k" data-t="faq_k">Questions</span><h2 data-t="faq_title">Owners usually ask</h2></div>
+      <details><summary data-t="q1">I'm already on GrabFood. Why do I need this?</summary><p data-t="a1">Keep it. Delivery apps bring new customers. Your site lets the regulars who already love you order or book directly, so you keep the full price on those orders.</p></details>
+      <details><summary data-t="q2">Do my customers need to download anything?</summary><p data-t="a2">No. It's a normal website. Orders and bookings arrive in the WhatsApp you already use.</p></details>
+      <details><summary data-t="q3">Can I change the menu or prices myself?</summary><p data-t="a3">On the care plan, send me the change on WhatsApp and it's done within 2 working days. If you'd rather edit it yourself, I can set that up too.</p></details>
+      <details><summary data-t="q4">Who owns the website and the domain?</summary><p data-t="a4">You do. The domain is registered in your business's name, and you get all the files if you ever want to move.</p></details>
+      <details><summary data-t="q5">Do you write the Arabic and Malay?</summary><p data-t="a5">Yes, all three languages are included, and you check every word before the site goes live.</p></details>
+    </div>
+  </section>
 </main>
-<script src="shared/demo.js"></script>
+
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="studio">Mohannad Web Studio</span> · Kuala Lumpur</span><span data-t="foot_demos">The three demo businesses are fictional.</span></div></footer>
+
+<script>
+window.SITE = {
+  whatsapp: "",
+  titleKey: "studio_t",
+  dict: {
+    en:{studio_t:"Mohannad Web Studio",skip:"Skip to content",studio:"Mohannad Web Studio",nav_demos:"Demos",nav_why:"Why it works",nav_prices:"Prices",nav_faq:"FAQ",cta_free:"Free mock-up",
+      tag1:"Cafés",tag2:"Restaurants",tag3:"Clinics",tag4:"Klang Valley",
+      h1:"Websites that bring you <mark>orders, bookings and patients</mark> on WhatsApp.",lead:"Your customers find you on Google Maps. Then they need a page that answers their questions and lets them order, book or make an appointment in one tap, in English, Bahasa Melayu or Arabic.",
+      cta_free_long:"Get a free mock-up of your business",cta_demos:"Try the live demos",p1b:"3 languages",p1:"on every site",p2b:"7 days",p2:"from yes to live",p3b:"0%",p3:"commission on your orders",
+      s1:"WhatsApp ordering",s2:"Table &amp; appointment booking",s3:"Google Maps &amp; reviews",s4:"Ramadan mode",s5:"QR table menus",
+      demos_k:"Live demos",demos_title:"Don't take my word for it. Tap around.",demos_sub:"These are working sites for three made-up businesses. Open one on your phone and try the thing your customers would do.",
+      d1:"Café · Dalla &amp; Bean",d1p:"Menu, live “open now”, digital stamp card, and ordering straight to WhatsApp.",d1try:"Try: add two drinks and send the order →",d1tip:"It also has a QR table mode for ordering from the table.",
+      d2:"Restaurant · Bayt Sufra",d2p:"Table booking with times, group menu price calculator, pickup and delivery orders.",d2try:"Try: switch on Ramadan mode →",d2tip:"The whole site changes for iftar season.",
+      d3:"Clinic · Sakina",d3p:"Services with fees, doctor filters, a 7-day appointment picker and payment guide.",d3try:"Try: find a female doctor who speaks Arabic →",d3tip:"Then book her in three steps.",
+      why_k:"Why it works",why_title:"Built to make money, not just to look nice.",
+      o1:"Orders without the app cut",o1p:"Customers build their order on your site and it lands in your WhatsApp with the total. Keep delivery apps for new customers; let regulars order from you directly.",
+      o2:"Three languages, one tap",o2p:"Malay families, Arab tourists and students, expats. Each reads your menu in their own language, with Arabic laid out right to left as it should be.",
+      o3:"Fewer calls, more bookings",o3p:"Customers pick a day and time themselves. You get a tidy WhatsApp message to confirm, not a phone ringing during service.",
+      o4:"Ready for the busy seasons",o4p:"Ramadan, Hari Raya, Chinese New Year, Christmas. Your site switches to the season's offer, then back again.",
+      o5:"Found on Google Maps",o5p:"I set up or tidy your Google Business Profile: hours, photos, menu link, and a simple way to ask happy customers for reviews.",
+      o6:"Fast on any phone, yours to keep",o6p:"Light pages that open quickly on mobile data. Your own domain in your name. No lock-in contract.",
+      pr_k:"Prices",pr_title:"Clear prices. No surprises.",pr_sub:"One-time build fee, then an optional care plan. Domain included for the first year.",
+      pl1:"Starter",pl1for:"A one-page site to get found and contacted.",pl1a:"One page: menu or services, hours, map",pl1b:"WhatsApp button",pl1c:"Two languages",pl1d:"Google Business Profile setup",pl1e:"Live in 5 days",
+      popular:"Most popular",pl2:"Orders &amp; Bookings",pl2for:"For cafés and restaurants that want orders and bookings without app fees.",pl2a:"Up to 6 pages, three languages",pl2b:"WhatsApp order cart with totals",pl2c:"Table booking or QR table menu",pl2d:"Seasonal mode (e.g. Ramadan)",pl2e:"Live in 7 days",
+      pl3:"Clinic",pl3for:"For GP and dental clinics that want appointments, not phone calls.",pl3a:"Services and fees, doctor profiles",pl3b:"Appointment picker on WhatsApp",pl3c:"Three languages",pl3d:"Privacy notice page and consent",pl3e:"Live in 10 days",
+      pl4:"Care plan",pm:"/ month",pl4for:"I keep it running and up to date, so you don't have to.",pl4a:"Hosting, domain and security",pl4b:"Menu and price changes each month",pl4c:"Seasonal switch-overs",pl4d:"Small fixes within 2 working days",pl4e:"Cancel any time",
+      choose:"Start with this",ask:"Ask about it",terms:"Payment: 50% to start, 50% when you're happy and the site goes live. Photography is extra if you need it.",
+      ram_h:"Ramadan 2027 starts around 8 February.",ram_p:"Book by 15 January and your iftar booking page is live before the first fast.",ram_cta:"Reserve my slot",
+      how_k:"How it works",how_title:"From first message to live site.",h1s:"Free mock-up",h1p:"Send me your business name. Within 48 hours you get a homepage design with your name, colours and menu. No payment, no obligation.",h2s:"Say yes",h2p:"Pick a package and pay 50%. Send photos, prices and hours on WhatsApp.",h3s:"Go live",h3p:"I build, you check it on your phone, we fix anything, and it goes live on your domain.",h4s:"Grow",h4p:"I set up Google Maps and a QR code for your counter, and keep things updated on the care plan.",
+      of_title:"See your own website before you pay anything.",of_p:"Tell me a little about your business. I'll design your homepage and send it to you on WhatsApp within 48 hours. If you don't like it, you owe nothing.",
+      f_biz:"Business name",f_type:"Type of business",t_cafe:"Café",t_rest:"Restaurant",t_clinic:"Clinic",t_other:"Other",f_area:"Area",area_ph:"e.g. Bangsar, Cheras, Shah Alam",f_link:"Google Maps or Instagram link",send:"Send on WhatsApp",sent:"WhatsApp is ready with your message. Press send there.",open_whatsapp:"Open WhatsApp →",wa_title:"Free mock-up request",
+      faq_k:"Questions",faq_title:"Owners usually ask",q1:"I'm already on GrabFood. Why do I need this?",a1:"Keep it. Delivery apps bring new customers. Your site lets the regulars who already love you order or book directly, so you keep the full price on those orders.",q2:"Do my customers need to download anything?",a2:"No. It's a normal website. Orders and bookings arrive in the WhatsApp you already use.",q3:"Can I change the menu or prices myself?",a3:"On the care plan, send me the change on WhatsApp and it's done within 2 working days. If you'd rather edit it yourself, I can set that up too.",q4:"Who owns the website and the domain?",a4:"You do. The domain is registered in your business's name, and you get all the files if you ever want to move.",q5:"Do you write the Arabic and Malay?",a5:"Yes, all three languages are included, and you check every word before the site goes live.",
+      foot_demos:"The three demo businesses are fictional."},
+    ar:{studio_t:"مهند لتصميم المواقع",skip:"انتقل إلى المحتوى",studio:"مهند لتصميم المواقع",nav_demos:"النماذج",nav_why:"لماذا ينجح",nav_prices:"الأسعار",nav_faq:"أسئلة",cta_free:"تصميم مجاني",
+      tag1:"مقاهٍ",tag2:"مطاعم",tag3:"عيادات",tag4:"وادي كلانغ",
+      h1:"مواقع تجلب لك <mark>الطلبات والحجوزات والمرضى</mark> عبر واتساب.",lead:"زبائنك يجدونك على خرائط Google، ثم يحتاجون صفحة تجيب عن أسئلتهم وتتيح لهم الطلب أو الحجز بضغطة واحدة، بالعربية أو الإنجليزية أو الملايوية.",
+      cta_free_long:"احصل على تصميم مجاني لنشاطك",cta_demos:"جرّب النماذج الحيّة",p1b:"٣ لغات",p1:"في كل موقع",p2b:"٧ أيام",p2:"من الموافقة حتى الإطلاق",p3b:"٠٪",p3:"عمولة على طلباتك",
+      s1:"الطلب عبر واتساب",s2:"حجز الطاولات والمواعيد",s3:"خرائط Google والتقييمات",s4:"وضع رمضان",s5:"قوائم QR للطاولات",
+      demos_k:"نماذج حيّة",demos_title:"لا تكتفِ بكلامي. جرّب بنفسك.",demos_sub:"هذه مواقع تعمل فعلًا لثلاثة أنشطة غير حقيقية. افتح أحدها على جوالك وجرّب ما سيفعله زبائنك.",
+      d1:"مقهى · دلّة وبن",d1p:"قائمة، حالة «مفتوح الآن»، بطاقة أختام رقمية، وطلبات مباشرة إلى واتساب.",d1try:"جرّب: أضف مشروبين وأرسل الطلب ←",d1tip:"وفيه وضع QR للطلب من الطاولة.",
+      d2:"مطعم · بيت السُّفرة",d2p:"حجز طاولات بالأوقات، حاسبة أسعار للمجموعات، وطلبات استلام وتوصيل.",d2try:"جرّب: فعّل وضع رمضان ←",d2tip:"يتحوّل الموقع كله لموسم الإفطار.",
+      d3:"عيادة · سكينة",d3p:"خدمات بأسعارها، تصفية الأطباء، اختيار موعد خلال ٧ أيام، ودليل الدفع.",d3try:"جرّب: ابحث عن طبيبة تتحدث العربية ←",d3tip:"ثم احجز معها في ثلاث خطوات.",
+      why_k:"لماذا ينجح",why_title:"مصمّم ليجلب لك المال، لا ليبدو جميلًا فقط.",
+      o1:"طلبات بدون عمولة التطبيقات",o1p:"يكوّن الزبون طلبه على موقعك فيصلك على واتساب مع المجموع. أبقِ تطبيقات التوصيل للزبائن الجدد، ودع زبائنك الدائمين يطلبون منك مباشرة.",
+      o2:"ثلاث لغات بضغطة",o2p:"العائلات الماليزية، السياح والطلاب العرب، والمقيمون الأجانب. كلٌّ يقرأ قائمتك بلغته، والعربية من اليمين إلى اليسار كما يجب.",
+      o3:"مكالمات أقل وحجوزات أكثر",o3p:"يختار الزبون اليوم والوقت بنفسه، وتصلك رسالة واتساب مرتّبة لتؤكدها، بدل هاتف يرنّ وقت الذروة.",
+      o4:"جاهز للمواسم",o4p:"رمضان، العيد، رأس السنة الصينية، الكريسماس. يتحوّل موقعك لعرض الموسم ثم يعود.",
+      o5:"ظاهر على خرائط Google",o5p:"أجهّز ملفك التجاري على Google أو أرتّبه: ساعات العمل، الصور، رابط القائمة، وطريقة بسيطة لطلب التقييمات من الزبائن الراضين.",
+      o6:"سريع على أي جوال، وملكك",o6p:"صفحات خفيفة تفتح بسرعة على بيانات الجوال. نطاق باسمك. بلا عقود تقيّدك.",
+      pr_k:"الأسعار",pr_title:"أسعار واضحة بلا مفاجآت.",pr_sub:"رسوم إنشاء لمرة واحدة، ثم خطة رعاية اختيارية. النطاق مشمول للسنة الأولى.",
+      pl1:"البداية",pl1for:"موقع من صفحة واحدة ليجدك الناس ويتواصلوا معك.",pl1a:"صفحة واحدة: القائمة أو الخدمات، الساعات، الخريطة",pl1b:"زر واتساب",pl1c:"لغتان",pl1d:"إعداد ملفك على Google",pl1e:"جاهز خلال ٥ أيام",
+      popular:"الأكثر طلبًا",pl2:"الطلبات والحجوزات",pl2for:"للمقاهي والمطاعم التي تريد الطلبات والحجوزات بلا عمولات.",pl2a:"حتى ٦ صفحات بثلاث لغات",pl2b:"سلة طلبات عبر واتساب مع المجموع",pl2c:"حجز الطاولات أو قائمة QR",pl2d:"وضع المواسم (مثل رمضان)",pl2e:"جاهز خلال ٧ أيام",
+      pl3:"العيادات",pl3for:"لعيادات الطب العام والأسنان التي تريد مواعيد لا مكالمات.",pl3a:"الخدمات والأسعار وملفات الأطباء",pl3b:"اختيار المواعيد عبر واتساب",pl3c:"ثلاث لغات",pl3d:"صفحة الخصوصية والموافقة",pl3e:"جاهز خلال ١٠ أيام",
+      pl4:"خطة الرعاية",pm:"/ شهريًا",pl4for:"أُبقي موقعك يعمل ومحدّثًا، دون أن تنشغل به.",pl4a:"الاستضافة والنطاق والحماية",pl4b:"تعديل القائمة والأسعار كل شهر",pl4c:"التحويل بين المواسم",pl4d:"إصلاحات بسيطة خلال يومي عمل",pl4e:"إلغاء في أي وقت",
+      choose:"ابدأ بهذه",ask:"اسأل عنها",terms:"الدفع: ٥٠٪ عند البدء و٥٠٪ عند رضاك وإطلاق الموقع. التصوير برسوم إضافية إن احتجته.",
+      ram_h:"رمضان ٢٠٢٧ يبدأ تقريبًا في ٨ فبراير.",ram_p:"احجز قبل ١٥ يناير وتكون صفحة حجز الإفطار جاهزة قبل أول يوم صيام.",ram_cta:"احجز موعدي",
+      how_k:"كيف نعمل",how_title:"من أول رسالة حتى إطلاق الموقع.",h1s:"تصميم مجاني",h1p:"أرسل لي اسم نشاطك، وخلال ٤٨ ساعة تصلك واجهة بموقعك باسمك وألوانك وقائمتك. بلا دفع وبلا التزام.",h2s:"وافق",h2p:"اختر الباقة وادفع ٥٠٪، وأرسل الصور والأسعار والساعات على واتساب.",h3s:"الإطلاق",h3p:"أبني الموقع، تراجعه على جوالك، نعدّل ما يلزم، ثم يُطلق على نطاقك.",h4s:"النمو",h4p:"أجهّز خرائط Google ورمز QR للكاشير، وأحدّث الموقع ضمن خطة الرعاية.",
+      of_title:"شاهد موقعك قبل أن تدفع أي شيء.",of_p:"أخبرني قليلًا عن نشاطك، وسأصمّم واجهة موقعك وأرسلها لك على واتساب خلال ٤٨ ساعة. إن لم تعجبك، لا تدفع شيئًا.",
+      f_biz:"اسم النشاط",f_type:"نوع النشاط",t_cafe:"مقهى",t_rest:"مطعم",t_clinic:"عيادة",t_other:"غير ذلك",f_area:"المنطقة",area_ph:"مثل: بنغسار، تشيراس، شاه علم",f_link:"رابط خرائط Google أو إنستغرام",send:"أرسل عبر واتساب",sent:"واتساب جاهز وفيه رسالتك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_title:"طلب تصميم مجاني",
+      faq_k:"أسئلة",faq_title:"يسأل أصحاب الأنشطة عادةً",q1:"أنا موجود على GrabFood، فلماذا أحتاج هذا؟",a1:"احتفظ به. تطبيقات التوصيل تجلب زبائن جددًا، وموقعك يتيح لزبائنك الدائمين الطلب أو الحجز منك مباشرة، فتحتفظ بكامل السعر في تلك الطلبات.",q2:"هل يحتاج زبائني لتحميل أي تطبيق؟",a2:"لا. إنه موقع عادي، والطلبات والحجوزات تصل إلى واتساب الذي تستخدمه أصلًا.",q3:"هل أستطيع تغيير القائمة أو الأسعار بنفسي؟",a3:"ضمن خطة الرعاية، أرسل لي التعديل على واتساب ويُنفّذ خلال يومي عمل. وإن أردت التعديل بنفسك، أجهّز لك ذلك أيضًا.",q4:"من يملك الموقع والنطاق؟",a4:"أنت. النطاق يُسجّل باسم نشاطك، وتحصل على كل الملفات إن أردت الانتقال يومًا.",q5:"هل تكتب النصوص العربية والملايوية؟",a5:"نعم، اللغات الثلاث مشمولة، وتراجع كل كلمة قبل الإطلاق.",
+      foot_demos:"الأنشطة الثلاثة في النماذج غير حقيقية."},
+    ms:{studio_t:"Mohannad Web Studio",skip:"Langkau ke kandungan",studio:"Mohannad Web Studio",nav_demos:"Demo",nav_why:"Kenapa berkesan",nav_prices:"Harga",nav_faq:"Soalan",cta_free:"Reka bentuk percuma",
+      tag1:"Kafe",tag2:"Restoran",tag3:"Klinik",tag4:"Lembah Klang",
+      h1:"Laman web yang membawa <mark>pesanan, tempahan dan pesakit</mark> melalui WhatsApp.",lead:"Pelanggan menjumpai anda di Google Maps. Kemudian mereka perlukan halaman yang menjawab soalan mereka dan membolehkan mereka memesan, menempah atau membuat temujanji dengan satu tekan, dalam bahasa Melayu, Inggeris atau Arab.",
+      cta_free_long:"Dapatkan reka bentuk percuma untuk perniagaan anda",cta_demos:"Cuba demo langsung",p1b:"3 bahasa",p1:"di setiap laman",p2b:"7 hari",p2:"dari setuju hingga siap",p3b:"0%",p3:"komisen atas pesanan anda",
+      s1:"Pesanan WhatsApp",s2:"Tempahan meja &amp; temujanji",s3:"Google Maps &amp; ulasan",s4:"Mod Ramadan",s5:"Menu QR di meja",
+      demos_k:"Demo langsung",demos_title:"Jangan percaya cakap saya sahaja. Cuba sendiri.",demos_sub:"Ini laman yang berfungsi untuk tiga perniagaan rekaan. Buka di telefon dan cuba apa yang pelanggan anda akan buat.",
+      d1:"Kafe · Dalla &amp; Bean",d1p:"Menu, status “dibuka sekarang”, kad cop digital, dan pesanan terus ke WhatsApp.",d1try:"Cuba: tambah dua minuman dan hantar pesanan →",d1tip:"Ada juga mod QR untuk memesan dari meja.",
+      d2:"Restoran · Bayt Sufra",d2p:"Tempahan meja dengan masa, kalkulator harga menu kumpulan, pesanan ambil sendiri dan penghantaran.",d2try:"Cuba: hidupkan mod Ramadan →",d2tip:"Seluruh laman bertukar untuk musim iftar.",
+      d3:"Klinik · Sakina",d3p:"Perkhidmatan dengan caj, penapis doktor, pemilih temujanji 7 hari dan panduan bayaran.",d3try:"Cuba: cari doktor wanita yang berbahasa Arab →",d3tip:"Kemudian tempah dalam tiga langkah.",
+      why_k:"Kenapa berkesan",why_title:"Dibina untuk menjana wang, bukan sekadar cantik.",
+      o1:"Pesanan tanpa potongan aplikasi",o1p:"Pelanggan membuat pesanan di laman anda dan ia sampai ke WhatsApp anda bersama jumlahnya. Kekalkan aplikasi penghantaran untuk pelanggan baharu; biar pelanggan tetap memesan terus daripada anda.",
+      o2:"Tiga bahasa, satu tekan",o2p:"Keluarga Melayu, pelancong dan pelajar Arab, ekspatriat. Setiap orang membaca menu dalam bahasa sendiri, dengan bahasa Arab dari kanan ke kiri seperti sepatutnya.",
+      o3:"Kurang panggilan, lebih tempahan",o3p:"Pelanggan memilih hari dan masa sendiri. Anda terima mesej WhatsApp yang kemas untuk disahkan, bukan telefon berdering ketika sibuk.",
+      o4:"Sedia untuk musim sibuk",o4p:"Ramadan, Hari Raya, Tahun Baru Cina, Krismas. Laman anda bertukar kepada tawaran musim itu, kemudian kembali seperti biasa.",
+      o5:"Mudah dijumpai di Google Maps",o5p:"Saya sediakan atau kemaskan Profil Perniagaan Google anda: waktu, gambar, pautan menu, dan cara mudah meminta ulasan daripada pelanggan yang gembira.",
+      o6:"Laju di mana-mana telefon, milik anda",o6p:"Halaman ringan yang cepat dibuka dengan data mudah alih. Domain atas nama anda. Tiada kontrak mengikat.",
+      pr_k:"Harga",pr_title:"Harga jelas. Tiada kejutan.",pr_sub:"Bayaran pembinaan sekali sahaja, kemudian pelan penjagaan pilihan. Domain termasuk untuk tahun pertama.",
+      pl1:"Permulaan",pl1for:"Laman satu halaman supaya anda dijumpai dan dihubungi.",pl1a:"Satu halaman: menu atau perkhidmatan, waktu, peta",pl1b:"Butang WhatsApp",pl1c:"Dua bahasa",pl1d:"Persediaan Profil Perniagaan Google",pl1e:"Siap dalam 5 hari",
+      popular:"Paling popular",pl2:"Pesanan &amp; Tempahan",pl2for:"Untuk kafe dan restoran yang mahukan pesanan dan tempahan tanpa caj aplikasi.",pl2a:"Sehingga 6 halaman, tiga bahasa",pl2b:"Troli pesanan WhatsApp dengan jumlah",pl2c:"Tempahan meja atau menu QR",pl2d:"Mod musim (cth. Ramadan)",pl2e:"Siap dalam 7 hari",
+      pl3:"Klinik",pl3for:"Untuk klinik am dan pergigian yang mahukan temujanji, bukan panggilan telefon.",pl3a:"Perkhidmatan dan caj, profil doktor",pl3b:"Pemilih temujanji melalui WhatsApp",pl3c:"Tiga bahasa",pl3d:"Halaman notis privasi dan persetujuan",pl3e:"Siap dalam 10 hari",
+      pl4:"Pelan penjagaan",pm:"/ bulan",pl4for:"Saya pastikan laman anda berjalan dan dikemas kini.",pl4a:"Hosting, domain dan keselamatan",pl4b:"Perubahan menu dan harga setiap bulan",pl4c:"Pertukaran musim",pl4d:"Pembaikan kecil dalam 2 hari bekerja",pl4e:"Batal bila-bila masa",
+      choose:"Mula dengan ini",ask:"Tanya tentangnya",terms:"Bayaran: 50% untuk mula, 50% apabila anda berpuas hati dan laman dilancarkan. Fotografi dikenakan caj tambahan jika perlu.",
+      ram_h:"Ramadan 2027 bermula sekitar 8 Februari.",ram_p:"Tempah sebelum 15 Januari dan halaman tempahan iftar anda siap sebelum hari pertama puasa.",ram_cta:"Tempah slot saya",
+      how_k:"Cara ia berfungsi",how_title:"Dari mesej pertama hingga laman dilancarkan.",h1s:"Reka bentuk percuma",h1p:"Hantar nama perniagaan anda. Dalam 48 jam anda terima reka bentuk halaman utama dengan nama, warna dan menu anda. Tiada bayaran, tiada komitmen.",h2s:"Setuju",h2p:"Pilih pakej dan bayar 50%. Hantar gambar, harga dan waktu operasi melalui WhatsApp.",h3s:"Lancar",h3p:"Saya bina, anda semak di telefon, kita betulkan apa-apa, dan laman dilancarkan di domain anda.",h4s:"Berkembang",h4p:"Saya sediakan Google Maps dan kod QR untuk kaunter anda, dan kemas kini laman melalui pelan penjagaan.",
+      of_title:"Lihat laman web anda sendiri sebelum membayar apa-apa.",of_p:"Ceritakan sedikit tentang perniagaan anda. Saya akan reka halaman utama anda dan hantar melalui WhatsApp dalam 48 jam. Jika tidak suka, anda tidak berhutang apa-apa.",
+      f_biz:"Nama perniagaan",f_type:"Jenis perniagaan",t_cafe:"Kafe",t_rest:"Restoran",t_clinic:"Klinik",t_other:"Lain-lain",f_area:"Kawasan",area_ph:"cth. Bangsar, Cheras, Shah Alam",f_link:"Pautan Google Maps atau Instagram",send:"Hantar melalui WhatsApp",sent:"WhatsApp sedia dengan mesej anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_title:"Permintaan reka bentuk percuma",
+      faq_k:"Soalan",faq_title:"Soalan lazim pemilik perniagaan",q1:"Saya sudah ada GrabFood. Kenapa perlu ini?",a1:"Kekalkannya. Aplikasi penghantaran membawa pelanggan baharu. Laman anda membolehkan pelanggan tetap memesan atau menempah terus, jadi anda simpan harga penuh untuk pesanan itu.",q2:"Perlukah pelanggan saya muat turun apa-apa?",a2:"Tidak. Ia laman web biasa. Pesanan dan tempahan sampai ke WhatsApp yang anda sudah guna.",q3:"Bolehkah saya ubah menu atau harga sendiri?",a3:"Dengan pelan penjagaan, hantar perubahan melalui WhatsApp dan ia siap dalam 2 hari bekerja. Jika mahu ubah sendiri, saya boleh sediakan juga.",q4:"Siapa pemilik laman web dan domain?",a4:"Anda. Domain didaftarkan atas nama perniagaan anda, dan anda dapat semua fail jika mahu berpindah.",q5:"Adakah anda tulis teks Arab dan Melayu?",a5:"Ya, ketiga-tiga bahasa termasuk, dan anda semak setiap perkataan sebelum laman dilancarkan.",
+      foot_demos:"Tiga perniagaan demo ini adalah rekaan."}
+  }
+};
+</script>
+<script src="shared/kit.js"></script>
 </body>
 </html>
