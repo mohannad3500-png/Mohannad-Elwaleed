@@ -1,0 +1,209 @@
+<title>Poko &amp; Tiki Growth Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* Layout: one readable column, a sticky progress strip, checklist cards for Studio tasks, collapsible playlists. */
+:root {
+  --bg: #F3F7FD; --surface: #FFFFFF; --ink: #2E1D4A; --muted: #6A6283; --line: #DCE3F0;
+  --poko: #3F7FDB; --tiki: #F6C531; --pink: #E8458B; --ok: #2E9D6A; --warn: #C9861A;
+  --display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+  --body: "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #161226; --surface: #221C38; --ink: #F1ECFF; --muted: #B3A9CF; --line: #3A3157;
+  --poko: #79A9F5; --tiki: #F6CF55; --pink: #FF77AE; --ok: #5CCB97; --warn: #E8AE4E; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #161226; --surface: #221C38; --ink: #F1ECFF; --muted: #B3A9CF; --line: #3A3157;
+  --poko: #79A9F5; --tiki: #F6CF55; --pink: #FF77AE; --ok: #5CCB97; --warn: #E8AE4E; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 64px }
+.wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px }
+h1, h2, h3 { font-family: var(--display); line-height: 1.15; text-wrap: balance; margin: 0 }
+h1 { font-size: clamp(2rem, 6vw, 2.9rem); font-weight: 700 }
+h2 { font-size: 1.55rem; font-weight: 600; display: flex; align-items: baseline; gap: 10px }
+h2 small { font-family: var(--body); font-size: .85rem; color: var(--muted); font-weight: 600 }
+h3 { font-size: 1.1rem; font-weight: 600 }
+p { margin: 0 }
+.lead { color: var(--muted); font-size: 1.08rem; max-width: 62ch }
+header { padding-top: 40px; display: flex; flex-direction: column; gap: 14px }
+.eyebrow { font-family: var(--display); color: var(--pink); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; font-size: .85rem }
+.progress { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding: 10px 0; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--line) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+.bar { flex: 1; height: 12px; border-radius: 99px; background: var(--line); overflow: hidden }
+.bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--poko), var(--pink)); transition: width .3s }
+.progress b { font-family: var(--display); font-variant-numeric: tabular-nums; min-width: 4.5ch; text-align: right }
+section { display: flex; flex-direction: column; gap: 16px }
+.tasks { display: flex; flex-direction: column; gap: 10px }
+.task { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; grid-template-columns: 28px 1fr; gap: 12px; align-items: start }
+.task input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--ok); cursor: pointer }
+.task label { cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0 }
+.task .where { font-size: .9rem; color: var(--muted) }
+.task .why { font-size: .92rem }
+.task.done { opacity: .62 }
+.task.done label > strong { text-decoration: line-through; text-decoration-thickness: 2px }
+code, .path { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: .86em; background: var(--line); padding: 1px 6px; border-radius: 6px; overflow-wrap: anywhere }
+.cal { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; background: var(--surface) }
+table { border-collapse: collapse; width: 100%; min-width: 480px; font-variant-numeric: tabular-nums }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font-family: var(--display); font-weight: 600; font-size: .9rem; color: var(--muted) }
+tr:last-child td { border-bottom: 0 }
+.chip { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 10px; border-radius: 99px; white-space: nowrap }
+.c-story { background: color-mix(in srgb, var(--poko) 18%, transparent); color: var(--poko) }
+.c-song { background: color-mix(in srgb, var(--pink) 18%, transparent); color: var(--pink) }
+.c-long { background: color-mix(in srgb, var(--tiki) 28%, transparent); color: var(--ink) }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px }
+summary { cursor: pointer; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: var(--display); font-weight: 600; font-size: 1.05rem; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary .n { font-family: var(--body); font-size: .85rem; color: var(--muted); font-weight: 700 }
+.pl { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 12px }
+.pl ol { margin: 0; padding-left: 1.6em; columns: 2 220px; column-gap: 28px; font-size: .93rem }
+.pl ol li { break-inside: avoid }
+.copyrow { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+button { font: 600 .88rem var(--body); border: 2px solid var(--ink); background: var(--surface); color: var(--ink); border-radius: 99px; padding: 6px 14px; cursor: pointer }
+button:hover { background: var(--tiki); color: #2E1D4A }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px }
+.plist { display: flex; flex-direction: column; gap: 10px }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0 }
+.card ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; font-size: .95rem }
+.avoid { border-left: 6px solid var(--warn) }
+.note { background: color-mix(in srgb, var(--tiki) 22%, var(--surface)); border-radius: 14px; padding: 16px 18px; font-size: .97rem }
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 8px 18px; border-radius: 99px; font-weight: 700; opacity: 0; transition: opacity .2s; pointer-events: none }
+.toast.show { opacity: 1 }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Poko &amp; Tiki · Kids Stories</span>
+    <h1>Growth plan for the channel</h1>
+    <p class="lead">Everything that can be automated is already scheduled: a story every day at 5 pm, sing-along songs, long compilations and two one-hour seasons. These are the jobs only you can do in YouTube Studio, plus the playlists ready to paste.</p>
+  </header>
+
+  <div class="progress" aria-live="polite"><span>Studio jobs done</span><div class="bar"><i id="barfill"></i></div><b id="count">0 / 0</b></div>
+
+  <section>
+    <h2>1. Set up YouTube Studio <small>about 1 hour, once</small></h2>
+    <div class="tasks" id="tasks"></div>
+  </section>
+
+  <section>
+    <h2>2. Make these 7 playlists <small>add each video when it goes live</small></h2>
+    <p>Playlists keep children watching one story after another, which is one of the strongest signals YouTube uses for kids' channels. Copy each name and description into <span class="path">Studio → Content → Playlists → New playlist</span>.</p>
+    <div class="plist" id="playlists"></div>
+  </section>
+
+  <section>
+    <h2>3. What is already scheduled</h2>
+    <div class="cal"><table>
+      <thead><tr><th>When (MYT)</th><th>What</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Every day, 5:00 pm</td><td>A new story Short, episodes 2 to 200, until 6 July 2027</td><td><span class="chip c-story">Short</span></td></tr>
+        <tr><td>Every 11 days or so</td><td>A 10-story compilation (20 in total)</td><td><span class="chip c-long">Long</span></td></tr>
+        <tr><td>6, 10, 13, 17, 20, 24 Dec, 10:00 am</td><td>Six sing-along songs: theme song, teeth, hands, counting, colours, road safety</td><td><span class="chip c-song">Song</span></td></tr>
+        <tr><td>27 Dec, 10:00 am</td><td>All six songs in one video</td><td><span class="chip c-long">Long</span></td></tr>
+        <tr><td>2 Jan 2027, 5:00 pm</td><td>Season 1: stories 1 to 100, 79 minutes</td><td><span class="chip c-long">Long</span></td></tr>
+        <tr><td>9 Jan 2027, 5:00 pm</td><td>Season 2: stories 101 to 200, 73 minutes</td><td><span class="chip c-long">Long</span></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>4. Every week <small>15 minutes</small></h2>
+    <div class="cols">
+      <div class="card"><h3>Look at</h3><ul>
+        <li>Shorts: <b>Viewed vs swiped away</b>. Above 70% viewed is strong.</li>
+        <li>Long videos: <b>average view duration</b> and <b>returning viewers</b>.</li>
+        <li>Which topics get the most views: safety, songs, feelings or learning.</li>
+      </ul></div>
+      <div class="card"><h3>Then</h3><ul>
+        <li>Tell Claude your top 3 videos. More of what works gets made.</li>
+        <li>Add new uploads to their playlists.</li>
+        <li>Set the <b>Related video</b> on new Shorts, where Studio allows it.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Never do these</h2>
+    <div class="card avoid"><ul>
+      <li>Buying views, subscribers or "sub for sub" swaps. YouTube removes them and can end the channel.</li>
+      <li>Thumbnails or titles that promise something the video does not show.</li>
+      <li>Switching videos to "not made for kids" to get comments or better ads. That breaks the law in many countries (COPPA) and YouTube enforces it.</li>
+      <li>Re-uploading other creators' cartoons or songs.</li>
+    </ul></div>
+  </section>
+
+  <p class="note">An honest note: no plan can promise a channel goes viral. What this setup does is give YouTube a steady stream of useful, safe videos, organised so children keep watching. Real growth comes from watching the numbers each week and making more of what children actually choose.</p>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const TASKS = [
+  ["Set the whole channel to Made for Kids", "Studio → Settings → Channel → Advanced settings → \"Yes, set this channel as made for kids\"", "Required by law for children's videos, and it makes the videos eligible for the YouTube Kids app."],
+  ["Set upload defaults", "Studio → Settings → Upload defaults: category Education, language English, licence Standard", "Every new video gets the right category without extra work."],
+  ["Set a channel trailer", "Studio → Customisation → Layout → Channel trailer: The Poko & Tiki Song (from 6 Dec)", "New visitors hear the theme song first; it is short and shows what the channel is."],
+  ["Add homepage sections", "Studio → Customisation → Layout → Add section: Sing-Along Songs, Safety Stories, Learning Fun, Long videos", "Parents browsing the channel page find a long playlist to put on, not a wall of single Shorts."],
+  ["Link each Short to a long video", "Studio → Content → Shorts → a Short → Related video: the compilation or season it belongs to (if Studio offers it for made-for-kids Shorts)", "A child who likes one Short gets one tap to a 10-minute or 1-hour video."],
+  ["Add your channel links and contact email", "Studio → Customisation → Basic info → Links and Contact info", "Brands and schools can reach you once the channel grows."],
+  ["Turn on monetisation when eligible", "Studio → Earn: needs 1,000 subscribers plus 4,000 public watch hours in 12 months, or 10 million Shorts views in 90 days", "The one-hour seasons and compilations are what build the watch hours."],
+];
+const PL = {"Safety Stories": ["What To Do If You Get Lost", "How To Cross the Road Safely", "Fire Safety for Kids", "Say NO to Strangers", "Hot Sunny Day Safety", "Water Safety at the Beach", "Thunderstorm Safety for Kids", "Wear Your Helmet!", "Tell a Grown-Up When You're Hurt", "Medicine Is Not Candy", "Hot Stove Safety", "Buckle Up!", "Scissors Safety", "Don't Touch the Plug!", "Rainy Day Safety", "Mosquito Safety for Kids", "Climbing Safely", "Surprises vs Secrets", "Don't Open the Door!", "Hold Hands in the Car Park", "Walk, Don't Run by the Pool!", "Cleaning Bottles Are Not Drinks!", "Matches Are Not Toys!", "Keep Small Things Out of Your Mouth!", "Escalator Safety for Kids", "Swing Safety", "Walk on the Pavement", "Food Allergies", "Staying Safe Online", "Hazy Day Safety", "Flying a Kite Safely", "School Bus Safety", "Stray Dog Safety for Kids", "Kitchen Knife Safety for Kids", "Window and Balcony Safety", "Hot Drink Safety", "Fire Drill at School", "Hide and Seek Safety", "Learn Your Grown-Up's Phone Number", "Learning to Swim", "Door Safety for Kids", "Poko's Safety Quiz", "Saying No to a Dare", "A Day at the Beach", "Riding the Train", "Fireworks Safety for Kids", "Lost and Found Teddy", "Lift Safety for Kids"], "Healthy Habits": ["Wash Your Hands!", "Brush Your Teeth Before Bed", "Going to the Doctor", "Eat Your Vegetables!", "Morning Routine for Kids", "Cover Your Sneeze!", "Why Sleep Is Important", "Visiting the Dentist", "Screen Time Breaks", "Healthy Snacks for Kids", "Poko's Wobbly Tooth", "Potty Time!", "Bath Time!", "Getting a Shot", "Staying Home When You're Sick", "Let's Exercise With Poko!", "Drink Water Every Day!", "Chew Your Food Slowly", "Getting Dressed by Myself", "Calm Yoga for Kids", "Don't Waste Food", "Haircut Time", "Sleepover at Grandma's", "Family Dinner Together", "Healthy Lunch Box", "A Healthy Plate for Kids", "Picnic in the Park", "Visiting the Farm", "Trying New Food", "Listen to Your Body"], "Manners & Kindness": ["Saying Sorry", "Sharing Is Fun!", "Please and Thank You", "Tidy Up Your Toys", "Always Tell the Truth", "Making a New Friend", "Don't Litter!", "Wait Your Turn", "Save Water!", "Helping at Home", "Be a Good Sport", "Ask Before You Borrow", "Say Excuse Me!", "Thank You, Helpers!", "Stand Up for a Friend", "First Day of School", "Look After Your Things", "Greeting Grandma", "Helping a Neighbour", "Sharing With Neighbours", "Waiting Patiently", "Use Kind Words", "It's Okay to Ask for Help", "Good Listening", "Saying Thank You for Dinner", "Hands Are Not for Hitting", "Including Everyone", "Keeping Promises", "Knock Before You Enter", "Inside Voice, Outside Voice", "Waiting in Line", "Table Manners for Kids", "Being a Good Guest", "Holding the Door for Others", "Save Electricity!", "Poko's Birthday Party", "Making a Gift for a Friend", "Playing With the Baby", "Saying I Love You", "Raise Your Hand!", "Helping a Classmate", "Helping Grandpa Carry the Shopping", "Saying Hello to Someone New", "Being Fair", "Don't Laugh When Someone Falls", "Writing Thank You Notes", "Helping Mama Cook", "Being Patient With Little Ones", "The Kindness Chain", "The Gratitude Jar", "Chores Are for Everyone"], "Feelings": ["When You Feel Angry", "Scared of the Dark?", "Never Give Up!", "It's Okay to Feel Sad", "Everyone Is Special", "Feeling Jealous", "Making Mistakes Is Okay", "Missing Mama at School", "Cheering Up a Friend", "Bad Dreams", "Name Your Feelings", "Forgiving a Friend", "When a Friend Moves Away", "Sports Day", "The Sandcastle and the Waves", "Look What I Can Do!", "When Plans Change"], "Learning Fun": ["Be Gentle With Animals", "Learn Your Address!", "Plant a Seed!", "Learn Colours With Poko!", "Count to 10 With Poko!", "Learn Shapes With Poko!", "Opposites With Poko!", "Learn Parts of the Body With Poko!", "The Five Senses for Kids", "Animal Sounds With Poko!", "Learn Fruit Names With Poko!", "Things That Go!", "Weather Words for Kids", "Days of the Week for Kids", "How a Caterpillar Becomes a Butterfly", "Count Down From 10 With Poko!", "More Opposites With Poko!", "Where Does Rain Come From?", "Taking Care of a Pet", "Visiting the Library", "Bees Are Helpers", "Beach Clean-Up", "Be Gentle With Little Bugs", "Camping in the Garden", "Sink or Float?", "Ocean Friends", "Leave the Flowers for Everyone", "The Night Sky for Kids", "Count the Ducks 1 to 5", "Learn More Colours With Poko!", "Morning, Afternoon and Night", "Where Do Animals Live?", "Position Words for Kids", "Dress for the Weather", "Sounds Around Us", "What Do You Want to Be When You Grow Up?", "Count to 5 With Poko's Toys", "Plant a Tree!"], "Family, School & Friends": ["Happy New Year!", "Poko Becomes a Big Brother", "Rainy Day Fun", "Grandpa's Stories", "Saving Money in a Piggy Bank", "Show and Tell", "Pack Your School Bag", "Teamwork Makes the Dream Work", "Making Up After a Fight", "Following Instructions", "We All Like Different Things", "Going on a Plane", "At the Supermarket", "Making a Card for Mama", "Make a Toy From a Box", "Poko's 200th Story Party!"]};
+const DESC = {
+  "Safety Stories": "Short cartoon stories that teach children aged 4 to 7 how to stay safe: crossing the road, strangers, fire, water, getting lost and more.",
+  "Healthy Habits": "Poko and Tiki learn healthy habits: brushing teeth, washing hands, sleep, healthy food, exercise and visiting the doctor.",
+  "Manners & Kindness": "Stories about sharing, saying sorry, please and thank you, helping others and being a good friend, for children aged 4 to 7.",
+  "Feelings": "Gentle stories that help little ones name and handle big feelings: anger, sadness, fear, jealousy and worry.",
+  "Learning Fun": "Learn colours, numbers, shapes, opposites, animals, weather and nature with Poko the little blue bear and Tiki the bird.",
+  "Family, School & Friends": "Everyday adventures at home, at school and with friends: new siblings, show and tell, teamwork and celebrations.",
+  "Sing-Along Songs": "Sing along with Poko and Tiki! Original songs about brushing teeth, washing hands, counting, colours and road safety, with lyrics on screen.",
+};
+PL["Sing-Along Songs"] = ["The Poko & Tiki Song", "The Brush Your Teeth Song", "The Wash Your Hands Song", "The Counting Song: 1 to 10", "The Colours Song", "Stop, Look and Listen: Road Safety Song", "Poko & Tiki Sing Along Songs (all 6)"];
+
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k) || "null") } catch { return null } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
+const done = new Set(store.get("pt-done") || []);
+const tasksEl = document.getElementById("tasks");
+function refresh() {
+  const n = TASKS.filter((_, i) => done.has(i)).length;
+  document.getElementById("count").textContent = `${n} / ${TASKS.length}`;
+  document.getElementById("barfill").style.width = `${(n / TASKS.length) * 100}%`;
+}
+TASKS.forEach(([what, where, why], i) => {
+  const row = document.createElement("div"); row.className = "task" + (done.has(i) ? " done" : "");
+  row.innerHTML = `<input type="checkbox" id="t${i}" ${done.has(i) ? "checked" : ""}><label for="t${i}"><strong></strong><span class="where"></span><span class="why"></span></label>`;
+  row.querySelector("strong").textContent = what; row.querySelector(".where").textContent = where; row.querySelector(".why").textContent = why;
+  row.querySelector("input").addEventListener("change", (e) => {
+    e.target.checked ? done.add(i) : done.delete(i); row.classList.toggle("done", e.target.checked);
+    store.set("pt-done", [...done]); refresh();
+  });
+  tasksEl.appendChild(row);
+});
+refresh();
+
+const toast = document.getElementById("toast");
+function copy(text, label, btn) {
+  const ok = () => { toast.textContent = `Copied ${label}`; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 1400) };
+  if (navigator.clipboard) navigator.clipboard.writeText(text).then(ok).catch(() => fallback(text, ok)); else fallback(text, ok);
+}
+function fallback(text, ok) {
+  const t = document.createElement("textarea"); t.value = text; document.body.appendChild(t); t.select();
+  try { document.execCommand("copy"); ok() } catch {} t.remove();
+}
+const plEl = document.getElementById("playlists");
+const order = ["Sing-Along Songs", "Safety Stories", "Healthy Habits", "Manners & Kindness", "Feelings", "Learning Fun", "Family, School & Friends"];
+order.forEach((name, k) => {
+  const items = PL[name] || [];
+  const title = `Poko & Tiki ${name} for Kids`;
+  const d = document.createElement("details");
+  d.innerHTML = `<summary><span></span><span class="n">${items.length} videos</span></summary><div class="pl"><p class="desc"></p><div class="copyrow"><button type="button" class="c1">Copy name</button><button type="button" class="c2">Copy description</button></div><ol></ol></div>`;
+  d.querySelector("summary span").textContent = title;
+  d.querySelector(".desc").textContent = DESC[name];
+  d.querySelector(".c1").addEventListener("click", () => copy(title, "playlist name"));
+  d.querySelector(".c2").addEventListener("click", () => copy(DESC[name], "description"));
+  const ol = d.querySelector("ol"); items.forEach((t) => { const li = document.createElement("li"); li.textContent = t; ol.appendChild(li) });
+  plEl.appendChild(d);
+});
+</script>
