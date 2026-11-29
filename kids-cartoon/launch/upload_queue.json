@@ -1,1004 +1,1515 @@
 {
- "about": "YouTube drafts waiting to be sent through vidIQ, in order. The free plan allows 3 per day, so each upload day publishes the first 3 entries with done=false, then marks them done.",
+ "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done.",
  "items": [
+  {
+   "label": "ep05",
+   "postId": "904e931a-b879-401a-9a44-92e0c7b9483d",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-03",
+   "done": false
+  },
+  {
+   "label": "ep06",
+   "postId": "0b877902-c90e-4913-8cfc-fdb057a67799",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-04",
+   "done": false
+  },
+  {
+   "label": "compilation_1",
+   "postId": "11f9ca99-d2c0-4730-bd80-0426868ed4d4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-05",
+   "done": false
+  },
+  {
+   "label": "ep07",
+   "postId": "461445e9-0a27-404e-93b3-76bc5239ce3b",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-06",
+   "done": false
+  },
+  {
+   "label": "ep08",
+   "postId": "c2883b07-f367-4200-9d22-35d7d60dca14",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-07",
+   "done": false
+  },
+  {
+   "label": "ep09",
+   "postId": "19c6b254-ba64-42fb-80cd-67273968d1ad",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-08",
+   "done": false
+  },
+  {
+   "label": "ep10",
+   "postId": "0d2af65c-2203-45d5-9c3f-91127b2af2c1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-09",
+   "done": false
+  },
+  {
+   "label": "ep11",
+   "postId": "a41b1760-230e-43ad-b56c-6fa00e58e8be",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-10",
+   "done": false
+  },
+  {
+   "label": "ep12",
+   "postId": "31ca3d3c-8f50-4fca-87c4-ce75ab0bd79f",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-11",
+   "done": false
+  },
+  {
+   "label": "ep13",
+   "postId": "981e2e26-7752-4060-b3f9-6c558b433be5",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-12",
+   "done": false
+  },
+  {
+   "label": "ep14",
+   "postId": "44fd6e8a-4839-4bf5-80b1-3c365e596b1d",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-13",
+   "done": false
+  },
+  {
+   "label": "ep15",
+   "postId": "dfd34be2-eddc-4b52-91e1-b9aae81e35cf",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-14",
+   "done": false
+  },
+  {
+   "label": "compilation_2",
+   "postId": "420aa06c-8b5a-456a-9042-fc30f0743a13",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-15",
+   "done": false
+  },
+  {
+   "label": "ep16",
+   "postId": "a5d490d0-229f-4ebd-a474-a4b99c278039",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-16",
+   "done": false
+  },
+  {
+   "label": "ep17",
+   "postId": "2de9f12a-59cd-4f39-86c0-b86520e018e2",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-17",
+   "done": false
+  },
+  {
+   "label": "ep18",
+   "postId": "c9040aee-ec41-485f-8d2b-2548faa9bf69",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-18",
+   "done": false
+  },
+  {
+   "label": "ep19",
+   "postId": "50a14853-fce7-4f12-abdc-7a0f8c5e4b1d",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-19",
+   "done": false
+  },
+  {
+   "label": "ep20",
+   "postId": "47dd3744-bf19-472f-87bf-b8ca547b8883",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-20",
+   "done": false
+  },
+  {
+   "label": "ep21",
+   "postId": "f9bf4b9f-4a1a-4fc7-9607-11344f466128",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-21",
+   "done": false
+  },
+  {
+   "label": "ep22",
+   "postId": "67414b2e-70b7-4c52-959a-63dcf8980100",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-22",
+   "done": false
+  },
+  {
+   "label": "ep23",
+   "postId": "0e115c09-0385-48f8-9f88-9e59ff647f46",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-23",
+   "done": false
+  },
+  {
+   "label": "ep24",
+   "postId": "e38c528e-9934-4dd5-a5a0-d3fcc9ee8ec1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-24",
+   "done": false
+  },
+  {
+   "label": "ep25",
+   "postId": "b3320017-fac1-47ff-bc0f-814eba396512",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-25",
+   "done": false
+  },
+  {
+   "label": "compilation_3",
+   "postId": "2d28c54a-30d3-4f27-90bf-f90bcb6a144a",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-26",
+   "done": false
+  },
+  {
+   "label": "ep26",
+   "postId": "c2c82d2a-0d94-4982-a2bc-3f1fcd4e1fa7",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-27",
+   "done": false
+  },
+  {
+   "label": "ep27",
+   "postId": "1418ba3a-a8cf-4ce2-a15e-07d81e5dbba1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-28",
+   "done": false
+  },
+  {
+   "label": "ep28",
+   "postId": "f0f3ffb1-7537-4fc4-b2fa-95de77dd9d8a",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-29",
+   "done": false
+  },
+  {
+   "label": "ep29",
+   "postId": "9660d15b-732b-44f8-b970-d1773bbf6391",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-30",
+   "done": false
+  },
+  {
+   "label": "ep30",
+   "postId": "0aed070d-ae2a-45ce-a36c-8a0c84bdfcb0",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-31",
+   "done": false
+  },
+  {
+   "label": "ep31",
+   "postId": "c8765ca4-751a-4025-af0f-30c9aadff50e",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-01",
+   "done": false
+  },
+  {
+   "label": "ep32",
+   "postId": "69713307-bdfd-4512-9ff8-c0156b6a2887",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-02",
+   "done": false
+  },
+  {
+   "label": "ep33",
+   "postId": "faa42f3d-6d7f-4fa1-8796-da3159a46b86",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-03",
+   "done": false
+  },
+  {
+   "label": "ep34",
+   "postId": "dccd124a-0048-492a-8df6-2a6897ff02e0",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-04",
+   "done": false
+  },
+  {
+   "label": "ep35",
+   "postId": "b2b928ad-da18-42b8-9485-1ef7bd33b033",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-05",
+   "done": false
+  },
+  {
+   "label": "compilation_4",
+   "postId": "f4491fea-8aca-49d6-aad1-d48c003180f7",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-06",
+   "done": false
+  },
+  {
+   "label": "ep36",
+   "postId": "eb9d86fc-cb04-4c11-90d6-c708cd806a27",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-07",
+   "done": false
+  },
+  {
+   "label": "ep37",
+   "postId": "8688dbd7-88bd-4cf3-861c-acf3b1bc8ddf",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-08",
+   "done": false
+  },
+  {
+   "label": "ep38",
+   "postId": "b5bf446e-7474-460e-86c8-b9cea9b5cca2",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-09",
+   "done": false
+  },
+  {
+   "label": "ep39",
+   "postId": "a003ec97-d483-4151-ac96-63095b06a18b",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-10",
+   "done": false
+  },
+  {
+   "label": "ep40",
+   "postId": "2fb1a94e-8d8f-4928-afe0-4d5724e68fdf",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-11",
+   "done": false
+  },
+  {
+   "label": "ep41",
+   "postId": "488d393c-692c-4023-9593-793626d92ee2",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-12",
+   "done": false
+  },
+  {
+   "label": "ep42",
+   "postId": "c42a015e-0d3f-41c9-bf33-704b17ae87d6",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-13",
+   "done": false
+  },
+  {
+   "label": "ep43",
+   "postId": "41572bd5-f498-432c-bf82-2fecbda022ad",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-14",
+   "done": false
+  },
+  {
+   "label": "ep44",
+   "postId": "1db097e6-315f-4386-99c9-d55f68f776ca",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-15",
+   "done": false
+  },
+  {
+   "label": "ep45",
+   "postId": "19640750-48b8-4bcd-a016-1c942e12b240",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-16",
+   "done": false
+  },
+  {
+   "label": "compilation_5",
+   "postId": "ff40545c-5a62-46ac-84c0-5577355da86f",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-17",
+   "done": false
+  },
+  {
+   "label": "ep46",
+   "postId": "44a445b5-51a6-42dd-ad94-cfe8dd0a62a1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-18",
+   "done": false
+  },
+  {
+   "label": "ep47",
+   "postId": "40def18e-b922-4e04-b65c-5e5991c44a6b",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-19",
+   "done": false
+  },
+  {
+   "label": "ep48",
+   "postId": "118b49ea-73ca-4c11-9cc6-e5625b8b79c1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-20",
+   "done": false
+  },
+  {
+   "label": "ep49",
+   "postId": "df29153b-9000-49bb-a004-3a3578c95c6c",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-21",
+   "done": false
+  },
+  {
+   "label": "ep50",
+   "postId": "c3fb9c50-51cb-443d-bffa-4e8c18ad174a",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-22",
+   "done": false
+  },
+  {
+   "label": "ep51",
+   "postId": "f7f81b38-aedc-4662-82ea-b2129f0684ef",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-23",
+   "done": false
+  },
+  {
+   "label": "ep52",
+   "postId": "d7937a31-6bbd-47c5-99b7-d0361967d320",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-24",
+   "done": false
+  },
+  {
+   "label": "ep53",
+   "postId": "3dfbb1c7-b6a3-4a1f-a341-04bd59851a56",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-25",
+   "done": false
+  },
+  {
+   "label": "ep54",
+   "postId": "74cc33a7-5d86-4634-9e33-0eb0ffd6c207",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-26",
+   "done": false
+  },
+  {
+   "label": "ep55",
+   "postId": "3669ea2c-e53d-4bb9-8db5-a5f4eeaaa9bc",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-27",
+   "done": false
+  },
+  {
+   "label": "compilation_6",
+   "postId": "c33fd60b-9cc8-42a8-955a-6dfb246d0059",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-28",
+   "done": false
+  },
+  {
+   "label": "ep56",
+   "postId": "abd07d10-6cc4-43d0-b945-6d5ac1d398d1",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-29",
+   "done": false
+  },
+  {
+   "label": "ep57",
+   "postId": "c5e46126-dc3d-499d-b187-f321f2990a9a",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-30",
+   "done": false
+  },
+  {
+   "label": "ep58",
+   "postId": "ebbb4123-d658-4f5d-872f-9207b88ad75e",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-31",
+   "done": false
+  },
+  {
+   "label": "ep59",
+   "postId": "a09b3553-9b7d-49a3-a0b2-1593306e2f55",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-01",
+   "done": false
+  },
+  {
+   "label": "ep60",
+   "postId": "1072f3d2-bc9e-4216-a628-dc515bf741b2",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-02",
+   "done": false
+  },
+  {
+   "label": "ep61",
+   "postId": "84004123-8efe-4b63-83ad-988839cbc30c",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-03",
+   "done": false
+  },
+  {
+   "label": "ep62",
+   "postId": "9ed4d772-4ee8-4475-bd52-0300e99de38a",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-04",
+   "done": false
+  },
+  {
+   "label": "ep63",
+   "postId": "a1b45d4f-1cb0-4dd0-a95c-189c48c3ddb3",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-05",
+   "done": false
+  },
+  {
+   "label": "ep64",
+   "postId": "0cfbb188-eb36-4c54-ae60-53fded76e831",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-06",
+   "done": false
+  },
+  {
+   "label": "ep65",
+   "postId": "8532255f-cd84-4eab-bef7-7d9a524471a3",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-07",
+   "done": false
+  },
+  {
+   "label": "compilation_7",
+   "postId": "6505aa2c-a12c-437c-8663-643bc9d1efa4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-08",
+   "done": false
+  },
+  {
+   "label": "ep66",
+   "postId": "8f662fed-230b-43ed-b9f4-1b75b7deb725",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-09",
+   "done": false
+  },
+  {
+   "label": "ep67",
+   "postId": "959d24d1-3625-4fa9-aa54-77434c3199a4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-10",
+   "done": false
+  },
+  {
+   "label": "ep68",
+   "postId": "e174a5e4-445b-4bd3-84b4-442eeaf9528e",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-11",
+   "done": false
+  },
+  {
+   "label": "ep69",
+   "postId": "bfa01698-7e64-49bd-8607-dc813711ed94",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-12",
+   "done": false
+  },
+  {
+   "label": "ep70",
+   "postId": "86ffa796-03fd-49c2-9c82-86598ff65f71",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-02-13",
+   "done": false
+  },
   {
    "label": "ep71",
    "postId": "ba73432c-07b2-4406-9657-867333335396",
-   "revision": "8cac94d0",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-14",
    "done": false
   },
   {
    "label": "ep72",
    "postId": "86cb1f28-b3a3-4dbe-b915-19f2926a694a",
-   "revision": "a74f0ae3",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-15",
    "done": false
   },
   {
    "label": "ep73",
    "postId": "0420840d-9443-45cd-85cb-1a52787539b7",
-   "revision": "be670986",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-16",
    "done": false
   },
   {
    "label": "ep74",
    "postId": "8c1501cf-f4cb-447b-8e08-da776b227bd5",
-   "revision": "1e48377a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-17",
    "done": false
   },
   {
    "label": "ep75",
    "postId": "a0f73a2c-e8aa-42ae-b07b-9ace6fc221e3",
-   "revision": "6cbfd21f",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-18",
    "done": false
   },
   {
    "label": "compilation_8",
    "postId": "f7a33a97-8047-44a7-b09d-825cb41cb918",
-   "revision": "e51d5db0",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-19",
    "done": false
   },
   {
    "label": "ep76",
    "postId": "fbec1bbf-a53c-487b-ad7d-6832ed64ea86",
-   "revision": "00a39b3a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-20",
    "done": false
   },
   {
    "label": "ep77",
    "postId": "673aeaa6-0f40-466c-a7a6-5d3d1e715b35",
-   "revision": "7094d338",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-21",
    "done": false
   },
   {
    "label": "ep78",
    "postId": "926f77ad-1845-4669-ad3e-f786072e8d37",
-   "revision": "c001853a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-22",
    "done": false
   },
   {
    "label": "ep79",
    "postId": "95b4d409-460a-4af8-9b4e-0c8c0e2479de",
-   "revision": "7f10ddd9",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-23",
    "done": false
   },
   {
    "label": "ep80",
    "postId": "4b02db4b-3c12-42ab-903f-ab5515180984",
-   "revision": "0c3cab63",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-24",
    "done": false
   },
   {
    "label": "ep81",
    "postId": "7750b8dd-f4b7-4035-a153-61b3bb13c84d",
-   "revision": "720d8307",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-25",
    "done": false
   },
   {
    "label": "ep82",
    "postId": "5492dc2a-6cea-4d7f-ae76-8bb8446a285b",
-   "revision": "d0b91873",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-26",
    "done": false
   },
   {
    "label": "ep83",
    "postId": "c3c8ec4e-a77e-475c-b39e-d170cc49256a",
-   "revision": "e502c700",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-27",
    "done": false
   },
   {
    "label": "ep84",
    "postId": "5ffc9126-0e1c-43b9-9abd-230b16e23b7d",
-   "revision": "4521f619",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-02-28",
    "done": false
   },
   {
    "label": "ep85",
    "postId": "1b00c11a-0697-4725-b8f0-cbd4d042180e",
-   "revision": "ef95fe0a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-01",
    "done": false
   },
   {
    "label": "compilation_9",
    "postId": "e5b01110-81fb-4c8b-b886-5b0a6abe7d40",
-   "revision": "a59f49e1",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-02",
    "done": false
   },
   {
    "label": "ep86",
    "postId": "fe8af924-0b21-46d2-b8cd-d3d8a501e597",
-   "revision": "2ec417a4",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-03",
    "done": false
   },
   {
    "label": "ep87",
    "postId": "0b053a57-2471-4fce-905c-6e041d6a2632",
-   "revision": "76c77071",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-04",
    "done": false
   },
   {
    "label": "ep88",
    "postId": "af5937d4-ab9d-4fee-b747-16113b050f6f",
-   "revision": "3c8f5f54",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-05",
    "done": false
   },
   {
    "label": "ep89",
    "postId": "dc2700c1-b89c-4e27-8766-48a56ea76726",
-   "revision": "4abc901c",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-06",
    "done": false
   },
   {
    "label": "ep90",
    "postId": "69e799d3-2cae-4380-a783-578c6a39d172",
-   "revision": "ce20ca09",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-07",
    "done": false
   },
   {
    "label": "ep91",
    "postId": "6b283d4f-d462-4c8f-8574-70f018b05b59",
-   "revision": "587806f4",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-08",
    "done": false
   },
   {
    "label": "ep92",
    "postId": "45c1c2bb-88b7-47d8-b5bf-0a77fb294566",
-   "revision": "344567a7",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-09",
    "done": false
   },
   {
    "label": "ep93",
    "postId": "2cc2b22a-b90a-4ed0-8141-0e0de55ddbce",
-   "revision": "0e195b03",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-10",
    "done": false
   },
   {
    "label": "ep94",
    "postId": "bcd88ebc-2d3d-4e37-a53f-b89fdc8e8eef",
-   "revision": "f9361da5",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-11",
    "done": false
   },
   {
    "label": "ep95",
    "postId": "778525c9-bd53-4ee2-982c-03fac7e25e79",
-   "revision": "c6497a2d",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-12",
    "done": false
   },
   {
    "label": "compilation_10",
    "postId": "b9305155-e8f3-4247-918a-c0ac9f8ca4d3",
-   "revision": "d6f7fa4f",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-13",
    "done": false
   },
   {
    "label": "ep96",
    "postId": "beb6f468-7ad3-4ded-9a03-39ac847044a8",
-   "revision": "4c6c7b25",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-14",
    "done": false
   },
   {
    "label": "ep97",
    "postId": "a19f9e8b-e02a-4436-bf5c-1544caafc152",
-   "revision": "879e5981",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-15",
    "done": false
   },
   {
    "label": "ep98",
    "postId": "6beeffa2-1479-4b00-8bcf-1d2a2943219c",
-   "revision": "d30aaa11",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-16",
    "done": false
   },
   {
    "label": "ep99",
    "postId": "9aa506c4-649f-4d92-a91d-db80527134b0",
-   "revision": "3fb9cb04",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-17",
    "done": false
   },
   {
    "label": "ep100",
    "postId": "8af2a9f2-dbfa-4fdc-9cf7-68b6b3f80f12",
-   "revision": "7451edf5",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-18",
    "done": false
   },
   {
    "label": "ep101",
    "postId": "5eca8d24-9fb3-4401-980a-9d2f65b16f5b",
-   "revision": "1c3c9b2e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-19",
    "done": false
   },
   {
    "label": "ep102",
    "postId": "f846fd4c-a7e5-44c4-80a5-1ba8310329fb",
-   "revision": "6de3c345",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-20",
    "done": false
   },
   {
    "label": "ep103",
    "postId": "dcf5ce34-9cd9-41df-898f-dc6cfa3c7be5",
-   "revision": "f3d2ce5c",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-21",
    "done": false
   },
   {
    "label": "ep104",
    "postId": "f88e1a50-5185-4b72-91e7-a3a643367aa2",
-   "revision": "090f5fc8",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-22",
    "done": false
   },
   {
    "label": "ep105",
    "postId": "0ff06586-a358-4e71-8fff-1920f12187f7",
-   "revision": "2abffb13",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-23",
    "done": false
   },
   {
    "label": "compilation_11",
    "postId": "3ea22cba-9509-401d-99c0-15037e69f874",
-   "revision": "03bd3139",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-24",
    "done": false
   },
   {
    "label": "ep106",
    "postId": "ffdc4e07-b137-4d8a-a500-3973914781be",
-   "revision": "cbc0da82",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-25",
    "done": false
   },
   {
    "label": "ep107",
    "postId": "7e07b572-ce71-4689-b877-519993051cd6",
-   "revision": "3cc7c1aa",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-26",
    "done": false
   },
   {
    "label": "ep108",
    "postId": "fffbcf75-18ff-4a7b-b6c4-a20ad23ae826",
-   "revision": "f98c4ff8",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-27",
    "done": false
   },
   {
    "label": "ep109",
    "postId": "0e43acfd-e949-4a8f-9055-8f3c0cf6baf1",
-   "revision": "66b33e59",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-28",
    "done": false
   },
   {
    "label": "ep110",
    "postId": "655ecf64-d7ab-4b6f-9caa-5023e46f0c40",
-   "revision": "b67b2939",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-29",
    "done": false
   },
   {
    "label": "ep111",
    "postId": "ca640b6c-9a3f-434c-8c09-d78a32ed404a",
-   "revision": "37b5bd46",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-30",
    "done": false
   },
   {
    "label": "ep112",
    "postId": "68c81a77-1808-4850-8b76-89203c80417a",
-   "revision": "b4da7703",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-03-31",
    "done": false
   },
   {
    "label": "ep113",
    "postId": "0d8e0bf3-7a1f-4a57-837f-510f77b28825",
-   "revision": "d66e9b97",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-01",
    "done": false
   },
   {
    "label": "ep114",
    "postId": "7760c4fd-32e9-49df-87df-133017eb6f00",
-   "revision": "749ae44f",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-02",
    "done": false
   },
   {
    "label": "ep115",
    "postId": "6356fa2c-e6f1-4634-b9ad-d8c9bc46a062",
-   "revision": "ee52b3cb",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-03",
    "done": false
   },
   {
    "label": "compilation_12",
    "postId": "f75bd7e0-21ed-4060-a6cb-a6a27f8b371f",
-   "revision": "a2d1a161",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-04",
    "done": false
   },
   {
    "label": "ep116",
    "postId": "26ff2cfd-b004-42d8-83aa-d760fd4ba70e",
-   "revision": "d468c1e2",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-05",
    "done": false
   },
   {
    "label": "ep117",
    "postId": "28d4964a-50fa-43c3-af84-e240a92dd0b4",
-   "revision": "803d5640",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-06",
    "done": false
   },
   {
    "label": "ep118",
    "postId": "9cc086fd-eb69-4f66-8d9b-ec7e56f1253d",
-   "revision": "c2acf9e7",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-07",
    "done": false
   },
   {
    "label": "ep119",
    "postId": "c3200717-9242-464d-9799-0fa7516fdd13",
-   "revision": "e0d41d77",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-08",
    "done": false
   },
   {
    "label": "ep120",
    "postId": "cd3d9a08-f847-4e7b-84b6-0974c50d05fd",
-   "revision": "ea778e7d",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-09",
    "done": false
   },
   {
    "label": "ep121",
    "postId": "6e124b0c-b72a-4b84-825a-d13e030bf31f",
-   "revision": "4ff52f2a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-10",
    "done": false
   },
   {
    "label": "ep122",
    "postId": "20f977d8-2241-4684-b76e-971e4176e7c6",
-   "revision": "3b13e5e1",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-11",
    "done": false
   },
   {
    "label": "ep123",
    "postId": "83181f39-7248-4ea2-aba8-203bb4ecee1e",
-   "revision": "f4201bb1",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-12",
    "done": false
   },
   {
    "label": "ep124",
    "postId": "50e26ff0-8878-4a31-8a09-4a156e87418e",
-   "revision": "b4c9769a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-13",
    "done": false
   },
   {
    "label": "ep125",
    "postId": "1a2c0446-7f2b-4e33-ae4d-1e3da546ff80",
-   "revision": "95d5922a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-14",
    "done": false
   },
   {
    "label": "compilation_13",
    "postId": "97456802-0cba-4e95-8f17-0dde12d859b4",
-   "revision": "ae89e36b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-15",
    "done": false
   },
   {
    "label": "ep126",
    "postId": "f36e6b85-5560-4853-ad47-d8a34cf65baf",
-   "revision": "8706a9f9",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-16",
    "done": false
   },
   {
    "label": "ep127",
    "postId": "f70b9654-0bbe-4e8b-b73d-a0435ca5ba13",
-   "revision": "1a9874e7",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-17",
    "done": false
   },
   {
    "label": "ep128",
    "postId": "54300fb8-fc82-4e18-a4d7-98c820b7006c",
-   "revision": "e818e59a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-18",
    "done": false
   },
   {
    "label": "ep129",
    "postId": "a89aa958-20ff-4918-a8ba-f182139605bb",
-   "revision": "3dd4d102",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-19",
    "done": false
   },
   {
    "label": "ep130",
    "postId": "706e6452-798d-4885-ab79-db0041695504",
-   "revision": "70e8d74e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-20",
    "done": false
   },
   {
    "label": "ep131",
    "postId": "c32e3399-b95f-404b-a0d2-6473698f81fd",
-   "revision": "b223cf14",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-21",
    "done": false
   },
   {
    "label": "ep132",
    "postId": "14a6658e-bb8a-4334-840f-51013d824238",
-   "revision": "4d183161",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-22",
    "done": false
   },
   {
    "label": "ep133",
    "postId": "6bf69d5b-2957-459a-b9aa-a8ac31256134",
-   "revision": "0d4bd4ad",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-23",
    "done": false
   },
   {
    "label": "ep134",
    "postId": "2cd8c75f-05e7-486a-98f8-7e89998b47ea",
-   "revision": "6ed93c87",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-24",
    "done": false
   },
   {
    "label": "ep135",
    "postId": "cf09e053-0359-4116-8b69-04cb614c29f1",
-   "revision": "e8afdb3f",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-25",
    "done": false
   },
   {
    "label": "compilation_14",
    "postId": "53452b88-f101-4c04-9a1b-6b04f1db4f8d",
-   "revision": "809f7b3e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-26",
    "done": false
   },
   {
    "label": "ep136",
    "postId": "e6737683-4ee2-4605-bef3-ed093e4fbfab",
-   "revision": "bc47beb8",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-27",
    "done": false
   },
   {
    "label": "ep137",
    "postId": "7d04fa92-a091-4f1b-9f89-92e9d8da3558",
-   "revision": "396bd178",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-28",
    "done": false
   },
   {
    "label": "ep138",
    "postId": "572fab69-0393-474d-8c3e-6242a4ed3061",
-   "revision": "e0856f52",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-29",
    "done": false
   },
   {
    "label": "ep139",
    "postId": "d3a9b59d-d41e-4c14-8c9b-3875de648f6e",
-   "revision": "cdf77465",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-04-30",
    "done": false
   },
   {
    "label": "ep140",
    "postId": "2e92ab19-fd80-4867-b401-441a34af0bff",
-   "revision": "8cfaddff",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-01",
    "done": false
   },
   {
    "label": "ep141",
    "postId": "077b4510-138e-4f4f-91e0-db390414017c",
-   "revision": "07482a94",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-02",
    "done": false
   },
   {
    "label": "ep142",
    "postId": "1ff1a403-e772-4496-be0f-1a686e7daef3",
-   "revision": "3cacfffe",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-03",
    "done": false
   },
   {
    "label": "ep143",
    "postId": "dd5ae5be-489c-4f7b-af42-db4ec1836fcf",
-   "revision": "2a7b54ec",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-04",
    "done": false
   },
   {
    "label": "ep144",
    "postId": "82420b91-6e4c-4389-884d-e9bd295194bb",
-   "revision": "4ca3c55a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-05",
    "done": false
   },
   {
    "label": "ep145",
    "postId": "4f89a13a-7be7-472d-97ea-600321cab7bd",
-   "revision": "5a39349a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-06",
    "done": false
   },
   {
    "label": "compilation_15",
    "postId": "578fc4ae-7e5f-400a-8451-c5716017dc44",
-   "revision": "39581566",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-07",
    "done": false
   },
   {
    "label": "ep146",
    "postId": "2493e57b-5fed-4037-a635-597486cefd60",
-   "revision": "858a4509",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-08",
    "done": false
   },
   {
    "label": "ep147",
    "postId": "4dcf068d-dce0-407c-a5e2-24989ab58f3d",
-   "revision": "4ac44636",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-09",
    "done": false
   },
   {
    "label": "ep148",
    "postId": "2f8a23b8-0713-4bb8-880e-be8d94fd048d",
-   "revision": "60d91e73",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-10",
    "done": false
   },
   {
    "label": "ep149",
    "postId": "a7d97255-4566-435a-b4aa-de2293493bbc",
-   "revision": "fda38ab0",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-11",
    "done": false
   },
   {
    "label": "ep150",
    "postId": "179fff8b-b569-4269-999f-b235a50b5e19",
-   "revision": "64140a45",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-12",
    "done": false
   },
   {
    "label": "ep151",
    "postId": "46a507d1-d49a-4d29-8b8d-4c185e993b83",
-   "revision": "92ad6eb1",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-13",
    "done": false
   },
   {
    "label": "ep152",
    "postId": "c1abac0d-2c81-4e11-b071-224ddd71268a",
-   "revision": "419f28fb",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-14",
    "done": false
   },
   {
    "label": "ep153",
    "postId": "8068e809-75e5-4f5f-9c33-6e2a7f072eb2",
-   "revision": "c023bfce",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-15",
    "done": false
   },
   {
    "label": "ep154",
    "postId": "76ad9b03-91f4-499f-b973-5dd118884890",
-   "revision": "230943a2",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-16",
    "done": false
   },
   {
    "label": "ep155",
    "postId": "a76bf353-5e12-4f56-9cc0-d4b9ff113b21",
-   "revision": "27dbc40b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-17",
    "done": false
   },
   {
    "label": "compilation_16",
    "postId": "e732251a-78d0-44ce-9531-7530849d46ad",
-   "revision": "8d99fda8",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-18",
    "done": false
   },
   {
    "label": "ep156",
    "postId": "118ab63d-c3fd-4c0b-aa56-0a9a576a499f",
-   "revision": "51fec8d7",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-19",
    "done": false
   },
   {
    "label": "ep157",
    "postId": "a95681e6-cd58-4541-b339-5bc50a891f10",
-   "revision": "bb586291",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-20",
    "done": false
   },
   {
    "label": "ep158",
    "postId": "f2a62834-b1e8-452a-a949-d3a7298756ab",
-   "revision": "1c4ec614",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-21",
    "done": false
   },
   {
    "label": "ep159",
    "postId": "61cc90bf-6ff3-47da-a725-0d941b384904",
-   "revision": "d21f5330",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-22",
    "done": false
   },
   {
    "label": "ep160",
    "postId": "a9b63776-990d-4f86-be2d-368950a32b9b",
-   "revision": "f1193f74",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-23",
    "done": false
   },
   {
    "label": "ep161",
    "postId": "1bc96aeb-8617-4f14-846e-5e19f602d97a",
-   "revision": "e69811ee",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-24",
    "done": false
   },
   {
    "label": "ep162",
    "postId": "5f2996ef-bc2c-4729-b7f2-48c4a2157a0c",
-   "revision": "61b5ed26",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-25",
    "done": false
   },
   {
    "label": "ep163",
    "postId": "49997f85-193b-4302-a660-d972f2ba9054",
-   "revision": "ade93730",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-26",
    "done": false
   },
   {
    "label": "ep164",
    "postId": "5adf4c74-c417-4e16-92bd-6a16b0560f35",
-   "revision": "1b3b6941",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-27",
    "done": false
   },
   {
    "label": "ep165",
    "postId": "fdaf0d4b-b377-410b-add5-cc93b6672750",
-   "revision": "06503345",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-28",
    "done": false
   },
   {
    "label": "compilation_17",
    "postId": "bb22bd0e-e40e-4ea2-86c0-294be07323ff",
-   "revision": "8a63bdec",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-29",
    "done": false
   },
   {
    "label": "ep166",
    "postId": "2bd53366-90ef-4fd4-bbd5-577feb01e743",
-   "revision": "809519f1",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-30",
    "done": false
   },
   {
    "label": "ep167",
    "postId": "a840a9f7-82b7-4d4d-90f3-e971f8e27eb9",
-   "revision": "bee7b015",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-05-31",
    "done": false
   },
   {
    "label": "ep168",
    "postId": "2e880a57-1ef9-4e10-90e1-0bd30b3abb4e",
-   "revision": "417bcb94",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-01",
    "done": false
   },
   {
    "label": "ep169",
    "postId": "da8830cc-4b85-45d8-a54a-4a74ca96f031",
-   "revision": "1fb6a48d",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-02",
    "done": false
   },
   {
    "label": "ep170",
    "postId": "83667c6a-d83a-4b7e-85e0-d11fb9abfb77",
-   "revision": "75c4ff4e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-03",
    "done": false
   },
   {
    "label": "ep171",
    "postId": "a84ba917-87bf-425f-8894-966f07fec4c5",
-   "revision": "6be4dc68",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-04",
    "done": false
   },
   {
    "label": "ep172",
    "postId": "b672ca3b-f77a-4988-b8c1-2b2fc07b9694",
-   "revision": "206ddd4b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-05",
    "done": false
   },
   {
    "label": "ep173",
    "postId": "e3cfce0b-4115-49f0-9c6b-51e5519f9ef7",
-   "revision": "9f2ea21b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-06",
    "done": false
   },
   {
    "label": "ep174",
    "postId": "cf60c307-b2fb-49ac-bd90-ee942fb7c604",
-   "revision": "be9267c9",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-07",
    "done": false
   },
   {
    "label": "ep175",
    "postId": "8189a7be-390a-43e4-adf4-5ead17bf1dd8",
-   "revision": "c3058256",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-08",
    "done": false
   },
   {
    "label": "compilation_18",
    "postId": "3043dad2-97db-4eee-9e4f-10ec42c66d33",
-   "revision": "00c48052",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-09",
    "done": false
   },
   {
    "label": "ep176",
    "postId": "9f0d102e-53f1-43c8-a0a9-9e40b14b5c26",
-   "revision": "9ce7ec21",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-10",
    "done": false
   },
   {
    "label": "ep177",
    "postId": "53c2a60b-dafa-43af-983b-3c15e2ac3a17",
-   "revision": "7ac2676b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-11",
    "done": false
   },
   {
    "label": "ep178",
    "postId": "69061508-53ad-4a5e-afc4-171e7bf0594c",
-   "revision": "2a3c3546",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-12",
    "done": false
   },
   {
    "label": "ep179",
    "postId": "dfbf9828-c6f1-4c65-b136-dbae7705d025",
-   "revision": "9e6599e3",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-13",
    "done": false
   },
   {
    "label": "ep180",
    "postId": "8b17e015-54d2-4520-b301-a44d9f5af124",
-   "revision": "8d8368cd",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-14",
    "done": false
   },
   {
    "label": "ep181",
    "postId": "49372419-d038-4052-99f8-84c53112831b",
-   "revision": "8f258bf5",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-15",
    "done": false
   },
   {
    "label": "ep182",
    "postId": "540d6ac7-e6eb-4be5-9dc7-de4ef07bbca1",
-   "revision": "e3b5bc6e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-16",
    "done": false
   },
   {
    "label": "ep183",
    "postId": "8bfcaa58-b5e2-497b-b9e2-095c8e927e75",
-   "revision": "d8582641",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-17",
    "done": false
   },
   {
    "label": "ep184",
    "postId": "344151c3-e43b-44ad-8da4-1335a8f0a8bd",
-   "revision": "6528a654",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-18",
    "done": false
   },
   {
    "label": "ep185",
    "postId": "9ef2ef9e-1bc3-48bd-9758-67740f69f66f",
-   "revision": "9bde2917",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-19",
    "done": false
   },
   {
    "label": "compilation_19",
    "postId": "2fd05951-3a10-413e-91f0-03cb3aff9141",
-   "revision": "abe3916e",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-20",
    "done": false
   },
   {
    "label": "ep186",
    "postId": "707532da-5310-4fb7-ad77-0fe599645f29",
-   "revision": "c207107b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-21",
    "done": false
   },
   {
    "label": "ep187",
    "postId": "854c56d6-6abd-4216-80bd-651562ee0449",
-   "revision": "190268fd",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-22",
    "done": false
   },
   {
    "label": "ep188",
    "postId": "37788f57-5d3b-4ea3-a5d0-fe001bb4de81",
-   "revision": "216371de",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-23",
    "done": false
   },
   {
    "label": "ep189",
    "postId": "3f054147-81a4-4c7b-9ba9-a23ee67be33c",
-   "revision": "ba5fbc3a",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-24",
    "done": false
   },
   {
    "label": "ep190",
    "postId": "dcb1130f-07a9-44e4-8b61-01b5fbbd18d9",
-   "revision": "871153f2",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-25",
    "done": false
   },
   {
    "label": "ep191",
    "postId": "96d83a7c-d6df-4095-b105-498ddd2e7048",
-   "revision": "b2b0dfe2",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-26",
    "done": false
   },
   {
    "label": "ep192",
    "postId": "efeddbc7-c29b-422a-9673-e33d5fd0b539",
-   "revision": "dd0dd4d9",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-27",
    "done": false
   },
   {
    "label": "ep193",
    "postId": "a60651f3-24bf-4429-93c7-cfba3796c897",
-   "revision": "534cbd5b",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-28",
    "done": false
   },
   {
    "label": "ep194",
    "postId": "29f97461-4288-4dfa-a057-29a3a2695709",
-   "revision": "1bd47a00",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-29",
    "done": false
   },
   {
    "label": "ep195",
    "postId": "5b059b22-c014-4023-9f74-996e77479b66",
-   "revision": "e253f1e6",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-06-30",
    "done": false
   },
   {
    "label": "compilation_20",
    "postId": "ddf70b65-7396-475f-a622-b194c92f4fc6",
-   "revision": "017cf79f",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-01",
    "done": false
   },
   {
    "label": "ep196",
    "postId": "e3879715-736d-4c9a-b469-f91879a423ed",
-   "revision": "a0dd67ac",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-02",
    "done": false
   },
   {
    "label": "ep197",
    "postId": "4d2e8e01-1ef9-43b4-a9b1-e6ba122f12d3",
-   "revision": "fc939932",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-03",
    "done": false
   },
   {
    "label": "ep198",
    "postId": "f21befce-156c-436e-948e-a3e2358ef1ab",
-   "revision": "ddf3e677",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-04",
    "done": false
   },
   {
    "label": "ep199",
    "postId": "28fcc27a-c837-4043-8387-b3e4b706ac16",
-   "revision": "c7d796b6",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-05",
    "done": false
   },
   {
    "label": "ep200",
    "postId": "308c955e-e828-4c96-b5a1-6e4d5086432f",
-   "revision": "a8153fc2",
+   "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2027-07-06",
    "done": false
   }
