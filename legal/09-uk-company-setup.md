@@ -12,11 +12,45 @@ tax rules still apply to you personally. Start by invoicing clients outside Mala
 own pass conditions (EMGS, your university, or the Immigration Department) before taking payment from
 Malaysian businesses.
 
+## Decided so far (29 Nov 2026)
+
+- **Name:** the first choice was "MHN INTERNATIONAL LTD", but an active company called **MHN LTD**
+  (number 17113111, incorporated March 2026) exists. Companies House ignores words such as
+  "International", "Group", "UK", "Services" and "Holdings" when comparing names, so it would very
+  likely be refused as the "same as" MHN LTD. Use **MHN INTERNATIONAL ROUTE LTD**, which matches the
+  existing brand "MHN International Route". Before filing, confirm it in a normal browser with the
+  name availability checker:
+  https://find-and-update.company-information.service.gov.uk/company-name-availability
+  (A search on 29 Nov 2026 found no company with "MHN International" in its name.)
+- **Director's passport:** Sudanese. See "Sudanese passport: what changes" below.
+
+## Sudanese passport: what changes
+
+- **Being a director is allowed.** UK sanctions on Sudan target named people and organisations, not
+  Sudanese citizens in general.
+- **Identity verification:** try the free GOV.UK ID Check app first; it reads the chip in an
+  e-passport. If it does not accept the passport, use a formation agent that is an Authorised
+  Corporate Service Provider (ACSP): they verify identity from your documents. Many agents sell a
+  non-resident package that includes this, the registered office and the filing.
+- **Banking is the hard part.** Payment companies decide case by case, and many treat Sudan as
+  high-risk, so expect extra questions or refusals. Living in Malaysia helps, because residence
+  usually matters more than nationality. Apply in this order and stop when one approves:
+  1. Wise Business
+  2. Airwallex
+  3. Payoneer
+  4. Revolut Business
+  Prepare for each: passport, Malaysian pass, proof of Malaysian address (a bill or bank statement),
+  the certificate of incorporation, and a short description of the business with a link to the website.
+  Answer every question truthfully, including nationality; a false answer gets the account closed and
+  the money frozen.
+- **Stripe** (card payments): apply after the business account is open. If Stripe refuses, take
+  payment by bank transfer to the business account, or by a payment link from the account provider.
+
 ## Before you start: decide these
 
 | Item | What to decide | Suggestion |
 |---|---|---|
-| Company name | Must end in "Ltd" or "Limited" and not be taken | e.g. "MHN International Ltd" or "MHN Digital Ltd". Check: https://find-and-update.company-information.service.gov.uk |
+| Company name | Must end in "Ltd" or "Limited" and not be the "same as" an existing name | **MHN INTERNATIONAL ROUTE LTD** (see above). Check: https://find-and-update.company-information.service.gov.uk/company-name-availability |
 | Director | At least one person, 16 or older, any nationality, no UK residence needed | You |
 | Shareholder | Who owns it | You, 100 shares at £1 each (£100 total, payable later) |
 | Person with significant control (PSC) | Anyone owning over 25% | You |
