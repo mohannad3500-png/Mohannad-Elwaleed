@@ -1,0 +1,4 @@
+{
+  "about": "YouTube drafts waiting to be sent through vidIQ, in order. The free plan allows 3 per day, so each upload day publishes the first 3 entries with done=false, then marks them done.",
+  "items": []
+}
