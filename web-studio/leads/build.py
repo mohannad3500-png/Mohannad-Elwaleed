@@ -8,13 +8,16 @@ Outputs:
 """
 import os
 import re
+import unicodedata
 import urllib.parse
 
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from leads_data import LEADS, TOP10
+from leads_data import LEADS, NEXT10, TOP10
+
+PREVIEWS = TOP10 + NEXT10
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEMOS = os.path.join(HERE, '..', 'demos')
@@ -23,7 +26,8 @@ STUDIO_WA = '601162210600'
 
 
 def slug(name):
-    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+    plain = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', '-', plain.lower()).strip('-')
 
 
 def digits(phone):
@@ -44,7 +48,13 @@ def template_for(kind):
 
 
 def is_arab(kind):
+    """Middle Eastern food in general: used for ranking."""
     return any(w in kind.lower() for w in ('arab', 'syrian', 'egyptian', 'iranian', 'turkish'))
+
+
+def arabic_first(kind):
+    """Arab-run cuisines: Arabic message and Arabic-first preview. Turkish and Iranian get English."""
+    return any(w in kind.lower() for w in ('arab', 'syrian', 'egyptian'))
 
 
 # ---------- preview pages ----------
@@ -130,7 +140,7 @@ def build_preview(lead):
     if tpl == 'clinic':
         s = s.replace('Sakina', name)
     # WhatsApp goes to the business, so the owner sees a test order arrive on their own phone
-    must('whatsapp: "",', 'whatsapp: "' + (digits(phone) if is_mobile(phone) else '') + '",\n  defaultLang: "' + ('ar' if is_arab(kind) else 'en') + '",')
+    must('whatsapp: "",', 'whatsapp: "' + (digits(phone) if is_mobile(phone) else '') + '",\n  defaultLang: "' + ('ar' if arabic_first(kind) else 'en') + '",')
     # Paths: one folder deeper
     s = s.replace('../shared/', '../../shared/').replace('href="../index.html"', 'href="../../index.html"')
     s = s.replace('<title>', '<title>' + name + ' · Preview — ', 1)
@@ -145,7 +155,7 @@ def build_preview(lead):
 def message(lead, preview_url):
     name, kind, area, address, phone, presence, link, ar_name = lead
     dead = 'business.site' in link
-    if is_arab(kind):
+    if arabic_first(kind):
         line = ('لاحظت أن رابط موقعكم على Google لم يعد يعمل، فقد أوقفت Google هذه المواقع.' if dead else
                 'لاحظت أنه لا يوجد موقع إلكتروني لـ{n} على Google Maps.').format(n=ar_name or name)
         msg = ('السلام عليكم، أنا مهند، أصمم مواقع للمطاعم في كوالالمبور. ' + line +
@@ -161,6 +171,11 @@ def message(lead, preview_url):
                 '. Boleh saya tunjukkan dalam 5 minit?')
     line = ("your Google listing links to an ordering page but there's no website" if presence == 'weak'
             else "there's no website on your Google Maps listing")
+    if template_for(kind) == 'restaurant':
+        return ('Hi! I\'m Mohannad, I build websites for restaurants in KL. I noticed ' + line.replace('your', name + "'s", 1) +
+                '. I make sites in English, Malay and Arabic where customers order or book a table and it lands on your WhatsApp with the total'
+                + (' — I made you a free preview: ' + preview_url if preview_url else '') +
+                '. Can I show you in 5 minutes?')
     return ('Hi! I\'m Mohannad, I build websites for cafés in KL. Love ' + name + ', and I noticed ' + line +
             '. I make sites where customers order ahead and it lands on your WhatsApp with the total, no app commission'
             + (' — I made you a free preview: ' + preview_url if preview_url else '') +
@@ -175,16 +190,16 @@ def score(lead):
     s += 2 if is_mobile(phone) else 0        # reachable on WhatsApp directly
     s += 2 if 'business.site' in link else 0  # their old site is dead
     s += 1 if presence == 'none' else 0
-    s += 5 if name in TOP10 else 0
+    s += 5 if name in PREVIEWS else 0
     return s
 
 
 def main():
     previews = {}
     for lead in LEADS:
-        if lead[0] in TOP10:
+        if lead[0] in PREVIEWS:
             previews[lead[0]] = build_preview(lead)
-    missing = set(TOP10) - set(previews)
+    missing = set(PREVIEWS) - set(previews)
     assert not missing, missing
 
     wb = Workbook()
@@ -226,12 +241,13 @@ def main():
     guide = [
         ['How to work this list'],
         [''],
-        ['1. Start with priority A (top of the Leads sheet). These are Arab restaurants and the top 10 that already have a preview site.'],
+        ['1. Start with priority A (top of the Leads sheet). These are mostly Arab restaurants plus the 20 that already have a preview site.'],
         ['2. Before messaging, tap "Check on Maps": confirm the business is open and still has no website. Listings can be out of date.'],
-        ['3. Copy the opening message, change anything that does not fit, and send it from your own WhatsApp. One message each, never in bulk.'],
-        ['4. Better still: visit in person between 3 and 5 pm, when it is quiet. Show the preview site on your phone.'],
-        ['5. Update the Status column the same day. Follow up once after 3 days if there is no reply, then stop.'],
-        ['6. If someone says no or asks you to stop, mark "Not interested" and do not contact them again.'],
+        ['3. Rows with an "Open preview" link have a personal preview site ready: send that link.'],
+        ['4. Copy the opening message, change anything that does not fit, and send it from your own WhatsApp. One message each, never in bulk.'],
+        ['5. Better still: visit in person between 3 and 5 pm, when it is quiet. Show the preview site on your phone.'],
+        ['6. Update the Status column the same day. Follow up once after 3 days if there is no reply, then stop.'],
+        ['7. If someone says no or asks you to stop, mark "Not interested" and do not contact them again.'],
         [''],
         ['Landlines (03 numbers) cannot receive WhatsApp: call, or visit.'],
         ['Preview sites go to the business\'s own WhatsApp when the owner tests an order. That is the point: they see it work.'],

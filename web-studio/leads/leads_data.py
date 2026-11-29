@@ -121,3 +121,10 @@ TOP10 = [
     "Al-Andalus Ampang Restaurant", "Yasmeen Arabic Cafe", "The Hut Restaurant",
     "Drip Drip Cafe", "Slow Wood Coffee", "Klinik Naurah",
 ]
+
+# The next ten, added 29 Nov 2026. Hadramot Village MyTown is covered by the Hadramot Village preview.
+NEXT10 = [
+    "Madinah Restaurant & Café", "Saray Aljasmine Restaurant", "Paradise Reyan Restaurant",
+    "Restoran Jannat Saba", "Hadramawt Kingdom Restaurant", "Grand Hisar Turkish Restaurant", "Shawrmat",
+    "Peep Coffee", "Soffle", "Koo Dental Clinic",
+]
