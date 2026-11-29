@@ -1,0 +1,193 @@
+{
+  "id": "ep101",
+  "title": "The Five Senses",
+  "lesson": "Let's say them again. See, hear, smell, taste and touch. Our five senses!",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! Our bodies have five senses. Let's find them with Poko!"
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "With my eyes, I see a big yellow sun. With my ears, I hear the birds sing!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "eyes",
+              "word": "eyes"
+            },
+            {
+              "icon": "ear",
+              "word": "ears"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "With my nose, I smell a pretty flower. Sniff, sniff!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "nose",
+              "word": "nose"
+            },
+            {
+              "icon": "flower",
+              "word": "flower"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "With my mouth, I taste a sweet apple. Crunch, crunch!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "mouth",
+              "word": "mouth"
+            },
+            {
+              "icon": "apple",
+              "word": "apple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "With my hands, I touch my soft teddy. So soft and cuddly!",
+      "props": [
+        "teddy",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hand",
+              "word": "hands"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's say them again. See, hear, smell, taste and touch. Our five senses!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "eyes",
+              "word": "See"
+            },
+            {
+              "icon": "ear",
+              "word": "hear"
+            },
+            {
+              "icon": "nose",
+              "word": "smell"
+            },
+            {
+              "icon": "mouth",
+              "word": "taste"
+            },
+            {
+              "icon": "hand",
+              "word": "touch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

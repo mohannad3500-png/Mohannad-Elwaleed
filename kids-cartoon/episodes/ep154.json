@@ -1,0 +1,189 @@
+{
+  "id": "ep154",
+  "title": "Morning, Afternoon and Night",
+  "lesson": "Morning, afternoon and night. Every day, the sun goes up and comes down!",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "In the morning, the sun comes up. Poko wakes up, brushes his teeth, and eats breakfast!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "morning"
+            },
+            {
+              "icon": "toothbrush",
+              "word": "brushes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        }
+      ],
+      "text": "In the afternoon, the sun is high in the sky. Poko plays in the park with his friends!",
+      "props": [
+        "hotSun",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "up",
+              "word": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "In the evening, the sun goes down, and the sky turns orange and pink. Time to go home!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "down",
+              "word": "down"
+            },
+            {
+              "icon": "dotOrange",
+              "word": "orange"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "At night, the moon and stars come out. Poko has a bath, a story, and goes to sleep.",
+      "props": [
+        "stars",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "moon",
+              "word": "moon"
+            },
+            {
+              "icon": "bed",
+              "word": "sleep"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki whispered, And tomorrow morning, the sun will come up again!",
+      "props": [
+        "nightlight"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Morning, afternoon and night. Every day, the sun goes up and comes down!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "Morning"
+            },
+            {
+              "icon": "moon",
+              "word": "night"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

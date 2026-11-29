@@ -1,0 +1,176 @@
+{
+  "id": "ep164",
+  "title": "Hot Drinks Are for Grown-Ups",
+  "lesson": "Hot drinks can burn. Stay away from hot cups, and never pull on tablecloths.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Grandpa made a cup of hot tea, and put it on the table.",
+      "props": [
+        "table",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cup",
+              "word": "cup"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        }
+      ],
+      "text": "Poko wanted to see what was in the cup. He reached up and pulled the tablecloth!",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.6,
+          "y": 0.4,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki shouted, Careful! Hot drinks can spill and burn your skin!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fire",
+              "word": "burn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "brave"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandpa caught the cup just in time. He said, Hot drinks are for grown-ups. Let's keep them away from the edge.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cup",
+              "word": "drinks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Grandpa gave Poko a cool glass of milk. They clinked their cups together. Cheers!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Hot drinks can burn. Stay away from hot cups, and never pull on tablecloths.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cup",
+              "word": "drinks"
+            },
+            {
+              "icon": "fire",
+              "word": "burn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

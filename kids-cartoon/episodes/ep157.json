@@ -1,0 +1,182 @@
+{
+  "id": "ep157",
+  "title": "Dress for the Weather",
+  "lesson": "Check the weather, and wear the right clothes. Sun hat for sun, umbrella for rain!",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko was getting ready to go out. Tiki, what should I wear today?",
+      "props": [
+        "clothesBlue"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "hat": true,
+          "speaking": true
+        }
+      ],
+      "text": "When it's sunny and hot, wear a sun hat, and light clothes. And drink water!",
+      "props": [
+        "hotSun",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sunHat",
+              "word": "hat"
+            },
+            {
+              "icon": "water",
+              "word": "water"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "When it's rainy, take an umbrella, and wear boots for the puddles. Splash!",
+      "props": [
+        "rain",
+        "umbrella",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "umbrella",
+              "word": "umbrella"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        }
+      ],
+      "text": "When it's cold and windy, wear a jacket to keep warm. Brrr!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "wind",
+              "word": "windy"
+            },
+            {
+              "icon": "shirt",
+              "word": "jacket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "hat": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Look outside first, then choose your clothes. Today is sunny!",
+      "props": [
+        "hotSun"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Check the weather, and wear the right clothes. Sun hat for sun, umbrella for rain!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sunHat",
+              "word": "Sun"
+            },
+            {
+              "icon": "umbrella",
+              "word": "umbrella"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

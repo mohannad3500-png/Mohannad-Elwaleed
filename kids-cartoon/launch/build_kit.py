@@ -48,19 +48,11 @@ def compilation(group, info, n):
     return {"n": n, "title": info["title"], "desc": desc, "total": ts(t)}
 
 
-comps = [compilation(eps[:10], data["compilation"], 1)]
-if "compilation2" in data and len(eps) >= 20:
-    comps.append(compilation(eps[10:20], data["compilation2"], 2))
-if "compilation3" in data and len(eps) >= 30:
-    comps.append(compilation(eps[20:30], data["compilation3"], 3))
-if "compilation4" in data and len(eps) >= 40:
-    comps.append(compilation(eps[30:40], data["compilation4"], 4))
-if "compilation5" in data and len(eps) >= 50:
-    comps.append(compilation(eps[40:50], data["compilation5"], 5))
-if "compilation6" in data and len(eps) >= 60:
-    comps.append(compilation(eps[50:60], data["compilation6"], 6))
-if "compilation7" in data and len(eps) >= 70:
-    comps.append(compilation(eps[60:70], data["compilation7"], 7))
+comps = []
+for n in range(1, 21):
+    key = "compilation" if n == 1 else f"compilation{n}"
+    if key in data and len(eps) >= n * 10:
+        comps.append(compilation(eps[(n - 1) * 10:n * 10], data[key], n))
 comp_tags = "kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki"
 
 e = html.escape
@@ -78,20 +70,14 @@ def copy_block(label, text, cid, rows=None):
 </div>'''
 
 
-schedule = [
-    ("Done", "Episodes 1 to 60 and compilations 1 to 6 are uploaded or scheduled, going public daily until 2 Feb."),
-    ("3 Feb", "Episode 61"),
-    ("4 Feb", "Episode 62"),
-    ("5 Feb", "Episode 63"),
-    ("6 Feb", "Episode 64"),
-    ("7 Feb", "Episode 65"),
-    ("8 Feb", "Compilation 7 (long video) with its thumbnail"),
-    ("9 Feb", "Episode 66"),
-    ("10 Feb", "Episode 67"),
-    ("11 Feb", "Episode 68"),
-    ("12 Feb", "Episode 69"),
-    ("13 Feb", "Episode 70. Ask Claude for episodes 71 to 80."),
-]
+import datetime as _dt
+schedule = [("Done", "Episodes 1 to 70 and compilations 1 to 7 are uploaded or scheduled, going public daily until 13 Feb.")]
+_day = _dt.date(2027, 2, 14)
+for _n in range(8, len(comps) + 1):
+    _first = (_n - 1) * 10 + 1
+    for _label in [f"Episode {_first + i}" for i in range(5)] + [f"Compilation {_n} (long video) with its thumbnail"] + [f"Episode {_first + i}" for i in range(5, 10)]:
+        schedule.append((f"{_day.day} {_day:%b}", _label))
+        _day += _dt.timedelta(days=1)
 
 ep_cards = []
 for i, ep in enumerate(eps, 1):
@@ -228,13 +214,7 @@ page = f'''<title>Poko &amp; Tiki Launch Kit</title>
     <div class="panel art">
       <figure class="logo"><img src="logo.png" alt="Profile picture"><figcaption>Profile picture, 800×800. <a href="{RAW}/launch/logo.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
       <figure><img src="banner.png" alt="Channel banner"><figcaption>Banner, 2560×1440. The title sits in the area every device shows. <a href="{RAW}/launch/banner.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb.png" alt="Compilation 1 thumbnail"><figcaption>Thumbnail for compilation 1, 1280×720. <a href="{RAW}/launch/thumb.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb2.png" alt="Compilation 2 thumbnail"><figcaption>Thumbnail for compilation 2, 1280×720. <a href="{RAW}/launch/thumb2.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb3.png" alt="Compilation 3 thumbnail"><figcaption>Thumbnail for compilation 3, 1280×720. <a href="{RAW}/launch/thumb3.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb4.png" alt="Compilation 4 thumbnail"><figcaption>Thumbnail for compilation 4, 1280×720. <a href="{RAW}/launch/thumb4.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb5.png" alt="Compilation 5 thumbnail"><figcaption>Thumbnail for compilation 5, 1280×720. <a href="{RAW}/launch/thumb5.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb6.png" alt="Compilation 6 thumbnail"><figcaption>Thumbnail for compilation 6, 1280×720. <a href="{RAW}/launch/thumb6.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-      <figure><img src="thumb7.png" alt="Compilation 7 thumbnail"><figcaption>Thumbnail for compilation 7, 1280×720. <a href="{RAW}/launch/thumb7.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+{"".join(f'<figure><img src="thumb{"" if c["n"] == 1 else c["n"]}.png" alt="Compilation {c["n"]} thumbnail"><figcaption>Thumbnail for compilation {c["n"]}, 1280×720. <a href="{RAW}/launch/thumb{"" if c["n"] == 1 else c["n"]}.png" target="_blank" rel="noopener">Open full size</a></figcaption></figure>' for c in comps)}
       <p class="note">To save an image on your phone: open it full size, then press and hold it and choose Save.</p>
     </div>
   </section>

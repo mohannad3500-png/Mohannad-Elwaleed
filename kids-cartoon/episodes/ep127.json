@@ -1,0 +1,182 @@
+{
+  "id": "ep127",
+  "title": "Ocean Friends",
+  "lesson": "The ocean is home to many animals. Keep the sea clean for our ocean friends!",
+  "scenes": [
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! Poko is at the beach. Let's meet some ocean friends!",
+      "props": [
+        "waves"
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Swimming in the water is a little orange fish. Swish, swish!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fish",
+              "word": "fish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "surprised",
+          "speaking": true
+        }
+      ],
+      "text": "On the sand, a red crab walks sideways. Click, click! Don't touch, his claws can pinch!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "crab",
+              "word": "crab"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "And look, a turtle! Turtles carry their homes on their backs.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "turtle",
+              "word": "turtle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, We watch ocean animals gently, and never leave rubbish on the beach.",
+      "props": [
+        "waves",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "eyes",
+              "word": "watch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. The ocean is home to many animals. Keep the sea clean for our ocean friends!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fish",
+              "word": "ocean"
+            },
+            {
+              "icon": "crab",
+              "word": "animals"
+            },
+            {
+              "icon": "heart",
+              "word": "clean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

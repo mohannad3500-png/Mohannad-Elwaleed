@@ -1,0 +1,158 @@
+{
+  "id": "ep97",
+  "title": "Chew Your Food Slowly",
+  "lesson": "Take small bites, chew slowly, and swallow before the next bite.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "It was dinner time. Poko was very hungry!",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "surprised"
+        }
+      ],
+      "text": "Poko gobbled his food. Big bite, big bite, big bite! Then he started to cough.",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.62,
+          "y": 0.4,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Slow down, Poko! Take small bites, and chew, chew, chew before you swallow.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plate",
+              "word": "bites"
+            },
+            {
+              "icon": "mouth",
+              "word": "chew"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko took a small bite, and chewed slowly. Mmm! Now he could really taste his food.",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko said, Eating slowly is yummier, and my tummy feels happy!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Take small bites, chew slowly, and swallow before the next bite.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plate",
+              "word": "bites"
+            },
+            {
+              "icon": "mouth",
+              "word": "chew"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

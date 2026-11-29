@@ -1,0 +1,217 @@
+{
+  "id": "ep200",
+  "title": "Poko's 200th Story Party",
+  "lesson": "Thank you for watching two hundred stories with us! Keep learning, keep being kind, and keep being brave.",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hooray! It's Poko and Tiki's two hundredth story! Time for a big party!",
+      "props": [
+        "balloon",
+        "fireworks"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.2,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "bobo",
+          "x": 0.6,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.8,
+          "mood": "happy"
+        }
+      ],
+      "text": "All their friends came. Lulu, Bobo, Kai, and even Mimi the kitten!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko said, We learned so many things. Stop, look and listen. Wash your hands. Say please and thank you!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "stopHand",
+              "word": "Stop"
+            },
+            {
+              "icon": "soap",
+              "word": "Wash"
+            },
+            {
+              "icon": "please",
+              "word": "please"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, And we learned to be kind, to share, and to be brave!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "kind"
+            },
+            {
+              "icon": "share",
+              "word": "share"
+            },
+            {
+              "icon": "star",
+              "word": "brave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.8,
+          "mood": "happy"
+        }
+      ],
+      "text": "Everyone cheered and ate cake. Here's to many more stories!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cake",
+              "word": "cake"
+            }
+          ]
+        },
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Thank you for watching two hundred stories with us! Keep learning, keep being kind, and keep being brave.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "kind"
+            },
+            {
+              "icon": "star",
+              "word": "brave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

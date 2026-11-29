@@ -1,0 +1,180 @@
+{
+  "id": "ep93",
+  "title": "Getting a Shot",
+  "lesson": "A shot helps your body stay strong and healthy. It's okay to feel scared. You can be brave!",
+  "scenes": [
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko and Mama went to see Doctor Bear. Today Poko needed a shot.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "syringe",
+              "word": "shot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko said, I'm scared, Mama. Will it hurt? Mama held his hand."
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "doc",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Doctor Bear said, It will feel like a tiny pinch, and then it's over. The shot helps your body fight germs!",
+      "props": [
+        "germs"
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Let's take a big breath and count. One, two, three. All done!",
+      "props": [
+        "breathIn"
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "doc",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Doctor Bear gave Poko a sticker. You were so brave! Poko felt very proud.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bandage",
+              "word": "sticker"
+            },
+            {
+              "icon": "star",
+              "word": "brave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. A shot helps your body stay strong and healthy. It's okay to feel scared. You can be brave!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "syringe",
+              "word": "shot"
+            },
+            {
+              "icon": "heart",
+              "word": "healthy"
+            },
+            {
+              "icon": "star",
+              "word": "brave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "ep98",
+  "title": "Getting Dressed by Myself",
+  "lesson": "You can get dressed by yourself, one step at a time. Keep trying, and ask for help if you need it.",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, Today I want to get dressed all by myself!",
+      "props": [
+        "clothesBlue"
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "sad"
+        }
+      ],
+      "text": "First, his shirt. Oops! His head went in the arm hole. Poko giggled and tried again.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "shirt",
+              "word": "shirt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Find the big hole for your head, and the little holes for your arms!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "head",
+              "word": "head"
+            },
+            {
+              "icon": "hand",
+              "word": "arms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "brave"
+        }
+      ],
+      "text": "Pop! Poko's head came out. Next, his shorts, and his socks, and his shoes.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "shoe",
+              "word": "shoes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, Wow, Poko! You did it by yourself! Poko felt big and proud.",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. You can get dressed by yourself, one step at a time. Keep trying, and ask for help if you need it.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "shirt",
+              "word": "dressed"
+            },
+            {
+              "icon": "hand",
+              "word": "help"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

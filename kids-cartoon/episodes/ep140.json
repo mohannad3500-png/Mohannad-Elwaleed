@@ -1,0 +1,173 @@
+{
+  "id": "ep140",
+  "title": "Saying I Love You",
+  "lesson": "There are many ways to say I love you. With words, with hugs, and with kind actions.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko asked, Tiki, how can I show my family I love them?",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Tiki said, You can say it with words! Poko ran to Mama. I love you, Mama! Mama said, I love you too!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "speech",
+              "word": "words"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "You can show it with a hug! Poko gave Grandma a big, squeezy hug.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hug",
+              "word": "hug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "And you can show it with kind actions! Poko helped Mama wash the vegetables.",
+      "props": [
+        "veggies"
+      ]
+    },
+    {
+      "bg": "bedroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "At bedtime, Poko whispered, I love you, Tiki! Tiki whispered, I love you too, Poko.",
+      "props": [
+        "stars",
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. There are many ways to say I love you. With words, with hugs, and with kind actions.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "speech",
+              "word": "words"
+            },
+            {
+              "icon": "hug",
+              "word": "hugs"
+            },
+            {
+              "icon": "heart",
+              "word": "kind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

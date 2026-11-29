@@ -1,0 +1,181 @@
+{
+  "id": "ep133",
+  "title": "Making a Gift",
+  "lesson": "Giving can feel even better than getting. A gift made with love is very special.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "It was Lulu's birthday soon. Poko said, I want to give her something special.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "something"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Let's make something! Lulu loves flowers and the colour pink.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "flowers"
+            },
+            {
+              "icon": "dotPink",
+              "word": "pink"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko drew pink flowers on a card, and wrote, Happy Birthday, Lulu. Love from Poko.",
+      "props": [
+        "crayons"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "lulu",
+          "x": 0.68,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko gave Lulu the card. I made it for you! Lulu gasped. You made it yourself? I love it!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.68,
+          "mood": "happy"
+        }
+      ],
+      "text": "Lulu gave Poko a big hug. Poko felt so warm and happy inside. Giving feels great!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Giving can feel even better than getting. A gift made with love is very special.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "Giving"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

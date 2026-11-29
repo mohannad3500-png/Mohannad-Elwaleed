@@ -1,0 +1,203 @@
+{
+  "id": "ep106",
+  "title": "Days of the Week",
+  "lesson": "There are seven days in a week. Can you say them all with Poko?",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! A week has seven days. Let's learn them with Poko!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "calendar",
+              "word": "week"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Monday is a school day. Tuesday is a painting day. Wednesday is a music day!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotRed",
+              "word": "Monday"
+            },
+            {
+              "icon": "dotOrange",
+              "word": "Tuesday"
+            },
+            {
+              "icon": "dotYellow",
+              "word": "Wednesday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Thursday is a park day. Friday is a fun day!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotGreen",
+              "word": "Thursday"
+            },
+            {
+              "icon": "dotBlue",
+              "word": "Friday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Saturday and Sunday are the weekend. Family days!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotPurple",
+              "word": "Saturday"
+            },
+            {
+              "icon": "dotPink",
+              "word": "Sunday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        }
+      ],
+      "text": "Let's say them all! Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotRed",
+              "word": "Monday"
+            },
+            {
+              "icon": "dotYellow",
+              "word": "Wednesday"
+            },
+            {
+              "icon": "dotBlue",
+              "word": "Friday"
+            },
+            {
+              "icon": "dotPink",
+              "word": "Sunday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. There are seven days in a week. Can you say them all with Poko?",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "calendar",
+              "word": "seven"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

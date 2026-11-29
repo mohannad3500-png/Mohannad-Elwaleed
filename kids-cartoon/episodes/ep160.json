@@ -1,0 +1,183 @@
+{
+  "id": "ep160",
+  "title": "Count to Five With Toys",
+  "lesson": "Let's count again! One, two, three, four, five. Well done!",
+  "scenes": [
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! Poko is tidying up his toys. Let's count them as they go in the box!",
+      "props": [
+        "toys"
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "One ball. Two balls!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "ball2",
+              "word": "One"
+            },
+            {
+              "icon": "ball2",
+              "word": "Two"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Three little cars!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "carIcon",
+              "word": "Three"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Four books, and five boats!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "book",
+              "word": "Four"
+            },
+            {
+              "icon": "boat",
+              "word": "five"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "bedroom2",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        }
+      ],
+      "text": "One, two, three, four, five! All tidy!",
+      "props": [
+        "toysTidy"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's count again! One, two, three, four, five. Well done!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "star",
+              "word": "One"
+            },
+            {
+              "icon": "star",
+              "word": "two"
+            },
+            {
+              "icon": "star",
+              "word": "three"
+            },
+            {
+              "icon": "star",
+              "word": "four"
+            },
+            {
+              "icon": "star",
+              "word": "five"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

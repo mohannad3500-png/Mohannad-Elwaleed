@@ -1,0 +1,181 @@
+{
+  "id": "ep128",
+  "title": "Leave the Flowers for Everyone",
+  "lesson": "Flowers in the park are for everyone to enjoy, and for bees and butterflies too.",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "In the park, Poko saw beautiful flowers. Red, yellow, and pink!",
+      "props": [
+        "flowerGrow"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, I'll pick them all and take them home! He reached for the flowers.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "flowers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking"
+        },
+        {
+          "who": "rosa",
+          "x": 0.72,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Ranger Rosa said, These flowers are for everyone to enjoy. And bees and butterflies need them for food.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bee",
+              "word": "bees"
+            },
+            {
+              "icon": "butterfly",
+              "word": "butterflies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "brave",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, I'll leave them here, so everyone can see them. I'll draw them instead!",
+      "props": [
+        "crayons"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "A butterfly landed on a flower, right next to Poko. Thank you, Poko!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "butterfly",
+              "word": "butterfly"
+            }
+          ]
+        },
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Flowers in the park are for everyone to enjoy, and for bees and butterflies too.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "Flowers"
+            },
+            {
+              "icon": "friends",
+              "word": "everyone"
+            },
+            {
+              "icon": "butterfly",
+              "word": "butterflies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

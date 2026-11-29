@@ -1,0 +1,197 @@
+{
+  "id": "ep184",
+  "title": "Riding the Train",
+  "lesson": "On the train, stand behind the line, mind the gap, and hold on to your grown-up.",
+  "scenes": [
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko and Mama were going to the city on the train. Choo choo!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "train",
+              "word": "train"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "The train was coming! Poko got so excited, he went close to the edge of the platform.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "train",
+              "word": "train"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Step back, Poko! Always stand behind the yellow line until the train stops.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "stopHand",
+              "word": "line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "The train stopped and the doors opened. Mama said, Mind the gap! Hold my hand and step over.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hand",
+              "word": "hand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "car",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko sat down and looked out of the window. Buildings and trees zoomed by. Wheee!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "window",
+              "word": "window"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. On the train, stand behind the line, mind the gap, and hold on to your grown-up.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "train",
+              "word": "train"
+            },
+            {
+              "icon": "stopHand",
+              "word": "line"
+            },
+            {
+              "icon": "hand",
+              "word": "hold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

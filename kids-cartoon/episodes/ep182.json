@@ -1,0 +1,189 @@
+{
+  "id": "ep182",
+  "title": "A Day at the Beach",
+  "lesson": "At the beach, wear sunscreen and a hat, drink water, and swim only with a grown-up.",
+  "scenes": [
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Hooray! Poko and Mama went to the beach for the day!",
+      "props": [
+        "waves"
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "hat": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, First, sunscreen on your face and arms, and your sun hat on your head!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sunHat",
+              "word": "hat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "hat": true
+        }
+      ],
+      "text": "Poko built a sandcastle and collected pretty shells.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sandcastle",
+              "word": "sandcastle"
+            },
+            {
+              "icon": "shell",
+              "word": "shells"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "hat": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Poko wanted to go in the water. Tiki said, Wait for Mama! We only swim with a grown-up.",
+      "props": [
+        "waves",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "swim",
+              "word": "swim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Mama and Poko splashed in the waves together. Then they had a big drink of water. What a day!",
+      "props": [
+        "waves",
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. At the beach, wear sunscreen and a hat, drink water, and swim only with a grown-up.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sunHat",
+              "word": "hat"
+            },
+            {
+              "icon": "water",
+              "word": "water"
+            },
+            {
+              "icon": "swim",
+              "word": "swim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

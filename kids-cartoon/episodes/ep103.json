@@ -1,0 +1,189 @@
+{
+  "id": "ep103",
+  "title": "Learn Fruit Names",
+  "lesson": "Let's say them again. Apple, banana, orange, grapes and watermelon. Yummy fruits!",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! Poko has a big basket of fruit. Let's name them together!",
+      "props": [
+        "fruits"
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "This is an apple. It is red and crunchy. And this is a banana. It is yellow and soft!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "apple",
+              "word": "apple"
+            },
+            {
+              "icon": "banana",
+              "word": "banana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "This is an orange. It is round and juicy. And these are grapes. They are small and purple!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "orange",
+              "word": "orange"
+            },
+            {
+              "icon": "grapes",
+              "word": "grapes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "And this is a watermelon. It is big and green outside, and red inside!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "watermelon",
+              "word": "watermelon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko said, Fruit makes my body strong and healthy. Which fruit do you like best?",
+      "props": [
+        "fruits"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's say them again. Apple, banana, orange, grapes and watermelon. Yummy fruits!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "apple",
+              "word": "Apple"
+            },
+            {
+              "icon": "banana",
+              "word": "banana"
+            },
+            {
+              "icon": "orange",
+              "word": "orange"
+            },
+            {
+              "icon": "grapes",
+              "word": "grapes"
+            },
+            {
+              "icon": "watermelon",
+              "word": "watermelon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -248,3 +248,27 @@ export const CompilationThumb7: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+// Thumbnail used for compilation 8 onwards: Poko, one guest and a three-line title.
+export const CompilationThumbX: React.FC<{ line1: string; line2: string; guest: string }> = ({ line1, line2, guest }) => {
+  useFredoka();
+  return (
+    <AbsoluteFill>
+      <Hills w={1280} h={720} />
+      <div style={{ position: "absolute", left: 20, top: 200, transform: "scale(1.35)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood="happy" waving />
+      </div>
+      <div style={{ position: "absolute", left: 300, top: 310, transform: "scale(1.0)", transformOrigin: "0 0" }}>
+        <Bear who={guest} mood="happy" />
+      </div>
+      <div style={{ position: "absolute", left: 60, top: 50, transform: "scaleX(-1)" }}>
+        <Bird />
+      </div>
+      <div style={{ position: "absolute", left: 560, right: 30, top: 130 }}>
+        <Title size={104}>{line1}</Title>
+        <Title size={104}>{line2}</Title>
+        <Title size={84} color="#FFE14D">for Kids!</Title>
+      </div>
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,156 @@
+{
+  "id": "ep180",
+  "title": "The Kindness Chain",
+  "lesson": "One kind act can start a kindness chain. Who will you be kind to today?",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.68,
+          "mood": "sad"
+        }
+      ],
+      "text": "Lulu dropped her ice cream. Poko shared his with her. Lulu smiled!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "lulu",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.68,
+          "mood": "sad"
+        }
+      ],
+      "text": "Feeling happy, Lulu helped Kai find his lost ball. Kai smiled!",
+      "props": [
+        "ball"
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "kai",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Feeling happy, Kai helped Grandma carry her flowers. Grandma smiled!",
+      "props": [
+        "flowerGrow"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "grandma",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "poko",
+          "x": 0.7,
+          "mood": "surprised"
+        }
+      ],
+      "text": "Feeling happy, Grandma baked cookies, and gave some to Poko! It came all the way back!",
+      "props": [
+        "cookies"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Your kindness went all the way around, like a chain! Kindness keeps growing!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. One kind act can start a kindness chain. Who will you be kind to today?",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "kind"
+            },
+            {
+              "icon": "friends",
+              "word": "chain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

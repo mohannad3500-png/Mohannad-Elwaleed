@@ -1,0 +1,164 @@
+{
+  "id": "ep138",
+  "title": "Playing With the Baby",
+  "lesson": "Babies love to play, but they are little. Be gentle, and be patient.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "baby",
+          "x": 0.65,
+          "mood": "happy"
+        }
+      ],
+      "text": "Baby Bear was getting bigger. Now she wanted to play with Poko!",
+      "props": [
+        "crib"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "baby",
+          "x": 0.65,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko built a tower. Baby Bear crawled over and, bump, knocked it down! Baby giggled.",
+      "props": [
+        "towerFallen"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.35,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko said, Hey! That's my tower! He felt cross.",
+      "props": [
+        "towerFallen"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.35,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Baby doesn't know yet. She thinks knocking it down is a game! Can you show her a game she can play?"
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "baby",
+          "x": 0.65,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.85,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko rolled a soft ball to Baby. She rolled it back! They played and laughed together.",
+      "props": [
+        "ballBounce",
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Babies love to play, but they are little. Be gentle, and be patient.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "love"
+            },
+            {
+              "icon": "hand",
+              "word": "gentle"
+            },
+            {
+              "icon": "clock2",
+              "word": "patient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

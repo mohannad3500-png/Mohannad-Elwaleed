@@ -1,0 +1,181 @@
+{
+  "id": "ep191",
+  "title": "The Gratitude Jar",
+  "lesson": "Every day, think of one thing you are thankful for. It fills your heart with happiness.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko was grumpy. Nothing good happened today!",
+      "props": [
+        "rain"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama brought out an empty jar. Let's make a gratitude jar. Every night, we write one thing we are thankful for.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "star",
+              "word": "thankful"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        }
+      ],
+      "text": "Poko thought hard. I'm thankful for my warm bed. And for pancakes at breakfast!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bed",
+              "word": "bed"
+            },
+            {
+              "icon": "plate",
+              "word": "pancakes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "And I'm thankful for my best friend, Tiki! Tiki did a happy twirl.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "friend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Every night, the jar filled up with happy notes. And Poko's heart felt full too.",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Every day, think of one thing you are thankful for. It fills your heart with happiness.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "star",
+              "word": "thankful"
+            },
+            {
+              "icon": "heart",
+              "word": "heart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "ep102",
+  "title": "Animal Sounds",
+  "lesson": "Let's say them again. Moo, quack, meow, woof, and baa! Well done, friends!",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! Let's visit the farm and listen to the animals!"
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "What does the cow say? Moo, moo! And the duck says quack, quack!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cow",
+              "word": "cow"
+            },
+            {
+              "icon": "duck",
+              "word": "duck"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "What does the cat say? Meow, meow! And the dog says woof, woof!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cat",
+              "word": "cat"
+            },
+            {
+              "icon": "dog",
+              "word": "dog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "What does the sheep say? Baa, baa! The sheep has soft, fluffy wool.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sheep",
+              "word": "sheep"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, And what does a bird say? Tweet, tweet! That's me!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's say them again. Moo, quack, meow, woof, and baa! Well done, friends!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cow",
+              "word": "Moo"
+            },
+            {
+              "icon": "duck",
+              "word": "quack"
+            },
+            {
+              "icon": "cat",
+              "word": "meow"
+            },
+            {
+              "icon": "dog",
+              "word": "woof"
+            },
+            {
+              "icon": "sheep",
+              "word": "baa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "ep100",
+  "title": "Parts of the Body",
+  "lesson": "Let's say them again. Head, eyes, ears, nose, mouth, hands and feet! Well done!",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Hello friends! It's Poko's one hundredth story! Let's learn the parts of our body together."
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Touch your head! This is my head. Now point to your eyes. I see with my eyes!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "head",
+              "word": "head"
+            },
+            {
+              "icon": "eyes",
+              "word": "eyes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "These are my ears. I hear with my ears. And this is my nose. I smell with my nose!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "ear",
+              "word": "ears"
+            },
+            {
+              "icon": "nose",
+              "word": "nose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "This is my mouth. I eat and talk with my mouth. Yum yum!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "mouth",
+              "word": "mouth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        }
+      ],
+      "text": "Clap your hands! Stamp your feet! Clap, clap, stamp, stamp!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "clap",
+              "word": "hands"
+            },
+            {
+              "icon": "foot",
+              "word": "feet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's say them again. Head, eyes, ears, nose, mouth, hands and feet! Well done!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "head",
+              "word": "Head"
+            },
+            {
+              "icon": "eyes",
+              "word": "eyes"
+            },
+            {
+              "icon": "ear",
+              "word": "ears"
+            },
+            {
+              "icon": "nose",
+              "word": "nose"
+            },
+            {
+              "icon": "mouth",
+              "word": "mouth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

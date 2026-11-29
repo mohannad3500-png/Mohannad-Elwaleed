@@ -1,0 +1,196 @@
+{
+  "id": "ep159",
+  "title": "What Do You Want to Be?",
+  "lesson": "There are so many jobs to dream about. Doctor, firefighter, teacher, driver, or anything you like!",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "teacher",
+          "x": 0.72,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy asked, What do you want to be when you grow up?"
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "doc",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko said, Maybe a doctor, to help sick people feel better!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "doctor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave",
+          "speaking": true
+        }
+      ],
+      "text": "Or a firefighter, to keep everyone safe! Or a bus driver, to drive people all around town!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fire",
+              "word": "firefighter"
+            },
+            {
+              "icon": "bus",
+              "word": "bus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "teacher",
+          "x": 0.72,
+          "mood": "happy"
+        }
+      ],
+      "text": "Or a teacher, like Miss Daisy! Miss Daisy smiled.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "book",
+              "word": "teacher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, You can be anything you dream of! Poko said, Then I'll be an astronaut!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "rocket",
+              "word": "astronaut"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. There are so many jobs to dream about. Doctor, firefighter, teacher, driver, or anything you like!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "Doctor"
+            },
+            {
+              "icon": "fire",
+              "word": "firefighter"
+            },
+            {
+              "icon": "book",
+              "word": "teacher"
+            },
+            {
+              "icon": "bus",
+              "word": "driver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

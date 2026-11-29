@@ -1,0 +1,179 @@
+{
+  "id": "ep188",
+  "title": "A Card for Mama",
+  "lesson": "Making something for someone you love shows how much you care.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko whispered, Tiki, Mama does so much for me. I want to make her a surprise!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "surprise"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Let's make her a card! Poko drew Mama, and himself, holding hands under a rainbow.",
+      "props": [
+        "crayons"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "Then he stuck on some paper stars, and wrote, I love you, Mama.",
+      "props": [
+        "paperStars"
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko gave Mama the card. Surprise! This is for you, because you're the best!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama gave Poko a big hug. This is the best present ever. I love you too, Poko!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hug",
+              "word": "hug"
+            }
+          ]
+        },
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Making something for someone you love shows how much you care.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "Making"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

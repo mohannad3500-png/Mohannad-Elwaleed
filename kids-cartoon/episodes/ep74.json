@@ -1,0 +1,171 @@
+{
+  "id": "ep74",
+  "title": "Missing Mama at School",
+  "lesson": "It's okay to miss your grown-up. They always come back, and school can be fun.",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Mama walked Poko to school. Now it was time to say goodbye."
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko held Mama tight. Don't go, Mama! I will miss you too much!",
+      "props": [
+        "teddy"
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, I always come back, Poko. Here's a special goodbye. A big hug, a high five, and a wave!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hug",
+              "word": "hug"
+            },
+            {
+              "icon": "hand",
+              "word": "five"
+            },
+            {
+              "icon": "wave",
+              "word": "wave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "brave"
+        },
+        {
+          "who": "teacher",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy said, Come and help me feed the fish, Poko! Poko felt a little braver."
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko had so much fun. And after school, there was Mama, waiting with a smile, just like she promised!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. It's okay to miss your grown-up. They always come back, and school can be fun.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "miss"
+            },
+            {
+              "icon": "house",
+              "word": "back"
+            },
+            {
+              "icon": "star",
+              "word": "fun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

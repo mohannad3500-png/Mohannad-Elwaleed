@@ -1,0 +1,172 @@
+{
+  "id": "ep139",
+  "title": "Family Dinner Together",
+  "lesson": "Family time is special. Put screens away, talk, listen, and share your day.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "It was dinner time. Poko came to the table, still playing on the tablet.",
+      "props": [
+        "table",
+        "tablet"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, At dinner, we put screens away, so we can talk to each other.",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko put the tablet away. Mama asked, What was the best part of your day? Poko said, Painting with Lulu!",
+      "props": [
+        "table",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "speech",
+              "word": "asked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandpa said, My best part was hearing about your painting! Everyone laughed and shared stories.",
+      "props": [
+        "table"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.6,
+          "y": 0.4,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Dinner together is cosy and fun! Poko agreed. Let's do this every night!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Family time is special. Put screens away, talk, listen, and share your day.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "Family"
+            },
+            {
+              "icon": "speech",
+              "word": "talk"
+            },
+            {
+              "icon": "ear",
+              "word": "listen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

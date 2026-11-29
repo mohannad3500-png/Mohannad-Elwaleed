@@ -1,6 +1,7 @@
 import { Composition } from "remotion";
+import { IconSheet } from "./IconSheet";
 import { Episode, EpisodeScript, FPS, Timing } from "./Episode";
-import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, Logo } from "./Branding";
+import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, CompilationThumbX, Logo } from "./Branding";
 import ep01 from "../episodes/ep01.json";
 import ep01Timing from "./episodes/ep01.timing.json";
 import ep02 from "../episodes/ep02.json";
@@ -141,6 +142,26 @@ import ep69 from "../episodes/ep69.json";
 import ep69Timing from "./episodes/ep69.timing.json";
 import ep70 from "../episodes/ep70.json";
 import ep70Timing from "./episodes/ep70.timing.json";
+import ep71 from "../episodes/ep71.json";
+import ep71Timing from "./episodes/ep71.timing.json";
+import ep72 from "../episodes/ep72.json";
+import ep72Timing from "./episodes/ep72.timing.json";
+import ep73 from "../episodes/ep73.json";
+import ep73Timing from "./episodes/ep73.timing.json";
+import ep74 from "../episodes/ep74.json";
+import ep74Timing from "./episodes/ep74.timing.json";
+import ep75 from "../episodes/ep75.json";
+import ep75Timing from "./episodes/ep75.timing.json";
+import ep76 from "../episodes/ep76.json";
+import ep76Timing from "./episodes/ep76.timing.json";
+import ep77 from "../episodes/ep77.json";
+import ep77Timing from "./episodes/ep77.timing.json";
+import ep78 from "../episodes/ep78.json";
+import ep78Timing from "./episodes/ep78.timing.json";
+import ep79 from "../episodes/ep79.json";
+import ep79Timing from "./episodes/ep79.timing.json";
+import ep80 from "../episodes/ep80.json";
+import ep80Timing from "./episodes/ep80.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -214,6 +235,16 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep68 as EpisodeScript, timing: ep68Timing as Timing },
   { script: ep69 as EpisodeScript, timing: ep69Timing as Timing },
   { script: ep70 as EpisodeScript, timing: ep70Timing as Timing },
+  { script: ep71 as EpisodeScript, timing: ep71Timing as Timing },
+  { script: ep72 as EpisodeScript, timing: ep72Timing as Timing },
+  { script: ep73 as EpisodeScript, timing: ep73Timing as Timing },
+  { script: ep74 as EpisodeScript, timing: ep74Timing as Timing },
+  { script: ep75 as EpisodeScript, timing: ep75Timing as Timing },
+  { script: ep76 as EpisodeScript, timing: ep76Timing as Timing },
+  { script: ep77 as EpisodeScript, timing: ep77Timing as Timing },
+  { script: ep78 as EpisodeScript, timing: ep78Timing as Timing },
+  { script: ep79 as EpisodeScript, timing: ep79Timing as Timing },
+  { script: ep80 as EpisodeScript, timing: ep80Timing as Timing },
 ];
 
 export const RemotionRoot: React.FC = () => (
@@ -230,6 +261,7 @@ export const RemotionRoot: React.FC = () => (
         height={1920}
       />
     ))}
+    <Composition id="iconsheet" component={IconSheet} durationInFrames={1} fps={FPS} width={2000} height={3700} />
     <Composition id="logo" component={Logo} durationInFrames={1} fps={FPS} width={800} height={800} />
     <Composition id="banner" component={Banner} durationInFrames={1} fps={FPS} width={2560} height={1440} />
     <Composition id="thumb" component={CompilationThumb} durationInFrames={1} fps={FPS} width={1280} height={720} />
@@ -239,5 +271,11 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb5" component={CompilationThumb5} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb6" component={CompilationThumb6} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb7" component={CompilationThumb7} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    {/* generated thumbs */}
+    <Composition id="thumb8" component={CompilationThumbX} defaultProps={{"line1": "10 Feelings", "line2": "Stories", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb9" component={CompilationThumbX} defaultProps={{"line1": "10 Safety", "line2": "Rules", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb10" component={CompilationThumbX} defaultProps={{"line1": "10 Healthy", "line2": "Body Tips", "guest": "doc"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb11" component={CompilationThumbX} defaultProps={{"line1": "10 Clever", "line2": "Lessons", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    {/* end generated thumbs */}
   </>
 );
