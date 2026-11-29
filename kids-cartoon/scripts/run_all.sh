@@ -12,10 +12,13 @@ Claude-Session: https://claude.ai/code/session_01Czg1mMsGubSHQvPBwFSLzz"
   cd kids-cartoon
   echo "PUSHED $1-$2"
 }
-while ! grep -q "BATCH DONE" "$B08LOG"; do sleep 20; done
-python3 launch/build_kit.py >/dev/null
-commit_push 71 80 8
-for n in $(seq 9 20); do
+START=${START:-9}
+if [ "$START" -le 9 ]; then
+  while ! grep -q "BATCH DONE" "$B08LOG"; do sleep 20; done
+  python3 launch/build_kit.py >/dev/null
+  commit_push 71 80 8
+fi
+for n in $(seq "$START" 20); do
   first=$(( (n - 1) * 10 + 1 )); last=$(( n * 10 ))
   bash scripts/make_batch.sh $first $last $n || { echo "STOPPED at batch $n"; exit 1; }
   python3 launch/build_kit.py >/dev/null
