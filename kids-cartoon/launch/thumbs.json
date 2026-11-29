@@ -63,5 +63,15 @@
     "line1": "10 Happy",
     "line2": "Stories",
     "guest": "lulu"
+  },
+  "s1": {
+    "line1": "1 Hour of",
+    "line2": "Stories",
+    "guest": "lulu"
+  },
+  "s2": {
+    "line1": "1 More Hour",
+    "line2": "of Stories",
+    "guest": "kai"
   }
 }
