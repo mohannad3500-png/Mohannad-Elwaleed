@@ -2,94 +2,6 @@
  "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done. Before publishing an item with musicSwapped=false: import its videoUrl with vidiq_video_upload, then call vidiq_social_post_draft_update with media=[that uploadId], publishAt=<date>T17:00:00+08:00, and for compilations upload thumbUrl with vidiq_upload_image and pass destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, thumbnailImageId, publishAt}] in the same call. Set musicSwapped=true. Skip items with hold=true until the user approves them. Song items release at their publishTime (10:00 MYT), already set on the draft.",
  "items": [
   {
-   "label": "season_1",
-   "postId": "beec671a-ae3c-4c50-a847-ef247ac186f4",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-02",
-   "done": false,
-   "musicSwapped": true,
-   "hold": false
-  },
-  {
-   "label": "season_2",
-   "postId": "642ecef5-7ce0-4476-9ecb-0d6a062a3acd",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-09",
-   "done": false,
-   "musicSwapped": true,
-   "hold": false
-  },
-  {
-   "label": "song01",
-   "postId": "dba82aaf-f95b-4cea-b220-77768e872387",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-06",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "song02",
-   "postId": "102e61f5-3f38-4588-8063-07ccfbcb0b03",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-10",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "song03",
-   "postId": "1a0003af-020c-4062-b468-cc9343fdd58d",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-13",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "song04",
-   "postId": "2f10b528-2244-4b13-b09e-1b1b62e4c91c",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-17",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "song05",
-   "postId": "aea206c1-c637-4679-8354-67503eafc4a4",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-20",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "song06",
-   "postId": "f109df74-e90b-4747-beb3-00ba5cbc1358",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-24",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
-   "label": "songs_compilation_1",
-   "postId": "71a3de38-eff5-4201-a233-e5dde56baa0f",
-   "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-27",
-   "publishTime": "10:00",
-   "done": false,
-   "musicSwapped": true,
-   "hold": true
-  },
-  {
    "label": "ep05",
    "postId": "904e931a-b879-401a-9a44-92e0c7b9483d",
    "revision": "read with vidiq_social_post_draft_get",
@@ -116,6 +28,16 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_1.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb.png",
    "musicSwapped": true
+  },
+  {
+   "label": "song01",
+   "postId": "dba82aaf-f95b-4cea-b220-77768e872387",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-06",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
   },
   {
    "label": "ep07",
@@ -154,6 +76,16 @@
    "musicSwapped": false
   },
   {
+   "label": "song02",
+   "postId": "102e61f5-3f38-4588-8063-07ccfbcb0b03",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-10",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
    "label": "ep11",
    "postId": "a41b1760-230e-43ad-b56c-6fa00e58e8be",
    "revision": "read with vidiq_social_post_draft_get",
@@ -179,6 +111,16 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep13.mp4",
    "musicSwapped": false
+  },
+  {
+   "label": "song03",
+   "postId": "1a0003af-020c-4062-b468-cc9343fdd58d",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-13",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
   },
   {
    "label": "ep14",
@@ -218,6 +160,16 @@
    "musicSwapped": false
   },
   {
+   "label": "song04",
+   "postId": "2f10b528-2244-4b13-b09e-1b1b62e4c91c",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-17",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
    "label": "ep17",
    "postId": "2de9f12a-59cd-4f39-86c0-b86520e018e2",
    "revision": "read with vidiq_social_post_draft_get",
@@ -243,6 +195,16 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep19.mp4",
    "musicSwapped": false
+  },
+  {
+   "label": "song05",
+   "postId": "aea206c1-c637-4679-8354-67503eafc4a4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-20",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
   },
   {
    "label": "ep20",
@@ -281,6 +243,16 @@
    "musicSwapped": false
   },
   {
+   "label": "song06",
+   "postId": "f109df74-e90b-4747-beb3-00ba5cbc1358",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-24",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
    "label": "ep24",
    "postId": "e38c528e-9934-4dd5-a5a0-d3fcc9ee8ec1",
    "revision": "read with vidiq_social_post_draft_get",
@@ -307,6 +279,16 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_3.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb3.png",
    "musicSwapped": false
+  },
+  {
+   "label": "songs_compilation_1",
+   "postId": "71a3de38-eff5-4201-a233-e5dde56baa0f",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2026-12-27",
+   "publishTime": "10:00",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
   },
   {
    "label": "ep26",
@@ -361,6 +343,15 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep31.mp4",
    "musicSwapped": false
+  },
+  {
+   "label": "season_1",
+   "postId": "beec671a-ae3c-4c50-a847-ef247ac186f4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-02",
+   "done": false,
+   "musicSwapped": true,
+   "hold": false
   },
   {
    "label": "ep32",
@@ -425,6 +416,15 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep37.mp4",
    "musicSwapped": false
+  },
+  {
+   "label": "season_2",
+   "postId": "642ecef5-7ce0-4476-9ecb-0d6a062a3acd",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-09",
+   "done": false,
+   "musicSwapped": true,
+   "hold": false
   },
   {
    "label": "ep38",
