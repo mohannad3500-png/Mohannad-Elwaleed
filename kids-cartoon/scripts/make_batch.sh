@@ -14,5 +14,6 @@ for n in $(seq "$FIRST" "$LAST"); do
 done
 npx remotion still "thumb$N" "launch/thumb$N.png" --browser-executable=$B >/dev/null 2>&1 && echo "thumb$N done" || echo "FAILED thumb$N"
 bash scripts/package.sh "$FIRST" "$LAST" "compilation_$N" >/dev/null && echo "packaged compilation_$N"
+python3 scripts/remix_audio.py $(for n in $(seq "$FIRST" "$LAST"); do printf "ep%02d " $n; done) "compilation_$N" >/dev/null && echo "added music"
 rm -f out/ep*_wide.mp4
 echo "BATCH DONE $FIRST-$LAST"
