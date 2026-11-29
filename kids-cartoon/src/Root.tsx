@@ -22,6 +22,8 @@ import ep09 from "../episodes/ep09.json";
 import ep09Timing from "./episodes/ep09.timing.json";
 import ep10 from "../episodes/ep10.json";
 import ep10Timing from "./episodes/ep10.timing.json";
+import ep100 from "../episodes/ep100.json";
+import ep100Timing from "./episodes/ep100.timing.json";
 import ep11 from "../episodes/ep11.json";
 import ep11Timing from "./episodes/ep11.timing.json";
 import ep12 from "../episodes/ep12.json";
@@ -182,6 +184,24 @@ import ep89 from "../episodes/ep89.json";
 import ep89Timing from "./episodes/ep89.timing.json";
 import ep90 from "../episodes/ep90.json";
 import ep90Timing from "./episodes/ep90.timing.json";
+import ep91 from "../episodes/ep91.json";
+import ep91Timing from "./episodes/ep91.timing.json";
+import ep92 from "../episodes/ep92.json";
+import ep92Timing from "./episodes/ep92.timing.json";
+import ep93 from "../episodes/ep93.json";
+import ep93Timing from "./episodes/ep93.timing.json";
+import ep94 from "../episodes/ep94.json";
+import ep94Timing from "./episodes/ep94.timing.json";
+import ep95 from "../episodes/ep95.json";
+import ep95Timing from "./episodes/ep95.timing.json";
+import ep96 from "../episodes/ep96.json";
+import ep96Timing from "./episodes/ep96.timing.json";
+import ep97 from "../episodes/ep97.json";
+import ep97Timing from "./episodes/ep97.timing.json";
+import ep98 from "../episodes/ep98.json";
+import ep98Timing from "./episodes/ep98.timing.json";
+import ep99 from "../episodes/ep99.json";
+import ep99Timing from "./episodes/ep99.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -195,6 +215,7 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep08 as EpisodeScript, timing: ep08Timing as Timing },
   { script: ep09 as EpisodeScript, timing: ep09Timing as Timing },
   { script: ep10 as EpisodeScript, timing: ep10Timing as Timing },
+  { script: ep100 as EpisodeScript, timing: ep100Timing as Timing },
   { script: ep11 as EpisodeScript, timing: ep11Timing as Timing },
   { script: ep12 as EpisodeScript, timing: ep12Timing as Timing },
   { script: ep13 as EpisodeScript, timing: ep13Timing as Timing },
@@ -275,6 +296,15 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep88 as EpisodeScript, timing: ep88Timing as Timing },
   { script: ep89 as EpisodeScript, timing: ep89Timing as Timing },
   { script: ep90 as EpisodeScript, timing: ep90Timing as Timing },
+  { script: ep91 as EpisodeScript, timing: ep91Timing as Timing },
+  { script: ep92 as EpisodeScript, timing: ep92Timing as Timing },
+  { script: ep93 as EpisodeScript, timing: ep93Timing as Timing },
+  { script: ep94 as EpisodeScript, timing: ep94Timing as Timing },
+  { script: ep95 as EpisodeScript, timing: ep95Timing as Timing },
+  { script: ep96 as EpisodeScript, timing: ep96Timing as Timing },
+  { script: ep97 as EpisodeScript, timing: ep97Timing as Timing },
+  { script: ep98 as EpisodeScript, timing: ep98Timing as Timing },
+  { script: ep99 as EpisodeScript, timing: ep99Timing as Timing },
 ];
 
 export const RemotionRoot: React.FC = () => (
