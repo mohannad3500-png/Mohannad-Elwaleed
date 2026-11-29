@@ -669,6 +669,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb20" component={CompilationThumbX} defaultProps={{"line1": "10 Happy", "line2": "Stories", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumbs1" component={CompilationThumbX} defaultProps={{"line1": "1 Hour of", "line2": "Stories", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumbs2" component={CompilationThumbX} defaultProps={{"line1": "1 More Hour", "line2": "of Stories", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbsongs1" component={CompilationThumbX} defaultProps={{"line1": "Sing Along", "line2": "Songs!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* end generated thumbs */}
   </>
 );
