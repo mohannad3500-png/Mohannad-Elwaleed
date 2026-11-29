@@ -1,0 +1,253 @@
+"""Builds the lead spreadsheet and a personal preview site for each top-10 lead.
+
+    python3 web-studio/leads/build.py
+
+Outputs:
+  web-studio/leads/Leads-Klang-Valley.xlsx
+  web-studio/demos/preview/<slug>/index.html   (served at /preview/<slug>/)
+"""
+import os
+import re
+import urllib.parse
+
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.worksheet.datavalidation import DataValidation
+
+from leads_data import LEADS, TOP10
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEMOS = os.path.join(HERE, '..', 'demos')
+SITE = 'https://mohannad-web-studio.netlify.app'
+STUDIO_WA = '601162210600'
+
+
+def slug(name):
+    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+
+
+def digits(phone):
+    return re.sub(r'\D', '', phone)
+
+
+def is_mobile(phone):
+    return digits(phone).startswith('601')
+
+
+def template_for(kind):
+    k = kind.lower()
+    if any(w in k for w in ('dent', 'clinic', 'gp', 'specialist', 'eye')):
+        return 'clinic'
+    if any(w in k for w in ('café', 'cafe', 'bakery', 'patisserie', 'sweets')) and 'arab' not in k:
+        return 'cafe'
+    return 'restaurant'
+
+
+def is_arab(kind):
+    return any(w in kind.lower() for w in ('arab', 'syrian', 'egyptian', 'iranian', 'turkish'))
+
+
+# ---------- preview pages ----------
+RIBBON = {
+    'en': 'Preview made for {n} by Mohannad Web Studio. Menu or services, prices and details are samples until you send yours. <a href=\\"https://wa.me/' + STUDIO_WA + '\\" target=\\"_blank\\" rel=\\"noopener\\">WhatsApp Mohannad →</a>',
+    'ar': 'نموذج مُعدّ لـ{n} من مهند لتصميم المواقع. القائمة أو الخدمات والأسعار والتفاصيل أمثلة حتى ترسل بياناتك. <a href=\\"https://wa.me/' + STUDIO_WA + '\\" target=\\"_blank\\" rel=\\"noopener\\">راسل مهند ←</a>',
+    'ms': 'Pratonton untuk {n} oleh Mohannad Web Studio. Menu atau perkhidmatan, harga dan butiran adalah contoh sehingga anda hantar milik anda. <a href=\\"https://wa.me/' + STUDIO_WA + '\\" target=\\"_blank\\" rel=\\"noopener\\">WhatsApp Mohannad →</a>',
+}
+
+# Per template: brand strings, placeholder address strings, area strings, rating claims, map query.
+SWAPS = {
+    'restaurant': {
+        'brand': ['BAYT SUFRA', 'Bayt Sufra', 'بيت السُّفرة'],
+        'address': ['[Client address], Jalan Ampang, Kuala Lumpur. Parking behind the building.',
+                    '[عنوان العميل]، جالان أمبانغ، كوالالمبور. مواقف خلف المبنى.',
+                    '[Alamat pelanggan], Jalan Ampang, Kuala Lumpur. Parkir di belakang bangunan.'],
+        'area': ['Jalan Ampang', 'جالان أمبانغ'],
+        'claims': [('<b>4.7★</b>', '<b>★★★★★</b>'), ('1,200+ Google reviews', 'your Google reviews'),
+                   ('أكثر من ١٢٠٠ تقييم على Google', 'تقييماتك على Google'), ('1,200+ ulasan Google', 'ulasan Google anda')],
+        'map': 'Jalan+Ampang+Kuala+Lumpur',
+    },
+    'cafe': {
+        'brand': ['Dalla &amp; Bean', 'Dalla & Bean', 'دلّة وبن'],
+        'address': ['[Client address], Bangsar, Kuala Lumpur · 3 min from Bangsar LRT',
+                    '[عنوان العميل]، بنغسار، كوالالمبور · ٣ دقائق من محطة بنغسار',
+                    '[Alamat pelanggan], Bangsar, Kuala Lumpur · 3 minit dari LRT Bangsar'],
+        'area': ['Bangsar, KL', 'بنغسار، كوالالمبور'],
+        'claims': [('<b>4.8★</b>', '<b>★★★★★</b>')],
+        'map': 'Bangsar+Kuala+Lumpur',
+    },
+    'clinic': {
+        'brand': ['Sakina Family Clinic', 'Klinik Keluarga Sakina', 'عيادة سكينة العائلية'],
+        'address': ['[Client address], Cheras · ground floor, parking in front',
+                    '[عنوان العميل]، تشيراس · الطابق الأرضي، مواقف أمام العيادة',
+                    '[Alamat pelanggan], Cheras · tingkat bawah, parkir di hadapan'],
+        'area': ['Cheras, KL', 'تشيراس، كوالالمبور'],
+        'claims': [],
+        'map': 'Cheras+Kuala+Lumpur',
+    },
+}
+
+
+def build_preview(lead):
+    name, kind, area, address, phone, presence, link, ar_name = lead
+    tpl = template_for(kind)
+    src = os.path.join(DEMOS, tpl, 'index.html')
+    s = open(src, encoding='utf-8').read()
+    sw = SWAPS[tpl]
+    ar = ar_name or name
+
+    def must(old, new, count=None):
+        nonlocal s
+        if old not in s:
+            raise SystemExit(f'{tpl}: expected text not found: {old!r}')
+        s = s.replace(old, new) if count is None else s.replace(old, new, count)
+
+    # Ribbon text (dict order in each template is en, ar, ms)
+    order = iter(['en', 'ar', 'ms'])
+    def rib(m):
+        lang = next(order)
+        return 'ribbon:"' + RIBBON[lang].format(n=ar if lang == 'ar' else name) + '"'
+    s, n = re.subn(r'ribbon:"[^"]*"', rib, s)
+    assert n == 3, (tpl, n)
+    # Address, area, map, phone, claims
+    for a in sw['address']:
+        must(a, address)
+    must(sw['area'][0], area)
+    must(sw['area'][1], area)
+    for old, new in sw['claims']:
+        must(old, new)
+    must(sw['map'], urllib.parse.quote_plus(name + ' ' + address))
+    if tpl == 'clinic':
+        must('+60 3-0000 0000', phone)
+    if tpl == 'cafe':
+        must('Dalla Club', name + ' Club')
+        must('نادي الدلّة', 'نادي ' + ar)
+        must('Kelab Dalla', 'Kelab ' + name)
+    # Brand names: Arabic brand string gets the Arabic name where we have one
+    must(sw['brand'][2], ar)
+    must(sw['brand'][0], name)
+    if sw['brand'][1] in s:
+        s = s.replace(sw['brand'][1], name)
+    if tpl == 'clinic':
+        s = s.replace('Sakina', name)
+    # WhatsApp goes to the business, so the owner sees a test order arrive on their own phone
+    must('whatsapp: "",', 'whatsapp: "' + (digits(phone) if is_mobile(phone) else '') + '",\n  defaultLang: "' + ('ar' if is_arab(kind) else 'en') + '",')
+    # Paths: one folder deeper
+    s = s.replace('../shared/', '../../shared/').replace('href="../index.html"', 'href="../../index.html"')
+    s = s.replace('<title>', '<title>' + name + ' · Preview — ', 1)
+    out_dir = os.path.join(DEMOS, 'preview', slug(name))
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(s)
+    return SITE + '/preview/' + slug(name) + '/'
+
+
+# ---------- opening messages ----------
+def message(lead, preview_url):
+    name, kind, area, address, phone, presence, link, ar_name = lead
+    dead = 'business.site' in link
+    if is_arab(kind):
+        line = ('لاحظت أن رابط موقعكم على Google لم يعد يعمل، فقد أوقفت Google هذه المواقع.' if dead else
+                'لاحظت أن {n} ليس له موقع إلكتروني على Google Maps.').format(n=ar_name or name)
+        msg = ('السلام عليكم، أنا مهند، أصمم مواقع للمطاعم في كوالالمبور. ' + line +
+               ' صمّمت لكم نموذجًا مجانيًا بالعربية والإنجليزية والملايوية، يستقبل الطلبات والحجوزات على واتساب مباشرة' +
+               (': ' + preview_url if preview_url else '.') +
+               ' هل يناسبكم أن أعرضه عليكم في ٥ دقائق؟')
+        return msg
+    if template_for(kind) == 'clinic':
+        return ('Salam / Hi, saya Mohannad, pereka laman web untuk klinik di Lembah Klang. '
+                'I noticed ' + name + ' has no website on Google Maps, so patients can only call. '
+                'I build simple clinic sites in Malay, English and Arabic where patients pick an appointment time and it arrives on your WhatsApp'
+                + (' (a free preview for you: ' + preview_url + ')' if preview_url else '') +
+                '. Boleh saya tunjukkan dalam 5 minit?')
+    line = ("your Google listing links to an ordering page but there's no website" if presence == 'weak'
+            else "there's no website on your Google Maps listing")
+    return ('Hi! I\'m Mohannad, I build websites for cafés in KL. Love ' + name + ', and I noticed ' + line +
+            '. I make sites where customers order ahead and it lands on your WhatsApp with the total, no app commission'
+            + (' — I made you a free preview: ' + preview_url if preview_url else '') +
+            '. Can I show you in 5 minutes?')
+
+
+# ---------- spreadsheet ----------
+def score(lead):
+    name, kind, area, address, phone, presence, link, ar_name = lead
+    s = 0
+    s += 3 if is_arab(kind) else 0          # Arabic is your edge
+    s += 2 if is_mobile(phone) else 0        # reachable on WhatsApp directly
+    s += 2 if 'business.site' in link else 0  # their old site is dead
+    s += 1 if presence == 'none' else 0
+    s += 5 if name in TOP10 else 0
+    return s
+
+
+def main():
+    previews = {}
+    for lead in LEADS:
+        if lead[0] in TOP10:
+            previews[lead[0]] = build_preview(lead)
+    missing = set(TOP10) - set(previews)
+    assert not missing, missing
+
+    wb = Workbook()
+    ws = wb.active
+    ws.title = 'Leads'
+    head = ['Priority', 'Business', 'Type', 'Area', 'Address', 'Phone', 'WhatsApp', 'Website now',
+            'Preview site', 'Google Maps', 'Opening message', 'Status', 'Date contacted', 'Next step', 'Notes']
+    ws.append(head)
+    rows = sorted(LEADS, key=lambda l: -score(l))
+    for i, lead in enumerate(rows, start=2):
+        name, kind, area, address, phone, presence, link, ar_name = lead
+        wa = 'https://wa.me/' + digits(phone) if is_mobile(phone) else 'Landline: call or visit'
+        maps = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(name + ' ' + address)
+        pv = previews.get(name, '')
+        now = 'None' if presence == 'none' else link
+        prio = 'A' if score(lead) >= 8 else ('B' if score(lead) >= 4 else 'C')
+        ws.append([prio, name, kind, area, address, phone, wa, now, pv, maps, message(lead, pv),
+                   'Not contacted', '', '', ''])
+        for col in (7, 9, 10):
+            c = ws.cell(row=i, column=col)
+            if str(c.value).startswith('http'):
+                c.hyperlink = c.value
+                c.font = Font(color='1F4FD6', underline='single')
+                c.value = {7: 'Open WhatsApp', 9: 'Open preview', 10: 'Check on Maps'}[col]
+        ws.cell(row=i, column=11).alignment = Alignment(wrap_text=True, vertical='top')
+    dv = DataValidation(type='list', formula1='"Not contacted,Messaged,Replied,Meeting booked,Mock-up sent,Won,Not interested"', allow_blank=True)
+    ws.add_data_validation(dv)
+    dv.add(f'L2:L{len(rows) + 1}')
+    widths = [8, 32, 18, 16, 40, 17, 15, 30, 14, 14, 70, 15, 14, 18, 24]
+    for idx, w in enumerate(widths, start=1):
+        ws.column_dimensions[ws.cell(row=1, column=idx).column_letter].width = w
+    for c in ws[1]:
+        c.font = Font(bold=True, color='FFFFFF')
+        c.fill = PatternFill('solid', fgColor='121428')
+    ws.freeze_panes = 'C2'
+    ws.auto_filter.ref = ws.dimensions
+
+    g = wb.create_sheet('How to use')
+    guide = [
+        ['How to work this list'],
+        [''],
+        ['1. Start with priority A (top of the Leads sheet). These are Arab restaurants and the top 10 that already have a preview site.'],
+        ['2. Before messaging, tap "Check on Maps": confirm the business is open and still has no website. Listings can be out of date.'],
+        ['3. Copy the opening message, change anything that does not fit, and send it from your own WhatsApp. One message each, never in bulk.'],
+        ['4. Better still: visit in person between 3 and 5 pm, when it is quiet. Show the preview site on your phone.'],
+        ['5. Update the Status column the same day. Follow up once after 3 days if there is no reply, then stop.'],
+        ['6. If someone says no or asks you to stop, mark "Not interested" and do not contact them again.'],
+        [''],
+        ['Landlines (03 numbers) cannot receive WhatsApp: call, or visit.'],
+        ['Preview sites go to the business\'s own WhatsApp when the owner tests an order. That is the point: they see it work.'],
+        ['Source: TomTom Maps search, 29 Nov 2026. ' + str(len(LEADS)) + ' businesses after removing chains, hotels and businesses with their own website.'],
+    ]
+    for r in guide:
+        g.append(r)
+    g.column_dimensions['A'].width = 120
+    g['A1'].font = Font(bold=True, size=14)
+
+    out = os.path.join(HERE, 'Leads-Klang-Valley.xlsx')
+    wb.save(out)
+    print('leads:', len(LEADS), 'previews:', len(previews), '->', out)
+    for n, u in previews.items():
+        print(' ', n, u)
+
+
+if __name__ == '__main__':
+    main()

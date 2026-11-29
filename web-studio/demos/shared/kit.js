@@ -202,7 +202,8 @@
   }
 
   /* ---------- boot ---------- */
-  try { lang = localStorage.getItem(LKEY) || 'en'; } catch (e) {}
+  lang = S.defaultLang || 'en';
+  try { lang = localStorage.getItem(LKEY) || lang; } catch (e) {}
   if (!/^(en|ar|ms)$/.test(lang)) lang = 'en';
   window.Kit = { t: t, L: L, money: money, fmtTime: fmtTime, dayName: dayName, setLang: setLang, lang: function () { return lang; },
     cart: cart, cartCount: cartCount, cartLines: cartLines, renderCart: renderCart, sendWA: sendWA, nowKL: nowKL };
