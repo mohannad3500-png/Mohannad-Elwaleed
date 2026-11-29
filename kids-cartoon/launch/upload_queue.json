@@ -1,4 +1,82 @@
 {
-  "about": "YouTube drafts waiting to be sent through vidIQ, in order. The free plan allows 3 per day, so each upload day publishes the first 3 entries with done=false, then marks them done.",
-  "items": []
+ "about": "YouTube drafts waiting to be sent through vidIQ, in order. The free plan allows 3 per day, so each upload day publishes the first 3 entries with done=false, then marks them done.",
+ "items": [
+  {
+   "label": "ep71",
+   "postId": "ba73432c-07b2-4406-9657-867333335396",
+   "revision": "8cac94d0",
+   "publishAt": "2027-02-14",
+   "done": false
+  },
+  {
+   "label": "ep72",
+   "postId": "86cb1f28-b3a3-4dbe-b915-19f2926a694a",
+   "revision": "a74f0ae3",
+   "publishAt": "2027-02-15",
+   "done": false
+  },
+  {
+   "label": "ep73",
+   "postId": "0420840d-9443-45cd-85cb-1a52787539b7",
+   "revision": "be670986",
+   "publishAt": "2027-02-16",
+   "done": false
+  },
+  {
+   "label": "ep74",
+   "postId": "8c1501cf-f4cb-447b-8e08-da776b227bd5",
+   "revision": "1e48377a",
+   "publishAt": "2027-02-17",
+   "done": false
+  },
+  {
+   "label": "ep75",
+   "postId": "a0f73a2c-e8aa-42ae-b07b-9ace6fc221e3",
+   "revision": "6cbfd21f",
+   "publishAt": "2027-02-18",
+   "done": false
+  },
+  {
+   "label": "compilation_8",
+   "postId": "f7a33a97-8047-44a7-b09d-825cb41cb918",
+   "revision": "e51d5db0",
+   "publishAt": "2027-02-19",
+   "done": false
+  },
+  {
+   "label": "ep76",
+   "postId": "fbec1bbf-a53c-487b-ad7d-6832ed64ea86",
+   "revision": "00a39b3a",
+   "publishAt": "2027-02-20",
+   "done": false
+  },
+  {
+   "label": "ep77",
+   "postId": "673aeaa6-0f40-466c-a7a6-5d3d1e715b35",
+   "revision": "7094d338",
+   "publishAt": "2027-02-21",
+   "done": false
+  },
+  {
+   "label": "ep78",
+   "postId": "926f77ad-1845-4669-ad3e-f786072e8d37",
+   "revision": "c001853a",
+   "publishAt": "2027-02-22",
+   "done": false
+  },
+  {
+   "label": "ep79",
+   "postId": "95b4d409-460a-4af8-9b4e-0c8c0e2479de",
+   "revision": "7f10ddd9",
+   "publishAt": "2027-02-23",
+   "done": false
+  },
+  {
+   "label": "ep80",
+   "postId": "4b02db4b-3c12-42ab-903f-ab5515180984",
+   "revision": "0c3cab63",
+   "publishAt": "2027-02-24",
+   "done": false
+  }
+ ]
 }

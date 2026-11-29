@@ -51,7 +51,7 @@ def compilation(group, info, n):
 comps = []
 for n in range(1, 21):
     key = "compilation" if n == 1 else f"compilation{n}"
-    if key in data and len(eps) >= n * 10:
+    if key in data and len(eps) >= n * 10 and all((ROOT / "out" / f"{e['id']}.mp4").exists() for e in eps[(n - 1) * 10:n * 10]):
         comps.append(compilation(eps[(n - 1) * 10:n * 10], data[key], n))
 comp_tags = "kids stories, cartoon for kids, safety for kids, kids learning, preschool, moral stories, Poko and Tiki"
 

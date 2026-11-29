@@ -18,7 +18,7 @@ def dur(i):
 
 
 def tag(e):
-    w = re.sub(r"[^a-z ]", "", e["tags"].split(",")[0].lower()).split()
+    w = [x for x in re.sub(r"[^a-z ]", "", e["tags"].split(",")[0].lower()).split() if x not in {"for", "kids", "the", "to", "a", "and", "with"}]
     return "#" + "".join(w[:2])
 
 
