@@ -147,7 +147,7 @@ def message(lead, preview_url):
     dead = 'business.site' in link
     if is_arab(kind):
         line = ('لاحظت أن رابط موقعكم على Google لم يعد يعمل، فقد أوقفت Google هذه المواقع.' if dead else
-                'لاحظت أن {n} ليس له موقع إلكتروني على Google Maps.').format(n=ar_name or name)
+                'لاحظت أنه لا يوجد موقع إلكتروني لـ{n} على Google Maps.').format(n=ar_name or name)
         msg = ('السلام عليكم، أنا مهند، أصمم مواقع للمطاعم في كوالالمبور. ' + line +
                ' صمّمت لكم نموذجًا مجانيًا بالعربية والإنجليزية والملايوية، يستقبل الطلبات والحجوزات على واتساب مباشرة' +
                (': ' + preview_url if preview_url else '.') +
