@@ -1,0 +1,208 @@
+{
+ "id": "song04",
+ "title": "The Counting Song: 1 to 10",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "One,"
+      },
+      {
+       "icon": "star",
+       "word": "two,"
+      },
+      {
+       "icon": "star",
+       "word": "three,"
+      },
+      {
+       "icon": "star",
+       "word": "four,"
+      },
+      {
+       "icon": "star",
+       "word": "five!"
+      }
+     ]
+    }
+   ],
+   "text": "One, two, three, four, five! Poko jumps up high, so high! Six,"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "Six,"
+      },
+      {
+       "icon": "heart",
+       "word": "seven,"
+      },
+      {
+       "icon": "heart",
+       "word": "eight,"
+      },
+      {
+       "icon": "heart",
+       "word": "nine,"
+      },
+      {
+       "icon": "heart",
+       "word": "ten!"
+      }
+     ]
+    }
+   ],
+   "text": "seven, eight, nine, ten! Tiki claps for every friend!"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotRed",
+       "word": "One,"
+      },
+      {
+       "icon": "dotBlue",
+       "word": "two,"
+      },
+      {
+       "icon": "dotYellow",
+       "word": "three,"
+      },
+      {
+       "icon": "dotGreen",
+       "word": "four,"
+      },
+      {
+       "icon": "dotPurple",
+       "word": "five!"
+      }
+     ]
+    }
+   ],
+   "text": "One, two, three, four, five! Poko jumps up high, so high! Six,"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotOrange",
+       "word": "Six,"
+      },
+      {
+       "icon": "dotPink",
+       "word": "seven,"
+      },
+      {
+       "icon": "dotTeal",
+       "word": "eight,"
+      },
+      {
+       "icon": "dotBrown",
+       "word": "nine,"
+      },
+      {
+       "icon": "star",
+       "word": "ten!"
+      }
+     ]
+    }
+   ],
+   "text": "seven, eight, nine, ten! Let's count again from one to ten!"
+  }
+ ]
+}

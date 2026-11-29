@@ -1,0 +1,126 @@
+{
+ "id": "song03",
+ "title": "The Wash Your Hands Song",
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "hands,"
+      },
+      {
+       "icon": "soap",
+       "word": "soap"
+      },
+      {
+       "icon": "water",
+       "word": "water"
+      }
+     ]
+    }
+   ],
+   "text": "Wash, wash, wash your hands, with soap and water too! Wash, wash, wash your hands, scrub the germs away! Rub"
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "front"
+      },
+      {
+       "icon": "clock2",
+       "word": "Count"
+      },
+      {
+       "icon": "towel",
+       "word": "dry,"
+      }
+     ]
+    }
+   ],
+   "text": "the front and rub the back, and in between each one! Count to twenty nice and slow, Then rinse and dry, let's go! Wash,"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "soap",
+       "word": "hands,"
+      },
+      {
+       "icon": "star",
+       "word": "away!"
+      }
+     ]
+    }
+   ],
+   "text": "wash, wash your hands, with soap and water too! Wash, wash, wash your hands, scrub the germs away!"
+  }
+ ]
+}

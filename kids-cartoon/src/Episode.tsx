@@ -22,7 +22,8 @@ export type CastMember = {
   y?: number;
   toX?: number;
   mood?: Mood;
-  action?: "walk" | "wave" | "jump" | "fly";
+  action?: "walk" | "wave" | "jump" | "fly" | "dance";
+  bpm?: number;
   speaking?: boolean;
   hat?: boolean;
   helmet?: boolean;
@@ -94,16 +95,22 @@ const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; s
   const h = 338 * size;
   const bob = walking ? -Math.abs(Math.sin(frame * 0.45)) * 14 : Math.sin(frame / 14 + seed) * 3;
   const jump = c.action === "jump" ? -Math.abs(Math.sin(frame / 9)) * 90 : 0;
+  // Dancing: a little hop on every beat and a sway from side to side, in time with the song.
+  const dancing = c.action === "dance";
+  const beat = dancing ? (now * (c.bpm ?? 100)) / 60 + seed * 0.25 : 0;
+  const hop = dancing ? -Math.abs(Math.sin(Math.PI * beat)) * 38 : 0;
+  const sway = dancing ? Math.sin((Math.PI * beat) / 2) * 7 : 0;
   return (
     <div
       style={{
         position: "absolute",
         left: fx * 1080 - w / 2,
-        top: CHAR_GROUND - h + bob + jump,
-        transform: `scaleX(${flip})`,
+        top: CHAR_GROUND - h + bob + jump + hop,
+        transform: `scaleX(${flip}) rotate(${sway}deg)`,
+        transformOrigin: "50% 100%",
       }}
     >
-      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave"} talking={talking} seed={seed} sunHat={c.hat} helmet={c.helmet} />
+      <Bear who={c.who} mood={c.mood} walking={walking} waving={c.action === "wave" || (dancing && Math.floor(beat / 2) % 2 === 0)} talking={talking} seed={seed} sunHat={c.hat} helmet={c.helmet} />
     </div>
   );
 };
@@ -153,6 +160,23 @@ export const Episode: React.FC<{ script: EpisodeScript; timing: Timing }> = ({ s
         );
       })}
       <Audio src={staticFile(`${script.id}/voice.wav`)} />
+      {script.id.startsWith("song") ? (
+        <div
+          style={{
+            position: "absolute", top: 150, left: 0, right: 0, display: "flex", justifyContent: "center",
+          }}
+        >
+          <div
+            style={{
+              background: "#FF5FA2", color: "white", fontFamily: "Fredoka, sans-serif", fontWeight: 700, fontSize: 64,
+              padding: "14px 44px", borderRadius: 60, border: "8px solid #3B1F5C", boxShadow: "0 8px 0 rgba(59,31,92,0.35)",
+              transform: `rotate(-3deg) scale(${1 + Math.abs(Math.sin((Math.PI * useCurrentFrame()) / 18)) * 0.04})`,
+            }}
+          >
+            Sing along!
+          </div>
+        </div>
+      ) : null}
       {chunks.map((c, i) => {
         const from = Math.round(c.start * fps);
         return (

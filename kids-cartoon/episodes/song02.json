@@ -1,0 +1,165 @@
+{
+ "id": "song02",
+ "title": "The Brush Your Teeth Song",
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toothbrush",
+       "word": "brush"
+      },
+      {
+       "icon": "tooth",
+       "word": "teeth,"
+      },
+      {
+       "icon": "calendar",
+       "word": "day!"
+      }
+     ]
+    }
+   ],
+   "text": "Brush, brush, brush your teeth, brush them every day! Brush, brush, brush your teeth, make the germs go away! Up"
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "Up"
+      },
+      {
+       "icon": "sun",
+       "word": "time"
+      },
+      {
+       "icon": "moon",
+       "word": "night"
+      }
+     ]
+    }
+   ],
+   "text": "and down and round and round, top teeth, bottom too! Morning time and night time too, That's"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "water",
+       "word": "rinse"
+      },
+      {
+       "icon": "faceHappy",
+       "word": "smile!"
+      }
+     ]
+    }
+   ],
+   "text": "what Poko likes to do! Spit it out and rinse it clean, show your shiny smile! Brush,"
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toothbrush",
+       "word": "brush"
+      },
+      {
+       "icon": "tooth",
+       "word": "teeth,"
+      },
+      {
+       "icon": "star",
+       "word": "away!"
+      }
+     ]
+    }
+   ],
+   "text": "brush, brush your teeth, brush them every day! Brush, brush, brush your teeth, make the germs go away!"
+  }
+ ]
+}

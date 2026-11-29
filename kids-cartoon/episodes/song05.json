@@ -1,0 +1,176 @@
+{
+ "id": "song05",
+ "title": "The Colours Song",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "apple",
+       "word": "apple"
+      },
+      {
+       "icon": "sun",
+       "word": "sun"
+      },
+      {
+       "icon": "leaf",
+       "word": "leaf"
+      }
+     ]
+    }
+   ],
+   "text": "Red, red, an apple is red! Yellow, yellow, the sun is yellow! Green, green, a leaf is green!"
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotBlue",
+       "word": "sky"
+      },
+      {
+       "icon": "grapes",
+       "word": "grapes"
+      },
+      {
+       "icon": "orange",
+       "word": "orange"
+      }
+     ]
+    }
+   ],
+   "text": "Blue, blue, the sky is blue! Purple grapes and orange too, So many colours, me and you! Red,"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotRed",
+       "word": "Red,"
+      },
+      {
+       "icon": "dotYellow",
+       "word": "Yellow,"
+      },
+      {
+       "icon": "dotGreen",
+       "word": "Green,"
+      }
+     ]
+    }
+   ],
+   "text": "red, an apple is red! Yellow, yellow, the sun is yellow! Green, green, a leaf is green! Blue,"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotBlue",
+       "word": "Blue,"
+      },
+      {
+       "icon": "dotPurple",
+       "word": "Purple"
+      },
+      {
+       "icon": "dotOrange",
+       "word": "orange"
+      }
+     ]
+    }
+   ],
+   "text": "blue, the sky is blue! Purple grapes and orange too, So many colours, me and you!"
+  }
+ ]
+}

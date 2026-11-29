@@ -1,0 +1,184 @@
+{
+ "id": "song06",
+ "title": "Stop, Look and Listen: Road Safety Song",
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "Stop,"
+      },
+      {
+       "icon": "eyes",
+       "word": "look"
+      },
+      {
+       "icon": "ear",
+       "word": "listen"
+      },
+      {
+       "icon": "hand",
+       "word": "Hold"
+      }
+     ]
+    }
+   ],
+   "text": "Stop, look and listen before you cross the street! Hold your grownup's hand, and wait for the green! Look"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "eyes",
+       "word": "left,"
+      },
+      {
+       "icon": "eyes",
+       "word": "right,"
+      },
+      {
+       "icon": "go",
+       "word": "go,"
+      }
+     ]
+    }
+   ],
+   "text": "left, look right, look left again, If it's clear, then off we go, my friend! Stop,"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "Stop,"
+      },
+      {
+       "icon": "eyes",
+       "word": "look"
+      },
+      {
+       "icon": "ear",
+       "word": "listen"
+      },
+      {
+       "icon": "hand",
+       "word": "Hold"
+      }
+     ]
+    }
+   ],
+   "text": "look and listen before you cross the street! Hold your grownup's hand, and wait for the green! Look"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "eyes",
+       "word": "left,"
+      },
+      {
+       "icon": "eyes",
+       "word": "right,"
+      },
+      {
+       "icon": "go",
+       "word": "go,"
+      }
+     ]
+    }
+   ],
+   "text": "left, look right, look left again, If it's clear, then off we go, my friend!"
+  }
+ ]
+}

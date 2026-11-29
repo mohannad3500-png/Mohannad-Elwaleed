@@ -404,6 +404,28 @@ import ep99 from "../episodes/ep99.json";
 import ep99Timing from "./episodes/ep99.timing.json";
 
 // Add each new episode here after running scripts/narrate.py for it.
+// sing-along songs
+import song01 from "../episodes/song01.json";
+import song01Timing from "./episodes/song01.timing.json";
+import song02 from "../episodes/song02.json";
+import song02Timing from "./episodes/song02.timing.json";
+import song03 from "../episodes/song03.json";
+import song03Timing from "./episodes/song03.timing.json";
+import song04 from "../episodes/song04.json";
+import song04Timing from "./episodes/song04.timing.json";
+import song05 from "../episodes/song05.json";
+import song05Timing from "./episodes/song05.timing.json";
+import song06 from "../episodes/song06.json";
+import song06Timing from "./episodes/song06.timing.json";
+const SONGS = [
+  { script: song01 as EpisodeScript, timing: song01Timing as Timing },
+  { script: song02 as EpisodeScript, timing: song02Timing as Timing },
+  { script: song03 as EpisodeScript, timing: song03Timing as Timing },
+  { script: song04 as EpisodeScript, timing: song04Timing as Timing },
+  { script: song05 as EpisodeScript, timing: song05Timing as Timing },
+  { script: song06 as EpisodeScript, timing: song06Timing as Timing },
+];
+
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep01 as EpisodeScript, timing: ep01Timing as Timing },
   { script: ep02 as EpisodeScript, timing: ep02Timing as Timing },
@@ -609,7 +631,7 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
 
 export const RemotionRoot: React.FC = () => (
   <>
-    {EPISODES.map(({ script, timing }) => (
+    {[...EPISODES, ...SONGS].map(({ script, timing }) => (
       <Composition
         key={script.id}
         id={script.id}

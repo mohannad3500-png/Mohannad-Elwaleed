@@ -1,0 +1,125 @@
+{
+ "id": "song01",
+ "title": "The Poko & Tiki Song",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "love"
+      },
+      {
+       "icon": "book",
+       "word": "story"
+      }
+     ]
+    }
+   ],
+   "text": "Hello, hello, it's Poko the bear! Tiki the bird is flying up there! Every day a story new, Poko and Tiki, we love you!"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "music",
+       "word": "sing"
+      },
+      {
+       "icon": "heart",
+       "word": "song!"
+      }
+     ]
+    }
+   ],
+   "text": "Poko, Poko, little blue bear! Tiki, Tiki, up in the air! Come and learn and sing along, This is the Poko and Tiki song!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "mama",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "music",
+       "word": "sing"
+      },
+      {
+       "icon": "star",
+       "word": "song!"
+      }
+     ]
+    }
+   ],
+   "text": "Poko, Poko, little blue bear! Tiki, Tiki, up in the air! Come and learn and sing along, This is the Poko and Tiki song!"
+  }
+ ]
+}
