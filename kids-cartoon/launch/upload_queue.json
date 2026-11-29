@@ -37,7 +37,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep07",
@@ -83,7 +83,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep11",
@@ -120,7 +120,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep14",
@@ -167,7 +167,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep17",
@@ -204,7 +204,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep20",
@@ -250,7 +250,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep24",
@@ -288,7 +288,7 @@
    "publishTime": "10:00",
    "done": false,
    "musicSwapped": true,
-   "hold": true
+   "hold": false
   },
   {
    "label": "ep26",
