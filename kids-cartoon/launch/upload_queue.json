@@ -1,6 +1,24 @@
 {
- "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done. Before publishing an item with musicSwapped=false: import its videoUrl with vidiq_video_upload, then call vidiq_social_post_draft_update with media=[that uploadId], publishAt=<date>T17:00:00+08:00, and for compilations upload thumbUrl with vidiq_upload_image and pass destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, thumbnailImageId, publishAt}] in the same call. Set musicSwapped=true.",
+ "about": "YouTube drafts waiting to be sent through vidIQ, in release order. The free plan allows 3 uploads per day: each upload day, take the first 3 items with done=false, read each draft with vidiq_social_post_draft_get (for the current revision, and to check its publish time is set), publish it, then mark it done. Before publishing an item with musicSwapped=false: import its videoUrl with vidiq_video_upload, then call vidiq_social_post_draft_update with media=[that uploadId], publishAt=<date>T17:00:00+08:00, and for compilations upload thumbUrl with vidiq_upload_image and pass destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, thumbnailImageId, publishAt}] in the same call. Set musicSwapped=true. Skip items with hold=true until the user approves them.",
  "items": [
+  {
+   "label": "season_1",
+   "postId": "beec671a-ae3c-4c50-a847-ef247ac186f4",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-02",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
+  {
+   "label": "season_2",
+   "postId": "642ecef5-7ce0-4476-9ecb-0d6a062a3acd",
+   "revision": "read with vidiq_social_post_draft_get",
+   "publishAt": "2027-01-09",
+   "done": false,
+   "musicSwapped": true,
+   "hold": true
+  },
   {
    "label": "ep05",
    "postId": "904e931a-b879-401a-9a44-92e0c7b9483d",
