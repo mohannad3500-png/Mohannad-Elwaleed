@@ -20,8 +20,8 @@ orders, bookings and appointment requests to WhatsApp. Plain HTML, CSS and JavaS
 
 ## Before sending the sales page to anyone
 
-1. Put your WhatsApp number in `whatsapp: ""` near the bottom of `demos/index.html`
-   (digits only with country code, e.g. `60123456789`). Without it, WhatsApp asks the sender to pick a contact.
+1. Your WhatsApp number (+60 11-6221 0600) is set in `whatsapp:` near the bottom of `demos/index.html`;
+   change it there (digits only, with country code) and in the two visible links on that page. The demo shops stay unconnected on purpose.
 2. Check the studio name ("Mohannad Web Studio") and the prices. Both are in the `dict` blocks of `demos/index.html`.
 3. The prices are suggestions for the Klang Valley. Adjust them to what you're comfortable charging.
 

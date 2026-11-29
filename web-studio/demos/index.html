@@ -106,6 +106,8 @@ html[dir="rtl"] .plan .amt{font-family:var(--font-ar);font-stretch:normal}
 .offer .wrap>*{min-width:0}
 .offer h2{font-size:clamp(2rem,5vw,3.2rem)}
 .offer p{font-size:1.05rem;max-width:34em}
+.direct{font-weight:700}
+.direct a{font-weight:800;white-space:nowrap}
 .form{background:var(--surface);border-radius:24px;padding:24px;box-shadow:0 24px 50px rgba(18,20,23,.12)}
 
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));counter-reset:s}
@@ -236,6 +238,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div>
         <h2 data-t="of_title">See your own website before you pay anything.</h2>
         <p data-t="of_p">Tell me a little about your business. I'll design your homepage and send it to you on WhatsApp within 48 hours. If you don't like it, you owe nothing.</p>
+        <p class="direct"><span data-t="direct">Or message me directly:</span> <a href="https://wa.me/601162210600" target="_blank" rel="noopener"><bdi dir="ltr">+60 11-6221 0600</bdi></a></p>
       </div>
       <form class="form" data-wa-form="wa_title">
         <div class="grid2">
@@ -262,11 +265,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </section>
 </main>
 
-<footer><div class="wrap"><span>© <span data-year></span> <span data-t="studio">Mohannad Web Studio</span> · Kuala Lumpur</span><span data-t="foot_demos">The three demo businesses are fictional.</span></div></footer>
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="studio">Mohannad Web Studio</span> · Kuala Lumpur · WhatsApp <a href="https://wa.me/601162210600" target="_blank" rel="noopener"><bdi dir="ltr">+60 11-6221 0600</bdi></a></span><span data-t="foot_demos">The three demo businesses are fictional.</span></div></footer>
 
 <script>
 window.SITE = {
-  whatsapp: "",
+  whatsapp: "601162210600",
   titleKey: "studio_t",
   dict: {
     en:{studio_t:"Mohannad Web Studio",skip:"Skip to content",studio:"Mohannad Web Studio",nav_demos:"Demos",nav_why:"Why it works",nav_prices:"Prices",nav_faq:"FAQ",cta_free:"Free mock-up",
@@ -296,7 +299,7 @@ window.SITE = {
       of_title:"See your own website before you pay anything.",of_p:"Tell me a little about your business. I'll design your homepage and send it to you on WhatsApp within 48 hours. If you don't like it, you owe nothing.",
       f_biz:"Business name",f_type:"Type of business",t_cafe:"Café",t_rest:"Restaurant",t_clinic:"Clinic",t_other:"Other",f_area:"Area",area_ph:"e.g. Bangsar, Cheras, Shah Alam",f_link:"Google Maps or Instagram link",send:"Send on WhatsApp",sent:"WhatsApp is ready with your message. Press send there.",open_whatsapp:"Open WhatsApp →",wa_title:"Free mock-up request",
       faq_k:"Questions",faq_title:"Owners usually ask",q1:"I'm already on GrabFood. Why do I need this?",a1:"Keep it. Delivery apps bring new customers. Your site lets the regulars who already love you order or book directly, so you keep the full price on those orders.",q2:"Do my customers need to download anything?",a2:"No. It's a normal website. Orders and bookings arrive in the WhatsApp you already use.",q3:"Can I change the menu or prices myself?",a3:"On the care plan, send me the change on WhatsApp and it's done within 2 working days. If you'd rather edit it yourself, I can set that up too.",q4:"Who owns the website and the domain?",a4:"You do. The domain is registered in your business's name, and you get all the files if you ever want to move.",q5:"Do you write the Arabic and Malay?",a5:"Yes, all three languages are included, and you check every word before the site goes live.",
-      foot_demos:"The three demo businesses are fictional."},
+      foot_demos:"The three demo businesses are fictional.",direct:"Or message me directly:"},
     ar:{studio_t:"مهند لتصميم المواقع",skip:"انتقل إلى المحتوى",studio:"مهند لتصميم المواقع",nav_demos:"النماذج",nav_why:"لماذا ينجح",nav_prices:"الأسعار",nav_faq:"أسئلة",cta_free:"تصميم مجاني",
       tag1:"مقاهٍ",tag2:"مطاعم",tag3:"عيادات",tag4:"وادي كلانغ",
       h1:"مواقع تجلب لك <mark>الطلبات والحجوزات والمرضى</mark> عبر واتساب.",lead:"زبائنك يجدونك على خرائط Google، ثم يحتاجون صفحة تجيب عن أسئلتهم وتتيح لهم الطلب أو الحجز بضغطة واحدة، بالعربية أو الإنجليزية أو الملايوية.",
@@ -324,7 +327,7 @@ window.SITE = {
       of_title:"شاهد موقعك قبل أن تدفع أي شيء.",of_p:"أخبرني قليلًا عن نشاطك، وسأصمّم واجهة موقعك وأرسلها لك على واتساب خلال ٤٨ ساعة. إن لم تعجبك، لا تدفع شيئًا.",
       f_biz:"اسم النشاط",f_type:"نوع النشاط",t_cafe:"مقهى",t_rest:"مطعم",t_clinic:"عيادة",t_other:"غير ذلك",f_area:"المنطقة",area_ph:"مثل: بنغسار، تشيراس، شاه علم",f_link:"رابط خرائط Google أو إنستغرام",send:"أرسل عبر واتساب",sent:"واتساب جاهز وفيه رسالتك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_title:"طلب تصميم مجاني",
       faq_k:"أسئلة",faq_title:"يسأل أصحاب الأنشطة عادةً",q1:"أنا موجود على GrabFood، فلماذا أحتاج هذا؟",a1:"احتفظ به. تطبيقات التوصيل تجلب زبائن جددًا، وموقعك يتيح لزبائنك الدائمين الطلب أو الحجز منك مباشرة، فتحتفظ بكامل السعر في تلك الطلبات.",q2:"هل يحتاج زبائني لتحميل أي تطبيق؟",a2:"لا. إنه موقع عادي، والطلبات والحجوزات تصل إلى واتساب الذي تستخدمه أصلًا.",q3:"هل أستطيع تغيير القائمة أو الأسعار بنفسي؟",a3:"ضمن خطة الرعاية، أرسل لي التعديل على واتساب ويُنفّذ خلال يومي عمل. وإن أردت التعديل بنفسك، أجهّز لك ذلك أيضًا.",q4:"من يملك الموقع والنطاق؟",a4:"أنت. النطاق يُسجّل باسم نشاطك، وتحصل على كل الملفات إن أردت الانتقال يومًا.",q5:"هل تكتب النصوص العربية والملايوية؟",a5:"نعم، اللغات الثلاث مشمولة، وتراجع كل كلمة قبل الإطلاق.",
-      foot_demos:"الأنشطة الثلاثة في النماذج غير حقيقية."},
+      foot_demos:"الأنشطة الثلاثة في النماذج غير حقيقية.",direct:"أو راسلني مباشرة:"},
     ms:{studio_t:"Mohannad Web Studio",skip:"Langkau ke kandungan",studio:"Mohannad Web Studio",nav_demos:"Demo",nav_why:"Kenapa berkesan",nav_prices:"Harga",nav_faq:"Soalan",cta_free:"Reka bentuk percuma",
       tag1:"Kafe",tag2:"Restoran",tag3:"Klinik",tag4:"Lembah Klang",
       h1:"Laman web yang membawa <mark>pesanan, tempahan dan pesakit</mark> melalui WhatsApp.",lead:"Pelanggan menjumpai anda di Google Maps. Kemudian mereka perlukan halaman yang menjawab soalan mereka dan membolehkan mereka memesan, menempah atau membuat temujanji dengan satu tekan, dalam bahasa Melayu, Inggeris atau Arab.",
@@ -352,7 +355,7 @@ window.SITE = {
       of_title:"Lihat laman web anda sendiri sebelum membayar apa-apa.",of_p:"Ceritakan sedikit tentang perniagaan anda. Saya akan reka halaman utama anda dan hantar melalui WhatsApp dalam 48 jam. Jika tidak suka, anda tidak berhutang apa-apa.",
       f_biz:"Nama perniagaan",f_type:"Jenis perniagaan",t_cafe:"Kafe",t_rest:"Restoran",t_clinic:"Klinik",t_other:"Lain-lain",f_area:"Kawasan",area_ph:"cth. Bangsar, Cheras, Shah Alam",f_link:"Pautan Google Maps atau Instagram",send:"Hantar melalui WhatsApp",sent:"WhatsApp sedia dengan mesej anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_title:"Permintaan reka bentuk percuma",
       faq_k:"Soalan",faq_title:"Soalan lazim pemilik perniagaan",q1:"Saya sudah ada GrabFood. Kenapa perlu ini?",a1:"Kekalkannya. Aplikasi penghantaran membawa pelanggan baharu. Laman anda membolehkan pelanggan tetap memesan atau menempah terus, jadi anda simpan harga penuh untuk pesanan itu.",q2:"Perlukah pelanggan saya muat turun apa-apa?",a2:"Tidak. Ia laman web biasa. Pesanan dan tempahan sampai ke WhatsApp yang anda sudah guna.",q3:"Bolehkah saya ubah menu atau harga sendiri?",a3:"Dengan pelan penjagaan, hantar perubahan melalui WhatsApp dan ia siap dalam 2 hari bekerja. Jika mahu ubah sendiri, saya boleh sediakan juga.",q4:"Siapa pemilik laman web dan domain?",a4:"Anda. Domain didaftarkan atas nama perniagaan anda, dan anda dapat semua fail jika mahu berpindah.",q5:"Adakah anda tulis teks Arab dan Melayu?",a5:"Ya, ketiga-tiga bahasa termasuk, dan anda semak setiap perkataan sebelum laman dilancarkan.",
-      foot_demos:"Tiga perniagaan demo ini adalah rekaan."}
+      foot_demos:"Tiga perniagaan demo ini adalah rekaan.",direct:"Atau mesej saya terus:"}
   }
 };
 </script>
