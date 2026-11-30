@@ -15,9 +15,13 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
-from leads_data import LEADS, NEXT10, TOP10
+import json
 
-PREVIEWS = TOP10 + NEXT10
+from leads_data import LEADS, NEXT10, TOP10
+from profiles import CAFE_LOCAL, GENERIC_GROUP, GENERIC_REVIEWS, RESTAURANT, palette_css, thai_or_malay_by_name
+
+FIRST20 = TOP10 + NEXT10          # contacted first; ranked higher
+PREVIEWS = [l[0] for l in LEADS]  # every business gets a preview
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEMOS = os.path.join(HERE, '..', 'demos')
@@ -98,6 +102,44 @@ SWAPS = {
 }
 
 
+def set_key(s, key, values):
+    """Replace key:"..." in the en, ar and ms dictionaries (in that order) of a template."""
+    pat = re.compile(r'(?<=[{,\s])' + key + r':"(?:[^"\\]|\\.)*"')
+    found = pat.findall(s)
+    if len(found) != 3:
+        raise SystemExit(f'key {key}: expected 3, found {len(found)}')
+    order = iter(['en', 'ar', 'ms'])
+    return pat.sub(lambda m: key + ':' + json.dumps(values[next(order)], ensure_ascii=False), s)
+
+
+def replace_block(s, start, end, new):
+    i = s.index(start)
+    j = s.index(end, i)
+    return s[:i] + new + s[j:]
+
+
+def apply_profile(s, tpl, name, kind):
+    """Give non-Arab businesses a sample menu and wording that fit their food."""
+    if tpl == 'restaurant':
+        prof = thai_or_malay_by_name(name, kind)
+        if not prof:
+            return s
+        P = RESTAURANT[prof]
+        s = replace_block(s, '  courses: [', '\n  art: {', '  courses: ' + json.dumps(P['courses'], ensure_ascii=False) + ',')
+        s = replace_block(s, '  menu: [', '\n  dict: {', '  menu: ' + json.dumps(P['menu'], ensure_ascii=False) + ',')
+        for key, vals in {**P['text'], **GENERIC_REVIEWS, **GENERIC_GROUP}.items():
+            s = set_key(s, key, vals)
+        assert s.count('</head>') == 1
+        s = s.replace('</head>', palette_css(prof))
+    elif tpl == 'cafe':
+        s, n = re.subn(r'\{id:"dalla".*?\},\n', json.dumps(CAFE_LOCAL['swap_item'], ensure_ascii=False) + ',\n', s, count=1)
+        if n != 1:
+            raise SystemExit('cafe: dalla item not found')
+        for key, vals in CAFE_LOCAL['text'].items():
+            s = set_key(s, key, vals)
+    return s
+
+
 def build_preview(lead):
     name, kind, area, address, phone, presence, link, ar_name = lead
     tpl = template_for(kind)
@@ -105,6 +147,7 @@ def build_preview(lead):
     s = open(src, encoding='utf-8').read()
     sw = SWAPS[tpl]
     ar = ar_name or name
+    s = apply_profile(s, tpl, name, kind)
 
     def must(old, new, count=None):
         nonlocal s
@@ -191,7 +234,7 @@ def score(lead):
     s += 2 if is_mobile(phone) else 0        # reachable on WhatsApp directly
     s += 2 if 'business.site' in link else 0  # their old site is dead
     s += 1 if presence == 'none' else 0
-    s += 5 if name in PREVIEWS else 0
+    s += 5 if name in FIRST20 else 0
     return s
 
 

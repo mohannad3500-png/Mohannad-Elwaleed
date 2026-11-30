@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mummy's Noodles House · Preview — Mummy's Noodles House — Restaurant</title>
+<meta name="description" content="Demo restaurant website: table booking, WhatsApp ordering, group menus, Ramadan iftar mode. English, Arabic and Malay.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700;800&family=Amiri:wght@700&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../shared/kit.css">
+<style>
+/* Layout: night-blue hero on an eight-point star lattice; booking sits beside the group calculator; menu filters by course. */
+:root{
+  --night:#141b33; --night-2:#1d2747; --brass:#d6a54b; --pom:#b8344a; --linen:#f6f1e7; --stone:#ece5d6;
+  --bg:var(--linen); --surface:#fffdf8; --ink:#141b33; --muted:#5d6377; --line:#e2d9c6; --field:#fff;
+  --accent:var(--pom); --accent-ink:#fff; --soft:#f6e3e3;
+  --font:"Manrope",system-ui,sans-serif; --font-display:"Marcellus",Georgia,serif; --font-ar:"Noto Kufi Arabic",system-ui,sans-serif; --font-ar-display:"Amiri",serif;
+  --lattice:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d6a54b' stroke-opacity='.16' stroke-width='1.2'%3E%3Cpath d='M40 12 48 32 68 40 48 48 40 68 32 48 12 40 32 32Z'/%3E%3Cpath d='M20 20H60V60H20Z' transform='rotate(45 40 40)'/%3E%3Cpath d='M20 20H60V60H20Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+body.ramadan{--accent:#c08a2b;--accent-ink:#141b33}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.08;margin:0 0 .4em}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar-display);font-weight:700;line-height:1.35}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(20,27,51,.95);backdrop-filter:blur(10px);color:#efe7d6;border-bottom:1px solid rgba(214,165,75,.25)}
+.nav{display:flex;align-items:center;gap:14px;min-height:68px}
+.brand{text-decoration:none;margin-inline-end:auto;display:flex;align-items:center;gap:10px;font:1.35rem var(--font-display);color:var(--brass);letter-spacing:.06em}
+html[dir="rtl"] .brand{font-family:var(--font-ar-display);letter-spacing:0;font-size:1.4rem}
+.brand svg{width:34px;height:34px}
+.nav .links{display:none;gap:22px}
+.nav .links a{color:#c9c3b4;text-decoration:none;font-weight:600}
+.nav .links a:hover{color:#fff}
+.nav .status{display:none;color:#efe7d6}
+.top .langs{background:transparent;border-color:rgba(255,255,255,.2)}
+.top .langs button{color:#c9c3b4}
+.top .langs button[aria-pressed="true"]{background:var(--brass);color:var(--night)}
+.book-top{display:none}
+@media (min-width:1080px){.nav .links{display:flex}.nav .status{display:inline-flex}.book-top{display:inline-flex;padding:9px 16px;border-radius:999px;border-color:var(--brass);color:var(--brass)}}
+
+.ramadan-bar{background:linear-gradient(90deg,#2a2150,#3a2a5c);color:#f7e6c4;text-align:center;padding:11px 16px;font-weight:600}
+.ramadan-bar a{color:var(--brass);font-weight:800}
+
+.hero{background:var(--night) var(--lattice);color:#efe7d6;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(184,52,74,.45),transparent 65%);pointer-events:none}
+body.ramadan .hero::after{background:radial-gradient(ellipse at center,rgba(214,165,75,.35),transparent 65%)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:30px;padding-block:56px 64px}
+@media (min-width:960px){.hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center;padding-block:84px}}
+.hero .wrap>*{min-width:0}
+.eyebrow{color:var(--brass);font-weight:800;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase}
+html[dir="rtl"] .eyebrow{letter-spacing:0}
+.hero h1{font-size:clamp(2.7rem,7.5vw,5.4rem);color:#fff;margin-top:14px;overflow-wrap:break-word}
+.hero p.lead{font-size:1.12rem;color:#c9c3b4;max-width:33em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn-ghost{border-color:rgba(214,165,75,.6);color:var(--brass)}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:30px;color:#c9c3b4;font-size:.93rem}
+.hero .facts b{color:#fff}
+.switch{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(214,165,75,.35);border-radius:16px;padding:12px 16px;color:#efe7d6;text-align:start}
+.switch .knob{width:46px;height:26px;border-radius:999px;background:#3b4466;position:relative;flex:none;transition:background .2s}
+.switch .knob::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch[aria-checked="true"] .knob{background:var(--brass)}
+.switch[aria-checked="true"] .knob::after{transform:translateX(20px)}
+html[dir="rtl"] .switch[aria-checked="true"] .knob::after{transform:translateX(-20px)}
+.switch small{display:block;color:#9fa3b8}
+.plate{max-width:420px;width:100%;margin-inline:auto}
+.plate .moon{transition:opacity .4s}
+body:not(.ramadan) .plate .moon{opacity:0}
+
+section{padding-block:76px}
+.head{max-width:680px;margin-bottom:30px}
+.head .eyebrow{color:var(--pom)}
+body.ramadan .head .eyebrow{color:#9a6a17}
+.head h2{font-size:clamp(2.1rem,5vw,3.4rem);margin-top:6px;overflow-wrap:break-word}
+.head p{color:var(--muted);margin:0}
+
+.iftar{background:var(--night-2) var(--lattice);color:#efe7d6}
+.iftar .head p{color:#c9c3b4}
+body.ramadan .iftar .head .eyebrow{color:var(--brass)}
+.iftar-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.iftar-grid div{border:1px solid rgba(214,165,75,.35);border-radius:18px;padding:20px}
+.iftar-grid b{display:block;font:1.9rem var(--font-display);color:var(--brass)}
+
+.filters{margin-bottom:20px}
+.items{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.it{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:64px 1fr auto;gap:4px 14px;align-items:start}
+.it .art{grid-row:span 2;width:64px;height:64px;border-radius:14px;display:grid;place-items:center}
+.it .art svg{width:46px;height:46px}
+.it h4{margin:0;font-size:1.05rem}
+.it .price{font-weight:800;font-variant-numeric:tabular-nums}
+.it p{margin:0;color:var(--muted);font-size:.9rem;grid-column:2/-1}
+.it .foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:800;padding:3px 8px;border-radius:6px;background:var(--stone);color:#5b4a26}
+.tag.hot{background:#fbe1dc;color:#9c2b1a}.tag.veg{background:#e3efdc;color:#3c6a26}
+.delivery-apps{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;padding:16px 18px;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
+.delivery-apps a{font-weight:700;color:var(--ink)}
+
+.book-wrap{display:grid;gap:22px}
+@media (min-width:980px){.book-wrap{grid-template-columns:1.15fr .85fr;align-items:start}}
+.book-wrap>*{min-width:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card h3{font-size:1.6rem}
+.datechips button{display:grid;text-align:center;min-width:64px;padding:8px 10px;line-height:1.25}
+.datechips small{font-weight:600;opacity:.75;font-size:.75rem}
+.count{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden;width:max-content}
+.count button{border:0;background:none;width:44px;height:44px;font-size:1.2rem;font-weight:700}
+.count output{min-width:3ch;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
+.calc{background:var(--night);color:#efe7d6;border:0}
+.calc .muted{color:#a9aec4}
+.calc .chips button{background:transparent;color:#efe7d6;border-color:rgba(255,255,255,.25)}
+.calc .chips button[aria-pressed="true"]{background:var(--brass);color:var(--night);border-color:var(--brass)}
+.calc .count{border-color:rgba(255,255,255,.25)}
+.calc .count button{color:#fff}
+.est{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:18px 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15)}
+.est b{font:2.2rem var(--font-display);color:var(--brass);font-variant-numeric:tabular-nums}
+.calc .btn{border-color:var(--brass);color:var(--brass)}
+.calc .sent{background:rgba(214,165,75,.15)}
+.legend{font-size:.82rem;color:var(--muted);margin-top:4px}
+
+.reviews{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.reviews blockquote{margin:0;font:1.35rem/1.4 var(--font-display)}
+html[dir="rtl"] .reviews blockquote{font-family:var(--font-ar-display);font-size:1.3rem}
+.reviews cite{display:block;margin-top:10px;color:var(--muted);font-style:normal;font-size:.88rem}
+
+.find{display:grid;gap:18px}
+@media (min-width:900px){.find{grid-template-columns:1fr 1fr}}
+.find>*{min-width:0}
+.mapcard{display:grid;place-items:center;align-content:center;gap:10px;text-align:center;min-height:260px;border-radius:22px;text-decoration:none;color:#efe7d6;padding:24px;background:var(--night) var(--lattice)}
+.mapcard svg{width:42px;height:42px;color:var(--brass)}
+
+footer{background:var(--night);color:#a9aec4;padding-block:34px 110px;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#efe7d6}
+</style>
+<style>/* cuisine palette */:root{--night:#4a1010;--night-2:#5c1616;--brass:#f0b429;--pom:#b3261e;--accent:#b3261e;--accent-ink:#ffffff;--lattice:none}.hero::after{background:radial-gradient(ellipse at center,#b3261e55,transparent 65%)}header.top{background:var(--night)}</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<div class="ribbon"><span data-t="ribbon">Demo website · fictional restaurant.</span> <a href="../../index.html" data-back data-t="all_demos">See all demos</a></div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 25 15 37 20 25 25 20 37 15 25 3 20 15 15Z" fill="none" stroke="#d6a54b" stroke-width="2"/><circle cx="20" cy="20" r="4" fill="#b8344a"/></svg>
+      <span data-t="brand">Mummy's Noodles House</span>
+    </a>
+    <nav class="links" aria-label="Main"><a href="#menu" data-t="nav_menu">Menu</a><a href="#book" data-t="nav_book">Book</a><a href="#groups" data-t="nav_groups">Groups</a><a href="#find" data-t="nav_find">Find us</a></nav>
+    <span class="status" data-open-status><i></i><span data-open-text></span></span>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ms">BM</button><button type="button" data-set-lang="ar">عربي</button></div>
+    <a class="btn book-top" href="#book" data-t="book">Book a table</a>
+  </div>
+</header>
+<div class="ramadan-bar" data-ramadan-only hidden><span data-t="ram_bar">Ramadan iftar buffet every evening from Maghrib.</span> <a href="#book" data-t="ram_bar_cta">Book iftar →</a></div>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" data-t="eyebrow">Arabic grill &amp; kitchen · Wangsa Maju</span>
+        <h1 data-t="h1" data-t-ram="h1_ram">Charcoal, spice and a full table.</h1>
+        <p class="lead" data-t="lead" data-t-ram="lead_ram">Mixed grills, slow-cooked lamb mandi and bread from our clay oven.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#book" data-t="book" data-t-ram="book_iftar">Book a table</a>
+          <a class="btn btn-ghost" href="#menu" data-t="order_cta">Order for pickup</a>
+        </div>
+        <div class="facts">
+          <span class="status" data-open-status><i></i><span data-open-text></span></span>
+          <span><b>★★★★★</b> <span data-t="fact_rev">your Google reviews</span></span>
+          <span><b data-t="fact_rooms">Family rooms</b> <span data-t="fact_rooms_sub">up to 40 guests</span></span>
+        </div>
+        <p style="margin-top:28px"><button type="button" class="switch" role="switch" aria-checked="false" data-ramadan-toggle><span class="knob"></span><span><b data-t="ram_switch">Ramadan mode</b><small data-t="ram_switch_sub">Demo: see how the site changes for iftar season</small></span></button></p>
+      </div>
+      <svg class="plate" viewBox="0 0 400 400" role="img" aria-label="Illustration of a mixed grill platter">
+        <g class="moon"><path d="M318 58a46 46 0 1 0 34 78 38 38 0 1 1-34-78z" fill="#d6a54b"/><path d="M290 40 293 49 302 52 293 55 290 64 287 55 278 52 287 49Z" fill="#f7e6c4"/></g>
+        <circle cx="200" cy="215" r="150" fill="#1d2747" stroke="#d6a54b" stroke-width="2"/>
+        <circle cx="200" cy="215" r="128" fill="none" stroke="#d6a54b" stroke-opacity=".4" stroke-dasharray="3 9"/>
+        <ellipse cx="200" cy="240" rx="98" ry="58" fill="#e8c27a"/>
+        <g fill="#f3dca8" opacity=".9"><circle cx="150" cy="245" r="3"/><circle cx="175" cy="262" r="3"/><circle cx="215" cy="268" r="3"/><circle cx="245" cy="255" r="3"/><circle cx="262" cy="232" r="3"/><circle cx="140" cy="226" r="3"/></g>
+        <g transform="rotate(-14 200 205)"><rect x="110" y="196" width="180" height="5" rx="2" fill="#9a7a3a"/>
+          <g fill="#8c3a22"><rect x="122" y="186" width="30" height="24" rx="9"/><rect x="158" y="186" width="30" height="24" rx="9"/><rect x="194" y="186" width="30" height="24" rx="9"/><rect x="230" y="186" width="30" height="24" rx="9"/></g>
+          <g fill="#5d8a35"><circle cx="155" cy="198" r="5"/><circle cx="191" cy="198" r="5"/><circle cx="227" cy="198" r="5"/></g></g>
+        <g transform="rotate(10 210 240)"><rect x="128" y="236" width="160" height="5" rx="2" fill="#9a7a3a"/>
+          <g fill="#c9772f"><rect x="140" y="226" width="26" height="22" rx="7"/><rect x="172" y="226" width="26" height="22" rx="7"/><rect x="204" y="226" width="26" height="22" rx="7"/><rect x="236" y="226" width="26" height="22" rx="7"/></g></g>
+        <g fill="#b8344a"><circle cx="288" cy="282" r="9"/><circle cx="302" cy="270" r="7"/></g>
+        <path d="M118 278c10-8 24-6 30 2-8 8-22 8-30-2z" fill="#5d8a35"/>
+        <path d="M262 168c-6 12 0 20 12 22 2-12-4-20-12-22z" fill="#5d8a35"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="iftar" data-ramadan-only hidden>
+    <div class="wrap">
+      <div class="head"><span class="eyebrow" data-t="ram_eyebrow">Ramadan</span><h2 data-t="ram_title">Iftar at Mummy's Noodles House</h2><p data-t="ram_body"></p></div>
+      <div class="iftar-grid">
+        <div><b>RM 89</b><span data-t="ram_adult">Adult buffet</span></div>
+        <div><b>RM 45</b><span data-t="ram_child">Children 5–11</span></div>
+        <div><b data-t="ram_free">Free</b><span data-t="ram_under5">Under 5</span></div>
+        <div><b>20+</b><span data-t="ram_groups">Group & company iftar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow" data-t="menu_eyebrow">Menu</span><h2 data-t="menu_title">Order for pickup or delivery</h2><p data-t="menu_sub"></p></div>
+      <div class="filters chips" data-chips id="filters"></div>
+      <div class="items" data-items></div>
+      <div class="delivery-apps"><span data-t="apps">Prefer an app? We're also on</span> <a href="#">GrabFood</a> · <a href="#">foodpanda</a> · <a href="#">ShopeeFood</a></div>
+    </div>
+  </section>
+
+  <section id="book" style="background:var(--stone)">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow" data-t="book_eyebrow">Reservations</span><h2 data-t="book_title" data-t-ram="book_title_ram">Book your table</h2><p data-t="book_sub"></p></div>
+      <div class="book-wrap">
+        <form class="card" data-wa-form="wa_book" id="book-form">
+          <div class="grid2">
+            <div class="field full"><span class="label" data-t="f_day">Day</span><div class="chips datechips" data-chips data-label="f_day" id="b-day"></div></div>
+            <div class="field full"><span class="label" data-t="f_time">Time</span><div class="chips" data-chips data-label="f_time" id="b-time"></div><div class="legend" data-t="legend"></div></div>
+            <div class="field"><span class="label" data-t="f_guests">Guests</span>
+              <div class="count"><button type="button" data-g="-1" aria-label="−">−</button><output id="b-guests" data-label="f_guests">4</output><button type="button" data-g="1" aria-label="+">+</button></div></div>
+            <div class="field"><span class="label" data-t="f_seat">Seating</span><div class="chips" data-chips data-label="f_seat" id="b-seat"><button type="button" aria-pressed="true" data-t="seat_hall">Main hall</button><button type="button" aria-pressed="false" data-t="seat_family">Family room</button><button type="button" aria-pressed="false" data-t="seat_out">Terrace</button></div></div>
+            <div class="field"><label for="b-name" data-t="f_name">Name</label><input id="b-name" required autocomplete="name" data-label="f_name"></div>
+            <div class="field"><label for="b-phone" data-t="f_phone">Phone</label><input id="b-phone" type="tel" dir="ltr" required autocomplete="tel" data-label="f_phone" placeholder="+60 …"></div>
+            <div class="field full"><label for="b-notes" data-t="f_notes">Occasion or requests</label><input id="b-notes" data-label="f_notes" data-tp="notes_ph"></div>
+          </div>
+          <p style="margin:20px 0 0"><button class="btn btn-primary btn-block" type="submit" data-t="send_book">Request booking on WhatsApp</button></p>
+          <div class="sent" data-sent hidden role="status"><span data-t="sent"></span><br></div>
+        </form>
+
+        <form class="card calc" id="groups" data-wa-form="wa_group">
+          <h3 data-t="grp_title">Planning a group?</h3>
+          <p class="muted" data-t="grp_sub"></p>
+          <div class="field" style="margin-top:14px"><span class="label" data-t="grp_pkg">Set menu</span>
+            <div class="chips" data-chips data-label="grp_pkg" id="g-pkg"><button type="button" aria-pressed="true" data-price="65" data-t="pkg_classic">Classic · RM 65</button><button type="button" aria-pressed="false" data-price="95" data-t="pkg_royal">Royal · RM 95</button></div></div>
+          <div class="field" style="margin-top:14px"><span class="label" data-t="grp_people">People</span>
+            <div class="count"><button type="button" data-p="-5" aria-label="−5">−</button><output id="g-people" data-label="grp_people">20</output><button type="button" data-p="5" aria-label="+5">+</button></div></div>
+          <div class="est"><span data-t="grp_est">Estimated total</span><b data-est></b></div>
+          <p class="muted" style="font-size:.85rem;margin-top:0" data-t="grp_note"></p>
+          <button class="btn btn-block" type="submit" data-t="grp_send">Ask for this package</button>
+          <div class="sent" data-sent hidden role="status"><span data-t="sent"></span><br></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><span class="eyebrow" data-t="rev_eyebrow">Guests say</span><h2 data-t="rev_title">A table worth coming back to</h2><p data-t="rev_sub"></p></div>
+      <div class="reviews">
+        <div><blockquote data-t="rev1"></blockquote><cite data-t="rev_sample">Sample review</cite></div>
+        <div><blockquote data-t="rev2"></blockquote><cite data-t="rev_sample">Sample review</cite></div>
+        <div><blockquote data-t="rev3"></blockquote><cite data-t="rev_sample">Sample review</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="find" style="padding-top:0">
+    <div class="wrap find">
+      <div class="card">
+        <h3 data-t="hours_title">Opening hours</h3>
+        <table class="hours"><tbody data-hours></tbody></table>
+        <p style="color:var(--muted)" data-t="address"></p>
+      </div>
+      <a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Mummy%27s+Noodles+House+Jalan+1%2F27A%2C+Wangsa+Maju%2C+53300" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <b data-t="map_cta">Open in Google Maps</b><span class="status" data-open-status><i></i><span data-open-text></span></span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="brand">Mummy's Noodles House</span> · <span data-t="demo_note">demo</span></span><span><a href="#">Instagram</a> · <a href="#">TikTok</a></span></div></footer>
+
+<div class="cart-bar" data-cart-bar hidden><button type="button" data-cart-open><span data-cart-summary></span><span data-t="view_order">View order →</span></button></div>
+<div class="drawer" data-cart hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cart-h">
+    <div class="sheet-head"><h2 id="cart-h" data-t="your_order">Your order</h2><button class="x" type="button" data-cart-close data-ta="close">✕</button></div>
+    <ul class="lines" data-cart-lines></ul>
+    <div class="total"><span data-t="total">Total</span><span data-cart-total></span></div>
+    <form data-wa-form="wa_order" id="order-form">
+      <div class="grid2">
+        <div class="field full"><span class="label" data-t="how">Pickup or delivery?</span>
+          <div class="chips" data-chips data-label="how" id="o-how"><button type="button" aria-pressed="true" data-t="pickup">Pickup</button><button type="button" aria-pressed="false" data-t="delivery">Delivery</button></div></div>
+        <div class="field"><label for="o-name" data-t="f_name">Name</label><input id="o-name" required autocomplete="name" data-label="f_name"></div>
+        <div class="field"><label for="o-time" data-t="f_when">Time</label><input id="o-time" type="time" data-label="f_when"></div>
+        <div class="field full" data-addr hidden><label for="o-addr" data-t="f_addr">Delivery address</label><input id="o-addr" autocomplete="street-address" data-label="f_addr"></div>
+      </div>
+      <p style="margin:18px 0 0"><button class="btn btn-primary btn-block" type="submit" data-t="send_order">Send order on WhatsApp</button></p>
+      <div class="sent" data-sent hidden role="status"><span data-t="sent_order"></span><br></div>
+    </form>
+  </div>
+</div>
+
+<script>
+window.SITE = {
+  whatsapp: "60177320164",
+  defaultLang: "en",
+  titleKey: "doc_title",
+  hours: {0:[["12:00","24:00"]],1:[["12:00","24:00"]],2:[["12:00","24:00"]],3:[["12:00","24:00"]],4:[["12:00","24:00"]],5:[["14:30","24:00"]],6:[["12:00","24:00"]]},
+  courses: [{"id": "all", "name": {"en": "All", "ar": "الكل", "ms": "Semua"}}, {"id": "grill", "name": {"en": "Roast", "ar": "مشويات", "ms": "Panggang"}}, {"id": "main", "name": {"en": "Noodles & rice", "ar": "نودلز وأرز", "ms": "Mi & nasi"}}, {"id": "mezze", "name": {"en": "Small plates", "ar": "أطباق صغيرة", "ms": "Hidangan kecil"}}, {"id": "sweet", "name": {"en": "Drinks & desserts", "ar": "مشروبات وحلويات", "ms": "Minuman & pencuci mulut"}}],
+  art: {
+    grill:['#3a1c14','<path d="M6 32H58" stroke="#d6a54b" stroke-width="3"/><g fill="#c0583a"><rect x="9" y="23" width="13" height="17" rx="5"/><rect x="26" y="23" width="13" height="17" rx="5"/><rect x="43" y="23" width="13" height="17" rx="5"/></g>'],
+    main:['#3b3014','<ellipse cx="32" cy="40" rx="25" ry="11" fill="#e8c27a"/><path d="M17 36c4-12 26-12 30 0z" fill="#a85a2c"/>'],
+    mezze:['#1d3320','<circle cx="32" cy="32" r="21" fill="#f3e2c0"/><path d="M20 32c6 7 18 7 24 0" stroke="#b8344a" stroke-width="3" fill="none"/><circle cx="32" cy="25" r="3.5" fill="#6d9a42"/>'],
+    sweet:['#3a1f2a','<path d="M11 40h42l-4 9H15z" fill="#d6a54b"/><path d="M13 40c2-13 36-13 38 0z" fill="#e7a14a"/><g fill="#7fb04f"><circle cx="26" cy="33" r="2.2"/><circle cx="37" cy="32" r="2.2"/></g>']
+  },
+  menu: [{"id": "chickenrice", "c": "grill", "price": 11, "name": {"en": "Roast chicken rice", "ar": "أرز بالدجاج المشوي", "ms": "Nasi ayam panggang"}, "desc": {"en": "Fragrant rice, roast chicken, chilli and ginger.", "ar": "أرز معطّر مع دجاج مشوي وصلصة الفلفل والزنجبيل.", "ms": "Nasi wangi, ayam panggang, cili dan halia."}, "tags": ["sig"]}, {"id": "duck", "c": "grill", "price": 16, "name": {"en": "Roast duck rice", "ar": "أرز بالبط المشوي", "ms": "Nasi itik panggang"}, "desc": {"en": "Crispy-skinned roast duck over rice.", "ar": "بط مشوي مقرمش على الأرز.", "ms": "Itik panggang berkulit rangup atas nasi."}}, {"id": "wantan", "c": "main", "price": 10, "name": {"en": "Wantan mee", "ar": "نودلز ونتان", "ms": "Mi wantan"}, "desc": {"en": "Springy egg noodles with dumplings.", "ar": "نودلز البيض مع الزلابية.", "ms": "Mi telur kenyal dengan wantan."}, "tags": ["sig"]}, {"id": "hokkien", "c": "main", "price": 12, "name": {"en": "Hokkien mee", "ar": "نودلز هوكين", "ms": "Mi Hokkien"}, "desc": {"en": "Thick noodles in dark soy, wok-fried.", "ar": "نودلز سميكة مقلية بصلصة الصويا الداكنة.", "ms": "Mi tebal goreng dengan kicap pekat."}}, {"id": "claypot", "c": "main", "price": 15, "name": {"en": "Claypot chicken rice", "ar": "أرز بالدجاج في الفخار", "ms": "Nasi ayam claypot"}, "desc": {"en": "Cooked to order in a clay pot, about 20 minutes.", "ar": "يُطبخ عند الطلب في وعاء فخاري، حوالي ٢٠ دقيقة.", "ms": "Dimasak dalam periuk tanah liat, kira-kira 20 minit."}}, {"id": "friedrice", "c": "main", "price": 10, "name": {"en": "Egg fried rice", "ar": "أرز مقلي بالبيض", "ms": "Nasi goreng telur"}, "desc": {"en": "Wok-fried rice with egg and spring onion.", "ar": "أرز مقلي بالبيض والبصل الأخضر.", "ms": "Nasi goreng telur dengan daun bawang."}}, {"id": "dumplings", "c": "mezze", "price": 9, "name": {"en": "Fried dumplings (6)", "ar": "زلابية مقلية (٦)", "ms": "Dumpling goreng (6)"}, "desc": {"en": "Golden, crispy, with chilli oil.", "ar": "ذهبية ومقرمشة مع زيت الفلفل.", "ms": "Keemasan, rangup, dengan minyak cili."}}, {"id": "veg", "c": "mezze", "price": 10, "name": {"en": "Stir-fried greens", "ar": "خضار مقلية", "ms": "Sayur goreng"}, "desc": {"en": "Seasonal greens with garlic.", "ar": "خضار موسمية بالثوم.", "ms": "Sayur bermusim dengan bawang putih."}, "tags": ["veg"]}, {"id": "lemontea", "c": "sweet", "price": 4, "name": {"en": "Iced lemon tea", "ar": "شاي مثلّج بالليمون", "ms": "Teh ais limau"}, "desc": {"en": "Fresh lemon, lightly sweet.", "ar": "ليمون طازج وحلاوة خفيفة.", "ms": "Limau segar, kurang manis."}}, {"id": "jelly", "c": "sweet", "price": 6, "name": {"en": "Herbal jelly", "ar": "جيلي الأعشاب", "ms": "Cincau herba"}, "desc": {"en": "Cooling herbal jelly with honey.", "ar": "جيلي أعشاب منعش بالعسل.", "ms": "Cincau herba dengan madu."}, "tags": ["veg"]}],
+  dict: {
+    en:{doc_title:"Mummy's Noodles House — Restaurant",skip:"Skip to content",ribbon:"Preview made for Mummy's Noodles House by Mohannad Web Studio. Menu or services, prices and details are samples until you send yours. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"See all demos",brand:"Mummy's Noodles House",nav_menu:"Menu",nav_book:"Book",nav_groups:"Groups",nav_find:"Find us",book:"Book a table",
+      eyebrow:"Chinese kitchen · Wangsa Maju",h1:"Bowls of comfort, made the way you remember.",lead:"Noodles, chicken rice and claypot dishes cooked fresh to order. Order ahead on WhatsApp and skip the wait.",order_cta:"Order for pickup",
+      h1_ram:"Break your fast with us this Ramadan.",lead_ram:"Dates, laban and lentil soup at Maghrib, then a full iftar buffet of grills, mandi and Arabic sweets.",book_iftar:"Book iftar",
+      fact_rev:"your Google reviews",fact_rooms:"Family rooms",fact_rooms_sub:"up to 40 guests",ram_switch:"Ramadan mode",ram_switch_sub:"Demo: see how the site changes for iftar season",
+      ram_bar:"Ramadan iftar buffet every evening from Maghrib.",ram_bar_cta:"Book iftar →",ram_eyebrow:"Ramadan",ram_title:"Iftar at Mummy's Noodles House",ram_body:"Dates and laban the moment the azan sounds, then a full buffet of grills, mandi and Arabic sweets. Seats sell out on weekends, so book early.",ram_adult:"Adult buffet",ram_child:"Children 5–11",ram_free:"Free",ram_under5:"Under 5",ram_groups:"Group & company iftar: ask for a quote",
+      menu_eyebrow:"Menu",menu_title:"Order for pickup or delivery",menu_sub:"Your order comes straight to our WhatsApp, with no app commission, so our prices here are lower than on delivery apps.",apps:"Prefer an app? We're also on",add:"Add",tag_sig:"Signature",tag_hot:"Spicy",tag_veg:"Vegetarian",
+      book_eyebrow:"Reservations",book_title:"Book your table",book_title_ram:"Book your iftar table",book_sub:"Pick a day and time. Crossed-out times are full. We confirm on WhatsApp within 30 minutes.",
+      f_day:"Day",f_time:"Time",legend:"Sample availability for the demo.",f_guests:"Guests",f_seat:"Seating",seat_hall:"Main hall",seat_family:"Family room",seat_out:"Terrace",f_name:"Name",f_phone:"Phone",f_notes:"Occasion or requests",notes_ph:"Birthday, high chair, allergies…",send_book:"Request booking on WhatsApp",today:"Today",
+      grp_title:"Planning a group?",grp_sub:"Birthdays, graduations, company dinners. See the price before you call.",grp_pkg:"Set menu",pkg_classic:"Classic · RM 65",pkg_royal:"Royal · RM 95",grp_people:"People",grp_est:"Estimated total",grp_note:"Includes starters, mains, dessert and drinks. Private area for bigger groups.",grp_send:"Ask for this package",
+      rev_eyebrow:"Guests say",rev_title:"A table worth coming back to",rev_sub:"Sample reviews for this demo. A real site shows your Google reviews.",rev1:"“Generous portions, and the food comes out hot.”",rev2:"“Ordered on WhatsApp and it was ready when I arrived.”",rev3:"“Booked a table for the whole family in a minute.”",rev_sample:"Sample review",
+      hours_title:"Opening hours",address:"Jalan 1/27A, Wangsa Maju, 53300",map_cta:"Open in Google Maps",demo_note:"demo",
+      open_until:"Open now · until {time}",closed_opens:"Closed · opens {when}",closed:"Closed",tomorrow:"tomorrow",
+      cart_items:"{n} items",view_order:"View order →",your_order:"Your order",close:"Close",total:"Total",how:"Pickup or delivery?",pickup:"Pickup",delivery:"Delivery (within 5 km)",f_when:"Time",f_addr:"Delivery address",send_order:"Send order on WhatsApp",
+      sent:"WhatsApp is ready with your request. Press send there.",sent_order:"WhatsApp is ready with your order. Press send there.",open_whatsapp:"Open WhatsApp →",wa_book:"Table booking request — Mummy's Noodles House",wa_group:"Group menu enquiry — Mummy's Noodles House",wa_order:"New order — Mummy's Noodles House",ram_tag:"Ramadan iftar"},
+    ar:{doc_title:"Mummy's Noodles House — مطعم",skip:"انتقل إلى المحتوى",ribbon:"نموذج مُعدّ لـMummy's Noodles House من مهند لتصميم المواقع. القائمة أو الخدمات والأسعار والتفاصيل أمثلة حتى ترسل بياناتك. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">راسل مهند ←</a>",all_demos:"كل النماذج",brand:"Mummy's Noodles House",nav_menu:"القائمة",nav_book:"الحجز",nav_groups:"المجموعات",nav_find:"موقعنا",book:"احجز طاولة",
+      eyebrow:"مطبخ صيني · Wangsa Maju",h1:"أطباق دافئة بالطعم الذي تتذكره.",lead:"نودلز وأرز بالدجاج وأطباق الفخار تُطبخ طازجة عند الطلب. اطلب مسبقًا عبر واتساب ولا تنتظر.",order_cta:"اطلب للاستلام",
+      h1_ram:"أفطر معنا في رمضان.",lead_ram:"تمر ولبن وشوربة عدس عند المغرب، ثم بوفيه إفطار كامل من المشاوي والمندي والحلويات العربية.",book_iftar:"احجز الإفطار",
+      fact_rev:"تقييماتك على Google",fact_rooms:"غرف عائلية",fact_rooms_sub:"حتى ٤٠ ضيفًا",ram_switch:"وضع رمضان",ram_switch_sub:"تجربة: شاهد كيف يتغيّر الموقع في موسم الإفطار",
+      ram_bar:"بوفيه إفطار رمضان كل مساء من المغرب.",ram_bar_cta:"احجز الإفطار ←",ram_eyebrow:"رمضان",ram_title:"الإفطار في Mummy's Noodles House",ram_body:"تمر ولبن مع أذان المغرب، ثم بوفيه كامل من المشاوي والمندي والحلويات العربية. المقاعد تنفد في عطلة الأسبوع، فاحجز مبكرًا.",ram_adult:"بوفيه الكبار",ram_child:"الأطفال ٥–١١",ram_free:"مجانًا",ram_under5:"دون ٥ سنوات",ram_groups:"إفطار المجموعات والشركات: اطلب عرض سعر",
+      menu_eyebrow:"القائمة",menu_title:"اطلب للاستلام أو التوصيل",menu_sub:"يصلنا طلبك مباشرة على واتساب بدون عمولة التطبيقات، لذلك أسعارنا هنا أقل من تطبيقات التوصيل.",apps:"تفضّل التطبيقات؟ نحن أيضًا على",add:"أضف",tag_sig:"مميّز",tag_hot:"حار",tag_veg:"نباتي",
+      book_eyebrow:"الحجوزات",book_title:"احجز طاولتك",book_title_ram:"احجز طاولة الإفطار",book_sub:"اختر اليوم والوقت. الأوقات المشطوبة محجوزة. نؤكد عبر واتساب خلال ٣٠ دقيقة.",
+      f_day:"اليوم",f_time:"الوقت",legend:"توفّر نموذجي للعرض.",f_guests:"عدد الضيوف",f_seat:"الجلسة",seat_hall:"الصالة الرئيسية",seat_family:"غرفة عائلية",seat_out:"التراس",f_name:"الاسم",f_phone:"الهاتف",f_notes:"المناسبة أو الطلبات",notes_ph:"عيد ميلاد، كرسي أطفال، حساسية…",send_book:"أرسل طلب الحجز عبر واتساب",today:"اليوم",
+      grp_title:"تخطّط لمناسبة جماعية؟",grp_sub:"أعياد ميلاد، حفلات تخرّج، عشاء الشركات. اعرف السعر قبل أن تتصل.",grp_pkg:"القائمة",pkg_classic:"كلاسيك · ٦٥ رينغيت",pkg_royal:"ملكي · ٩٥ رينغيت",grp_people:"عدد الأشخاص",grp_est:"التكلفة التقديرية",grp_note:"تشمل المقبلات والأطباق الرئيسية والحلى والمشروبات. مكان خاص للمجموعات الكبيرة.",grp_send:"اطلب هذه الباقة",
+      rev_eyebrow:"قالوا عنّا",rev_title:"سفرة تستحق العودة",rev_sub:"آراء نموذجية للعرض. الموقع الحقيقي يعرض تقييماتك على Google.",rev1:"«كميات سخية، والأكل يوصل ساخن.»",rev2:"«طلبت عبر واتساب وكان جاهز لما وصلت.»",rev3:"«حجزت طاولة للعائلة كلها في دقيقة.»",rev_sample:"رأي نموذجي",
+      hours_title:"ساعات العمل",address:"Jalan 1/27A, Wangsa Maju, 53300",map_cta:"افتح في خرائط Google",demo_note:"نموذج",
+      open_until:"مفتوح الآن · حتى {time}",closed_opens:"مغلق · يفتح {when}",closed:"مغلق",tomorrow:"غدًا",
+      cart_items:"{n} أصناف",view_order:"عرض الطلب ←",your_order:"طلبك",close:"إغلاق",total:"المجموع",how:"استلام أم توصيل؟",pickup:"استلام",delivery:"توصيل (حتى ٥ كم)",f_when:"الوقت",f_addr:"عنوان التوصيل",send_order:"أرسل الطلب عبر واتساب",
+      sent:"واتساب جاهز وفيه طلبك. اضغط إرسال هناك.",sent_order:"واتساب جاهز وفيه طلبك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_book:"طلب حجز طاولة — Mummy's Noodles House",wa_group:"استفسار عن قائمة مجموعات — Mummy's Noodles House",wa_order:"طلب جديد — Mummy's Noodles House",ram_tag:"إفطار رمضان"},
+    ms:{doc_title:"Mummy's Noodles House — Restoran",skip:"Langkau ke kandungan",ribbon:"Pratonton untuk Mummy's Noodles House oleh Mohannad Web Studio. Menu atau perkhidmatan, harga dan butiran adalah contoh sehingga anda hantar milik anda. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"Lihat semua demo",brand:"Mummy's Noodles House",nav_menu:"Menu",nav_book:"Tempah",nav_groups:"Kumpulan",nav_find:"Lokasi",book:"Tempah meja",
+      eyebrow:"Masakan Cina · Wangsa Maju",h1:"Hidangan yang menenangkan, rasa yang anda ingat.",lead:"Mi, nasi ayam dan hidangan claypot dimasak segar. Pesan awal melalui WhatsApp, tak perlu menunggu.",order_cta:"Pesan untuk diambil",
+      h1_ram:"Berbuka puasa bersama kami.",lead_ram:"Kurma, laban dan sup lentil ketika Maghrib, diikuti bufet iftar penuh: panggang, mandi dan manisan Arab.",book_iftar:"Tempah iftar",
+      fact_rev:"ulasan Google anda",fact_rooms:"Bilik keluarga",fact_rooms_sub:"sehingga 40 tetamu",ram_switch:"Mod Ramadan",ram_switch_sub:"Demo: lihat bagaimana laman berubah untuk musim iftar",
+      ram_bar:"Bufet iftar Ramadan setiap petang dari waktu Maghrib.",ram_bar_cta:"Tempah iftar →",ram_eyebrow:"Ramadan",ram_title:"Iftar di Mummy's Noodles House",ram_body:"Kurma dan laban sebaik azan berkumandang, diikuti bufet penuh panggang, mandi dan manisan Arab. Tempat cepat habis pada hujung minggu, tempah awal.",ram_adult:"Bufet dewasa",ram_child:"Kanak-kanak 5–11",ram_free:"Percuma",ram_under5:"Bawah 5 tahun",ram_groups:"Iftar kumpulan & syarikat: minta sebut harga",
+      menu_eyebrow:"Menu",menu_title:"Pesan untuk diambil atau dihantar",menu_sub:"Pesanan anda terus ke WhatsApp kami tanpa komisen aplikasi, jadi harga di sini lebih rendah berbanding aplikasi penghantaran.",apps:"Lebih suka aplikasi? Kami juga di",add:"Tambah",tag_sig:"Istimewa",tag_hot:"Pedas",tag_veg:"Vegetarian",
+      book_eyebrow:"Tempahan",book_title:"Tempah meja anda",book_title_ram:"Tempah meja iftar",book_sub:"Pilih hari dan masa. Masa yang dipangkah sudah penuh. Kami sahkan melalui WhatsApp dalam 30 minit.",
+      f_day:"Hari",f_time:"Masa",legend:"Contoh kekosongan untuk demo.",f_guests:"Tetamu",f_seat:"Tempat duduk",seat_hall:"Dewan utama",seat_family:"Bilik keluarga",seat_out:"Teres",f_name:"Nama",f_phone:"Telefon",f_notes:"Majlis atau permintaan",notes_ph:"Hari jadi, kerusi bayi, alahan…",send_book:"Hantar tempahan melalui WhatsApp",today:"Hari ini",
+      grp_title:"Merancang majlis berkumpulan?",grp_sub:"Hari jadi, konvokesyen, makan malam syarikat. Lihat harga sebelum menelefon.",grp_pkg:"Set menu",pkg_classic:"Klasik · RM 65",pkg_royal:"Diraja · RM 95",grp_people:"Bilangan orang",grp_est:"Anggaran jumlah",grp_note:"Termasuk pembuka selera, hidangan utama, pencuci mulut dan minuman. Ruang khas untuk kumpulan besar.",grp_send:"Minta pakej ini",
+      rev_eyebrow:"Kata tetamu",rev_title:"Meja yang buat anda kembali",rev_sub:"Ulasan contoh untuk demo ini. Laman sebenar memaparkan ulasan Google anda.",rev1:"“Portion besar, dan makanan sampai panas.”",rev2:"“Pesan melalui WhatsApp, siap bila saya sampai.”",rev3:"“Tempah meja untuk seluruh keluarga dalam seminit.”",rev_sample:"Ulasan contoh",
+      hours_title:"Waktu operasi",address:"Jalan 1/27A, Wangsa Maju, 53300",map_cta:"Buka di Google Maps",demo_note:"demo",
+      open_until:"Dibuka sekarang · hingga {time}",closed_opens:"Tutup · dibuka {when}",closed:"Tutup",tomorrow:"esok",
+      cart_items:"{n} item",view_order:"Lihat pesanan →",your_order:"Pesanan anda",close:"Tutup",total:"Jumlah",how:"Ambil sendiri atau hantar?",pickup:"Ambil sendiri",delivery:"Penghantaran (dalam 5 km)",f_when:"Masa",f_addr:"Alamat penghantaran",send_order:"Hantar pesanan melalui WhatsApp",
+      sent:"WhatsApp sedia dengan permintaan anda. Tekan hantar di sana.",sent_order:"WhatsApp sedia dengan pesanan anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_book:"Permintaan tempahan meja — Mummy's Noodles House",wa_group:"Pertanyaan menu kumpulan — Mummy's Noodles House",wa_order:"Pesanan baharu — Mummy's Noodles House",ram_tag:"Iftar Ramadan"}
+  }
+};
+</script>
+<script src="../../shared/kit.js"></script>
+<script>
+(function () {
+  var S = window.SITE, K = window.Kit;
+  var course = 'all';
+  var LOC = {en:'en-MY', ar:'ar', ms:'ms-MY'};
+
+  /* Ramadan mode; #ramadan opens it directly so the owner can share that view */
+  var ram = location.hash === '#ramadan';
+  var sw = document.querySelector('[data-ramadan-toggle]');
+  function applyRamadan() {
+    document.body.classList.toggle('ramadan', ram);
+    sw.setAttribute('aria-checked', ram);
+    document.querySelectorAll('[data-ramadan-only]').forEach(function (el) { el.hidden = !ram; });
+    document.querySelectorAll('[data-t-ram]').forEach(function (el) { el.innerHTML = K.t(ram ? el.getAttribute('data-t-ram') : el.getAttribute('data-t')); });
+    renderTimes();
+  }
+  sw.addEventListener('click', function () { ram = !ram; applyRamadan(); });
+  window.addEventListener('hashchange', function () { if (location.hash === '#ramadan' && !ram) { ram = true; applyRamadan(); } });
+
+  /* menu */
+  function renderFilters() {
+    var f = document.getElementById('filters'); f.innerHTML = '';
+    S.courses.forEach(function (c) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = K.L(c.name);
+      b.setAttribute('aria-pressed', c.id === course); b.dataset.course = c.id; f.appendChild(b);
+    });
+  }
+  document.getElementById('filters').addEventListener('kit:chip', function (e) { course = e.detail.dataset.course; renderItems(); });
+  function renderItems() {
+    var box = document.querySelector('[data-items]'); box.innerHTML = '';
+    S.menu.filter(function (m) { return course === 'all' || m.c === course; }).forEach(function (m) {
+      var a = S.art[m.c], el = document.createElement('article'); el.className = 'it';
+      el.innerHTML = '<div class="art" style="background:' + a[0] + '"><svg viewBox="0 0 64 64" aria-hidden="true">' + a[1] + '</svg></div><h4></h4><span class="price"></span><p></p>' +
+        '<div class="foot"><div class="tags"></div><div class="stepper" data-stepper><button type="button" data-dec="' + m.id + '" aria-label="−">−</button>' +
+        '<span class="qty" data-qty-for="' + m.id + '">0</span><button type="button" data-inc="' + m.id + '" aria-label="+">+</button><span class="add-label" data-inc="' + m.id + '"></span></div></div>';
+      el.querySelector('h4').textContent = K.L(m.name);
+      el.querySelector('.price').textContent = K.money(m.price);
+      el.querySelector('p').textContent = K.L(m.desc);
+      el.querySelector('.add-label').textContent = K.t('add');
+      (m.tags || []).forEach(function (t) { var s = document.createElement('span'); s.className = 'tag ' + t; s.textContent = K.t('tag_' + t); el.querySelector('.tags').appendChild(s); });
+      box.appendChild(el);
+    });
+    K.renderCart();
+  }
+
+  /* booking */
+  var dayIdx = 0;
+  function renderDays() {
+    var box = document.getElementById('b-day'); box.innerHTML = '';
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(Date.now() + i * 864e5), b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-pressed', i === dayIdx); b.dataset.i = i;
+      var wd = i === 0 ? K.t('today') : new Intl.DateTimeFormat(LOC[K.lang()], {weekday:'short', timeZone:'Asia/Kuala_Lumpur'}).format(d);
+      var dm = new Intl.DateTimeFormat(LOC[K.lang()], {day:'numeric', month:'short', timeZone:'Asia/Kuala_Lumpur'}).format(d);
+      b.innerHTML = '<span></span><small></small>'; b.children[0].textContent = wd; b.children[1].textContent = dm;
+      box.appendChild(b);
+    }
+  }
+  document.getElementById('b-day').addEventListener('kit:chip', function (e) { dayIdx = +e.detail.dataset.i; renderTimes(); });
+  function renderTimes() {
+    var box = document.getElementById('b-time'); box.innerHTML = '';
+    var slots = ram ? ['19:15','19:30','21:00','21:30','22:00'] : ['12:30','13:00','13:30','19:00','19:30','20:00','20:30','21:00','21:30'];
+    var nowMin = K.nowKL().min, picked = false;
+    slots.forEach(function (s, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = K.fmtTime(s);
+      var mins = +s.split(':')[0] * 60 + +s.split(':')[1];
+      var full = ((i * 7 + dayIdx * 3) % 5 === 0) || (dayIdx === 0 && mins <= nowMin + 30);
+      b.disabled = full;
+      var on = !full && !picked; if (on) picked = true;
+      b.setAttribute('aria-pressed', on);
+      box.appendChild(b);
+    });
+  }
+  var guests = 4, people = 20;
+  document.addEventListener('click', function (e) {
+    var g = e.target.closest('[data-g]');
+    if (g) { guests = Math.min(40, Math.max(1, guests + +g.dataset.g)); document.getElementById('b-guests').value = guests; }
+    var p = e.target.closest('[data-p]');
+    if (p) { people = Math.min(80, Math.max(10, people + +p.dataset.p)); calc(); }
+  });
+  function calc() {
+    var on = document.querySelector('#g-pkg [aria-pressed="true"]');
+    document.getElementById('g-people').value = people;
+    document.querySelector('[data-est]').textContent = K.money(people * +on.dataset.price);
+  }
+  document.getElementById('g-pkg').addEventListener('kit:chip', calc);
+  document.getElementById('groups').extraLines = function () { return [K.t('grp_est') + ': ' + document.querySelector('[data-est]').textContent]; };
+  document.getElementById('book-form').extraLines = function () { return ram ? [K.t('ram_tag')] : []; };
+
+  /* order: pickup / delivery */
+  var how = document.getElementById('o-how');
+  how.addEventListener('kit:chip', function () { document.querySelector('[data-addr]').hidden = how.querySelectorAll('button')[1].getAttribute('aria-pressed') !== 'true'; });
+  document.getElementById('order-form').extraLines = function () { return [''].concat(K.cartLines()); };
+
+  document.addEventListener('kit:lang', function () { renderFilters(); renderItems(); renderDays(); applyRamadan(); calc(); });
+})();
+</script>
+</body>
+</html>

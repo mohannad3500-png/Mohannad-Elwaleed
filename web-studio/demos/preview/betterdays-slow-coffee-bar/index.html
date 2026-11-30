@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Betterdays Slow Coffee Bar · Preview — Betterdays Slow Coffee Bar — Café</title>
+<meta name="description" content="Demo café website: menu with WhatsApp ordering, QR table ordering, live opening status, digital stamp card. English, Arabic and Malay.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Readex+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../shared/kit.css">
+<style>
+/* Layout: split hero with an illustrated pour, then a sticky category bar over a dense, scannable menu. */
+:root{
+  --cardamom:#173d2e; --cardamom-2:#245441; --saffron:#f2b23a; --brass:#c48a2c; --milk:#fbf8f1; --bean:#3b2418;
+  --bg:var(--milk); --surface:#fff; --ink:#14261e; --muted:#5b6b63; --line:#e5e1d6; --field:#fff;
+  --accent:var(--cardamom); --accent-ink:#fff; --soft:#e7f0ea;
+  --font:"Readex Pro",system-ui,sans-serif; --font-display:"Bricolage Grotesque","Readex Pro",system-ui,sans-serif; --font-ar:"Readex Pro",system-ui,sans-serif;
+}
+h1,h2,h3{font-family:var(--font-display);line-height:1.05;margin:0 0 .4em;letter-spacing:-.02em}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);letter-spacing:0;line-height:1.3}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,248,241,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 1.2rem var(--font-display);letter-spacing:-.02em;margin-inline-end:auto}
+html[dir="rtl"] .brand{font-family:var(--font-ar)}
+.brand svg{width:36px;height:36px}
+.nav .links{display:none;gap:22px}
+.nav .links a{text-decoration:none;font-weight:600;color:var(--muted)}
+.nav .links a:hover{color:var(--ink)}
+.nav .status{display:none}
+@media (min-width:980px){.nav .links{display:flex}.nav .status{display:inline-flex}}
+
+.table-banner{background:var(--saffron);color:var(--bean);font-weight:700;text-align:center;padding:10px 16px}
+
+.hero{background:var(--cardamom);color:#f3efe4;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.2px,transparent 1.2px);background-size:22px 22px}
+.hero .wrap{position:relative;display:grid;gap:12px;align-items:center;padding-block:48px 0}
+@media (min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding-block:64px 24px}}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron)}
+html[dir="rtl"] .kicker{letter-spacing:0}
+.hero h1{font-size:clamp(2.6rem,7.4vw,5.4rem);margin-top:16px;color:#fff}
+.hero h1 em{font-style:normal;color:var(--saffron)}
+.hero p.lead{font-size:1.12rem;max-width:32em;color:#d6e2da}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .btn-primary{background:var(--saffron);border-color:var(--saffron);color:var(--bean)}
+.hero .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-size:.93rem;color:#c8d6cd}
+.hero-facts b{color:#fff;font-size:1.05rem}
+.hero .status{color:#fff}
+.pour{max-width:460px;margin-inline:auto;width:100%}
+.pour .stream{stroke-dasharray:160;stroke-dashoffset:160;animation:pour 2.6s .4s ease-in-out infinite}
+@keyframes pour{0%{stroke-dashoffset:160}35%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-160}}
+.pour .steam path{animation:steam 3s ease-in-out infinite;opacity:.0}
+.pour .steam path:nth-child(2){animation-delay:.8s}
+@keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.pour .stream{stroke-dashoffset:0}.pour .steam path{opacity:.6}}
+
+section{padding-block:72px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:26px}
+.head h2{font-size:clamp(2rem,5vw,3.2rem);margin:0}
+.head p{margin:0;color:var(--muted);max-width:34em}
+
+.catbar{position:sticky;top:66px;z-index:40;background:var(--bg);padding-block:10px;margin-bottom:10px;border-bottom:1px solid var(--line)}
+.catbar .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.catbar .chips a{flex:none;text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem}
+.catbar .chips a:hover{border-color:var(--ink)}
+.cat{padding-top:18px}
+.cat h3{font-size:1.5rem;display:flex;align-items:center;gap:10px}
+.cat h3 svg{width:30px;height:30px;color:var(--brass)}
+.items{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.it{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start;transition:border-color .15s,transform .15s}
+.it:hover{border-color:#cfc8b6;transform:translateY(-1px)}
+.it h4{margin:0;font-size:1.05rem;font-weight:700}
+.it p{margin:0;color:var(--muted);font-size:.9rem;grid-column:1/-1}
+.it .price{font-weight:800;font-variant-numeric:tabular-nums}
+.it .foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:999px;background:#f6ecd5;color:#7a5512}
+.tag.v{background:var(--soft);color:var(--cardamom-2)}
+
+.stamp-band{background:var(--saffron);color:var(--bean)}
+.stamp-grid{display:grid;gap:34px;align-items:center}
+@media (min-width:900px){.stamp-grid{grid-template-columns:1fr 1fr}}
+.stamp-grid>*,.hero .wrap>*,.visit>*{min-width:0}
+.stamp-band h2{font-size:clamp(1.9rem,5vw,3.2rem);overflow-wrap:break-word}
+.stamp-band p{max-width:30em}
+.card-stamp{background:var(--bean);color:#f3e6cf;border-radius:24px;padding:24px;box-shadow:0 24px 50px rgba(59,36,24,.35);max-width:480px;width:100%;margin-inline:auto}
+.card-stamp .row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+.card-stamp b{font-family:var(--font-display);font-size:1.25rem}
+html[dir="rtl"] .card-stamp b{font-family:var(--font-ar)}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stamps span{aspect-ratio:1;border-radius:50%;border:2px dashed rgba(243,230,207,.35);display:grid;place-items:center}
+.stamps span.on{border:0;background:var(--saffron);color:var(--bean);animation:stamp .3s ease-out}
+.stamps span.on svg{width:56%}
+.stamps span.free{border-color:var(--saffron);color:var(--saffron);font-weight:800;font-size:.7rem;text-align:center;line-height:1.1}
+@keyframes stamp{from{transform:scale(1.4);opacity:0}}
+.card-stamp .btn{border-color:rgba(243,230,207,.5);color:#f3e6cf;margin-top:18px;padding:10px 16px}
+
+.reviews{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.rv{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.rv .stars{color:var(--brass);letter-spacing:2px}
+.rv q{display:block;margin:8px 0 12px;font-size:1.05rem}
+.rv small{color:var(--muted)}
+
+.visit{display:grid;gap:18px}
+@media (min-width:900px){.visit{grid-template-columns:1fr 1fr}}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px}
+.panel h3{font-size:1.3rem}
+.mapcard{display:grid;place-items:center;text-align:center;gap:10px;min-height:260px;border-radius:22px;text-decoration:none;background:
+  linear-gradient(0deg,rgba(23,61,46,.85),rgba(23,61,46,.85)),
+  repeating-linear-gradient(30deg,#fff 0 2px,transparent 2px 44px),repeating-linear-gradient(-60deg,#fff 0 2px,transparent 2px 60px),#2c6b52;color:#fff;padding:24px}
+.mapcard svg{width:42px;height:42px;color:var(--saffron)}
+.mapcard b{font-size:1.15rem}
+
+footer{background:var(--cardamom);color:#c8d6cd;padding-block:34px 110px;font-size:.92rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<div class="ribbon"><span data-t="ribbon">Demo website · fictional café.</span> <a href="../../index.html" data-back data-t="all_demos">See all demos</a></div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#173d2e"/><path d="M15 31h12M17 15h8l2 12H15z" fill="none" stroke="#f2b23a" stroke-width="2.2" stroke-linejoin="round"/><path d="M19 15c0-3 4-3 4-6M17 21c-3-1-6-3-6-6" fill="none" stroke="#f2b23a" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span data-t="brand">Betterdays Slow Coffee Bar</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#menu" data-t="nav_menu">Menu</a><a href="#stamps" data-t="nav_rewards">Rewards</a><a href="#visit" data-t="nav_visit">Visit</a>
+    </nav>
+    <span class="status" data-open-status><i></i><span data-open-text></span></span>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ms">BM</button><button type="button" data-set-lang="ar">عربي</button></div>
+  </div>
+</header>
+<div class="table-banner" data-table-banner hidden></div>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="kicker" data-t="kicker">Specialty coffee · Bangsar</span>
+        <h1 data-t="h1">Arabic coffee, <em>poured slow.</em></h1>
+        <p class="lead" data-t="lead">Cardamom coffee from the dalla, single-origin espresso, and pastries baked every morning. Order ahead on WhatsApp and skip the queue.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#menu" data-t="cta_order">Order ahead</a>
+          <a class="btn btn-ghost" href="#visit" data-t="cta_visit">Find us</a>
+        </div>
+        <div class="hero-facts">
+          <span class="status" data-open-status><i></i><span data-open-text></span></span>
+          <span><b>★★★★★</b> <span data-t="fact_reviews">on Google</span></span>
+          <span><b data-t="fact_halal">Halal</b> <span data-t="fact_halal_sub">kitchen</span></span>
+        </div>
+      </div>
+      <svg class="pour" viewBox="0 0 400 400" role="img" aria-label="A dalla pouring Arabic coffee into a small cup">
+        <circle cx="210" cy="200" r="168" fill="#f2b23a"/>
+        <circle cx="210" cy="200" r="168" fill="none" stroke="#173d2e" stroke-width="2" stroke-dasharray="2 10" opacity=".4"/>
+        <g transform="rotate(-28 230 170)">
+          <path d="M262 132 C318 150 300 214 268 226" fill="none" stroke="#7a5512" stroke-width="9" stroke-linecap="round"/>
+          <path d="M200 150 Q160 142 136 102 L148 96 Q170 126 206 132 Z" fill="#c48a2c"/>
+          <path d="M202 122 C178 166 176 222 196 254 L266 254 C286 222 284 166 260 122 Z" fill="#d9a441"/>
+          <path d="M248 128 C266 170 266 222 254 250 L266 254 C286 222 284 166 260 122 Z" fill="#b07a22"/>
+          <path d="M196 254 L266 254 L262 266 L200 266 Z" fill="#7a5512"/>
+          <path d="M212 122 L250 122 L243 86 L219 86 Z" fill="#c48a2c"/>
+          <path d="M214 86 Q231 52 248 86 Z" fill="#d9a441"/>
+          <circle cx="231" cy="52" r="7" fill="#7a5512"/>
+          <path d="M206 180 H256" stroke="#7a5512" stroke-width="3" opacity=".5"/>
+        </g>
+        <path class="stream" d="M121 157 C118 200 125 240 126 286" fill="none" stroke="#5a321c" stroke-width="5" stroke-linecap="round"/>
+        <g class="steam" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M108 268 c-6 -8 6 -12 0 -22"/><path d="M146 268 c-6 -8 6 -12 0 -22"/></g>
+        <ellipse cx="128" cy="334" rx="56" ry="9" fill="#173d2e" opacity=".25"/>
+        <path d="M94 284 L160 284 L152 322 Q127 334 102 322 Z" fill="#fbf8f1"/>
+        <path d="M98 296 H156" stroke="#173d2e" stroke-width="3" opacity=".8"/>
+        <ellipse cx="127" cy="285" rx="33" ry="5" fill="#5a321c"/>
+        <ellipse cx="282" cy="330" rx="64" ry="12" fill="#fbf8f1"/>
+        <g fill="#6a3a1c"><ellipse cx="262" cy="320" rx="13" ry="7" transform="rotate(-15 262 320)"/><ellipse cx="288" cy="316" rx="13" ry="7" transform="rotate(10 288 316)"/><ellipse cx="306" cy="324" rx="13" ry="7" transform="rotate(-8 306 324)"/></g>
+      </svg>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-t="menu_title">Menu</h2>
+        <p data-t="menu_sub">Tap + to build your order. It goes straight to our WhatsApp, and we'll tell you when it's ready.</p>
+      </div>
+      <div class="catbar"><div class="chips" data-cats></div></div>
+      <div data-menu></div>
+    </div>
+  </section>
+
+  <section id="stamps" class="stamp-band">
+    <div class="wrap stamp-grid">
+      <div>
+        <h2 data-t="stamp_title">Ninth coffee? The tenth is on us.</h2>
+        <p data-t="stamp_body">No paper card to lose. Show your phone at the counter and we stamp your digital card. Try it on the right.</p>
+      </div>
+      <div class="card-stamp">
+        <div class="row"><b data-t="stamp_card">Betterdays Slow Coffee Bar Club</b><span data-stamp-count></span></div>
+        <div class="stamps" data-stamps></div>
+        <button class="btn" type="button" data-stamp-add data-t="stamp_try">Add a stamp (demo)</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><h2 data-t="rev_title">What regulars say</h2><p data-t="rev_sub">Sample reviews for this demo. A real site pulls in your Google reviews.</p></div>
+      <div class="reviews">
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev1">The cardamom coffee tastes like my grandmother's. I come every Friday.</q><small data-t="rev_sample">Sample review</small></div>
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev2">Ordered on WhatsApp from the LRT, picked up hot. No queue.</q><small data-t="rev_sample">Sample review</small></div>
+        <div class="rv"><div class="stars" aria-label="5/5">★★★★★</div><q data-t="rev3">Quiet in the morning, good Wi-Fi, and the za'atar croissant is a must.</q><small data-t="rev_sample">Sample review</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2 data-t="visit_title">Visit us</h2><span class="status" data-open-status><i></i><span data-open-text></span></span></div>
+      <div class="visit">
+        <div class="panel">
+          <h3 data-t="hours_title">Opening hours</h3>
+          <table class="hours"><tbody data-hours></tbody></table>
+          <p style="color:var(--muted);margin-bottom:0" data-t="hours_note">Times are Malaysia time. Today is highlighted.</p>
+        </div>
+        <a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Betterdays+Slow+Coffee+Bar+58+Lorong+Maarof%2C+Bangsar%2C+59000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <b data-t="map_cta">Open in Google Maps</b>
+          <span data-t="address">58 Lorong Maarof, Bangsar, 59000</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="brand">Betterdays Slow Coffee Bar</span> · <span data-t="demo_note">demo</span></span><span><a href="#">Instagram</a> · <a href="#">TikTok</a></span></div></footer>
+
+<div class="cart-bar" data-cart-bar hidden><button type="button" data-cart-open><span data-cart-summary></span><span data-t="view_order">View order →</span></button></div>
+
+<div class="drawer" data-cart hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cart-h">
+    <div class="sheet-head"><h2 id="cart-h" data-t="your_order">Your order</h2><button class="x" type="button" data-cart-close data-ta="close">✕</button></div>
+    <ul class="lines" data-cart-lines></ul>
+    <div class="total"><span data-t="total">Total</span><span data-cart-total></span></div>
+    <form data-wa-form="wa_title" id="order-form">
+      <div class="grid2">
+        <div class="field full"><span class="label" data-t="how">How do you want it?</span>
+          <div class="chips" data-chips data-label="how" id="o-how"><button type="button" aria-pressed="true" data-t="pickup">Pickup</button><button type="button" aria-pressed="false" data-t="dinein">At my table</button></div></div>
+        <div class="field" data-table-field hidden><label for="o-table" data-t="table_no">Table number</label><input id="o-table" inputmode="numeric" data-label="table_no"></div>
+        <div class="field"><label for="o-name" data-t="name">Name</label><input id="o-name" required autocomplete="name" data-label="name"></div>
+        <div class="field" data-pickup-field><label for="o-time" data-t="pickup_time">Pickup time</label><input id="o-time" type="time" data-label="pickup_time"></div>
+        <div class="field full"><label for="o-notes" data-t="notes">Notes</label><input id="o-notes" data-label="notes" data-tp="notes_ph"></div>
+      </div>
+      <p style="margin:18px 0 0"><button class="btn btn-primary btn-block" type="submit" data-t="send_wa">Send order on WhatsApp</button></p>
+      <div class="sent" data-sent hidden role="status"><span data-t="sent">WhatsApp is ready with your order. Press send there.</span><br></div>
+    </form>
+  </div>
+</div>
+
+<script>
+window.SITE = {
+  whatsapp: "60133015010",
+  defaultLang: "en",
+  titleKey: "doc_title",
+  hours: {0:[["08:00","24:00"]],1:[["08:00","23:00"]],2:[["08:00","23:00"]],3:[["08:00","23:00"]],4:[["08:00","23:00"]],5:[["14:00","24:00"]],6:[["08:00","24:00"]]},
+  cats: [
+    {id:"hot", name:{en:"Hot coffee",ar:"قهوة ساخنة",ms:"Kopi panas"}, icon:'<path d="M5 9h12v5a6 6 0 0 1-12 0zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/>'},
+    {id:"cold", name:{en:"Cold drinks",ar:"مشروبات باردة",ms:"Minuman sejuk"}, icon:'<path d="M6 4h12l-1.5 16h-9zM6.5 9h11M14 2l-2 7"/>'},
+    {id:"bake", name:{en:"Bakery & sweets",ar:"مخبوزات وحلويات",ms:"Pastri & pencuci mulut"}, icon:'<path d="M3 15c0-5 4-9 9-9s9 4 9 9c-2 2-5 2-6 0-1 2-5 2-6 0-1 2-4 2-6 0zM8 10l1 4M12 8v6M16 10l-1 4"/>'},
+    {id:"food", name:{en:"All-day food",ar:"أطباق طوال اليوم",ms:"Makanan sepanjang hari"}, icon:'<path d="M3 12h18a9 9 0 0 1-18 0zM12 3v4M8 5l1 3M16 5l-1 3"/>'}
+  ],
+  menu: [
+    {"id": "kopisusu", "c": "hot", "price": 6, "name": {"en": "Kopi susu", "ar": "قهوة بالحليب", "ms": "Kopi susu"}, "desc": {"en": "Local roast with condensed milk, hot or iced.", "ar": "قهوة محلية بالحليب المكثّف، ساخنة أو مثلّجة.", "ms": "Kopi tempatan dengan susu pekat, panas atau ais."}, "tags": ["sig"]},
+    {id:"flat",cat:"hot",price:13,name:{en:"Flat white",ar:"فلات وايت",ms:"Flat white"},desc:{en:"Double shot, house Ethiopian blend.",ar:"جرعتان من خلطتنا الإثيوبية.",ms:"Dua shot, adunan Ethiopia kami."}},
+    {id:"spanish",cat:"hot",price:14,tags:["pop"],name:{en:"Spanish latte",ar:"سبانش لاتيه",ms:"Spanish latte"},desc:{en:"Espresso, milk and condensed milk.",ar:"إسبريسو مع الحليب والحليب المكثّف.",ms:"Espresso, susu dan susu pekat."}},
+    {id:"v60",cat:"hot",price:16,name:{en:"V60 pour-over",ar:"V60 مقطّرة",ms:"V60 pour-over"},desc:{en:"Single origin that changes weekly.",ar:"محصول واحد يتغيّر كل أسبوع.",ms:"Asal tunggal, bertukar setiap minggu."}},
+    {id:"iced",cat:"cold",price:13,name:{en:"Iced latte",ar:"آيس لاتيه",ms:"Latte ais"},desc:{en:"Add vanilla or hazelnut for RM 2.",ar:"أضف الفانيلا أو البندق بـ٢ رينغيت.",ms:"Tambah vanila atau hazelnut, RM 2."}},
+    {id:"coldbrew",cat:"cold",price:14,name:{en:"Cold brew",ar:"كولد برو",ms:"Cold brew"},desc:{en:"Steeped 18 hours. Smooth, low acid.",ar:"منقوعة ١٨ ساعة. ناعمة وقليلة الحموضة.",ms:"Direndam 18 jam. Lembut, kurang masam."}},
+    {id:"mint",cat:"cold",price:10,tags:["veg"],name:{en:"Mint lemonade",ar:"ليمون بالنعناع",ms:"Limau pudina"},desc:{en:"Fresh lemon, mint, crushed ice.",ar:"ليمون طازج ونعناع وثلج مجروش.",ms:"Limau segar, pudina, ais hancur."}},
+    {id:"karak",cat:"cold",price:9,name:{en:"Iced karak tea",ar:"شاي كرك مثلّج",ms:"Teh karak ais"},desc:{en:"Spiced tea with evaporated milk.",ar:"شاي بالبهارات مع الحليب المبخّر.",ms:"Teh berempah dengan susu sejat."}},
+    {id:"zaatar",cat:"bake",price:12,tags:["new","veg"],name:{en:"Za'atar croissant",ar:"كرواسون بالزعتر",ms:"Croissant za'atar"},desc:{en:"Butter croissant, za'atar and labneh.",ar:"كرواسون بالزبدة مع الزعتر واللبنة.",ms:"Croissant mentega, za'atar dan labneh."}},
+    {id:"kunafa",cat:"bake",price:16,tags:["sig"],name:{en:"Kunafa cheesecake",ar:"تشيز كيك بالكنافة",ms:"Kek keju kunafa"},desc:{en:"Baked cheesecake on crisp kunafa.",ar:"تشيز كيك مخبوز على كنافة مقرمشة.",ms:"Kek keju bakar atas kunafa rangup."}},
+    {id:"date",cat:"bake",price:11,tags:["veg"],name:{en:"Date & walnut cake",ar:"كيكة التمر والجوز",ms:"Kek kurma & walnut"},desc:{en:"Served warm with toffee sauce.",ar:"تُقدّم دافئة مع صوص التوفي.",ms:"Dihidang panas dengan sos toffee."}},
+    {id:"shak",cat:"food",price:22,name:{en:"Shakshuka",ar:"شكشوكة",ms:"Shakshuka"},desc:{en:"Until 1 pm. With sourdough.",ar:"حتى ١ ظهرًا، مع خبز العجين المخمّر.",ms:"Sehingga 1 tengah hari. Dengan roti sourdough."}},
+    {id:"halloumi",cat:"food",price:24,tags:["veg"],name:{en:"Halloumi bowl",ar:"طبق الحلومي",ms:"Mangkuk halloumi"},desc:{en:"Grilled halloumi, grains, herbs, tahini.",ar:"حلومي مشوي مع الحبوب والأعشاب والطحينة.",ms:"Halloumi panggang, bijirin, herba, tahini."}}
+  ],
+  dict: {
+    en:{doc_title:"Betterdays Slow Coffee Bar — Café",skip:"Skip to content",ribbon:"Preview made for Betterdays Slow Coffee Bar by Mohannad Web Studio. Menu or services, prices and details are samples until you send yours. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"See all demos",brand:"Betterdays Slow Coffee Bar",nav_menu:"Menu",nav_rewards:"Rewards",nav_visit:"Visit",
+      kicker:"Coffee &amp; bakes · Bangsar",h1:"Good coffee, <em>made slow.</em>",lead:"Espresso, local kopi and pastries baked every morning. Order ahead on WhatsApp and skip the queue.",
+      cta_order:"Order ahead",cta_visit:"Find us",fact_reviews:"on Google",fact_halal:"Halal",fact_halal_sub:"kitchen",
+      menu_title:"Menu",menu_sub:"Tap + to build your order. It goes straight to our WhatsApp, and we'll tell you when it's ready.",add:"Add",
+      tag_sig:"Signature",tag_new:"New",tag_veg:"Vegetarian",tag_pop:"Most ordered",
+      stamp_title:"Ninth coffee? The tenth is on us.",stamp_body:"No paper card to lose. Show your phone at the counter and we stamp your digital card. Try it on the right.",stamp_card:"Betterdays Slow Coffee Bar Club",stamp_try:"Add a stamp (demo)",stamp_count:"{n} of 9",stamp_free:"FREE",stamp_done:"Free drink unlocked",
+      rev_title:"What regulars say",rev_sub:"Sample reviews for this demo. A real site pulls in your Google reviews.",rev1:"“Best flat white nearby, and they remember my order.”",rev2:"Ordered on WhatsApp from the LRT, picked up hot. No queue.",rev3:"Quiet in the morning, good Wi-Fi, and the za'atar croissant is a must.",rev_sample:"Sample review",
+      visit_title:"Visit us",hours_title:"Opening hours",hours_note:"Times are Malaysia time. Today is highlighted.",map_cta:"Open in Google Maps",address:"58 Lorong Maarof, Bangsar, 59000",demo_note:"demo",
+      open_until:"Open now · until {time}",closed_opens:"Closed · opens {when}",closed:"Closed",tomorrow:"tomorrow",
+      cart_items:"{n} items",view_order:"View order →",your_order:"Your order",close:"Close",total:"Total",how:"How do you want it?",pickup:"Pickup",dinein:"At my table",table_no:"Table number",name:"Name",pickup_time:"Pickup time",notes:"Notes",notes_ph:"Oat milk, less sugar…",
+      send_wa:"Send order on WhatsApp",sent:"WhatsApp is ready with your order. Press send there.",open_whatsapp:"Open WhatsApp →",wa_title:"New order — Betterdays Slow Coffee Bar",table_banner:"You're at table {n}. Add items and we'll bring them to you."},
+    ar:{doc_title:"Betterdays Slow Coffee Bar — مقهى",skip:"انتقل إلى المحتوى",ribbon:"نموذج مُعدّ لـBetterdays Slow Coffee Bar من مهند لتصميم المواقع. القائمة أو الخدمات والأسعار والتفاصيل أمثلة حتى ترسل بياناتك. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">راسل مهند ←</a>",all_demos:"كل النماذج",brand:"Betterdays Slow Coffee Bar",nav_menu:"القائمة",nav_rewards:"المكافآت",nav_visit:"زورونا",
+      kicker:"قهوة ومخبوزات · Bangsar",h1:"قهوة طيبة، <em>تُحضَّر على مهل.</em>",lead:"إسبريسو وقهوة محلية ومعجنات تُخبز كل صباح. اطلب مسبقًا عبر واتساب ولا تنتظر في الطابور.",
+      cta_order:"اطلب مسبقًا",cta_visit:"موقعنا",fact_reviews:"على Google",fact_halal:"حلال",fact_halal_sub:"مطبخ",
+      menu_title:"القائمة",menu_sub:"اضغط + لتكوين طلبك. يصلنا مباشرة على واتساب ونخبرك عندما يجهز.",add:"أضف",
+      tag_sig:"مميّز",tag_new:"جديد",tag_veg:"نباتي",tag_pop:"الأكثر طلبًا",
+      stamp_title:"القهوة التاسعة؟ العاشرة علينا.",stamp_body:"لا بطاقة ورقية تضيع. أظهر هاتفك عند الكاشير ونختم بطاقتك الرقمية. جرّبها هنا.",stamp_card:"نادي Betterdays Slow Coffee Bar",stamp_try:"أضف ختمًا (تجربة)",stamp_count:"{n} من ٩",stamp_free:"مجانًا",stamp_done:"حصلت على مشروب مجاني",
+      rev_title:"ماذا يقول زبائننا",rev_sub:"آراء نموذجية للعرض. الموقع الحقيقي يعرض تقييماتك على Google.",rev1:"«أفضل فلات وايت في المنطقة، ويتذكرون طلبي.»",rev2:"طلبت عبر واتساب من القطار واستلمتها ساخنة. بدون طابور.",rev3:"هادئ في الصباح، الإنترنت ممتاز، وكرواسون الزعتر لا يُفوّت.",rev_sample:"رأي نموذجي",
+      visit_title:"زورونا",hours_title:"ساعات العمل",hours_note:"الأوقات بتوقيت ماليزيا. اليوم مميّز باللون.",map_cta:"افتح في خرائط Google",address:"58 Lorong Maarof, Bangsar, 59000",demo_note:"نموذج",
+      open_until:"مفتوح الآن · حتى {time}",closed_opens:"مغلق · يفتح {when}",closed:"مغلق",tomorrow:"غدًا",
+      cart_items:"{n} أصناف",view_order:"عرض الطلب ←",your_order:"طلبك",close:"إغلاق",total:"المجموع",how:"كيف تريد طلبك؟",pickup:"استلام",dinein:"على طاولتي",table_no:"رقم الطاولة",name:"الاسم",pickup_time:"وقت الاستلام",notes:"ملاحظات",notes_ph:"حليب الشوفان، سكر أقل…",
+      send_wa:"أرسل الطلب عبر واتساب",sent:"واتساب جاهز وفيه طلبك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_title:"طلب جديد — Betterdays Slow Coffee Bar",table_banner:"أنت على الطاولة رقم {n}. أضف طلبك وسنحضره إليك."},
+    ms:{doc_title:"Betterdays Slow Coffee Bar — Kafe",skip:"Langkau ke kandungan",ribbon:"Pratonton untuk Betterdays Slow Coffee Bar oleh Mohannad Web Studio. Menu atau perkhidmatan, harga dan butiran adalah contoh sehingga anda hantar milik anda. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"Lihat semua demo",brand:"Betterdays Slow Coffee Bar",nav_menu:"Menu",nav_rewards:"Ganjaran",nav_visit:"Lokasi",
+      kicker:"Kopi &amp; pastri · Bangsar",h1:"Kopi sedap, <em>dibancuh perlahan.</em>",lead:"Espresso, kopi tempatan dan pastri yang dibakar setiap pagi. Pesan awal melalui WhatsApp, tak perlu beratur.",
+      cta_order:"Pesan awal",cta_visit:"Cari kami",fact_reviews:"di Google",fact_halal:"Halal",fact_halal_sub:"dapur",
+      menu_title:"Menu",menu_sub:"Tekan + untuk buat pesanan. Ia terus ke WhatsApp kami, dan kami maklumkan bila siap.",add:"Tambah",
+      tag_sig:"Istimewa",tag_new:"Baharu",tag_veg:"Vegetarian",tag_pop:"Paling laris",
+      stamp_title:"Kopi kesembilan? Yang kesepuluh percuma.",stamp_body:"Tiada kad kertas untuk hilang. Tunjuk telefon di kaunter dan kami cop kad digital anda. Cuba di sebelah.",stamp_card:"Kelab Betterdays Slow Coffee Bar",stamp_try:"Tambah cop (demo)",stamp_count:"{n} daripada 9",stamp_free:"PERCUMA",stamp_done:"Minuman percuma dibuka",
+      rev_title:"Kata pelanggan tetap",rev_sub:"Ulasan contoh untuk demo ini. Laman sebenar memaparkan ulasan Google anda.",rev1:"“Flat white terbaik di sini, dan mereka ingat pesanan saya.”",rev2:"Pesan melalui WhatsApp dari LRT, ambil masih panas. Tak beratur.",rev3:"Tenang waktu pagi, Wi-Fi laju, dan croissant za'atar wajib cuba.",rev_sample:"Ulasan contoh",
+      visit_title:"Kunjungi kami",hours_title:"Waktu operasi",hours_note:"Waktu Malaysia. Hari ini ditonjolkan.",map_cta:"Buka di Google Maps",address:"58 Lorong Maarof, Bangsar, 59000",demo_note:"demo",
+      open_until:"Dibuka sekarang · hingga {time}",closed_opens:"Tutup · dibuka {when}",closed:"Tutup",tomorrow:"esok",
+      cart_items:"{n} item",view_order:"Lihat pesanan →",your_order:"Pesanan anda",close:"Tutup",total:"Jumlah",how:"Bagaimana anda mahu?",pickup:"Ambil sendiri",dinein:"Di meja saya",table_no:"Nombor meja",name:"Nama",pickup_time:"Masa ambil",notes:"Nota",notes_ph:"Susu oat, kurang manis…",
+      send_wa:"Hantar pesanan melalui WhatsApp",sent:"WhatsApp sedia dengan pesanan anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_title:"Pesanan baharu — Betterdays Slow Coffee Bar",table_banner:"Anda di meja {n}. Tambah item dan kami hantar ke meja."}
+  }
+};
+</script>
+<script src="../../shared/kit.js"></script>
+<script>
+(function () {
+  var S = window.SITE, K = window.Kit;
+  var tagClass = {veg:"tag v"};
+  function renderMenu() {
+    var cats = document.querySelector('[data-cats]'), wrap = document.querySelector('[data-menu]');
+    cats.innerHTML = ''; wrap.innerHTML = '';
+    S.cats.forEach(function (c) {
+      var a = document.createElement('a'); a.href = '#cat-' + c.id; a.textContent = K.L(c.name); cats.appendChild(a);
+      var sec = document.createElement('div'); sec.className = 'cat'; sec.id = 'cat-' + c.id;
+      sec.innerHTML = '<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + c.icon + '</svg><span></span></h3><div class="items"></div>';
+      sec.querySelector('h3 span').textContent = K.L(c.name);
+      var grid = sec.querySelector('.items');
+      S.menu.filter(function (m) { return m.cat === c.id; }).forEach(function (m) {
+        var el = document.createElement('article'); el.className = 'it';
+        el.innerHTML = '<h4></h4><span class="price"></span><p></p><div class="foot"><div class="tags"></div>' +
+          '<div class="stepper" data-stepper><button type="button" data-dec="' + m.id + '" aria-label="−">−</button><span class="qty" data-qty-for="' + m.id + '">0</span>' +
+          '<button type="button" data-inc="' + m.id + '" aria-label="+">+</button><span class="add-label"></span></div></div>';
+        el.querySelector('h4').textContent = K.L(m.name);
+        el.querySelector('.price').textContent = K.money(m.price);
+        el.querySelector('p').textContent = K.L(m.desc);
+        el.querySelector('.add-label').textContent = K.t('add');
+        el.querySelector('.add-label').setAttribute('data-inc', m.id);
+        (m.tags || []).forEach(function (tg) { var s = document.createElement('span'); s.className = tagClass[tg] || 'tag'; s.textContent = K.t('tag_' + tg); el.querySelector('.tags').appendChild(s); });
+        grid.appendChild(el);
+      });
+      wrap.appendChild(sec);
+    });
+    K.renderCart();
+  }
+
+  /* stamp card */
+  var stamps = 6;
+  function renderStamps() {
+    var box = document.querySelector('[data-stamps]'); box.innerHTML = '';
+    for (var i = 1; i <= 10; i++) {
+      var s = document.createElement('span');
+      if (i === 10) { s.className = stamps >= 9 ? 'on' : 'free'; s.textContent = stamps >= 9 ? '★' : K.t('stamp_free'); }
+      else if (i <= stamps) { s.className = 'on'; s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 10h10v3a5 5 0 0 1-10 0zM16 11h1.5a2 2 0 0 1 0 4H16"/></svg>'; }
+      box.appendChild(s);
+    }
+    document.querySelector('[data-stamp-count]').textContent = stamps >= 9 ? K.t('stamp_done') : K.t('stamp_count', {n: stamps});
+  }
+  document.querySelector('[data-stamp-add]').addEventListener('click', function () { stamps = stamps >= 9 ? 0 : stamps + 1; renderStamps(); });
+
+  /* order type + QR table mode (#table-5) */
+  var how = document.getElementById('o-how');
+  function syncHow() {
+    var dine = how.querySelectorAll('button')[1].getAttribute('aria-pressed') === 'true';
+    document.querySelector('[data-table-field]').hidden = !dine;
+    document.querySelector('[data-pickup-field]').hidden = dine;
+  }
+  how.addEventListener('kit:chip', syncHow);
+  function tableMode() {
+    var m = /^#table-(\d{1,3})$/.exec(location.hash), b = document.querySelector('[data-table-banner]');
+    if (!m) { b.hidden = true; return; }
+    b.textContent = K.t('table_banner', {n: m[1]}); b.hidden = false;
+    document.getElementById('o-table').value = m[1];
+    how.querySelectorAll('button').forEach(function (x, i) { x.setAttribute('aria-pressed', i === 1); });
+    syncHow();
+  }
+  window.addEventListener('hashchange', tableMode);
+  document.getElementById('order-form').extraLines = function () { return ['', ].concat(K.cartLines()); };
+
+  document.addEventListener('kit:lang', function () { renderMenu(); renderStamps(); tableMode(); });
+})();
+</script>
+</body>
+</html>
