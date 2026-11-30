@@ -1,207 +1,223 @@
 {
-  "id": "ep70",
-  "title": "Opposites With Poko!",
-  "lesson": "Learn opposites: up and down, big and small, day and night!",
-  "scenes": [
+ "id": "ep70",
+ "title": "Opposites With Poko!",
+ "lesson": "Learn opposites: up and down, big and small, day and night!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Today Poko and Tiki are learning opposites. Let's play!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.35,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko jumps up, up, up! Then he comes down. Up and down!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "up"
-            },
-            {
-              "icon": "down",
-              "word": "down"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.65,
-          "mood": "happy"
-        }
-      ],
-      "text": "Mama is big. Poko is small. Big and small!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "big",
-              "word": "big"
-            },
-            {
-              "icon": "small",
-              "word": "small"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "In the day, the sun shines. At night, the moon comes out. Day and night!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "day"
-            },
-            {
-              "icon": "moon",
-              "word": "night"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        }
-      ],
-      "text": "When Poko drops his ice cream, he feels sad."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "When he gets a hug, he feels happy! Sad and happy!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Up and down, big and small, day and night, sad and happy! Well done, friends!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "Up"
-            },
-            {
-              "icon": "down",
-              "word": "down"
-            },
-            {
-              "icon": "big",
-              "word": "big"
-            },
-            {
-              "icon": "small",
-              "word": "small"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Big and small, hot and cold! Do you know opposites? Opposites With Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Today Poko and Tiki are learning opposites. Let's play!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.35,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko jumps up, up, up! Then he comes down. Up and down!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "up"
+      },
+      {
+       "icon": "down",
+       "word": "down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "text": "Mama is big. Poko is small. Big and small!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "big",
+       "word": "big"
+      },
+      {
+       "icon": "small",
+       "word": "small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "In the day, the sun shines. At night, the moon comes out. Day and night!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "day"
+      },
+      {
+       "icon": "moon",
+       "word": "night"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": "When Poko drops his ice cream, he feels sad."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "When he gets a hug, he feels happy! Sad and happy!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Up and down, big and small, day and night, sad and happy! Well done, friends!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "Up"
+      },
+      {
+       "icon": "down",
+       "word": "down"
+      },
+      {
+       "icon": "big",
+       "word": "big"
+      },
+      {
+       "icon": "small",
+       "word": "small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Big and small, hot and cold! Do you know opposites?",
+  "from": 4
+ }
 }

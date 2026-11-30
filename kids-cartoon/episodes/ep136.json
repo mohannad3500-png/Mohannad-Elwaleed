@@ -1,168 +1,187 @@
 {
-  "id": "ep136",
-  "title": "Sleepover at Grandma's",
-  "lesson": "Sleeping somewhere new can feel strange. Bring something cosy, and you'll be brave.",
-  "scenes": [
+ "id": "ep136",
+ "title": "Sleepover at Grandma's",
+ "lesson": "Sleeping somewhere new can feel strange. Bring something cosy, and you'll be brave.",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "grandma",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko was having his very first sleepover at Grandma's house!",
-      "props": [
-        "bags"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad",
-          "speaking": true
-        }
-      ],
-      "text": "At bedtime, the room felt strange and dark. Poko said, I miss my own bed, and Mama.",
-      "props": [
-        "nightlight"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "grandma",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Grandma said, It's okay to miss home. Did you bring something cosy? Poko took out his teddy.",
-      "props": [
-        "teddy"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "grandma",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Grandma read a story, and sang the same song Mama sings. Poko felt calmer.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "book",
-              "word": "story"
-            },
-            {
-              "icon": "music",
-              "word": "song"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        },
-        {
-          "who": "grandma",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "In the morning, Grandma made pancakes. Poko said, I did it! Can I sleep over again?",
-      "props": [
-        "breakfast"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Sleeping somewhere new can feel strange. Bring something cosy, and you'll be brave.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bed",
-              "word": "Sleeping"
-            },
-            {
-              "icon": "hug",
-              "word": "cosy"
-            },
-            {
-              "icon": "star",
-              "word": "brave"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "nightlight"
+   ],
+   "text": "Poko misses his own bed at Grandma's! Sleepover at Grandma's!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko was having his very first sleepover at Grandma's house!",
+   "props": [
+    "bags"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad",
+     "speaking": true
+    }
+   ],
+   "text": "At bedtime, the room felt strange and dark. Poko said, I miss my own bed, and Mama.",
+   "props": [
+    "nightlight"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Grandma said, It's okay to miss home. Did you bring something cosy? Poko took out his teddy.",
+   "props": [
+    "teddy"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Grandma read a story, and sang the same song Mama sings. Poko felt calmer.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "book",
+       "word": "story"
+      },
+      {
+       "icon": "music",
+       "word": "song"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "In the morning, Grandma made pancakes. Poko said, I did it! Can I sleep over again?",
+   "props": [
+    "breakfast"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Sleeping somewhere new can feel strange. Bring something cosy, and you'll be brave.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bed",
+       "word": "Sleeping"
+      },
+      {
+       "icon": "hug",
+       "word": "cosy"
+      },
+      {
+       "icon": "star",
+       "word": "brave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko misses his own bed at Grandma's!",
+  "from": 1
+ }
 }

@@ -1,170 +1,188 @@
 {
-  "id": "ep176",
-  "title": "Saying No to a Dare",
-  "lesson": "It's brave to say no when something isn't safe, even when friends say it's fun.",
-  "scenes": [
+ "id": "ep176",
+ "title": "Saying No to a Dare",
+ "lesson": "It's brave to say no when something isn't safe, even when friends say it's fun.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Bobo said, Poko, I dare you to jump off the top of the big wall! Everyone else did it!",
-      "props": [
-        "slide"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "thinking"
-        }
-      ],
-      "text": "The wall was very high. Poko felt worried. If he jumped, he might get hurt.",
-      "props": [
-        "slide"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki whispered, Listen to that worried feeling. It's telling you something isn't safe.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "feeling"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "brave",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "surprised"
-        }
-      ],
-      "text": "Poko said, No, thanks, Bobo. That's not safe. Let's race to the slide instead!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "No"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Bobo said, Okay! Race you! Saying no was brave, and they still had fun.",
-      "props": [
-        "slide",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. It's brave to say no when something isn't safe, even when friends say it's fun.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "no"
-            },
-            {
-              "icon": "star",
-              "word": "brave"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
     }
-  ]
+   ],
+   "props": [
+    "slide"
+   ],
+   "text": "The big kids dare Poko to jump off the wall! Saying No to a Dare!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Bobo said, Poko, I dare you to jump off the top of the big wall! Everyone else did it!",
+   "props": [
+    "slide"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    }
+   ],
+   "text": "The wall was very high. Poko felt worried. If he jumped, he might get hurt.",
+   "props": [
+    "slide"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki whispered, Listen to that worried feeling. It's telling you something isn't safe.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "feeling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    }
+   ],
+   "text": "Poko said, No, thanks, Bobo. That's not safe. Let's race to the slide instead!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "No"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Bobo said, Okay! Race you! Saying no was brave, and they still had fun.",
+   "props": [
+    "slide",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. It's brave to say no when something isn't safe, even when friends say it's fun.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "no"
+      },
+      {
+       "icon": "star",
+       "word": "brave"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "The big kids dare Poko to jump off the wall!",
+  "from": 1
+ }
 }

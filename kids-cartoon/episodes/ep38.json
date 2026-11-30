@@ -1,183 +1,206 @@
 {
-  "id": "ep38",
-  "title": "Everyone Is Special",
-  "lesson": "Everyone is different, and that's what makes each of us special.",
-  "scenes": [
+ "id": "ep38",
+ "title": "Everyone Is Special",
+ "lesson": "Everyone is different, and that's what makes each of us special.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko is blue. Lulu is pink. Bobo is green. They all look different!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "sad"
-        }
-      ],
-      "text": "Bobo said, Sometimes I wish I was blue, like Poko. Then I would be just like everybody else."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, But Bobo, being different is wonderful! Everybody has something special."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "lulu",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "surprised"
-        }
-      ],
-      "text": "Poko said, Bobo, you are the best at climbing trees! Lulu said, And you tell the funniest jokes!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "climbing"
-            },
-            {
-              "icon": "star",
-              "word": "funniest"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Bobo smiled a big smile. Different colors, different talents. Together, they made the best team!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Remember, friends. Everyone is different, and everyone is special. Be kind to everyone!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "Everyone"
-            },
-            {
-              "icon": "star",
-              "word": "special"
-            },
-            {
-              "icon": "heart",
-              "word": "kind"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Bobo feels different from everyone else! Everyone Is Special!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko is blue. Lulu is pink. Bobo is green. They all look different!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "sad"
+    }
+   ],
+   "text": "Bobo said, Sometimes I wish I was blue, like Poko. Then I would be just like everybody else."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, But Bobo, being different is wonderful! Everybody has something special."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "surprised"
+    }
+   ],
+   "text": "Poko said, Bobo, you are the best at climbing trees! Lulu said, And you tell the funniest jokes!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "climbing"
+      },
+      {
+       "icon": "star",
+       "word": "funniest"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Bobo smiled a big smile. Different colors, different talents. Together, they made the best team!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Remember, friends. Everyone is different, and everyone is special. Be kind to everyone!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "Everyone"
+      },
+      {
+       "icon": "star",
+       "word": "special"
+      },
+      {
+       "icon": "heart",
+       "word": "kind"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Bobo feels different from everyone else!",
+  "from": 2
+ }
 }

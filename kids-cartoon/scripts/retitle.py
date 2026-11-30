@@ -20,6 +20,10 @@ def stems(s):
     return {w[:4] for w in re.findall(r"[a-z]+", s.lower()) if w not in FILL}
 
 
+HEADS = {f"ep{int(l.split('|')[0]):02d}": l.split("|")[2].strip()
+         for l in (ROOT / "launch/hooks.txt").read_text().splitlines() if l.strip() and not l.startswith("#")}
+
+
 def episode_title(e):
     orig = e.setdefault("origTitle", e["title"])
     topic, *rest = [x.strip() for x in orig.split(" | ")]
@@ -29,6 +33,7 @@ def episode_title(e):
         if part and stems(part) - stems(topic):
             mid = part
             break
+    mid = mid.rstrip("!")
     if mid and not re.search(r"\b(kids|toddlers|children|preschool)\b", mid + " " + topic, re.I):
         mid += " for Kids"
     if not mid:
@@ -38,6 +43,10 @@ def episode_title(e):
             mid = tc(kidsy[0])
         else:
             mid = "Kids Cartoon" if re.search(r"\bkids\b", topic, re.I) else "Story for Kids"
+    head = HEADS.get(e["id"])
+    if head:  # character + situation + emotion, e.g. "Poko Gets LOST at the Supermarket! 😢 | Safety Story for Kids"
+        t = f"{head} | {mid}"
+        return t if len(t) <= 95 else head
     t = f"{topic} | {mid} | Poko & Tiki"
     return t if len(t) <= 100 else f"{topic} | Poko & Tiki"
 

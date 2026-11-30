@@ -1,153 +1,170 @@
 {
-  "id": "ep292",
-  "title": "Riding Without Training Wheels",
-  "lesson": "Learning something new takes practice. Wobble, fall, get up, and try again!",
-  "scenes": [
+ "id": "ep292",
+ "title": "Riding Without Training Wheels",
+ "lesson": "Learning something new takes practice. Wobble, fall, get up, and try again!",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "helmet": true
-        },
-        {
-          "who": "grandpa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Grandpa took off Poko's training wheels. Today you'll ride like a big bear!",
-      "props": [
-        "bike"
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "helmet": true
-        }
-      ],
-      "text": "Wobble, wobble, crash! Poko fell on the grass. I can't do it!"
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "helmet": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Everybody falls when they learn. Get up, and try again! Look ahead, not down.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "eyes",
-              "word": "Look"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave",
-          "helmet": true
-        }
-      ],
-      "text": "Poko tried again and again. Each time, he went a little further.",
-      "props": [
-        "bikeRide"
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "helmet": true,
-          "speaking": true
-        }
-      ],
-      "text": "Whee! Poko rode all the way around the park! I did it! Practice really works!",
-      "props": [
-        "bikeRide",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Learning something new takes practice. Wobble, fall, get up, and try again!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bikeIcon",
-              "word": "practice"
-            },
-            {
-              "icon": "up",
-              "word": "get"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "helmet": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Wobble, wobble, crash! Poko fell off his bike! Learning to Ride a Bike!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "helmet": true
+    },
+    {
+     "who": "grandpa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Grandpa took off Poko's training wheels. Today you'll ride like a big bear!",
+   "props": [
+    "bike"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "helmet": true
+    }
+   ],
+   "text": "Wobble, wobble, crash! Poko fell on the grass. I can't do it!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "helmet": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Everybody falls when they learn. Get up, and try again! Look ahead, not down.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "eyes",
+       "word": "Look"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave",
+     "helmet": true
+    }
+   ],
+   "text": "Poko tried again and again. Each time, he went a little further.",
+   "props": [
+    "bikeRide"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "helmet": true,
+     "speaking": true
+    }
+   ],
+   "text": "Whee! Poko rode all the way around the park! I did it! Practice really works!",
+   "props": [
+    "bikeRide",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Learning something new takes practice. Wobble, fall, get up, and try again!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bikeIcon",
+       "word": "practice"
+      },
+      {
+       "icon": "up",
+       "word": "get"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Wobble, wobble, crash! Poko fell off his bike!",
+  "from": 1
+ }
 }

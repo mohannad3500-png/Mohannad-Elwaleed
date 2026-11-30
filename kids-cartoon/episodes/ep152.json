@@ -1,207 +1,224 @@
 {
-  "id": "ep152",
-  "title": "Count the Ducks",
-  "lesson": "Let's count again! One, two, three, four, five little ducks. Well done!",
-  "scenes": [
+ "id": "ep152",
+ "title": "Count the Ducks",
+ "lesson": "Let's count again! One, two, three, four, five little ducks. Well done!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Poko is at the duck pond. Let's count the ducks together!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Here comes one duck. Quack! And here comes another. That makes two!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "duck",
-              "word": "one"
-            },
-            {
-              "icon": "duck",
-              "word": "two"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Splash! Here's one more. One, two, three!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "duck",
-              "word": "One"
-            },
-            {
-              "icon": "duck",
-              "word": "two"
-            },
-            {
-              "icon": "duck",
-              "word": "three"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised",
-          "speaking": true
-        }
-      ],
-      "text": "Look, more ducks! One, two, three, four, five ducks!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "duck",
-              "word": "One"
-            },
-            {
-              "icon": "duck",
-              "word": "two"
-            },
-            {
-              "icon": "duck",
-              "word": "three"
-            },
-            {
-              "icon": "duck",
-              "word": "four"
-            },
-            {
-              "icon": "duck",
-              "word": "five"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Five ducks swimming in the pond. Quack, quack, quack!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's count again! One, two, three, four, five little ducks. Well done!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "duck",
-              "word": "One"
-            },
-            {
-              "icon": "duck",
-              "word": "two"
-            },
-            {
-              "icon": "duck",
-              "word": "three"
-            },
-            {
-              "icon": "duck",
-              "word": "four"
-            },
-            {
-              "icon": "duck",
-              "word": "five"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Quack! How many ducks can you count? Count the Ducks 1 to 5!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Poko is at the duck pond. Let's count the ducks together!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Here comes one duck. Quack! And here comes another. That makes two!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "duck",
+       "word": "one"
+      },
+      {
+       "icon": "duck",
+       "word": "two"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Splash! Here's one more. One, two, three!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "duck",
+       "word": "One"
+      },
+      {
+       "icon": "duck",
+       "word": "two"
+      },
+      {
+       "icon": "duck",
+       "word": "three"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised",
+     "speaking": true
+    }
+   ],
+   "text": "Look, more ducks! One, two, three, four, five ducks!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "duck",
+       "word": "One"
+      },
+      {
+       "icon": "duck",
+       "word": "two"
+      },
+      {
+       "icon": "duck",
+       "word": "three"
+      },
+      {
+       "icon": "duck",
+       "word": "four"
+      },
+      {
+       "icon": "duck",
+       "word": "five"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Five ducks swimming in the pond. Quack, quack, quack!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's count again! One, two, three, four, five little ducks. Well done!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "duck",
+       "word": "One"
+      },
+      {
+       "icon": "duck",
+       "word": "two"
+      },
+      {
+       "icon": "duck",
+       "word": "three"
+      },
+      {
+       "icon": "duck",
+       "word": "four"
+      },
+      {
+       "icon": "duck",
+       "word": "five"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Quack! How many ducks can you count?",
+  "from": 1
+ }
 }

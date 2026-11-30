@@ -272,3 +272,23 @@ export const CompilationThumbX: React.FC<{ line1: string; line2: string; guest: 
     </AbsoluteFill>
   );
 };
+
+// One consistent thumbnail style for every long video: Poko's big expressive face, two or three words,
+// and the same thick yellow frame every time (only the background colour changes with the theme).
+export const FaceThumb: React.FC<{ words: string; mood: "happy" | "sad" | "surprised" | "thinking" | "brave"; bg: string }> = ({ words, mood, bg }) => {
+  useFredoka();
+  return (
+    <AbsoluteFill style={{ background: bg }}>
+      <AbsoluteFill style={{ background: "radial-gradient(circle at 30% 45%, rgba(255,255,255,0.45), rgba(255,255,255,0) 60%)" }} />
+      <div style={{ position: "absolute", left: -70, top: -40, transform: "scale(3.3)", transformOrigin: "0 0" }}>
+        <Bear who="poko" mood={mood} />
+      </div>
+      <div style={{ position: "absolute", left: 640, right: 50, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center", gap: 6 }}>
+        {words.split("\n").map((w, i) => (
+          <Title key={i} size={i === 0 ? 150 : 120} color={i === 0 ? "white" : "#FFE14D"}>{w}</Title>
+        ))}
+      </div>
+      <AbsoluteFill style={{ border: "26px solid #FFD23F", boxShadow: "inset 0 0 0 8px #3B1F5C" }} />
+    </AbsoluteFill>
+  );
+};

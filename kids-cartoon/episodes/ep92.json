@@ -1,173 +1,198 @@
 {
-  "id": "ep92",
-  "title": "Bath Time",
-  "lesson": "A bath washes away dirt and germs. Stay with a grown-up, and have fun getting clean!",
-  "scenes": [
+ "id": "ep92",
+ "title": "Bath Time",
+ "lesson": "A bath washes away dirt and germs. Stay with a grown-up, and have fun getting clean!",
+ "scenes": [
+  {
+   "bg": "bathroom",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Poko played in the mud all afternoon. Splish, splash, splat!",
-      "props": [
-        "puddle"
-      ]
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad",
+     "speaking": true
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama laughed. Poko, you're covered in mud! It's bath time.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bath",
-              "word": "bath"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bathroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, But I don't like baths! Tiki said, Baths wash away dirt and germs, so you stay healthy.",
-      "props": [
-        "germs"
-      ]
-    },
-    {
-      "bg": "bathroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.72,
-          "mood": "happy"
-        }
-      ],
-      "text": "Mama stayed right next to Poko. They made bubbles, and washed his ears, his paws and his toes!",
-      "props": [
-        "bubbles",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "ear",
-              "word": "ears"
-            },
-            {
-              "icon": "hand",
-              "word": "paws"
-            },
-            {
-              "icon": "foot",
-              "word": "toes"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko was clean and cosy in his pyjamas. That was fun! Can I have a bath again tomorrow?",
-      "props": [
-        "stars"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. A bath washes away dirt and germs. Stay with a grown-up, and have fun getting clean!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bath",
-              "word": "bath"
-            },
-            {
-              "icon": "eyes",
-              "word": "grown"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [
+    "germs"
+   ],
+   "text": "Poko does NOT want a bath! Bath Time!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Poko played in the mud all afternoon. Splish, splash, splat!",
+   "props": [
+    "puddle"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama laughed. Poko, you're covered in mud! It's bath time.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bath",
+       "word": "bath"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, But I don't like baths! Tiki said, Baths wash away dirt and germs, so you stay healthy.",
+   "props": [
+    "germs"
+   ]
+  },
+  {
+   "bg": "bathroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.72,
+     "mood": "happy"
+    }
+   ],
+   "text": "Mama stayed right next to Poko. They made bubbles, and washed his ears, his paws and his toes!",
+   "props": [
+    "bubbles",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "ear",
+       "word": "ears"
+      },
+      {
+       "icon": "hand",
+       "word": "paws"
+      },
+      {
+       "icon": "foot",
+       "word": "toes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko was clean and cosy in his pyjamas. That was fun! Can I have a bath again tomorrow?",
+   "props": [
+    "stars"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. A bath washes away dirt and germs. Stay with a grown-up, and have fun getting clean!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bath",
+       "word": "bath"
+      },
+      {
+       "icon": "eyes",
+       "word": "grown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko does NOT want a bath!",
+  "from": 2
+ }
 }

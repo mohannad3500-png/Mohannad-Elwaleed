@@ -1,198 +1,215 @@
 {
-  "id": "ep109",
-  "title": "More Opposites",
-  "lesson": "Let's say them again. Hot and cold, wet and dry, fast and slow! Well done, friends!",
-  "scenes": [
+ "id": "ep109",
+ "title": "More Opposites",
+ "lesson": "Let's say them again. Hot and cold, wet and dry, fast and slow! Well done, friends!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's learn some more opposites with Poko!"
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised",
-          "speaking": true
-        }
-      ],
-      "text": "Soup is hot. Ice cream is cold. Hot and cold!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "fire",
-              "word": "hot"
-            },
-            {
-              "icon": "snowflake",
-              "word": "cold"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "After the rain, the grass is wet. In the sun, Poko's towel is dry. Wet and dry!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "water",
-              "word": "wet"
-            },
-            {
-              "icon": "sun",
-              "word": "dry"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.2,
-          "mood": "happy",
-          "toX": 0.7
-        },
-        {
-          "who": "tiki",
-          "x": 0.8,
-          "y": 0.35,
-          "action": "fly"
-        }
-      ],
-      "text": "A rocket is fast. Zoom! A turtle is slow. Fast and slow!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "fast"
-            },
-            {
-              "icon": "turtle",
-              "word": "slow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Can you think of more opposites? Big and small, up and down, happy and sad!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "big",
-              "word": "Big"
-            },
-            {
-              "icon": "small",
-              "word": "small"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Hot and cold, wet and dry, fast and slow! Well done, friends!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "fire",
-              "word": "Hot"
-            },
-            {
-              "icon": "snowflake",
-              "word": "cold"
-            },
-            {
-              "icon": "rocket",
-              "word": "fast"
-            },
-            {
-              "icon": "turtle",
-              "word": "slow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Up and down, happy and sad! More opposites! More Opposites With Poko!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's learn some more opposites with Poko!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised",
+     "speaking": true
+    }
+   ],
+   "text": "Soup is hot. Ice cream is cold. Hot and cold!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "fire",
+       "word": "hot"
+      },
+      {
+       "icon": "snowflake",
+       "word": "cold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "After the rain, the grass is wet. In the sun, Poko's towel is dry. Wet and dry!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "water",
+       "word": "wet"
+      },
+      {
+       "icon": "sun",
+       "word": "dry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy",
+     "toX": 0.7
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.35,
+     "action": "fly"
+    }
+   ],
+   "text": "A rocket is fast. Zoom! A turtle is slow. Fast and slow!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "fast"
+      },
+      {
+       "icon": "turtle",
+       "word": "slow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Can you think of more opposites? Big and small, up and down, happy and sad!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "big",
+       "word": "Big"
+      },
+      {
+       "icon": "small",
+       "word": "small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Hot and cold, wet and dry, fast and slow! Well done, friends!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "fire",
+       "word": "Hot"
+      },
+      {
+       "icon": "snowflake",
+       "word": "cold"
+      },
+      {
+       "icon": "rocket",
+       "word": "fast"
+      },
+      {
+       "icon": "turtle",
+       "word": "slow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Up and down, happy and sad! More opposites!",
+  "from": 4
+ }
 }

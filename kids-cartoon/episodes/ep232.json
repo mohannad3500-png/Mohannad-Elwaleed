@@ -1,174 +1,196 @@
 {
-  "id": "ep232",
-  "title": "Dinosaurs!",
-  "lesson": "Dinosaurs lived a very, very long time ago. We learn about them from their bones, called fossils.",
-  "scenes": [
+ "id": "ep232",
+ "title": "Dinosaurs!",
+ "lesson": "Dinosaurs lived a very, very long time ago. We learn about them from their bones, called fossils.",
+ "scenes": [
+  {
+   "bg": "classroom",
+   "cast": [
     {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "teacher",
-          "x": 0.75,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Miss Daisy said, Today, we are learning about dinosaurs!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
     },
     {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        },
-        {
-          "who": "teacher",
-          "x": 0.75,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Some dinosaurs were as tall as a house! And some were as small as a chicken!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "big",
-              "word": "tall"
-            },
-            {
-              "icon": "small",
-              "word": "small"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "teacher",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko asked, Where are the dinosaurs now? Miss Daisy said, They lived a very, very long time ago."
-    },
-    {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "teacher",
-          "x": 0.75,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "We know about them because people dig up their bones. They are called fossils!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "star",
-              "word": "fossils"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko stomped around the classroom. Roar! I'm a friendly dinosaur!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Dinosaurs lived a very, very long time ago. We learn about them from their bones, called fossils.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "clock2",
-              "word": "long"
-            },
-            {
-              "icon": "star",
-              "word": "fossils"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "teacher",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Some dinosaurs were as tall as a house! Dinosaurs for Kids!"
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Miss Daisy said, Today, we are learning about dinosaurs!"
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "teacher",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Some dinosaurs were as tall as a house! And some were as small as a chicken!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "big",
+       "word": "tall"
+      },
+      {
+       "icon": "small",
+       "word": "small"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "teacher",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko asked, Where are the dinosaurs now? Miss Daisy said, They lived a very, very long time ago."
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "We know about them because people dig up their bones. They are called fossils!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "fossils"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko stomped around the classroom. Roar! I'm a friendly dinosaur!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Dinosaurs lived a very, very long time ago. We learn about them from their bones, called fossils.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "clock2",
+       "word": "long"
+      },
+      {
+       "icon": "star",
+       "word": "fossils"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Some dinosaurs were as tall as a house!",
+  "from": 1
+ }
 }

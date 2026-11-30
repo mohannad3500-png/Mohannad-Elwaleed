@@ -1,0 +1,295 @@
+# Cold-open hook (spoken first, over the problem scene) | title head (character + situation + emotion)
+# The episode's lesson name is said right after the hook. Format: N|hook|title head
+8|Oh no! A stranger wants Poko to come with him!|Poko Meets a STRANGER at the Park! 😟
+9|Oh no! Poko feels dizzy in the hot sun!|Poko Gets DIZZY on a Hot Day! 🥵
+10|Grrr! Poko feels so angry he wants to shout!|Poko Feels SO ANGRY! 😠
+11|Wait, Poko! Don't run into the big sea alone!|Poko Runs Into the SEA Alone! 🌊
+12|Poko is nervous. What will the doctor do?|Poko Is SCARED of the Doctor! 😟
+13|Uh-oh! Poko grabbed Lulu's crayon without asking nicely!|Poko Forgets His MAGIC WORDS! 😳
+14|It's so dark! Poko is scared in his bed!|Poko Is SCARED of the DARK! 😨
+15|Ouch! Poko stepped on a toy in his messy room!|Poko's Room Is SO MESSY! 😩
+16|Yuck! Poko doesn't want his green vegetables!|Poko HATES Vegetables! 🤢
+17|Crash! Poko broke Mama's vase! What will he say?|Poko BROKE Mama's Vase! 😱
+18|Boom! A big thunderstorm is coming!|Poko and the SCARY Thunderstorm! ⛈️
+19|Oh no! Poko scared the little kitten away!|Poko SCARES the Kitten! 🐱
+20|Somebody at the park has nobody to play with!|Poko Finds a LONELY Friend! 🥺
+21|Wait, Poko! You can't ride without a helmet!|Poko Rides WITHOUT a Helmet! 🚲
+22|Oh no! Poko threw trash on the ground!|Poko Drops TRASH in the Park! 😬
+23|Poko wants the slide now, but there's a line!|Poko Won't WAIT His Turn! 😤
+24|Look at all that water going down the drain!|Poko WASTES Water! 💧
+25|Good morning! Can Poko get ready all by himself?|Poko's BUSY Morning! ☀️
+26|Mama is so tired. How can Poko help?|Poko HELPS Mama at Home! 💪
+27|Ah-choo! Poko sneezed all over his friends!|Poko SNEEZES on Everyone! 🤧
+28|Ouch! Poko fell and hurt his knee!|Poko FALLS and Hurts His Knee! 😢
+29|Yawn! Poko stayed up too late and feels grumpy!|Poko Is SO TIRED! 😴
+30|Crash! Poko's tower fell down again!|Poko Wants to GIVE UP! 😣
+31|Ten, nine, eight! It's almost a new year!|Poko's BIG New Year Wish! 🎆
+32|These look like candy! Should Poko eat them?|Poko Finds MEDICINE That Looks Like Candy! 💊
+33|Stop, Poko! Don't touch the hot stove!|Poko Reaches for the HOT Stove! 🔥
+34|What if Poko gets lost? Does he know where he lives?|Poko Learns His ADDRESS! 🏠
+35|Poko is hiding in the corner. What's wrong?|Poko Hides His SAD Feelings! 😔
+36|Boing, boing! Poko is bouncing in the car!|Poko Won't BUCKLE UP! 🚗
+37|Stop, Poko! Never run with scissors!|Poko RUNS With Scissors! ✂️
+38|Bobo feels different from everyone else!|Bobo Feels DIFFERENT! 🥺
+39|Stop, Poko! Don't touch the plug!|Poko Touches the PLUG! ⚡
+40|That's not fair! Poko is losing the game!|Poko LOSES the Game! 😤
+41|Hey! Poko took Lulu's crayons without asking!|Poko TAKES Without Asking! 😳
+42|Poko is going to the dentist for the first time!|Poko's FIRST Dentist Visit! 🦷
+43|Mama, Mama, Mama! Poko keeps interrupting!|Poko Keeps INTERRUPTING Mama! 🙉
+44|Poko's eyes hurt from too much tablet time!|Poko Can't STOP Playing the Tablet! 📱
+45|Who keeps our town safe and clean?|Poko Says THANK YOU to the Helpers! 🙏
+46|Poko wants to jump in a puddle near the road!|Poko and the BIG Puddle! ☔
+47|A big kid is laughing at Bobo's song!|Poko STANDS UP for His Friend! 💪
+48|It's Poko's first day of school, and he wants to go home!|Poko's FIRST Day of School! 🎒
+49|Oh no! Poko left Mr. Fluffy on the wet grass!|Poko LOSES Mr. Fluffy! 🧸
+50|Poko planted a tiny seed. What will grow?|Poko Grows a MAGIC Seed! 🌱
+51|Poko wants sweets for snack time again!|Poko Wants SWEETS for Snack! 🍭
+52|Grandma is here, but Poko didn't say hello!|Poko FORGETS to Greet Grandma! 👵
+53|Bzzz! A mosquito is buzzing around Poko!|Poko and the MOSQUITO! 🦟
+54|Grandma Bear's shopping bags are so heavy!|Poko HELPS a Neighbour! 🛍️
+55|Mama is always busy with the new baby. Poko feels left out!|Poko Becomes a BIG BROTHER! 👶
+56|Creak, creak! Poko climbed way too high!|Poko CLIMBS Too High! 🌳
+57|Someone asked Poko to keep a secret that feels bad!|Poko Has a WORRYING Secret! 🤫
+58|Red, blue, yellow! Can you find the colours?|Poko's COLOUR Hunt! 🌈
+59|How many apples are in the basket?|Poko COUNTS Apples! 🍎
+60|Poko has SO many cookies! Who should get some?|Poko SHARES His Cookies! 🍪
+61|Knock, knock! Someone is at the door! Should Poko open it?|Poko Hears a KNOCK at the Door! 🚪
+62|Waiting is SO hard for Poko!|Poko CAN'T Wait! ⏳
+63|The sun is a circle! What other shapes can you find?|Poko's SHAPE Hunt! 🔺
+64|Bobo said Lulu's picture is silly!|Bobo Says UNKIND Words! 😢
+65|Wait, Poko! Don't run in the car park!|Poko RUNS in the Car Park! 🚙
+66|This puzzle is too hard! Poko feels so cross!|Poko Can't Do the PUZZLE! 😣
+67|Poko isn't listening to the teacher!|Poko Isn't LISTENING! 🙉
+68|Oh no! Is Poko's tooth broken?|Poko's Tooth Is WOBBLY! 🦷
+69|Poko started eating before anyone said thank you!|Poko Forgets to Say THANK YOU! 🍚
+70|Big and small, hot and cold! Do you know opposites?|Poko Learns OPPOSITES! ↕️
+71|Bobo got a new bike, and Poko feels jealous!|Poko Feels JEALOUS! 😒
+72|Poko is so cross, he wants to hit Bobo!|Poko Wants to HIT! 😡
+73|Oops! Poko painted the sun blue!|Poko Makes a MISTAKE! 🎨
+74|Don't go, Mama! Poko doesn't want to stay at school!|Poko MISSES Mama at School! 😭
+75|A new bear is sitting all alone!|Poko INCLUDES Everyone! 🤗
+76|Lulu's balloon flew away and she's crying!|Lulu Loses Her BALLOON! 🎈
+77|Poko woke up from a scary dream!|Poko Has a BAD Dream! 😱
+78|Happy, sad, angry, scared! How does Poko feel?|Poko NAMES His Feelings! 😊
+79|Poko made a promise, but now he wants to play football!|Poko BREAKS a Promise? 🤞
+80|Snap! Bobo broke Poko's favourite crayon!|Bobo BREAKS Poko's Crayon! 😠
+81|Stop, Poko! The pool floor is slippery!|Poko RUNS by the Pool! 🏊
+82|No, Poko! That bottle is not a drink!|Poko Almost DRINKS Cleaner! ⚠️
+83|Bobo found matches! What should they do?|Bobo Finds MATCHES! 🔥
+84|Stop, Poko! Don't put that in your mouth!|Poko Puts a TOY in His Mouth! 😮
+85|Wheee! Poko wants to run up the escalator!|Poko RUNS on the Escalator! 🛗
+86|Watch out, Poko! The swing is coming!|Poko Walks in FRONT of the Swing! 😵
+87|Poko wants to jump in a puddle on the road!|Poko Steps on the ROAD! 🚗
+88|Poko wants to share a peanut cookie with Kai!|Kai Has a FOOD ALLERGY! 🥜
+89|A stranger online is asking Poko where he lives!|Poko Gets a STRANGER Message Online! 💻
+90|Cough, cough! The air smells funny today!|Poko and the HAZY Day! 😷
+91|Poko is waiting too long to go to the toilet!|Poko Needs the POTTY! 🚽
+92|Poko does NOT want a bath!|Poko HATES Bath Time! 🛁
+93|Poko needs a shot, and he's scared!|Poko Is SCARED of the Needle! 💉
+94|Poko has a fever, but he wants to go to school!|Poko Is SICK! 🤒
+95|Stretch up high! Can you exercise with Poko?|Poko's FUN Exercise Time! 🤸
+96|Poko feels dizzy and his mouth is dry!|Poko Forgets to DRINK Water! 💧
+97|Big bite, big bite! Poko is eating too fast!|Poko Eats TOO FAST! 😮
+98|Oops! Poko's head went in the arm hole!|Poko Gets DRESSED by Himself! 👕
+99|Breathe in, breathe out! Let's be calm with Poko!|Poko's CALM Yoga! 🧘
+100|Touch your head! Can you find your eyes?|Poko Learns BODY PARTS! 👀
+101|Look, listen, smell, taste, touch!|Poko's FIVE SENSES! 👃
+102|What does the cow say? Moo!|Poko Learns ANIMAL SOUNDS! 🐮
+103|Is it red and crunchy? What fruit is it?|Poko Learns FRUIT Names! 🍌
+104|Beep, beep! What goes on the road?|Poko Learns THINGS THAT GO! 🚌
+105|Is it sunny or rainy today?|Poko Learns WEATHER Words! ☀️
+106|Monday, Tuesday, Wednesday! Do you know the days?|Poko Learns the DAYS of the Week! 📅
+107|Pop! A tiny caterpillar hatched!|Poko Watches a BUTTERFLY Grow! 🦋
+108|Ten, nine, eight! Get ready for blast off!|Poko's ROCKET Countdown! 🚀
+109|Up and down, happy and sad! More opposites!|Poko Learns MORE Opposites! ↕️
+110|Drip, drop! Where does the rain come from?|Where Does RAIN Come From? 🌧️
+111|Poko is about to burst through the door!|Poko FORGETS to Knock! 🚪
+112|LULU! Poko is shouting inside the classroom!|Poko Is TOO LOUD! 📢
+113|Poko wants ice cream now, so he skips the line!|Poko SKIPS the Line! 🍦
+114|Poko is talking with his mouth full!|Poko's MESSY Table Manners! 🍚
+115|Poko is visiting Lulu's house!|Poko Is a GOOD Guest! 🏡
+116|Grandpa is carrying a big pile of books!|Poko HOLDS the Door! 🚪
+117|Poko wants to throw his food away!|Poko WASTES His Food! 🍽️
+118|The lights and TV are on, but nobody is watching!|Poko WASTES Electricity! 💡
+119|Mimi looks sad! What does she need?|Poko Takes Care of MIMI! 🐱
+120|Shhh! Poko is at the library!|Poko Visits the LIBRARY! 📚
+121|A bee! Poko wants to swat it away!|Poko Is SCARED of a Bee! 🐝
+122|Oh no! A sea turtle is stuck in rubbish!|Poko SAVES a Turtle! 🐢
+123|Poko wants to shake the little bug!|Poko Meets a TINY Bug! 🐞
+124|Poko's kite is flying near the electric wires!|Poko's Kite Is in DANGER! 🪁
+125|Hoo, hoo! What's that noise in the dark garden?|Poko CAMPS in the Garden! ⛺
+126|Will the rubber duck sink or float?|Poko's SINK or FLOAT Test! 🦆
+127|Click, click! A crab on the beach!|Poko Meets OCEAN Friends! 🦀
+128|Poko wants to pick ALL the flowers!|Poko Picks ALL the Flowers! 🌸
+129|Why does it get dark at night?|Poko Looks at the NIGHT Sky! 🌙
+130|It's raining! What can Poko do inside?|Poko's RAINY Day Fun! ☔
+131|Poko would rather play the tablet than hear Grandpa's story!|Poko IGNORES Grandpa! 👴
+132|Socks? Poko wanted a toy for his birthday!|Poko Gets a DISAPPOINTING Gift! 🎁
+133|What can Poko make for Lulu?|Poko MAKES a Gift! 💝
+134|Kai is moving away! Who will Poko play with?|Poko's Best Friend MOVES AWAY! 😢
+135|Scissors! Poko is scared of the haircut!|Poko's SCARY Haircut! ✂️
+136|Poko misses his own bed at Grandma's!|Poko's FIRST Sleepover! 🌙
+137|Poko wants a new toy! How can he get it?|Poko SAVES His Money! 🐷
+138|Poko wants to play with the baby, but too roughly!|Poko Plays With the BABY! 👶
+139|Screens away! It's family dinner time!|Poko's FAMILY Dinner! 🍲
+140|How can Poko show Mama he loves her?|Poko Says I LOVE YOU! ❤️
+141|Everyone is looking at Poko! His legs feel wobbly!|Poko Is SHY at Show and Tell! 😳
+142|BLUE! Poko is shouting out the answer!|Poko SHOUTS in Class! ✋
+143|Poko forgot his water bottle at home!|Poko FORGETS His Water Bottle! 🎒
+144|The bucket is too heavy for Poko alone!|Poko Learns TEAMWORK! 🏰
+145|Poko and Bobo are fighting over a toy!|Poko and Bobo FIGHT! 😭
+146|Bobo's tummy feels funny after his lunch!|Bobo's UNHEALTHY Lunch! 🍱
+147|Poko didn't wait for the instructions!|Poko Doesn't FOLLOW Instructions! 📄
+148|Wheee! Poko is bouncing on the school bus!|Poko Bounces on the BUS! 🚌
+149|Oops! Kai dropped all his crayons!|Poko HELPS a Classmate! 🖍️
+150|Poko came last in the race!|Poko LOSES the Race! 🏃
+151|What goes on a healthy plate?|Poko's HEALTHY Plate! 🥦
+152|Quack! How many ducks can you count?|Poko COUNTS the Ducks! 🦆
+153|Purple, orange, pink! More colours!|Poko Learns MORE Colours! 🎨
+154|Morning, afternoon, night! What does Poko do?|Poko's DAY and NIGHT! 🌞
+155|Where do fish and birds live?|Where Do ANIMALS Live? 🐟
+156|Tiki flies up, up, up! Then down, down!|Poko Learns UP and DOWN! ⬆️
+157|It's hot today! What should Poko wear?|Poko DRESSES for the Weather! 🧥
+158|Ring, ring! What's that sound?|Poko Hears FUNNY Sounds! 🔔
+159|What do you want to be when you grow up?|Poko's DREAM Job! 👩‍⚕️
+160|One ball, two balls! Count with Poko!|Poko COUNTS His Toys! ⚽
+161|A dog Poko doesn't know is coming close!|Poko Meets a STRAY Dog! 🐕
+162|Poko wants to cut the apple with a big knife!|Poko Grabs a SHARP Knife! 🔪
+163|Stop, Poko! You could fall out of the window!|Poko Climbs by the WINDOW! 🪟
+164|Poko is pulling the tablecloth with a hot drink on it!|Poko and the HOT Drink! ☕
+165|The fire alarm! Poko wants to hide!|Poko's SCARY Fire Drill! 🚨
+166|Poko wants to hide in the car boot!|Poko's DANGEROUS Hiding Place! 🙈
+167|If Poko gets lost, does he know Mama's number?|Poko Learns Mama's PHONE Number! 📞
+168|Poko is scared he will sink!|Poko Learns to SWIM! 🏊
+169|Ouch! Poko's fingers got pinched in the door!|Poko PINCHES His Fingers! 🚪
+170|Can you answer Poko's safety questions?|Poko's SAFETY Quiz! ❓
+171|Grandpa's bags are so heavy!|Poko HELPS Grandpa! 👴
+172|A new bear is standing all alone by the door!|Poko Says HELLO to Someone New! 👋
+173|Poko kept four cookies for himself!|Poko Is NOT Fair! 🍪
+174|Everyone is laughing at Kai!|Poko Sees Kai Being LAUGHED At! 😢
+175|How can Poko say thank you?|Poko Writes THANK YOU Notes! ✉️
+176|The big kids dare Poko to jump off the wall!|Poko Gets a DANGEROUS Dare! 😰
+177|Poko wants to help Mama cook!|Poko COOKS With Mama! 👩‍🍳
+178|Poko's little sister is SO slow!|Poko Loses His PATIENCE! 😤
+179|Lulu said yuck to Bobo's favourite food!|Lulu Says YUCK! 😝
+180|One kind act makes another!|Poko Starts a KINDNESS Chain! 💛
+181|It's picnic time in the park!|Poko's PICNIC in the Park! 🧺
+182|Poko wants to swim without Mama!|Poko's DAY at the Beach! 🏖️
+183|Moo! The cow is SO big!|Poko VISITS the Farm! 🐄
+184|The train is coming, and Poko is too close to the edge!|Poko Stands Too Close to the TRAIN! 🚆
+185|Poko is going on a plane!|Poko's FIRST Plane Ride! ✈️
+186|Poko wandered away in the busy shop!|Poko Gets LOST at the Supermarket! 😢
+187|Poko found a firework on the ground!|Poko Finds a FIREWORK! 🎆
+188|What can Poko make for Mama?|Poko MAKES Mama a Card! 💌
+189|Oh no! The waves washed Poko's sandcastle away!|Poko's Sandcastle Is GONE! 😭
+190|Poko lost his teddy! Where can it be?|Poko LOSES His Teddy! 🧸
+191|What is Poko thankful for today?|Poko's GRATITUDE Jar! 🫙
+192|There are so many jobs at home!|Poko DOES Chores! 🧹
+193|Look! Poko can do it all by himself!|Look What Poko CAN Do! 🌟
+194|Yuck! Poko won't try the new food!|Poko Won't TRY New Food! 🤢
+195|Boing! Poko is jumping in the lift!|Poko JUMPS in the Lift! 🛗
+196|Poko's tummy is rumbling! What does it mean?|Poko LISTENS to His Body! 👂
+197|Wait! Don't throw that box away!|Poko Makes a TOY From a Box! 📦
+198|It's raining! No beach today!|Poko's Plans Are RUINED! 🌧️
+199|Why are trees so important?|Poko PLANTS a Tree! 🌳
+200|It's Poko's 200th story party!|Poko's 200th Story PARTY! 🎉
+201|Poko's tummy feels full of butterflies!|Poko Feels NERVOUS! 😬
+202|Poko built the tallest tower ever!|Poko Feels PROUD! 🌟
+203|Nobody is playing with Poko!|Poko Feels LONELY! 🥺
+204|Poko is SO bored! What can he do?|Poko Is BORED! 😑
+205|Everybody saw Poko's oops moment!|Poko Feels EMBARRASSED! 😳
+206|Three more days? Poko can't wait!|Poko Is TOO EXCITED to Wait! 🤩
+207|Poko lost the game, and he wants to throw the board!|Poko LOSES and Gets Upset! 😤
+208|Poko won, but his words made Lulu sad!|Poko WINS but Lulu Is Sad! 🏆
+209|MAMA! Poko keeps interrupting!|Poko Won't Stop INTERRUPTING! 🙉
+210|Mama said no sweets, and Poko is stamping his feet!|Poko Hears NO! 😤
+211|Stop! That tiny battery is dangerous!|Poko Finds a BUTTON Battery! 🔋
+212|Poko wants to wear a plastic bag like a hat!|Poko Plays With a PLASTIC Bag! 🛍️
+213|Ouch! A bee stung Poko!|Poko Gets STUNG by a Bee! 🐝
+214|The sun is very strong today!|Poko Forgets His SUN CREAM! 🧴
+215|Poko wants to splash in the flood water!|Poko and the FLOOD! 🌊
+216|Poko wants to wait alone in the car!|Poko Wants to Stay ALONE in the Car! 🚗
+217|Poko found a gap in the building site fence!|Poko Sneaks Into a BUILDING SITE! 🚧
+218|Grandpa fell down and Poko doesn't know what to do!|Poko Calls for HELP! 🚑
+219|Look at me! Poko is climbing the shopping trolley!|Poko CLIMBS the Trolley! 🛒
+220|A puppy! Poko wants to cuddle it right now!|Poko Runs at a PUPPY! 🐶
+221|Poko is hiding from the nail clippers!|Poko HIDES From Nail Cutting! 💅
+222|Poko is going to wipe his nose on his sleeve!|Poko's RUNNY Nose! 🤧
+223|Poko skipped breakfast and now he's wobbly!|Poko SKIPS Breakfast! 🥣
+224|Is Poko ready for bed?|Poko's BEDTIME Routine! 🛏️
+225|Ow! Poko's back and neck hurt!|Poko Sits ALL WRONG! 🪑
+226|Poko wants to eat the apple without washing it!|Poko Eats DIRTY Fruit! 🍎
+227|Poko has been inside all day and feels grumpy!|Poko Needs to PLAY Outside! 🌳
+228|Poko hates getting soap in his eyes!|Poko's HAIR WASH Trouble! 🧴
+229|Can Poko eat every colour of the rainbow?|Poko EATS a Rainbow! 🌈
+230|Poko is sick, but he wants to play!|Poko Must REST! 🤒
+231|After ten comes what?|Poko COUNTS to 20! 🔢
+232|Some dinosaurs were as tall as a house!|Poko Learns About DINOSAURS! 🦖
+233|Where did the big round moon go?|Poko's MOON Mystery! 🌙
+234|Let's fly into space with Poko!|Poko Visits SPACE! 🪐
+235|Hot summer, cold winter! What season is it?|Poko Learns the FOUR Seasons! 🍂
+236|The soup is hot! Whoo, whoo!|Poko Learns HOT and COLD! 🔥
+237|Which one is your left hand?|Poko Learns LEFT and RIGHT! 👋
+238|Boom, boom, boom! That's loud!|Poko Plays MUSIC! 🥁
+239|Red, blue, red, blue! What comes next?|Poko's PATTERN Game! 🔴
+240|A big elephant and a tiny duck!|Poko Learns BIG and SMALL Animals! 🐘
+241|Nee-naw! Where is the fire engine going?|Poko Meets the FIREFIGHTERS! 🚒
+242|Who helps people who are lost?|Poko Meets a POLICE Officer! 👮
+243|How does a letter get to Grandma?|Poko and the POSTMAN! 📮
+244|Poko is visiting a real farm!|Poko Meets a FARMER! 🥕
+245|What does a chef do first?|Poko Meets a CHEF! 👨‍🍳
+246|Poko is riding the big bus!|Poko Meets the BUS DRIVER! 🚌
+247|How can Poko thank his teacher?|Poko Thanks His TEACHER! 🍎
+248|Who takes our rubbish away?|Poko Meets the RUBBISH Collectors! 🚛
+249|Mimi is sick! Who can help her?|Mimi Goes to the VET! 🐱
+250|What will you be when you grow up?|Poko's WHEN I GROW UP Day! 🧑‍🚒
+251|The house is full of lights and yummy food!|Poko's HARI RAYA Open House! 🌙
+252|Red lanterns everywhere! It's Chinese New Year!|Poko's CHINESE New Year! 🧧
+253|Tiny lamps are glowing everywhere!|Poko's DEEPAVALI Lights! 🪔
+254|Poko wants to give presents, but he has no money!|Poko's CHRISTMAS Kindness! 🎄
+255|Poko misses Grandma! Can he see her?|Poko's VIDEO Call With Grandma! 📱
+256|Poko has to say goodbye to his room!|Poko Is MOVING House! 📦
+257|Everybody squeeze in! Say cheese!|Poko's FAMILY Photo! 📸
+258|What gift can Poko make for Papa?|Poko's GIFT for Papa! 🎁
+259|She's so tiny! Poko has a new baby cousin!|Poko Meets His BABY Cousin! 👶
+260|Shhh! It's a surprise for Grandpa!|Grandpa's SURPRISE Party! 🎂
+261|The TV is on, and Poko can't do his homework!|Poko's HOMEWORK Trouble! ✏️
+262|Poko wants to run after the peacock!|Poko RUNS OFF at the Zoo! 🦚
+263|Oh no! Lulu forgot her spoon!|Poko's SCHOOL Lunch! 🥄
+264|A new kid is standing all alone!|Poko Meets the NEW Kid! 👋
+265|Poko has a question, but what if it's silly?|Poko Is AFRAID to Ask! ❓
+266|Why should Poko tidy a mess he didn't make?|Poko Won't TIDY UP! 😤
+267|Splat! Paint is everywhere!|Poko's MESSY Art Class! 🎨
+268|So many people! Poko is scared to go on stage!|Poko Has STAGE FRIGHT! 🎭
+269|Poko is the class helper today!|Poko Is CLASS HELPER! 🌟
+270|Five blue bottles! Which one is Poko's?|Poko LOSES His Bottle! 🍼
+271|Poko wants to feed the wild monkeys!|Poko Feeds the MONKEYS? 🐒
+272|Baby turtles are running to the sea!|Poko Helps the BABY TURTLES! 🐢
+273|Listen! Birds, frogs and buzzing bugs!|Poko Explores the RAINFOREST! 🌴
+274|Wait! Don't throw those peels in the bin!|Poko Makes COMPOST! 🍌
+275|Too many plastic bags! How can Poko help?|Poko's BRING YOUR OWN BAG Day! 🛍️
+276|Why do butterflies love flowers?|Poko and the BUTTERFLIES! 🦋
+277|Poko wants to touch the bird's eggs!|Poko Finds a BIRD'S NEST! 🪺
+278|Puddles! Can Poko splash safely?|Poko's PUDDLE Jumping! 🥾
+279|A baby orangutan high in the trees!|Poko Meets the ORANGUTANS! 🦧
+280|The lights are on for nobody!|Poko Forgets the LIGHTS! 💡
+281|Can one smile make everyone happy?|Poko's GOOD MORNING Smile! 😊
+282|Oh no! The bag broke and oranges are everywhere!|Poko HELPS Pick Things Up! 🍊
+283|Lulu has no umbrella and she's getting wet!|Poko SHARES His Umbrella! ☂️
+284|Poko's new friend speaks another language!|Poko's NEW Friend Speaks Another Language! 🌍
+285|Waaah! Why does the baby cry so much?|Poko and the CRYING Baby! 👶
+286|Poko took Lulu's pencil and now she's crying!|Poko TAKES Lulu's Pencil! ✏️
+287|Poko found a toy! Can he keep it?|Poko FINDS a Lost Toy! 🧸
+288|Drip! Ice cream on the library book!|Poko's STICKY Library Book! 📕
+289|Go away! Poko shouted at his little brother!|Poko SHOUTS at the Baby! 😢
+290|Poko left a mess on the table!|Poko Leaves a MESS! 🍽️
+291|The pool looks so deep! Can Poko be brave?|Poko Is BRAVE at the Pool! 🏊
+292|Wobble, wobble, crash! Poko fell off his bike!|Poko Rides WITHOUT Training Wheels! 🚲
+293|Oops! A big black line across Poko's drawing!|Poko's Drawing Is RUINED! 😭
+294|Poko is so angry, he knocked his blocks over!|Poko's CALM DOWN Corner! 🧘
+295|Poko can't stop thinking about a bad day!|Poko's HAPPY Thoughts! 💭
+296|Grandma is flying away! Poko will miss her!|Poko Says GOODBYE to Grandma! ✈️
+297|Something is worrying Poko!|Poko Has a BIG Worry! 😟
+298|Poko is saying unkind things to himself!|Poko Is UNKIND to Himself! 💛
+299|The park is full of rubbish!|Poko CLEANS UP the Town! 🧹
+300|It's Poko's 300th story party!|Poko's 300th Story PARTY! 🎉

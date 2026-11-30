@@ -1,194 +1,210 @@
 {
-  "id": "ep144",
-  "title": "Teamwork",
-  "lesson": "When we work together, we can do big things that are hard to do alone.",
-  "scenes": [
+ "id": "ep144",
+ "title": "Teamwork",
+ "lesson": "When we work together, we can do big things that are hard to do alone.",
+ "scenes": [
+  {
+   "bg": "beach",
+   "cast": [
     {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "At the beach, Poko wanted to build the biggest sandcastle ever!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sandcastle",
-              "word": "sandcastle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        }
-      ],
-      "text": "But the sand was heavy, and the bucket was big. Poko was tired, and the castle was tiny."
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "thinking"
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.82,
-          "mood": "happy"
-        }
-      ],
-      "text": "Bobo and Lulu came over. Bobo said, Can we help? Poko said, Yes please! Let's work together!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "together"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Bobo carried the water. Lulu filled the bucket. Poko built the towers. Everyone had a job!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "water",
-              "word": "water"
-            },
-            {
-              "icon": "sandcastle",
-              "word": "towers"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.5,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Ta-da! The biggest sandcastle on the beach! Teamwork makes the dream work!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sandcastle",
-              "word": "sandcastle"
-            }
-          ]
-        },
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When we work together, we can do big things that are hard to do alone.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "together"
-            },
-            {
-              "icon": "star",
-              "word": "big"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
     }
-  ]
+   ],
+   "props": [],
+   "text": "The bucket is too heavy for Poko alone! Teamwork Makes the Dream Work!"
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "At the beach, Poko wanted to build the biggest sandcastle ever!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sandcastle",
+       "word": "sandcastle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": "But the sand was heavy, and the bucket was big. Poko was tired, and the castle was tiny."
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.82,
+     "mood": "happy"
+    }
+   ],
+   "text": "Bobo and Lulu came over. Bobo said, Can we help? Poko said, Yes please! Let's work together!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "together"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Bobo carried the water. Lulu filled the bucket. Poko built the towers. Everyone had a job!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "water",
+       "word": "water"
+      },
+      {
+       "icon": "sandcastle",
+       "word": "towers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Ta-da! The biggest sandcastle on the beach! Teamwork makes the dream work!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sandcastle",
+       "word": "sandcastle"
+      }
+     ]
+    },
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When we work together, we can do big things that are hard to do alone.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "together"
+      },
+      {
+       "icon": "star",
+       "word": "big"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "The bucket is too heavy for Poko alone!",
+  "from": 1
+ }
 }

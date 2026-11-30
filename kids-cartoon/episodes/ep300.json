@@ -1,213 +1,246 @@
 {
-  "id": "ep300",
-  "title": "Poko's 300th Story Party",
-  "lesson": "Thank you for three hundred stories! Keep being safe, keep being kind, and keep learning every day.",
-  "scenes": [
+ "id": "ep300",
+ "title": "Poko's 300th Story Party",
+ "lesson": "Thank you for three hundred stories! Keep being safe, keep being kind, and keep learning every day.",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hooray! It's Poko and Tiki's three hundredth story! Party time!",
-      "props": [
-        "balloon",
-        "fireworks"
-      ]
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
     },
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.2,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "Lulu, Bobo, Kai, Ranger Rosa, Miss Daisy and Dr Doc all came to celebrate!",
-      "props": [
-        "hearts"
-      ]
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
     },
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, We learned so much! How to stay calm, how to be safe, and how to help our town!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "wind",
-              "word": "calm"
-            },
-            {
-              "icon": "stopHand",
-              "word": "safe"
-            },
-            {
-              "icon": "house",
-              "word": "town"
-            }
-          ]
-        }
-      ]
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
     },
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And best of all, we learned that kindness makes everything better!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "kindness"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "mama",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "grandpa",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "Everyone sang and ate cake. Here's to many more stories together!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "cake",
-              "word": "cake"
-            },
-            {
-              "icon": "music",
-              "word": "sang"
-            }
-          ]
-        },
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Thank you for three hundred stories! Keep being safe, keep being kind, and keep learning every day.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "kind"
-            },
-            {
-              "icon": "book",
-              "word": "learning"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "hearts"
+   ],
+   "text": "It's Poko's 300th story party! Poko's 300th Story Party!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hooray! It's Poko and Tiki's three hundredth story! Party time!",
+   "props": [
+    "balloon",
+    "fireworks"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "Lulu, Bobo, Kai, Ranger Rosa, Miss Daisy and Dr Doc all came to celebrate!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, We learned so much! How to stay calm, how to be safe, and how to help our town!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wind",
+       "word": "calm"
+      },
+      {
+       "icon": "stopHand",
+       "word": "safe"
+      },
+      {
+       "icon": "house",
+       "word": "town"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And best of all, we learned that kindness makes everything better!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "kindness"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "Everyone sang and ate cake. Here's to many more stories together!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cake",
+       "word": "cake"
+      },
+      {
+       "icon": "music",
+       "word": "sang"
+      }
+     ]
+    },
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Thank you for three hundred stories! Keep being safe, keep being kind, and keep learning every day.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "kind"
+      },
+      {
+       "icon": "book",
+       "word": "learning"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "It's Poko's 300th story party!",
+  "from": 1
+ }
 }

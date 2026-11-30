@@ -1,186 +1,209 @@
 {
-  "id": "ep254",
-  "title": "Christmas Kindness",
-  "lesson": "Christmas is a time for giving. Making someone else happy feels wonderful!",
-  "scenes": [
+ "id": "ep254",
+ "title": "Christmas Kindness",
+ "lesson": "Christmas is a time for giving. Making someone else happy feels wonderful!",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Bobo said, We're decorating our Christmas tree! Do you want to help, Poko?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "tree"
-            }
-          ]
-        }
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "They hung shiny stars and twinkly lights on the tree.",
-      "props": [
-        "stars",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "star",
-              "word": "stars"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, I want to give presents too. But I don't have any money."
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, You can make presents! Poko made paper stars and cards for everyone.",
-      "props": [
-        "paperStars",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "gift",
-              "word": "presents"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "happy"
-        },
-        {
-          "who": "grandma",
-          "x": 0.82,
-          "mood": "happy"
-        }
-      ],
-      "text": "Everyone loved their gifts. Poko said, Giving makes me happy too! Merry Christmas!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Christmas is a time for giving. Making someone else happy feels wonderful!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "gift",
-              "word": "giving"
-            },
-            {
-              "icon": "heart",
-              "word": "happy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Poko wants to give presents, but he has no money! Christmas Kindness!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Bobo said, We're decorating our Christmas tree! Do you want to help, Poko?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "tree"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "They hung shiny stars and twinkly lights on the tree.",
+   "props": [
+    "stars",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "stars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, I want to give presents too. But I don't have any money."
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, You can make presents! Poko made paper stars and cards for everyone.",
+   "props": [
+    "paperStars",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "gift",
+       "word": "presents"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.82,
+     "mood": "happy"
+    }
+   ],
+   "text": "Everyone loved their gifts. Poko said, Giving makes me happy too! Merry Christmas!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Christmas is a time for giving. Making someone else happy feels wonderful!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "gift",
+       "word": "giving"
+      },
+      {
+       "icon": "heart",
+       "word": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko wants to give presents, but he has no money!",
+  "from": 2
+ }
 }

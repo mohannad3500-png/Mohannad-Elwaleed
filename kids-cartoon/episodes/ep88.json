@@ -1,186 +1,210 @@
 {
-  "id": "ep88",
-  "title": "Food Allergies",
-  "lesson": "Some friends have allergies. Always ask a grown-up before you share food.",
-  "scenes": [
+ "id": "ep88",
+ "title": "Food Allergies",
+ "lesson": "Some friends have allergies. Always ask a grown-up before you share food.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "It was picnic day! Poko brought peanut cookies to share.",
-      "props": [
-        "picnic"
-      ]
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "speaking": true
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "thinking"
-        }
-      ],
-      "text": "Poko said, Kai, would you like a peanut cookie? Kai said, No, thank you.",
-      "props": [
-        "cookies"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "thinking"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Kai said, I have a peanut allergy. Peanuts can make me very sick.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "peanut",
-              "word": "peanut"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "brave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Some friends can't eat some foods. Always ask a grown-up before you share food!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "speech",
-              "word": "ask"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko shared his apple slices instead. Kai said, Yum! Thank you for checking, Poko.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "apple",
-              "word": "apple"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Some friends have allergies. Always ask a grown-up before you share food.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "peanut",
-              "word": "allergies"
-            },
-            {
-              "icon": "speech",
-              "word": "ask"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "kai",
+     "x": 0.7,
+     "mood": "thinking"
     }
-  ]
+   ],
+   "props": [
+    "cookies"
+   ],
+   "text": "Poko wants to share a peanut cookie with Kai! Food Allergies!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "It was picnic day! Poko brought peanut cookies to share.",
+   "props": [
+    "picnic"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "thinking"
+    }
+   ],
+   "text": "Poko said, Kai, would you like a peanut cookie? Kai said, No, thank you.",
+   "props": [
+    "cookies"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Kai said, I have a peanut allergy. Peanuts can make me very sick.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "peanut",
+       "word": "peanut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Some friends can't eat some foods. Always ask a grown-up before you share food!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "speech",
+       "word": "ask"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko shared his apple slices instead. Kai said, Yum! Thank you for checking, Poko.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "apple",
+       "word": "apple"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Some friends have allergies. Always ask a grown-up before you share food.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "peanut",
+       "word": "allergies"
+      },
+      {
+       "icon": "speech",
+       "word": "ask"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko wants to share a peanut cookie with Kai!",
+  "from": 1
+ }
 }

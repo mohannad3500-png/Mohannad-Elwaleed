@@ -1,169 +1,187 @@
 {
-  "id": "ep99",
-  "title": "Calm Yoga With Poko",
-  "lesson": "When you feel wiggly or worried, stretch slowly and breathe. It helps your body feel calm.",
-  "scenes": [
+ "id": "ep99",
+ "title": "Calm Yoga With Poko",
+ "lesson": "When you feel wiggly or worried, stretch slowly and breathe. It helps your body feel calm.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's do some calm yoga with Poko and Tiki. Find a space and sit down."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "First, smell the flower. Breathe in slowly through your nose.",
-      "props": [
-        "breathIn",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "flower",
-              "word": "flower"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "Now blow out the candle. Breathe out slowly through your mouth.",
-      "props": [
-        "breathOut",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "candle",
-              "word": "candle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "Now be a tall tree. Stretch your arms up high, and stand very still.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "tree"
-            },
-            {
-              "icon": "up",
-              "word": "Stretch"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, My body feels calm and happy. Tiki said, You can do this anytime you feel wiggly!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When you feel wiggly or worried, stretch slowly and breathe. It helps your body feel calm.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "stretch"
-            },
-            {
-              "icon": "heart",
-              "word": "calm"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "breathIn"
+   ],
+   "text": "Breathe in, breathe out! Let's be calm with Poko! Calm Yoga for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's do some calm yoga with Poko and Tiki. Find a space and sit down."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "First, smell the flower. Breathe in slowly through your nose.",
+   "props": [
+    "breathIn",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "flower",
+       "word": "flower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "Now blow out the candle. Breathe out slowly through your mouth.",
+   "props": [
+    "breathOut",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "candle",
+       "word": "candle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "Now be a tall tree. Stretch your arms up high, and stand very still.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "tree"
+      },
+      {
+       "icon": "up",
+       "word": "Stretch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, My body feels calm and happy. Tiki said, You can do this anytime you feel wiggly!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When you feel wiggly or worried, stretch slowly and breathe. It helps your body feel calm.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "stretch"
+      },
+      {
+       "icon": "heart",
+       "word": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Breathe in, breathe out! Let's be calm with Poko!",
+  "from": 1
+ }
 }

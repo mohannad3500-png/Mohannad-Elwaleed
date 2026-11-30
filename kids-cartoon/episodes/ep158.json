@@ -1,183 +1,200 @@
 {
-  "id": "ep158",
-  "title": "Sounds Around Us",
-  "lesson": "Close your eyes and listen. There are so many sounds all around us!",
-  "scenes": [
+ "id": "ep158",
+ "title": "Sounds Around Us",
+ "lesson": "Close your eyes and listen. There are so many sounds all around us!",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's play a listening game. Close your eyes, and listen carefully.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "ear",
-              "word": "listen"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "Ring, ring! What's that sound? It's the phone!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "phone",
-              "word": "phone"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "Beep, beep! What's that sound? It's a bus!",
-      "props": [
-        "car",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bus",
-              "word": "bus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Pitter patter! It's the rain. And la la la! It's music!",
-      "props": [
-        "windowRain",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rainIcon",
-              "word": "rain"
-            },
-            {
-              "icon": "music",
-              "word": "music"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tweet tweet! Who's that? Poko laughed. It's you, Tiki!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Close your eyes and listen. There are so many sounds all around us!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "ear",
-              "word": "listen"
-            },
-            {
-              "icon": "music",
-              "word": "sounds"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Ring, ring! What's that sound? Sounds Around Us!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's play a listening game. Close your eyes, and listen carefully.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "ear",
+       "word": "listen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "Ring, ring! What's that sound? It's the phone!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "word": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "Beep, beep! What's that sound? It's a bus!",
+   "props": [
+    "car",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bus",
+       "word": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Pitter patter! It's the rain. And la la la! It's music!",
+   "props": [
+    "windowRain",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rainIcon",
+       "word": "rain"
+      },
+      {
+       "icon": "music",
+       "word": "music"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tweet tweet! Who's that? Poko laughed. It's you, Tiki!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Close your eyes and listen. There are so many sounds all around us!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "ear",
+       "word": "listen"
+      },
+      {
+       "icon": "music",
+       "word": "sounds"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Ring, ring! What's that sound?",
+  "from": 1
+ }
 }

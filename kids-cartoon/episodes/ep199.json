@@ -1,183 +1,205 @@
 {
-  "id": "ep199",
-  "title": "Plant a Tree",
-  "lesson": "Trees give us clean air, shade and homes for animals. Planting a tree helps our planet!",
-  "scenes": [
+ "id": "ep199",
+ "title": "Plant a Tree",
+ "lesson": "Trees give us clean air, shade and homes for animals. Planting a tree helps our planet!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Ranger Rosa said, Today, we're going to plant a tree!",
-      "props": [
-        "seed"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko asked, Why are trees important? Rosa said, Trees make clean air for us to breathe!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "Trees"
-            },
-            {
-              "icon": "wind",
-              "word": "air"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And trees give us shade, and fruit, and homes for birds like me!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "shade"
-            },
-            {
-              "icon": "apple",
-              "word": "fruit"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko dug a hole, put the little tree in, and gave it lots of water.",
-      "props": [
-        "sprout"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        }
-      ],
-      "text": "Poko said, Grow big and strong, little tree! I'll come and visit you every week!",
-      "props": [
-        "flowerGrow",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Trees give us clean air, shade and homes for animals. Planting a tree helps our planet!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "Trees"
-            },
-            {
-              "icon": "wind",
-              "word": "air"
-            },
-            {
-              "icon": "heart",
-              "word": "planet"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Why are trees so important? Plant a Tree!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Ranger Rosa said, Today, we're going to plant a tree!",
+   "props": [
+    "seed"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko asked, Why are trees important? Rosa said, Trees make clean air for us to breathe!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "Trees"
+      },
+      {
+       "icon": "wind",
+       "word": "air"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And trees give us shade, and fruit, and homes for birds like me!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "shade"
+      },
+      {
+       "icon": "apple",
+       "word": "fruit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko dug a hole, put the little tree in, and gave it lots of water.",
+   "props": [
+    "sprout"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    }
+   ],
+   "text": "Poko said, Grow big and strong, little tree! I'll come and visit you every week!",
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Trees give us clean air, shade and homes for animals. Planting a tree helps our planet!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "Trees"
+      },
+      {
+       "icon": "wind",
+       "word": "air"
+      },
+      {
+       "icon": "heart",
+       "word": "planet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Why are trees so important?",
+  "from": 1
+ }
 }

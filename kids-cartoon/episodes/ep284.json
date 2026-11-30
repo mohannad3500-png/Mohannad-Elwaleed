@@ -1,170 +1,193 @@
 {
-  "id": "ep284",
-  "title": "Playing With Everyone",
-  "lesson": "Some friends talk or play differently. Everyone can play and have fun together!",
-  "scenes": [
+ "id": "ep284",
+ "title": "Playing With Everyone",
+ "lesson": "Some friends talk or play differently. Everyone can play and have fun together!",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "At the park, Poko met Kai. Kai just moved here from far away, and speaks a different language."
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking",
+     "speaking": true
     },
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko whispered, How can we play if we don't speak the same words? Tiki said, Smiles and games work in every language!"
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko pointed at the ball and smiled. Kai nodded and smiled back!",
-      "props": [
-        "ball",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceHappy",
-              "word": "smiled"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "They kicked the ball back and forth. Kai taught Poko a new word. Bola means ball!",
-      "props": [
-        "ballBounce"
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko said, You're a great friend, Kai! Let's play again tomorrow!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "play"
-            }
-          ]
-        },
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Some friends talk or play differently. Everyone can play and have fun together!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "together"
-            },
-            {
-              "icon": "heart",
-              "word": "Everyone"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Poko's new friend speaks another language! A Friend Who Speaks Another Language!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "At the park, Poko met Kai. Kai just moved here from far away, and speaks a different language."
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko whispered, How can we play if we don't speak the same words? Tiki said, Smiles and games work in every language!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko pointed at the ball and smiled. Kai nodded and smiled back!",
+   "props": [
+    "ball",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceHappy",
+       "word": "smiled"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "They kicked the ball back and forth. Kai taught Poko a new word. Bola means ball!",
+   "props": [
+    "ballBounce"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko said, You're a great friend, Kai! Let's play again tomorrow!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "play"
+      }
+     ]
+    },
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Some friends talk or play differently. Everyone can play and have fun together!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "together"
+      },
+      {
+       "icon": "heart",
+       "word": "Everyone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko's new friend speaks another language!",
+  "from": 1
+ }
 }

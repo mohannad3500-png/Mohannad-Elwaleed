@@ -1,185 +1,205 @@
 {
-  "id": "ep105",
-  "title": "Weather Words",
-  "lesson": "Let's say them again. Sunny, rainy, windy and cloudy. What's the weather like today?",
-  "scenes": [
+ "id": "ep105",
+ "title": "Weather Words",
+ "lesson": "Let's say them again. Sunny, rainy, windy and cloudy. What's the weather like today?",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's look out of the window and learn about the weather!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "hat": true,
-          "speaking": true
-        }
-      ],
-      "text": "On a sunny day, the sun is bright and hot. Poko wears his sun hat!",
-      "props": [
-        "hotSun",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "sunny"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "On a rainy day, rain falls from the clouds. Poko uses his umbrella!",
-      "props": [
-        "rain",
-        "umbrella",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rainIcon",
-              "word": "rainy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised",
-          "speaking": true
-        }
-      ],
-      "text": "On a windy day, the wind blows. Whoosh! The leaves fly all around!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "wind",
-              "word": "windy"
-            },
-            {
-              "icon": "leaf",
-              "word": "leaves"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "On a cloudy day, big grey clouds cover the sun.",
-      "props": [
-        "clouds",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "cloud",
-              "word": "cloudy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Sunny, rainy, windy and cloudy. What's the weather like today?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "Sunny"
-            },
-            {
-              "icon": "rainIcon",
-              "word": "rainy"
-            },
-            {
-              "icon": "wind",
-              "word": "windy"
-            },
-            {
-              "icon": "cloud",
-              "word": "cloudy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "hat": true,
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "hotSun"
+   ],
+   "text": "Is it sunny or rainy today? Weather Words for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's look out of the window and learn about the weather!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "hat": true,
+     "speaking": true
+    }
+   ],
+   "text": "On a sunny day, the sun is bright and hot. Poko wears his sun hat!",
+   "props": [
+    "hotSun",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "sunny"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "On a rainy day, rain falls from the clouds. Poko uses his umbrella!",
+   "props": [
+    "rain",
+    "umbrella",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rainIcon",
+       "word": "rainy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised",
+     "speaking": true
+    }
+   ],
+   "text": "On a windy day, the wind blows. Whoosh! The leaves fly all around!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wind",
+       "word": "windy"
+      },
+      {
+       "icon": "leaf",
+       "word": "leaves"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "On a cloudy day, big grey clouds cover the sun.",
+   "props": [
+    "clouds",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cloud",
+       "word": "cloudy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Sunny, rainy, windy and cloudy. What's the weather like today?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "Sunny"
+      },
+      {
+       "icon": "rainIcon",
+       "word": "rainy"
+      },
+      {
+       "icon": "wind",
+       "word": "windy"
+      },
+      {
+       "icon": "cloud",
+       "word": "cloudy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Is it sunny or rainy today?",
+  "from": 1
+ }
 }

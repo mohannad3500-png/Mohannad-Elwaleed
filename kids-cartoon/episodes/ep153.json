@@ -1,215 +1,232 @@
 {
-  "id": "ep153",
-  "title": "More Colours",
-  "lesson": "Let's say them again. Purple, orange, pink, brown, black and white! Well done, friends!",
-  "scenes": [
+ "id": "ep153",
+ "title": "More Colours",
+ "lesson": "Let's say them again. Purple, orange, pink, brown, black and white! Well done, friends!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's learn some more colours with Poko!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Grapes are purple. Oranges are orange!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "grapes",
-              "word": "Grapes"
-            },
-            {
-              "icon": "dotPurple",
-              "word": "purple"
-            },
-            {
-              "icon": "orange",
-              "word": "Oranges"
-            },
-            {
-              "icon": "dotOrange",
-              "word": "orange"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Lulu's fur is pink. A tree trunk is brown!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "dotPink",
-              "word": "pink"
-            },
-            {
-              "icon": "tree",
-              "word": "tree"
-            },
-            {
-              "icon": "dotBrown",
-              "word": "brown"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "The night sky is black. The fluffy clouds are white!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "moon",
-              "word": "night"
-            },
-            {
-              "icon": "dotBlack",
-              "word": "black"
-            },
-            {
-              "icon": "cloud",
-              "word": "clouds"
-            },
-            {
-              "icon": "dotWhite",
-              "word": "white"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And I am yellow! What colour is your favourite?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "dotYellow",
-              "word": "yellow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Purple, orange, pink, brown, black and white! Well done, friends!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "dotPurple",
-              "word": "Purple"
-            },
-            {
-              "icon": "dotOrange",
-              "word": "orange"
-            },
-            {
-              "icon": "dotPink",
-              "word": "pink"
-            },
-            {
-              "icon": "dotBrown",
-              "word": "brown"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Purple, orange, pink! More colours! Learn More Colours With Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's learn some more colours with Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Grapes are purple. Oranges are orange!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "grapes",
+       "word": "Grapes"
+      },
+      {
+       "icon": "dotPurple",
+       "word": "purple"
+      },
+      {
+       "icon": "orange",
+       "word": "Oranges"
+      },
+      {
+       "icon": "dotOrange",
+       "word": "orange"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Lulu's fur is pink. A tree trunk is brown!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotPink",
+       "word": "pink"
+      },
+      {
+       "icon": "tree",
+       "word": "tree"
+      },
+      {
+       "icon": "dotBrown",
+       "word": "brown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "The night sky is black. The fluffy clouds are white!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "night"
+      },
+      {
+       "icon": "dotBlack",
+       "word": "black"
+      },
+      {
+       "icon": "cloud",
+       "word": "clouds"
+      },
+      {
+       "icon": "dotWhite",
+       "word": "white"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And I am yellow! What colour is your favourite?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotYellow",
+       "word": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Purple, orange, pink, brown, black and white! Well done, friends!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotPurple",
+       "word": "Purple"
+      },
+      {
+       "icon": "dotOrange",
+       "word": "orange"
+      },
+      {
+       "icon": "dotPink",
+       "word": "pink"
+      },
+      {
+       "icon": "dotBrown",
+       "word": "brown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Purple, orange, pink! More colours!",
+  "from": 1
+ }
 }

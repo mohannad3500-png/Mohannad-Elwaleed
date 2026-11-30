@@ -1,173 +1,190 @@
 {
-  "id": "ep108",
-  "title": "Countdown to Blast Off",
-  "lesson": "Counting down is fun! Ten, nine, eight, seven, six, five, four, three, two, one. Blast off!",
-  "scenes": [
+ "id": "ep108",
+ "title": "Countdown to Blast Off",
+ "lesson": "Counting down is fun! Ten, nine, eight, seven, six, five, four, three, two, one. Blast off!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Poko and Tiki built a cardboard rocket. Let's fly to the moon!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "rocket"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "To launch a rocket, we count down from ten. Ready? Ten, nine, eight!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "rocket"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave",
-          "speaking": true
-        }
-      ],
-      "text": "Seven, six, five, four!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        }
-      ],
-      "text": "Three, two, one. Blast off! Whoosh!",
-      "props": [
-        "fireworks",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "Blast"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "In their imagination, they zoomed past the stars to the moon. Tiki said, Hello, moon!",
-      "props": [
-        "stars",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "moon",
-              "word": "moon"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Counting down is fun! Ten, nine, eight, seven, six, five, four, three, two, one. Blast off!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "Blast"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Ten, nine, eight! Get ready for blast off! Count Down From 10 With Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Poko and Tiki built a cardboard rocket. Let's fly to the moon!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "rocket"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "To launch a rocket, we count down from ten. Ready? Ten, nine, eight!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "rocket"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave",
+     "speaking": true
+    }
+   ],
+   "text": "Seven, six, five, four!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    }
+   ],
+   "text": "Three, two, one. Blast off! Whoosh!",
+   "props": [
+    "fireworks",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "Blast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "In their imagination, they zoomed past the stars to the moon. Tiki said, Hello, moon!",
+   "props": [
+    "stars",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "moon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Counting down is fun! Ten, nine, eight, seven, six, five, four, three, two, one. Blast off!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "Blast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Ten, nine, eight! Get ready for blast off!",
+  "from": 1
+ }
 }

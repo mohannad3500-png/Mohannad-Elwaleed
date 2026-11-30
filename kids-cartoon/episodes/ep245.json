@@ -1,171 +1,193 @@
 {
-  "id": "ep245",
-  "title": "The Chef",
-  "lesson": "Chefs cook yummy food for lots of people. They wash their hands and keep the kitchen clean.",
-  "scenes": [
+ "id": "ep245",
+ "title": "The Chef",
+ "lesson": "Chefs cook yummy food for lots of people. They wash their hands and keep the kitchen clean.",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "grandpa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Grandpa took Poko to a restaurant. Let's say hello to Chef Bobo in the kitchen!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
     },
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Chef Bobo said, Before I cook, I always wash my hands, and tie up my apron!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "soap",
-              "word": "wash"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Chop, chop, chop! Stir, stir, stir! Bobo cooked soup, noodles and rice.",
-      "props": [
-        "veggies"
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Bobo said, The stove is very hot. Only grown-ups use it.",
-      "props": [
-        "hotStove"
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko tasted the noodles. Yum! Thank you, Chef Bobo!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "plate",
-              "word": "noodles"
-            }
-          ]
-        },
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Chefs cook yummy food for lots of people. They wash their hands and keep the kitchen clean.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "plate",
-              "word": "food"
-            },
-            {
-              "icon": "soap",
-              "word": "wash"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "What does a chef do first? Chefs for Kids!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Grandpa took Poko to a restaurant. Let's say hello to Chef Bobo in the kitchen!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Chef Bobo said, Before I cook, I always wash my hands, and tie up my apron!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "soap",
+       "word": "wash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Chop, chop, chop! Stir, stir, stir! Bobo cooked soup, noodles and rice.",
+   "props": [
+    "veggies"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Bobo said, The stove is very hot. Only grown-ups use it.",
+   "props": [
+    "hotStove"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko tasted the noodles. Yum! Thank you, Chef Bobo!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plate",
+       "word": "noodles"
+      }
+     ]
+    },
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Chefs cook yummy food for lots of people. They wash their hands and keep the kitchen clean.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plate",
+       "word": "food"
+      },
+      {
+       "icon": "soap",
+       "word": "wash"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "What does a chef do first?",
+  "from": 1
+ }
 }

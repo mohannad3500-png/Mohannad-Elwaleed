@@ -1,138 +1,156 @@
 {
-  "id": "ep49",
-  "title": "Poko Looks After His Things",
-  "lesson": "Look after your things: put them away, handle them gently, and they will last.",
-  "scenes": [
+ "id": "ep49",
+ "title": "Poko Looks After His Things",
+ "lesson": "Look after your things: put them away, handle them gently, and they will last.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Poko loved his teddy bear, Mr. Fluffy. He took him everywhere!",
-      "props": [
-        "teddy"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "But Poko left Mr. Fluffy on the wet grass, and ran off to play.",
-      "props": [
-        "teddyGround"
-      ]
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        }
-      ],
-      "text": "At bedtime, Poko could not find Mr. Fluffy anywhere. He felt so sad!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki helped him look. There was Mr. Fluffy, wet and muddy. Tiki said, When we look after our things, they stay safe.",
-      "props": [
-        "teddyGround"
-      ]
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.68
-        }
-      ],
-      "text": "Mama helped wash Mr. Fluffy. Now Poko always puts him back on his bed, safe and sound.",
-      "props": [
-        "teddy",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Look after your things. Put them away, and handle them gently.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "toyBox",
-              "word": "away"
-            },
-            {
-              "icon": "heart",
-              "word": "gently"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "teddyGround"
+   ],
+   "text": "Oh no! Poko left Mr. Fluffy on the wet grass! Look After Your Things!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Poko loved his teddy bear, Mr. Fluffy. He took him everywhere!",
+   "props": [
+    "teddy"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "But Poko left Mr. Fluffy on the wet grass, and ran off to play.",
+   "props": [
+    "teddyGround"
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": "At bedtime, Poko could not find Mr. Fluffy anywhere. He felt so sad!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki helped him look. There was Mr. Fluffy, wet and muddy. Tiki said, When we look after our things, they stay safe.",
+   "props": [
+    "teddyGround"
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.68
+    }
+   ],
+   "text": "Mama helped wash Mr. Fluffy. Now Poko always puts him back on his bed, safe and sound.",
+   "props": [
+    "teddy",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Look after your things. Put them away, and handle them gently.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toyBox",
+       "word": "away"
+      },
+      {
+       "icon": "heart",
+       "word": "gently"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Oh no! Poko left Mr. Fluffy on the wet grass!",
+  "from": 1
+ }
 }

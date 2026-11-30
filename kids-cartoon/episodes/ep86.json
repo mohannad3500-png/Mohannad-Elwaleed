@@ -1,176 +1,198 @@
 {
-  "id": "ep86",
-  "title": "Swing Safety",
-  "lesson": "Walk around swings, never in front of them. Sit down and hold on tight.",
-  "scenes": [
+ "id": "ep86",
+ "title": "Swing Safety",
+ "lesson": "Walk around swings, never in front of them. Sit down and hold on tight.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "lulu",
-          "x": 0.65,
-          "mood": "happy"
-        },
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        }
-      ],
-      "text": "Lulu was swinging high in the park. Up, up, up, and down!"
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy",
-          "toX": 0.55
-        },
-        {
-          "who": "tiki",
-          "x": 0.8,
-          "y": 0.35,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko wanted a turn. He started to walk right in front of the swing!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.55,
-          "mood": "surprised"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki shouted, Watch out, Poko! A moving swing can bump you hard. Walk around it, not in front of it!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "Watch"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "brave"
-        },
-        {
-          "who": "lulu",
-          "x": 0.65,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko walked the long way around, and waited until the swing stopped.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "foot",
-              "word": "walked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Now it was Poko's turn. He sat down and held on tight. Lulu said, You're flying, Poko!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hand",
-              "word": "held"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Walk around swings, never in front of them. Sit down and hold on tight.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "foot",
-              "word": "Walk"
-            },
-            {
-              "icon": "hand",
-              "word": "hold"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.35,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Watch out, Poko! The swing is coming! Swing Safety!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    }
+   ],
+   "text": "Lulu was swinging high in the park. Up, up, up, and down!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy",
+     "toX": 0.55
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.35,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko wanted a turn. He started to walk right in front of the swing!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki shouted, Watch out, Poko! A moving swing can bump you hard. Walk around it, not in front of it!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "Watch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko walked the long way around, and waited until the swing stopped.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "foot",
+       "word": "walked"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Now it was Poko's turn. He sat down and held on tight. Lulu said, You're flying, Poko!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "held"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Walk around swings, never in front of them. Sit down and hold on tight.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "foot",
+       "word": "Walk"
+      },
+      {
+       "icon": "hand",
+       "word": "hold"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Watch out, Poko! The swing is coming!",
+  "from": 1
+ }
 }

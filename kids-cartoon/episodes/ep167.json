@@ -1,179 +1,201 @@
 {
-  "id": "ep167",
-  "title": "Know Your Grown-Up's Phone Number",
-  "lesson": "Learn your grown-up's phone number. If you are ever lost, a safe helper can call them.",
-  "scenes": [
+ "id": "ep167",
+ "title": "Know Your Grown-Up's Phone Number",
+ "lesson": "Learn your grown-up's phone number. If you are ever lost, a safe helper can call them.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, Poko, do you know my phone number? Poko shook his head.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "phone",
-              "word": "phone"
-            }
-          ]
-        }
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, If you are ever lost, a police officer or a shop helper can call me, if you know my number.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "helperHat",
-              "word": "helper"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Let's turn it into a song! Then it's easy to remember.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "music",
-              "word": "song"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko sang Mama's number every day. In the bath, in the car, and before bed!",
-      "props": [
-        "bubbles"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "After a week, Poko knew it all by heart! Mama said, Super job, Poko!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Learn your grown-up's phone number. If you are ever lost, a safe helper can call them.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "phone",
-              "word": "phone"
-            },
-            {
-              "icon": "helperHat",
-              "word": "helper"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "If Poko gets lost, does he know Mama's number? Learn Your Grown-Up's Phone Number!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, Poko, do you know my phone number? Poko shook his head.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "word": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, If you are ever lost, a police officer or a shop helper can call me, if you know my number.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "helperHat",
+       "word": "helper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Let's turn it into a song! Then it's easy to remember.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "music",
+       "word": "song"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko sang Mama's number every day. In the bath, in the car, and before bed!",
+   "props": [
+    "bubbles"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "After a week, Poko knew it all by heart! Mama said, Super job, Poko!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Learn your grown-up's phone number. If you are ever lost, a safe helper can call them.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "word": "phone"
+      },
+      {
+       "icon": "helperHat",
+       "word": "helper"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "If Poko gets lost, does he know Mama's number?",
+  "from": 1
+ }
 }

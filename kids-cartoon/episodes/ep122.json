@@ -1,179 +1,201 @@
 {
-  "id": "ep122",
-  "title": "Beach Clean-Up",
-  "lesson": "Keep beaches clean. Pick up rubbish safely with a grown-up, and put it in the bin.",
-  "scenes": [
+ "id": "ep122",
+ "title": "Beach Clean-Up",
+ "lesson": "Keep beaches clean. Pick up rubbish safely with a grown-up, and put it in the bin.",
+ "scenes": [
+  {
+   "bg": "beach",
+   "cast": [
     {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Ranger Rosa went to the beach. But oh no, there was rubbish everywhere!",
-      "props": [
-        "litter"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
     },
     {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Look! A little turtle is stuck in a plastic bag!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "turtle",
-              "word": "turtle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Ranger Rosa gently freed the turtle. She said, Rubbish can hurt sea animals. Let's clean up!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "turtle",
-              "word": "turtle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and his friends put on gloves, and picked up bottles and wrappers, and put them in the bins.",
-      "props": [
-        "bins"
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Soon the beach was clean and sparkly. The little turtle swam happily away!",
-      "props": [
-        "waves",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Keep beaches clean. Pick up rubbish safely with a grown-up, and put it in the bin.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "shell",
-              "word": "beaches"
-            },
-            {
-              "icon": "bin",
-              "word": "bin"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Oh no! A sea turtle is stuck in rubbish! Beach Clean-Up!"
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Ranger Rosa went to the beach. But oh no, there was rubbish everywhere!",
+   "props": [
+    "litter"
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Look! A little turtle is stuck in a plastic bag!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "turtle",
+       "word": "turtle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Ranger Rosa gently freed the turtle. She said, Rubbish can hurt sea animals. Let's clean up!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "turtle",
+       "word": "turtle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and his friends put on gloves, and picked up bottles and wrappers, and put them in the bins.",
+   "props": [
+    "bins"
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Soon the beach was clean and sparkly. The little turtle swam happily away!",
+   "props": [
+    "waves",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Keep beaches clean. Pick up rubbish safely with a grown-up, and put it in the bin.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shell",
+       "word": "beaches"
+      },
+      {
+       "icon": "bin",
+       "word": "bin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Oh no! A sea turtle is stuck in rubbish!",
+  "from": 2
+ }
 }

@@ -1,204 +1,226 @@
 {
-  "id": "ep40",
-  "title": "Poko Plays a Game",
-  "lesson": "Win or lose, be a good sport: say good game and have fun.",
-  "scenes": [
+ "id": "ep40",
+ "title": "Poko Plays a Game",
+ "lesson": "Win or lose, be a good sport: say good game and have fun.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko, Lulu and Bobo were having a race in the park. Ready, set, go!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.2,
-          "toX": 0.6,
-          "mood": "happy",
-          "action": "walk"
-        },
-        {
-          "who": "bobo",
-          "x": 0.3,
-          "toX": 0.85,
-          "mood": "happy",
-          "action": "walk"
-        }
-      ],
-      "text": "They ran and ran. Bobo crossed the finish line first. Bobo won!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "trophy",
-              "word": "won"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        },
-        {
-          "who": "bobo",
-          "x": 0.8,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Poko felt grumpy. He wanted to stomp his feet and say, That's not fair!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.65,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki whispered, Poko, games are for having fun. A good sport says good game, whether they win or lose."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko took a breath, walked to Bobo and said, Good game, Bobo! You are really fast!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hand",
-              "word": "Good"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.8,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Bobo said, Thank you! Let's race again! And they did, laughing all the way.",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Win or lose, say good game, and have fun playing together!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "trophy",
-              "word": "Win"
-            },
-            {
-              "icon": "hand",
-              "word": "good"
-            },
-            {
-              "icon": "heart",
-              "word": "fun"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy",
+     "action": "jump"
     }
-  ]
+   ],
+   "props": [],
+   "text": "That's not fair! Poko is losing the game! Be a Good Sport!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko, Lulu and Bobo were having a race in the park. Ready, set, go!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "toX": 0.6,
+     "mood": "happy",
+     "action": "walk"
+    },
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "toX": 0.85,
+     "mood": "happy",
+     "action": "walk"
+    }
+   ],
+   "text": "They ran and ran. Bobo crossed the finish line first. Bobo won!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "trophy",
+       "word": "won"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Poko felt grumpy. He wanted to stomp his feet and say, That's not fair!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki whispered, Poko, games are for having fun. A good sport says good game, whether they win or lose."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko took a breath, walked to Bobo and said, Good game, Bobo! You are really fast!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "Good"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Bobo said, Thank you! Let's race again! And they did, laughing all the way.",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Win or lose, say good game, and have fun playing together!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "trophy",
+       "word": "Win"
+      },
+      {
+       "icon": "hand",
+       "word": "good"
+      },
+      {
+       "icon": "heart",
+       "word": "fun"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "That's not fair! Poko is losing the game!",
+  "from": 2
+ }
 }

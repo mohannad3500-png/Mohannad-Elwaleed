@@ -1,191 +1,210 @@
 {
-  "id": "ep155",
-  "title": "Where Animals Live",
-  "lesson": "Every animal has a home. The sea, the farm, the pond, and the trees!",
-  "scenes": [
+ "id": "ep155",
+ "title": "Where Animals Live",
+ "lesson": "Every animal has a home. The sea, the farm, the pond, and the trees!",
+ "scenes": [
+  {
+   "bg": "beach",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko asked, Tiki, where do animals live? Tiki said, Let's find out!"
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Fish live in the sea. They swim under the water all day!",
-      "props": [
-        "waves",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "fish",
-              "word": "Fish"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Cows and sheep live on the farm. Moo! Baa!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "cow",
-              "word": "Cows"
-            },
-            {
-              "icon": "sheep",
-              "word": "sheep"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Ducks live by the pond. And bees live in a hive!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "duck",
-              "word": "Ducks"
-            },
-            {
-              "icon": "bee",
-              "word": "bees"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And birds like me live in the trees, in a cosy nest!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "trees"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Every animal has a home. The sea, the farm, the pond, and the trees!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "fish",
-              "word": "sea"
-            },
-            {
-              "icon": "cow",
-              "word": "farm"
-            },
-            {
-              "icon": "duck",
-              "word": "pond"
-            },
-            {
-              "icon": "tree",
-              "word": "trees"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "waves"
+   ],
+   "text": "Where do fish and birds live? Where Do Animals Live?"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko asked, Tiki, where do animals live? Tiki said, Let's find out!"
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Fish live in the sea. They swim under the water all day!",
+   "props": [
+    "waves",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "fish",
+       "word": "Fish"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Cows and sheep live on the farm. Moo! Baa!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cow",
+       "word": "Cows"
+      },
+      {
+       "icon": "sheep",
+       "word": "sheep"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Ducks live by the pond. And bees live in a hive!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "duck",
+       "word": "Ducks"
+      },
+      {
+       "icon": "bee",
+       "word": "bees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And birds like me live in the trees, in a cosy nest!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "trees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Every animal has a home. The sea, the farm, the pond, and the trees!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "fish",
+       "word": "sea"
+      },
+      {
+       "icon": "cow",
+       "word": "farm"
+      },
+      {
+       "icon": "duck",
+       "word": "pond"
+      },
+      {
+       "icon": "tree",
+       "word": "trees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Where do fish and birds live?",
+  "from": 1
+ }
 }

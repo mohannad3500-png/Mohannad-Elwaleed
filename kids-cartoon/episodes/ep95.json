@@ -1,187 +1,203 @@
 {
-  "id": "ep95",
-  "title": "Let's Exercise!",
-  "lesson": "Moving your body every day makes you strong and happy. Let's jump, run and stretch!",
-  "scenes": [
+ "id": "ep95",
+ "title": "Let's Exercise!",
+ "lesson": "Moving your body every day makes you strong and happy. Let's jump, run and stretch!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! It's time to move our bodies. Stand up and join Poko and Tiki!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "First, let's jump! Jump, jump, jump, like a bouncy kangaroo!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "jump"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.2,
-          "mood": "happy",
-          "toX": 0.7
-        },
-        {
-          "who": "tiki",
-          "x": 0.8,
-          "y": 0.35,
-          "action": "fly"
-        }
-      ],
-      "text": "Now let's run! Run, run, run, as fast as you can!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "go",
-              "word": "run"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "Now stretch up high, to touch the sky. And bend down low, to touch your toes.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "high"
-            },
-            {
-              "icon": "down",
-              "word": "low"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, My heart is beating fast! Tiki said, That means your body is getting strong!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "heart"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Moving your body every day makes you strong and happy. Let's jump, run and stretch!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "go",
-              "word": "run"
-            },
-            {
-              "icon": "up",
-              "word": "stretch"
-            },
-            {
-              "icon": "heart",
-              "word": "strong"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Stretch up high! Can you exercise with Poko? Let's Exercise With Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! It's time to move our bodies. Stand up and join Poko and Tiki!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "First, let's jump! Jump, jump, jump, like a bouncy kangaroo!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "jump"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy",
+     "toX": 0.7
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.35,
+     "action": "fly"
+    }
+   ],
+   "text": "Now let's run! Run, run, run, as fast as you can!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "go",
+       "word": "run"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "Now stretch up high, to touch the sky. And bend down low, to touch your toes.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "high"
+      },
+      {
+       "icon": "down",
+       "word": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, My heart is beating fast! Tiki said, That means your body is getting strong!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Moving your body every day makes you strong and happy. Let's jump, run and stretch!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "go",
+       "word": "run"
+      },
+      {
+       "icon": "up",
+       "word": "stretch"
+      },
+      {
+       "icon": "heart",
+       "word": "strong"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Stretch up high! Can you exercise with Poko?",
+  "from": 3
+ }
 }

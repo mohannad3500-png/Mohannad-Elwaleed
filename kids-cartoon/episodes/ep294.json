@@ -1,159 +1,178 @@
 {
-  "id": "ep294",
-  "title": "The Calm Down Corner",
-  "lesson": "When feelings get too big, find a quiet place, hug your teddy, and breathe slowly until you feel calm.",
-  "scenes": [
+ "id": "ep294",
+ "title": "The Calm Down Corner",
+ "lesson": "When feelings get too big, find a quiet place, hug your teddy, and breathe slowly until you feel calm.",
+ "scenes": [
+  {
+   "bg": "bedroom2",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        }
-      ],
-      "text": "Poko's tower fell down three times. He felt like he would explode! Grrr!",
-      "props": [
-        "towerFallen",
-        "angry"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, Let's make a calm down corner. A soft, quiet place for big feelings."
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        }
-      ],
-      "text": "They put cushions, a soft blanket, picture books and Poko's teddy in the corner.",
-      "props": [
-        "teddy",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "book",
-              "word": "books"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Hug your teddy, and breathe slowly. In, and out. In, and out.",
-      "props": [
-        "breathIn",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hug",
-              "word": "Hug"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko felt the angry feeling melt away. I feel calm now. Let's build again!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When feelings get too big, find a quiet place, hug your teddy, and breathe slowly until you feel calm.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hug",
-              "word": "teddy"
-            },
-            {
-              "icon": "wind",
-              "word": "breathe"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "sparkles"
+   ],
+   "text": "Poko is so angry, he knocked his blocks over! The Calm Down Corner!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    }
+   ],
+   "text": "Poko's tower fell down three times. He felt like he would explode! Grrr!",
+   "props": [
+    "towerFallen",
+    "angry"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, Let's make a calm down corner. A soft, quiet place for big feelings."
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    }
+   ],
+   "text": "They put cushions, a soft blanket, picture books and Poko's teddy in the corner.",
+   "props": [
+    "teddy",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "book",
+       "word": "books"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Hug your teddy, and breathe slowly. In, and out. In, and out.",
+   "props": [
+    "breathIn",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hug",
+       "word": "Hug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko felt the angry feeling melt away. I feel calm now. Let's build again!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When feelings get too big, find a quiet place, hug your teddy, and breathe slowly until you feel calm.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hug",
+       "word": "teddy"
+      },
+      {
+       "icon": "wind",
+       "word": "breathe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko is so angry, he knocked his blocks over!",
+  "from": 4
+ }
 }

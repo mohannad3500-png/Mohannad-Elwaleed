@@ -1,199 +1,224 @@
 {
-  "id": "ep47",
-  "title": "Poko Stands Up for a Friend",
-  "lesson": "If someone is being teased, be kind, speak up, and tell a grown-up.",
-  "scenes": [
+ "id": "ep47",
+ "title": "Poko Stands Up for a Friend",
+ "lesson": "If someone is being teased, be kind, speak up, and tell a grown-up.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Bobo was singing a happy song in the park. La la la!"
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "surprised"
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "sad"
-        },
-        {
-          "who": "stranger",
-          "x": 0.88
-        }
-      ],
-      "text": "A big kid laughed and said, Your song is silly! Bobo felt very sad, and stopped singing."
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "sad"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.45,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Poko, when someone is being teased, a good friend helps. You can be brave and kind."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "sad"
-        },
-        {
-          "who": "stranger",
-          "x": 0.88
-        }
-      ],
-      "text": "Poko stood next to Bobo and said, That's not kind. Please stop. Bobo is my friend.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "stop."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.8
-        }
-      ],
-      "text": "Then Poko and Bobo went to tell Ranger Rosa, a grown-up who could help.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "speech",
-              "word": "tell"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.6,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Bobo said, Thank you, Poko! Then they sang the happy song together. La la la!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Remember, friends. If someone is being teased, stand by them, say stop, and tell a grown-up.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "stand"
-            },
-            {
-              "icon": "stopHand",
-              "word": "stop"
-            },
-            {
-              "icon": "speech",
-              "word": "tell"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "stranger",
+     "x": 0.88
     }
-  ]
+   ],
+   "props": [],
+   "text": "A big kid is laughing at Bobo's song! Stand Up for a Friend!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Bobo was singing a happy song in the park. La la la!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "stranger",
+     "x": 0.88
+    }
+   ],
+   "text": "A big kid laughed and said, Your song is silly! Bobo felt very sad, and stopped singing."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Poko, when someone is being teased, a good friend helps. You can be brave and kind."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "stranger",
+     "x": 0.88
+    }
+   ],
+   "text": "Poko stood next to Bobo and said, That's not kind. Please stop. Bobo is my friend.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "stop."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.8
+    }
+   ],
+   "text": "Then Poko and Bobo went to tell Ranger Rosa, a grown-up who could help.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "speech",
+       "word": "tell"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Bobo said, Thank you, Poko! Then they sang the happy song together. La la la!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Remember, friends. If someone is being teased, stand by them, say stop, and tell a grown-up.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "stand"
+      },
+      {
+       "icon": "stopHand",
+       "word": "stop"
+      },
+      {
+       "icon": "speech",
+       "word": "tell"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "A big kid is laughing at Bobo's song!",
+  "from": 1
+ }
 }

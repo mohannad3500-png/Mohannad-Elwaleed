@@ -1,163 +1,181 @@
 {
-  "id": "ep32",
-  "title": "Poko and the Medicine",
-  "lesson": "Medicine is not candy. Only a grown-up should give you medicine.",
-  "scenes": [
+ "id": "ep32",
+ "title": "Poko and the Medicine",
+ "lesson": "Medicine is not candy. Only a grown-up should give you medicine.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Poko was playing at home when he saw a little bottle on the table, full of bright, colorful pills.",
-      "props": [
-        "medicine"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "toX": 0.6,
-          "mood": "surprised",
-          "action": "walk"
-        }
-      ],
-      "text": "They looked just like candy! Poko wanted to try one.",
-      "props": [
-        "medicine"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.6,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.78,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki flew down fast. Stop, Poko! That is medicine, not candy. It can make you very sick if you take it by yourself.",
-      "props": [
-        "medicine",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "Stop,"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave",
-          "speaking": true
-        },
-        {
-          "who": "mama",
-          "x": 1.1,
-          "toX": 0.7,
-          "action": "walk"
-        }
-      ],
-      "text": "Poko did not touch it. He called, Mama! There is medicine on the table!",
-      "props": [
-        "medicine"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "speaking": true
-        }
-      ],
-      "text": "Mama put it up high, where little paws can't reach. She said, Thank you, Poko. Only a grown-up can give you medicine.",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Medicine is not candy. Never take it by yourself. Only a grown-up can give it to you.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "pill",
-              "word": "Medicine"
-            },
-            {
-              "icon": "stopHand",
-              "word": "Never"
-            },
-            {
-              "icon": "hand",
-              "word": "grown-up"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
     }
-  ]
+   ],
+   "props": [
+    "medicine"
+   ],
+   "text": "These look like candy! Should Poko eat them? Medicine Is Not Candy!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Poko was playing at home when he saw a little bottle on the table, full of bright, colorful pills.",
+   "props": [
+    "medicine"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "toX": 0.6,
+     "mood": "surprised",
+     "action": "walk"
+    }
+   ],
+   "text": "They looked just like candy! Poko wanted to try one.",
+   "props": [
+    "medicine"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.6,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.78,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki flew down fast. Stop, Poko! That is medicine, not candy. It can make you very sick if you take it by yourself.",
+   "props": [
+    "medicine",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "Stop,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave",
+     "speaking": true
+    },
+    {
+     "who": "mama",
+     "x": 1.1,
+     "toX": 0.7,
+     "action": "walk"
+    }
+   ],
+   "text": "Poko did not touch it. He called, Mama! There is medicine on the table!",
+   "props": [
+    "medicine"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "speaking": true
+    }
+   ],
+   "text": "Mama put it up high, where little paws can't reach. She said, Thank you, Poko. Only a grown-up can give you medicine.",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Medicine is not candy. Never take it by yourself. Only a grown-up can give it to you.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "pill",
+       "word": "Medicine"
+      },
+      {
+       "icon": "stopHand",
+       "word": "Never"
+      },
+      {
+       "icon": "hand",
+       "word": "grown-up"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "These look like candy! Should Poko eat them?",
+  "from": 1
+ }
 }

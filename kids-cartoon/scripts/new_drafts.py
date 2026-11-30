@@ -21,6 +21,8 @@ def dur(f):
     return float(out.stdout)
 
 
+HEADS = {f"ep{int(l.split('|')[0]):02d}": l.split("|")[2].strip()
+         for l in (ROOT / "launch/hooks.txt").read_text().splitlines() if l.strip() and not l.startswith("#")}
 out = {}
 eps = {e["id"]: e for e in v["episodes"]}
 for n in range(201, 301):
@@ -76,28 +78,25 @@ if (ROOT / "videos/songs_compilation_2.mp4").exists():
         "tags": ["kids songs", "sing along songs for kids", "nursery rhymes", "good night song", "clean up song", "animal sounds song",
                  "shapes song", "feelings song", "weather song", "Poko and Tiki"]}
 
-# 20-minute mixes (three compilations each) for watching on the TV.
-for k in range(1, 11):
-    f = ROOT / f"videos/mix_{k}.mp4"
+# Weekly ~20-minute themed mixes (launch/mixes.json) for watching on the TV.
+MIXES = json.loads((ROOT / "launch/mixes.json").read_text())
+for name, m in MIXES.items():
+    f = ROOT / f"videos/mix_{name}.mp4"
     if not f.exists():
         continue
-    t, ch, themes = 0.0, [], []
-    for c in range(3 * k - 2, 3 * k + 1):
-        key = "compilation" if c == 1 else f"compilation{c}"
-        theme = re.sub(r"^\d+\s+", "", v[key]["title"].split(" | ")[0]).replace(" for Kids", "")
-        themes.append(theme)
-        for n in range(10 * c - 9, 10 * c + 1):
-            ch.append(f"{int(t)//3600}:{int(t)%3600//60:02d}:{int(t)%60:02d} {eps[f'ep{n:02d}']['title'].split(' | ')[0]}" if t >= 3600
-                      else f"{int(t)//60}:{int(t)%60:02d} {eps[f'ep{n:02d}']['title'].split(' | ')[0]}")
-            t += dur(ROOT / "videos" / f"ep{n:02d}.mp4")
+    t, ch = 0.0, []
+    for eid in m["episodes"]:
+        head = HEADS.get(eid) or eps[eid].get("origTitle", eps[eid]["title"]).split(" | ")[0]
+        ch.append(f"{int(t)//60}:{int(t)%60:02d} {head}")
+        t += dur(ROOT / "videos" / f"{eid}.mp4")
     mins = round(dur(f) / 60)
-    out[f"mix_{k}"] = {"title": f"{mins} Minutes of Kids Stories | {', '.join(themes[:2])} & More | Poko & Tiki",
-                       "text": f"{mins} minutes of happy cartoon stories with Poko the little blue bear and Tiki the bird: 30 stories in one video, "
-                               "perfect for the TV, car rides and quiet time. Every story teaches one simple life or safety lesson for children aged 2 to 7.\n\n"
-                               "Stories in this video:\n" + "\n".join(ch) +
-                               "\n\nSubscribe to Poko & Tiki for a new story every day!\n\n#kidsstories #cartoonforkids #storiesforkids #pokoandtiki",
-                       "tags": ["kids stories", "stories for kids", "cartoon for kids", "kids cartoon compilation", "20 minutes kids stories",
-                                "bedtime stories for kids", "moral stories for kids", "preschool learning", "Poko and Tiki", "learning for kids"]}
+    out[f"mix_{name}"] = {"title": f"{m['name']} | {mins} Minutes of Cartoons for Kids",
+                          "text": f"{mins} minutes of {m['name'].replace('Poko & Tiki ', '').lower()} with Poko the little blue bear and Tiki the bird: "
+                                  f"{len(m['episodes'])} short stories in one video, perfect for the TV, car rides and quiet time. "
+                                  "Every story teaches one simple lesson for children aged 2 to 7.\n\nStories in this video:\n" + "\n".join(ch) +
+                                  "\n\nSubscribe to Poko & Tiki for a new story every day!\n\n#kidsstories #cartoonforkids #storiesforkids #pokoandtiki",
+                          "tags": ["kids stories", "stories for kids", "cartoon for kids", "kids cartoon compilation", f"{m['theme']} for kids",
+                                   "bedtime stories for kids", "moral stories for kids", "preschool learning", "Poko and Tiki", "learning for kids"]}
 
 (ROOT / "launch/new_drafts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
 print(len(out), "drafts ready")

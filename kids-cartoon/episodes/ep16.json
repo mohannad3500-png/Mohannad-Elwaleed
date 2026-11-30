@@ -1,166 +1,189 @@
 {
-  "id": "ep16",
-  "title": "Poko Eats His Vegetables",
-  "lesson": "Colorful vegetables give our bodies energy to grow strong.",
-  "scenes": [
+ "id": "ep16",
+ "title": "Poko Eats His Vegetables",
+ "lesson": "Colorful vegetables give our bodies energy to grow strong.",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.65
-        }
-      ],
-      "text": "It was dinner time. Mama made a yummy plate with carrots, broccoli, and corn.",
-      "props": [
-        "veggies"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
     },
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "mama",
-          "x": 0.65
-        }
-      ],
-      "text": "Poko frowned and said, I don't like green food. I only want cookies!",
-      "props": [
-        "veggies"
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Poko, vegetables are like superpowers! Carrots help your eyes, and broccoli makes you strong.",
-      "props": [
-        "veggies",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "carrot",
-              "word": "Carrots"
-            },
-            {
-              "icon": "broccoli",
-              "word": "broccoli"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        }
-      ],
-      "text": "Poko took a tiny bite of carrot. Crunch, crunch. Hmm, it was sweet!",
-      "props": [
-        "veggies"
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "mama",
-          "x": 0.65
-        }
-      ],
-      "text": "Then he tried the broccoli and the corn. Yum! Poko ate his whole plate and felt super strong.",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Eat lots of colorful vegetables. They help you grow big and strong!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "carrot",
-              "word": "colorful"
-            },
-            {
-              "icon": "broccoli",
-              "word": "vegetables"
-            },
-            {
-              "icon": "star",
-              "word": "strong"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mama",
+     "x": 0.65
     }
-  ]
+   ],
+   "props": [
+    "veggies"
+   ],
+   "text": "Yuck! Poko doesn't want his green vegetables! Eat Your Vegetables!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.65
+    }
+   ],
+   "text": "It was dinner time. Mama made a yummy plate with carrots, broccoli, and corn.",
+   "props": [
+    "veggies"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "mama",
+     "x": 0.65
+    }
+   ],
+   "text": "Poko frowned and said, I don't like green food. I only want cookies!",
+   "props": [
+    "veggies"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Poko, vegetables are like superpowers! Carrots help your eyes, and broccoli makes you strong.",
+   "props": [
+    "veggies",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "carrot",
+       "word": "Carrots"
+      },
+      {
+       "icon": "broccoli",
+       "word": "broccoli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    }
+   ],
+   "text": "Poko took a tiny bite of carrot. Crunch, crunch. Hmm, it was sweet!",
+   "props": [
+    "veggies"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "x": 0.65
+    }
+   ],
+   "text": "Then he tried the broccoli and the corn. Yum! Poko ate his whole plate and felt super strong.",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Eat lots of colorful vegetables. They help you grow big and strong!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "carrot",
+       "word": "colorful"
+      },
+      {
+       "icon": "broccoli",
+       "word": "vegetables"
+      },
+      {
+       "icon": "star",
+       "word": "strong"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Yuck! Poko doesn't want his green vegetables!",
+  "from": 1
+ }
 }

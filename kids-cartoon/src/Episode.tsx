@@ -213,7 +213,6 @@ const TitleCard: React.FC<{ title: string }> = ({ title }) => {
   return (
     <div style={{ position: "absolute", top: 50, left: 60, right: 60, display: "flex", flexDirection: "column", alignItems: "center", gap: 12,
       transform: `translateY(${-out * 420}px) scale(${0.6 + 0.4 * inP})`, opacity: inP }}>
-      <div style={{ ...pill, background: "#FF8A3D", fontSize: 44, padding: "8px 34px", transform: "rotate(-3deg)" }}>Poko &amp; Tiki</div>
       <div style={{ ...pill, background: "#4D7CFE", fontSize: 66, lineHeight: 1.1, padding: "16px 40px" }}>{title}</div>
     </div>
   );

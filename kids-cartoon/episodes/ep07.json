@@ -1,7 +1,7 @@
 {
   "id": "ep07",
   "title": "Poko and the Smoke Alarm",
-  "lesson": "If the smoke alarm beeps: get out, stay low, never hide, go to the meeting spot, call 999.",
+  "lesson": "If the smoke alarm beeps: get out, stay low, never hide, go to the meeting spot, call your emergency number.",
   "scenes": [
     {
       "bg": "home",
@@ -114,7 +114,7 @@
           "speaking": true
         }
       ],
-      "text": "Outside, they went to their meeting spot, the big tree. Then Mama called nine nine nine for help.",
+      "text": "Outside, they went to their meeting spot, the big tree. Then Mama called the emergency number for help.",
       "props": [
         {
           "kind": "icons",
@@ -125,7 +125,7 @@
             },
             {
               "icon": "phone",
-              "word": "nine"
+              "word": "emergency"
             }
           ]
         }

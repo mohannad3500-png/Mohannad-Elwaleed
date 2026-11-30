@@ -1,176 +1,201 @@
 {
-  "id": "ep37",
-  "title": "Poko and the Scissors",
-  "lesson": "Use kid scissors, sit down, cut away from you, and never run with sharp things.",
-  "scenes": [
+ "id": "ep37",
+ "title": "Poko and the Scissors",
+ "lesson": "Use kid scissors, sit down, cut away from you, and never run with sharp things.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Lulu were making paper stars for the wall. Snip, snip!",
-      "props": [
-        "paperStars"
-      ]
+     "who": "poko",
+     "x": 0.6,
+     "mood": "surprised"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.2,
-          "toX": 0.6,
-          "mood": "happy",
-          "action": "walk"
-        }
-      ],
-      "text": "Poko got up and ran across the room with the scissors in his paw.",
-      "props": [
-        "scissors"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.6,
-          "mood": "surprised"
-        },
-        {
-          "who": "tiki",
-          "x": 0.8,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Stop, Poko! Never run with scissors. If you trip, they can hurt you.",
-      "props": [
-        "scissors",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "stopHand",
-              "word": "Never"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        },
-        {
-          "who": "lulu",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko walked back slowly and sat down. He used his kid scissors, and cut away from his body.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "scissorsIcon",
-              "word": "scissors"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.68,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "When they finished, they put the scissors back in the box. Look at all the beautiful stars!",
-      "props": [
-        "paperStars",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Sit down when you use scissors, cut away from you, and never run with sharp things.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "down",
-              "word": "Sit"
-            },
-            {
-              "icon": "scissorsIcon",
-              "word": "scissors"
-            },
-            {
-              "icon": "stopHand",
-              "word": "never"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "scissors"
+   ],
+   "text": "Stop, Poko! Never run with scissors! Scissors Safety!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Lulu were making paper stars for the wall. Snip, snip!",
+   "props": [
+    "paperStars"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "toX": 0.6,
+     "mood": "happy",
+     "action": "walk"
+    }
+   ],
+   "text": "Poko got up and ran across the room with the scissors in his paw.",
+   "props": [
+    "scissors"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.6,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Stop, Poko! Never run with scissors. If you trip, they can hurt you.",
+   "props": [
+    "scissors",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "stopHand",
+       "word": "Never"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko walked back slowly and sat down. He used his kid scissors, and cut away from his body.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "scissorsIcon",
+       "word": "scissors"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "When they finished, they put the scissors back in the box. Look at all the beautiful stars!",
+   "props": [
+    "paperStars",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Sit down when you use scissors, cut away from you, and never run with sharp things.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "down",
+       "word": "Sit"
+      },
+      {
+       "icon": "scissorsIcon",
+       "word": "scissors"
+      },
+      {
+       "icon": "stopHand",
+       "word": "never"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Stop, Poko! Never run with scissors!",
+  "from": 2
+ }
 }

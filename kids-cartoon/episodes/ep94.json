@@ -1,189 +1,211 @@
 {
-  "id": "ep94",
-  "title": "Staying Home When Sick",
-  "lesson": "When you are sick, stay home and rest. Then you get better, and germs don't spread to friends.",
-  "scenes": [
+ "id": "ep94",
+ "title": "Staying Home When Sick",
+ "lesson": "When you are sick, stay home and rest. Then you get better, and germs don't spread to friends.",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        }
-      ],
-      "text": "Poko woke up feeling hot and tired. His nose was runny. Achoo!",
-      "props": [
-        "sneeze"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
     },
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "thinking"
-        }
-      ],
-      "text": "Mama checked his temperature. You have a fever, Poko. But I want to go to school!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "thermometer",
-              "word": "temperature"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, When you're sick, you need to rest. And staying home keeps your germs away from your friends.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bed",
-              "word": "rest"
-            },
-            {
-              "icon": "friends",
-              "word": "friends"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki read Poko a story, and Mama brought warm soup and water.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "book",
-              "word": "story"
-            },
-            {
-              "icon": "water",
-              "word": "water"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "classroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "After two days of rest, Poko felt much better. Hooray! Back to school!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When you are sick, stay home and rest. Then you get better, and germs don't spread to friends.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "house",
-              "word": "home"
-            },
-            {
-              "icon": "bed",
-              "word": "rest"
-            },
-            {
-              "icon": "friends",
-              "word": "friends"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mama",
+     "x": 0.7,
+     "mood": "thinking"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Poko has a fever, but he wants to go to school! Staying Home When You're Sick!"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": "Poko woke up feeling hot and tired. His nose was runny. Achoo!",
+   "props": [
+    "sneeze"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "thinking"
+    }
+   ],
+   "text": "Mama checked his temperature. You have a fever, Poko. But I want to go to school!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "thermometer",
+       "word": "temperature"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, When you're sick, you need to rest. And staying home keeps your germs away from your friends.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bed",
+       "word": "rest"
+      },
+      {
+       "icon": "friends",
+       "word": "friends"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki read Poko a story, and Mama brought warm soup and water.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "book",
+       "word": "story"
+      },
+      {
+       "icon": "water",
+       "word": "water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "After two days of rest, Poko felt much better. Hooray! Back to school!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When you are sick, stay home and rest. Then you get better, and germs don't spread to friends.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "word": "home"
+      },
+      {
+       "icon": "bed",
+       "word": "rest"
+      },
+      {
+       "icon": "friends",
+       "word": "friends"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko has a fever, but he wants to go to school!",
+  "from": 1
+ }
 }

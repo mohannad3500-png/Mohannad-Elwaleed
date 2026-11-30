@@ -1,186 +1,211 @@
 {
-  "id": "ep175",
-  "title": "Thank You Notes",
-  "lesson": "Saying thank you makes people feel appreciated. A thank you note is a special gift.",
-  "scenes": [
+ "id": "ep175",
+ "title": "Thank You Notes",
+ "lesson": "Saying thank you makes people feel appreciated. A thank you note is a special gift.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko thought about all the people who help him. Doctor Bear, Miss Daisy, and the bus driver!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "doctor",
-              "word": "Doctor"
-            },
-            {
-              "icon": "book",
-              "word": "Daisy"
-            },
-            {
-              "icon": "bus",
-              "word": "bus"
-            }
-          ]
-        }
-      ]
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Let's make thank you notes for them! Poko got out his crayons and paper.",
-      "props": [
-        "crayons"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "He drew a heart for Doctor Bear, a star for Miss Daisy, and a bus for the driver.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "heart"
-            },
-            {
-              "icon": "star",
-              "word": "star"
-            },
-            {
-              "icon": "bus",
-              "word": "bus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "clinic",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "doc",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko gave Doctor Bear his note. Thank you for helping me feel better!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "clinic",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "doc",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Doctor Bear said, Oh, Poko! This made my whole day. I'll put it on my wall!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Saying thank you makes people feel appreciated. A thank you note is a special gift.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "please",
-              "word": "thank"
-            },
-            {
-              "icon": "heart",
-              "word": "appreciated"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "crayons"
+   ],
+   "text": "How can Poko say thank you? Writing Thank You Notes!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko thought about all the people who help him. Doctor Bear, Miss Daisy, and the bus driver!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "doctor",
+       "word": "Doctor"
+      },
+      {
+       "icon": "book",
+       "word": "Daisy"
+      },
+      {
+       "icon": "bus",
+       "word": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Let's make thank you notes for them! Poko got out his crayons and paper.",
+   "props": [
+    "crayons"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "He drew a heart for Doctor Bear, a star for Miss Daisy, and a bus for the driver.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "heart"
+      },
+      {
+       "icon": "star",
+       "word": "star"
+      },
+      {
+       "icon": "bus",
+       "word": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "doc",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko gave Doctor Bear his note. Thank you for helping me feel better!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "doc",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Doctor Bear said, Oh, Poko! This made my whole day. I'll put it on my wall!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Saying thank you makes people feel appreciated. A thank you note is a special gift.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "please",
+       "word": "thank"
+      },
+      {
+       "icon": "heart",
+       "word": "appreciated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "How can Poko say thank you?",
+  "from": 1
+ }
 }

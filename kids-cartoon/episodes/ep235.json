@@ -1,186 +1,205 @@
 {
-  "id": "ep235",
-  "title": "The Four Seasons",
-  "lesson": "Some places have four seasons: spring, summer, autumn and winter. Each one feels different!",
-  "scenes": [
+ "id": "ep235",
+ "title": "The Four Seasons",
+ "lesson": "Some places have four seasons: spring, summer, autumn and winter. Each one feels different!",
+ "scenes": [
+  {
+   "bg": "beach",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, In some places there are four seasons! In spring, flowers grow and birds sing.",
-      "props": [
-        "flowerGrow",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "flower",
-              "word": "flowers"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "hat": true
-        }
-      ],
-      "text": "In summer, it's hot and sunny. Time for the beach!",
-      "props": [
-        "hotSun",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "sunny"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "In autumn, the leaves turn orange and red, and fall from the trees.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "leaf",
-              "word": "leaves"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised"
-        }
-      ],
-      "text": "In winter, it's cold, and sometimes white snow falls from the sky!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "snowflake",
-              "word": "snow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, Here it's warm all year, with sunny days and rainy days!",
-      "props": [
-        "rainbow",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Some places have four seasons: spring, summer, autumn and winter. Each one feels different!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "flower",
-              "word": "spring"
-            },
-            {
-              "icon": "sun",
-              "word": "summer"
-            },
-            {
-              "icon": "leaf",
-              "word": "autumn"
-            },
-            {
-              "icon": "snowflake",
-              "word": "winter"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "hat": true
     }
-  ]
+   ],
+   "props": [
+    "hotSun"
+   ],
+   "text": "Hot summer, cold winter! What season is it? The Four Seasons for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, In some places there are four seasons! In spring, flowers grow and birds sing.",
+   "props": [
+    "flowerGrow",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "flower",
+       "word": "flowers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "hat": true
+    }
+   ],
+   "text": "In summer, it's hot and sunny. Time for the beach!",
+   "props": [
+    "hotSun",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "sunny"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "In autumn, the leaves turn orange and red, and fall from the trees.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "leaf",
+       "word": "leaves"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
+    }
+   ],
+   "text": "In winter, it's cold, and sometimes white snow falls from the sky!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "snowflake",
+       "word": "snow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, Here it's warm all year, with sunny days and rainy days!",
+   "props": [
+    "rainbow",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Some places have four seasons: spring, summer, autumn and winter. Each one feels different!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "flower",
+       "word": "spring"
+      },
+      {
+       "icon": "sun",
+       "word": "summer"
+      },
+      {
+       "icon": "leaf",
+       "word": "autumn"
+      },
+      {
+       "icon": "snowflake",
+       "word": "winter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Hot summer, cold winter! What season is it?",
+  "from": 1
+ }
 }

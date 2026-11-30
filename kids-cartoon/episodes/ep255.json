@@ -1,163 +1,185 @@
 {
-  "id": "ep255",
-  "title": "Video Call With Grandma",
-  "lesson": "When family lives far away, a phone call or video call helps us stay close.",
-  "scenes": [
+ "id": "ep255",
+ "title": "Video Call With Grandma",
+ "lesson": "When family lives far away, a phone call or video call helps us stay close.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko missed Grandma. She lived far away, across the sea."
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.75,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, Let's call her on video! Then you can see each other.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "phone",
-              "word": "video"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave",
-          "speaking": true
-        }
-      ],
-      "text": "Ring, ring! There was Grandma on the screen. Hello, Grandma!",
-      "props": [
-        "tablet"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko showed Grandma his new drawing, and sang her his favourite song.",
-      "props": [
-        "crayons",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "music",
-              "word": "song"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.75,
-          "mood": "happy"
-        }
-      ],
-      "text": "Grandma blew a kiss through the screen. Poko felt close to her, even far away.",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When family lives far away, a phone call or video call helps us stay close.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "phone",
-              "word": "call"
-            },
-            {
-              "icon": "heart",
-              "word": "close"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Poko misses Grandma! Can he see her? Video Call With Grandma!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko missed Grandma. She lived far away, across the sea."
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, Let's call her on video! Then you can see each other.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "word": "video"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave",
+     "speaking": true
+    }
+   ],
+   "text": "Ring, ring! There was Grandma on the screen. Hello, Grandma!",
+   "props": [
+    "tablet"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko showed Grandma his new drawing, and sang her his favourite song.",
+   "props": [
+    "crayons",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "music",
+       "word": "song"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "text": "Grandma blew a kiss through the screen. Poko felt close to her, even far away.",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When family lives far away, a phone call or video call helps us stay close.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "phone",
+       "word": "call"
+      },
+      {
+       "icon": "heart",
+       "word": "close"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko misses Grandma! Can he see her?",
+  "from": 1
+ }
 }

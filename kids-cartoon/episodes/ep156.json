@@ -1,186 +1,209 @@
 {
-  "id": "ep156",
-  "title": "Up, Down, In and Out",
-  "lesson": "Up and down, in and out! Can you find them all around you?",
-  "scenes": [
+ "id": "ep156",
+ "title": "Up, Down, In and Out",
+ "lesson": "Up and down, in and out! Can you find them all around you?",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's play a game of words with Poko!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.3,
-          "action": "fly"
-        }
-      ],
-      "text": "Tiki flies up, up, up! Then Tiki flies down, down, down!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "up"
-            },
-            {
-              "icon": "down",
-              "word": "down"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom2",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko puts the teddy in the toy box. In! Then he takes it out. Out!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "toyBox",
-              "word": "toy"
-            },
-            {
-              "icon": "heart",
-              "word": "out"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko goes in through the door. And then out to the garden!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "door",
-              "word": "door"
-            },
-            {
-              "icon": "tree",
-              "word": "garden"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Up, down, in, out! You are so clever!",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Up and down, in and out! Can you find them all around you?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "up",
-              "word": "Up"
-            },
-            {
-              "icon": "down",
-              "word": "down"
-            },
-            {
-              "icon": "toyBox",
-              "word": "in"
-            },
-            {
-              "icon": "door",
-              "word": "out"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.3,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Tiki flies up, up, up! Then down, down! Position Words for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's play a game of words with Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.3,
+     "action": "fly"
+    }
+   ],
+   "text": "Tiki flies up, up, up! Then Tiki flies down, down, down!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "up"
+      },
+      {
+       "icon": "down",
+       "word": "down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko puts the teddy in the toy box. In! Then he takes it out. Out!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toyBox",
+       "word": "toy"
+      },
+      {
+       "icon": "heart",
+       "word": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko goes in through the door. And then out to the garden!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "door",
+       "word": "door"
+      },
+      {
+       "icon": "tree",
+       "word": "garden"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Up, down, in, out! You are so clever!",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Up and down, in and out! Can you find them all around you?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "up",
+       "word": "Up"
+      },
+      {
+       "icon": "down",
+       "word": "down"
+      },
+      {
+       "icon": "toyBox",
+       "word": "in"
+      },
+      {
+       "icon": "door",
+       "word": "out"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Tiki flies up, up, up! Then down, down!",
+  "from": 1
+ }
 }

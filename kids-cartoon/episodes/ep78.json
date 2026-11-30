@@ -1,178 +1,194 @@
 {
-  "id": "ep78",
-  "title": "Name Your Feelings",
-  "lesson": "All feelings are okay. Name your feeling, and tell someone you trust.",
-  "scenes": [
+ "id": "ep78",
+ "title": "Name Your Feelings",
+ "lesson": "All feelings are okay. Name your feeling, and tell someone you trust.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Today Poko and Tiki are learning about feelings. Let's name them together!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "When Poko plays with friends, he smiles. He feels happy!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceHappy",
-              "word": "happy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "sad"
-        }
-      ],
-      "text": "When Poko's ice cream falls down, he feels sad.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceSad",
-              "word": "sad"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave"
-        }
-      ],
-      "text": "When someone takes his toy, Poko feels angry. Grr!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceAngry",
-              "word": "angry"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised"
-        }
-      ],
-      "text": "When thunder goes boom, Poko feels scared. Happy, sad, angry, scared!",
-      "props": [
-        "lightning",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceHappy",
-              "word": "Happy"
-            },
-            {
-              "icon": "faceSad",
-              "word": "sad"
-            },
-            {
-              "icon": "faceAngry",
-              "word": "angry"
-            },
-            {
-              "icon": "faceScared",
-              "word": "scared"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. All feelings are okay. Name your feeling, and tell someone you trust.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "feelings"
-            },
-            {
-              "icon": "speech",
-              "word": "tell"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Happy, sad, angry, scared! How does Poko feel? Name Your Feelings!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Today Poko and Tiki are learning about feelings. Let's name them together!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "When Poko plays with friends, he smiles. He feels happy!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceHappy",
+       "word": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "text": "When Poko's ice cream falls down, he feels sad.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceSad",
+       "word": "sad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave"
+    }
+   ],
+   "text": "When someone takes his toy, Poko feels angry. Grr!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceAngry",
+       "word": "angry"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
+    }
+   ],
+   "text": "When thunder goes boom, Poko feels scared. Happy, sad, angry, scared!",
+   "props": [
+    "lightning",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceHappy",
+       "word": "Happy"
+      },
+      {
+       "icon": "faceSad",
+       "word": "sad"
+      },
+      {
+       "icon": "faceAngry",
+       "word": "angry"
+      },
+      {
+       "icon": "faceScared",
+       "word": "scared"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. All feelings are okay. Name your feeling, and tell someone you trust.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "feelings"
+      },
+      {
+       "icon": "speech",
+       "word": "tell"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Happy, sad, angry, scared! How does Poko feel?",
+  "from": 2
+ }
 }

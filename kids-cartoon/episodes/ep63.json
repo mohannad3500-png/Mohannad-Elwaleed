@@ -1,190 +1,207 @@
 {
-  "id": "ep63",
-  "title": "Learn Shapes With Poko!",
-  "lesson": "Learn your shapes: circle, square, triangle, star and heart!",
-  "scenes": [
+ "id": "ep63",
+ "title": "Learn Shapes With Poko!",
+ "lesson": "Learn your shapes: circle, square, triangle, star and heart!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Today Poko and Tiki are looking for shapes. Let's find them together!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "Poko saw the round sun. This is a circle. Circle!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "shapeCircle",
-              "word": "circle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko looked at the window. It has four sides. This is a square. Square!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "shapeSquare",
-              "word": "square"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.4,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki held up a slice of cake. Three sides! This is a triangle. Triangle!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "shapeTriangle",
-              "word": "triangle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "At night, Poko saw the stars. Five points! Star! And Mama gave him a hug. Heart!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "star",
-              "word": "Star"
-            },
-            {
-              "icon": "heart",
-              "word": "Heart"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Circle, square, triangle, star, and heart! Well done, friends!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "shapeCircle",
-              "word": "Circle"
-            },
-            {
-              "icon": "shapeSquare",
-              "word": "square"
-            },
-            {
-              "icon": "shapeTriangle",
-              "word": "triangle"
-            },
-            {
-              "icon": "star",
-              "word": "star"
-            },
-            {
-              "icon": "heart",
-              "word": "heart"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "The sun is a circle! What other shapes can you find? Learn Shapes With Poko!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Today Poko and Tiki are looking for shapes. Let's find them together!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "Poko saw the round sun. This is a circle. Circle!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeCircle",
+       "word": "circle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko looked at the window. It has four sides. This is a square. Square!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeSquare",
+       "word": "square"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.4,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki held up a slice of cake. Three sides! This is a triangle. Triangle!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeTriangle",
+       "word": "triangle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "At night, Poko saw the stars. Five points! Star! And Mama gave him a hug. Heart!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "Star"
+      },
+      {
+       "icon": "heart",
+       "word": "Heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Circle, square, triangle, star, and heart! Well done, friends!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeCircle",
+       "word": "Circle"
+      },
+      {
+       "icon": "shapeSquare",
+       "word": "square"
+      },
+      {
+       "icon": "shapeTriangle",
+       "word": "triangle"
+      },
+      {
+       "icon": "star",
+       "word": "star"
+      },
+      {
+       "icon": "heart",
+       "word": "heart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "The sun is a circle! What other shapes can you find?",
+  "from": 1
+ }
 }

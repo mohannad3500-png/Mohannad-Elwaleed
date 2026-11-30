@@ -1,177 +1,202 @@
 {
-  "id": "ep62",
-  "title": "Waiting Patiently",
-  "lesson": "Waiting can be hard, but being patient makes good things even better.",
-  "scenes": [
+ "id": "ep62",
+ "title": "Waiting Patiently",
+ "lesson": "Waiting can be hard, but being patient makes good things even better.",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.65,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Mama put yummy cookies in the oven.",
-      "props": [
-        "cookies"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
     },
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, Are they ready yet? I want one now! Mama said, Not yet. We need to wait.",
-      "props": [
-        "clock"
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Waiting is hard. But we can do something fun while we wait!",
-      "props": [
-        "clock"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.4,
-          "action": "fly"
-        }
-      ],
-      "text": "So Poko and Tiki sang a song, and drew a picture, and counted to ten.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "music",
-              "word": "song"
-            },
-            {
-              "icon": "star",
-              "word": "picture"
-            },
-            {
-              "icon": "hand",
-              "word": "counted"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "mama",
-          "x": 0.65,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Ding! Mama said, The cookies are ready. Thank you for being so patient!",
-      "props": [
-        "cookies",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Waiting can be hard, but being patient makes good things even better.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "clock2",
-              "word": "Waiting"
-            },
-            {
-              "icon": "heart",
-              "word": "patient"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "clock"
+   ],
+   "text": "Waiting is SO hard for Poko! Waiting Patiently!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Mama put yummy cookies in the oven.",
+   "props": [
+    "cookies"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, Are they ready yet? I want one now! Mama said, Not yet. We need to wait.",
+   "props": [
+    "clock"
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Waiting is hard. But we can do something fun while we wait!",
+   "props": [
+    "clock"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.4,
+     "action": "fly"
+    }
+   ],
+   "text": "So Poko and Tiki sang a song, and drew a picture, and counted to ten.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "music",
+       "word": "song"
+      },
+      {
+       "icon": "star",
+       "word": "picture"
+      },
+      {
+       "icon": "hand",
+       "word": "counted"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Ding! Mama said, The cookies are ready. Thank you for being so patient!",
+   "props": [
+    "cookies",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Waiting can be hard, but being patient makes good things even better.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "clock2",
+       "word": "Waiting"
+      },
+      {
+       "icon": "heart",
+       "word": "patient"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Waiting is SO hard for Poko!",
+  "from": 2
+ }
 }

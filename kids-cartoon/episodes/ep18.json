@@ -1,183 +1,202 @@
 {
-  "id": "ep18",
-  "title": "Poko and the Thunderstorm",
-  "lesson": "In a storm, stay inside, away from windows, and stay close to a grown-up.",
-  "scenes": [
+ "id": "ep18",
+ "title": "Poko and the Thunderstorm",
+ "lesson": "In a storm, stay inside, away from windows, and stay close to a grown-up.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko was playing outside when the sky turned dark and grey.",
-      "props": [
-        "clouds"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised"
-        }
-      ],
-      "text": "Rumble, rumble! Boom! Thunder! Flash! Lightning! A big storm was coming.",
-      "props": [
-        "rain",
-        "lightning"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Poko, when you hear thunder, go inside right away!",
-      "props": [
-        "rain",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "house",
-              "word": "inside"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.65
-        }
-      ],
-      "text": "Poko ran inside to Mama. The rain went pitter, patter on the window.",
-      "props": [
-        "windowRain"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        },
-        {
-          "who": "mama",
-          "x": 0.65,
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, Let's stay away from the windows, and sit together on the sofa until the storm passes.",
-      "props": [
-        "windowRain"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.65
-        }
-      ],
-      "text": "They read a book and sang songs. Soon the rain stopped, and a rainbow came out!",
-      "props": [
-        "rainbow"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When there is thunder, go inside, stay away from windows, and stay close to a grown-up.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "house",
-              "word": "inside"
-            },
-            {
-              "icon": "window",
-              "word": "windows"
-            },
-            {
-              "icon": "hand",
-              "word": "close"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
     }
-  ]
+   ],
+   "props": [
+    "rain",
+    "lightning"
+   ],
+   "text": "Boom! A big thunderstorm is coming! Thunderstorm Safety for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko was playing outside when the sky turned dark and grey.",
+   "props": [
+    "clouds"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
+    }
+   ],
+   "text": "Rumble, rumble! Boom! Thunder! Flash! Lightning! A big storm was coming.",
+   "props": [
+    "rain",
+    "lightning"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Poko, when you hear thunder, go inside right away!",
+   "props": [
+    "rain",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "word": "inside"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.65
+    }
+   ],
+   "text": "Poko ran inside to Mama. The rain went pitter, patter on the window.",
+   "props": [
+    "windowRain"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, Let's stay away from the windows, and sit together on the sofa until the storm passes.",
+   "props": [
+    "windowRain"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.65
+    }
+   ],
+   "text": "They read a book and sang songs. Soon the rain stopped, and a rainbow came out!",
+   "props": [
+    "rainbow"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When there is thunder, go inside, stay away from windows, and stay close to a grown-up.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "word": "inside"
+      },
+      {
+       "icon": "window",
+       "word": "windows"
+      },
+      {
+       "icon": "hand",
+       "word": "close"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Boom! A big thunderstorm is coming!",
+  "from": 1
+ }
 }

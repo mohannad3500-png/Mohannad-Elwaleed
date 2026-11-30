@@ -1,160 +1,184 @@
 {
-  "id": "ep248",
-  "title": "The Rubbish Collectors",
-  "lesson": "Rubbish collectors keep our streets clean. We can help by putting rubbish in the right bin.",
-  "scenes": [
+ "id": "ep248",
+ "title": "The Rubbish Collectors",
+ "lesson": "Rubbish collectors keep our streets clean. We can help by putting rubbish in the right bin.",
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Rumble, rumble! The big rubbish truck came down the street!",
-      "props": [
-        "bins"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
     },
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Kai the collector emptied the bins into the truck. We take the rubbish away, to keep the town clean!",
-      "props": [
-        "bins"
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "Poko asked, How can I help? Kai said, Put rubbish in the bin, and bottles and paper in the recycling bin!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "recycle",
-              "word": "recycling"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        }
-      ],
-      "text": "At home, Poko sorted the rubbish. Paper here. Bottles there. Food waste in the green bin!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bin",
-              "word": "bin"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "wave",
-          "speaking": true
-        }
-      ],
-      "text": "Next week, Poko waved at the truck. Thank you for keeping our street clean!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Rubbish collectors keep our streets clean. We can help by putting rubbish in the right bin.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bin",
-              "word": "bin"
-            },
-            {
-              "icon": "recycle",
-              "word": "clean"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "bins"
+   ],
+   "text": "Who takes our rubbish away? Rubbish Collectors for Kids!"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Rumble, rumble! The big rubbish truck came down the street!",
+   "props": [
+    "bins"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Kai the collector emptied the bins into the truck. We take the rubbish away, to keep the town clean!",
+   "props": [
+    "bins"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "Poko asked, How can I help? Kai said, Put rubbish in the bin, and bottles and paper in the recycling bin!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "recycle",
+       "word": "recycling"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    }
+   ],
+   "text": "At home, Poko sorted the rubbish. Paper here. Bottles there. Food waste in the green bin!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bin",
+       "word": "bin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "wave",
+     "speaking": true
+    }
+   ],
+   "text": "Next week, Poko waved at the truck. Thank you for keeping our street clean!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Rubbish collectors keep our streets clean. We can help by putting rubbish in the right bin.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bin",
+       "word": "bin"
+      },
+      {
+       "icon": "recycle",
+       "word": "clean"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Who takes our rubbish away?",
+  "from": 1
+ }
 }

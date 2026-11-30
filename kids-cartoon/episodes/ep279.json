@@ -1,167 +1,189 @@
 {
-  "id": "ep279",
-  "title": "Orangutan Friends",
-  "lesson": "Orangutans live in the rainforest. When we protect the forest, we protect them too!",
-  "scenes": [
+ "id": "ep279",
+ "title": "Orangutan Friends",
+ "lesson": "Orangutans live in the rainforest. When we protect the forest, we protect them too!",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Ranger Rosa took Poko to see the orangutans. They are red and hairy, with long arms!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "A baby orangutan held on tight to its mother, high up in the trees.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "trees"
-            },
-            {
-              "icon": "hug",
-              "word": "held"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Rosa said, Orangutans eat fruit, and build a new bed of leaves every night!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "banana",
-              "word": "fruit"
-            },
-            {
-              "icon": "leaf",
-              "word": "leaves"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        }
-      ],
-      "text": "Poko asked, How can I help them? Rosa said, By protecting the forest where they live."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "wave",
-          "speaking": true
-        }
-      ],
-      "text": "Poko waved goodbye. Bye, orangutans! I'll help protect your home!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Orangutans live in the rainforest. When we protect the forest, we protect them too!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "forest"
-            },
-            {
-              "icon": "heart",
-              "word": "protect"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "A baby orangutan high in the trees! Orangutans for Kids!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Ranger Rosa took Poko to see the orangutans. They are red and hairy, with long arms!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "A baby orangutan held on tight to its mother, high up in the trees.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "trees"
+      },
+      {
+       "icon": "hug",
+       "word": "held"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Rosa said, Orangutans eat fruit, and build a new bed of leaves every night!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "banana",
+       "word": "fruit"
+      },
+      {
+       "icon": "leaf",
+       "word": "leaves"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    }
+   ],
+   "text": "Poko asked, How can I help them? Rosa said, By protecting the forest where they live."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "wave",
+     "speaking": true
+    }
+   ],
+   "text": "Poko waved goodbye. Bye, orangutans! I'll help protect your home!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Orangutans live in the rainforest. When we protect the forest, we protect them too!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "forest"
+      },
+      {
+       "icon": "heart",
+       "word": "protect"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "A baby orangutan high in the trees!",
+  "from": 1
+ }
 }

@@ -1,187 +1,210 @@
 {
-  "id": "ep251",
-  "title": "Hari Raya With Friends",
-  "lesson": "At Hari Raya, families say sorry, forgive each other, and share food with friends.",
-  "scenes": [
+ "id": "ep251",
+ "title": "Hari Raya With Friends",
+ "lesson": "At Hari Raya, families say sorry, forgive each other, and share food with friends.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Lulu invited Poko to her Hari Raya open house! Selamat Hari Raya, Poko!",
-      "props": [
-        "fireworks"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "The house was full of lights, and the table was full of yummy food.",
-      "props": [
-        "table",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "plate",
-              "word": "food"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Lulu said, At Hari Raya, we say sorry for any mistakes, and we forgive each other.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "forgive"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "lulu",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko said, Sorry I took your crayon last week, Lulu. Lulu hugged him. I forgive you!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hug",
-              "word": "hugged"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "grandma",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "Everyone ate and laughed together. What a happy day!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. At Hari Raya, families say sorry, forgive each other, and share food with friends.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "forgive"
-            },
-            {
-              "icon": "plate",
-              "word": "food"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "table"
+   ],
+   "text": "The house is full of lights and yummy food! Hari Raya Open House!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Lulu invited Poko to her Hari Raya open house! Selamat Hari Raya, Poko!",
+   "props": [
+    "fireworks"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "The house was full of lights, and the table was full of yummy food.",
+   "props": [
+    "table",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plate",
+       "word": "food"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Lulu said, At Hari Raya, we say sorry for any mistakes, and we forgive each other.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "forgive"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko said, Sorry I took your crayon last week, Lulu. Lulu hugged him. I forgive you!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hug",
+       "word": "hugged"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "Everyone ate and laughed together. What a happy day!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. At Hari Raya, families say sorry, forgive each other, and share food with friends.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "forgive"
+      },
+      {
+       "icon": "plate",
+       "word": "food"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "The house is full of lights and yummy food!",
+  "from": 1
+ }
 }

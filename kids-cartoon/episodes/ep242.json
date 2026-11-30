@@ -1,173 +1,198 @@
 {
-  "id": "ep242",
-  "title": "Thank You, Police Officers",
-  "lesson": "Police officers help keep everyone safe. If you are lost or need help, you can ask a police officer.",
-  "scenes": [
+ "id": "ep242",
+ "title": "Thank You, Police Officers",
+ "lesson": "Police officers help keep everyone safe. If you are lost or need help, you can ask a police officer.",
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko saw a police officer helping children cross the busy road.",
-      "props": [
-        "trafficLight"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
     },
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy",
-          "helmet": true
-        }
-      ],
-      "text": "Poko asked, What do police officers do? Officer Kai smiled. We help keep everyone safe!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "helperHat",
-              "word": "police"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy",
-          "helmet": true,
-          "speaking": true
-        }
-      ],
-      "text": "We help people who are lost, and we make sure everyone follows the rules of the road.",
-      "props": [
-        "trafficLightGreen"
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.7,
-          "mood": "happy",
-          "helmet": true,
-          "speaking": true
-        }
-      ],
-      "text": "If you are ever lost, you can ask a police officer for help.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hand",
-              "word": "help"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "wave",
-          "speaking": true
-        }
-      ],
-      "text": "Poko said, Thank you for helping us, Officer Kai!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Police officers help keep everyone safe. If you are lost or need help, you can ask a police officer.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "helperHat",
-              "word": "Police"
-            },
-            {
-              "icon": "hand",
-              "word": "help"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "helmet": true,
+     "speaking": true
     }
-  ]
+   ],
+   "props": [
+    "trafficLightGreen"
+   ],
+   "text": "Who helps people who are lost? Police Officers for Kids!"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko saw a police officer helping children cross the busy road.",
+   "props": [
+    "trafficLight"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "helmet": true
+    }
+   ],
+   "text": "Poko asked, What do police officers do? Officer Kai smiled. We help keep everyone safe!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "helperHat",
+       "word": "police"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "helmet": true,
+     "speaking": true
+    }
+   ],
+   "text": "We help people who are lost, and we make sure everyone follows the rules of the road.",
+   "props": [
+    "trafficLightGreen"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.7,
+     "mood": "happy",
+     "helmet": true,
+     "speaking": true
+    }
+   ],
+   "text": "If you are ever lost, you can ask a police officer for help.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "help"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "wave",
+     "speaking": true
+    }
+   ],
+   "text": "Poko said, Thank you for helping us, Officer Kai!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Police officers help keep everyone safe. If you are lost or need help, you can ask a police officer.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "helperHat",
+       "word": "Police"
+      },
+      {
+       "icon": "hand",
+       "word": "help"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Who helps people who are lost?",
+  "from": 2
+ }
 }

@@ -1,191 +1,208 @@
 {
-  "id": "ep151",
-  "title": "A Healthy Plate",
-  "lesson": "A healthy plate has lots of colours. Fruit, vegetables, rice or bread, and protein. Yum!",
-  "scenes": [
+ "id": "ep151",
+ "title": "A Healthy Plate",
+ "lesson": "A healthy plate has lots of colours. Fruit, vegetables, rice or bread, and protein. Yum!",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
     {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's make a healthy plate with Poko!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "plate",
-              "word": "plate"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "First, lots of vegetables, like crunchy carrots and green broccoli!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "carrot",
-              "word": "carrots"
-            },
-            {
-              "icon": "broccoli",
-              "word": "broccoli"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Next, some fruit, like a sweet banana. Then rice or bread, for energy!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "banana",
-              "word": "banana"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "kitchen",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Add some protein, like an egg or fish, to help you grow strong. And a cup of milk!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "egg",
-              "word": "egg"
-            },
-            {
-              "icon": "fish",
-              "word": "fish"
-            },
-            {
-              "icon": "cup",
-              "word": "milk"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko's plate was full of colours. Mama said, What a rainbow plate! Let's eat!",
-      "props": [
-        "table"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. A healthy plate has lots of colours. Fruit, vegetables, rice or bread, and protein. Yum!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "apple",
-              "word": "Fruit"
-            },
-            {
-              "icon": "broccoli",
-              "word": "vegetables"
-            },
-            {
-              "icon": "plate",
-              "word": "plate"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "What goes on a healthy plate? A Healthy Plate for Kids!"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's make a healthy plate with Poko!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plate",
+       "word": "plate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "First, lots of vegetables, like crunchy carrots and green broccoli!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "carrot",
+       "word": "carrots"
+      },
+      {
+       "icon": "broccoli",
+       "word": "broccoli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Next, some fruit, like a sweet banana. Then rice or bread, for energy!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "banana",
+       "word": "banana"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Add some protein, like an egg or fish, to help you grow strong. And a cup of milk!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "egg",
+       "word": "egg"
+      },
+      {
+       "icon": "fish",
+       "word": "fish"
+      },
+      {
+       "icon": "cup",
+       "word": "milk"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko's plate was full of colours. Mama said, What a rainbow plate! Let's eat!",
+   "props": [
+    "table"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. A healthy plate has lots of colours. Fruit, vegetables, rice or bread, and protein. Yum!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "apple",
+       "word": "Fruit"
+      },
+      {
+       "icon": "broccoli",
+       "word": "vegetables"
+      },
+      {
+       "icon": "plate",
+       "word": "plate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "What goes on a healthy plate?",
+  "from": 1
+ }
 }

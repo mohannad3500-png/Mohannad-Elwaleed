@@ -1,190 +1,207 @@
 {
-  "id": "ep104",
-  "title": "Things That Go",
-  "lesson": "Let's say them again. Car, bus, train, plane and boat. Things that go!",
-  "scenes": [
+ "id": "ep104",
+ "title": "Things That Go",
+ "lesson": "Let's say them again. Car, bus, train, plane and boat. Things that go!",
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Hello friends! Let's look at things that go. Vroom, vroom!",
-      "props": [
-        "car"
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "A car drives on the road. Beep, beep! A big bus takes lots of people to school and work.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "carIcon",
-              "word": "car"
-            },
-            {
-              "icon": "bus",
-              "word": "bus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "A train goes on long tracks. Choo choo! A plane flies high in the sky. Zoom!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "train",
-              "word": "train"
-            },
-            {
-              "icon": "plane",
-              "word": "plane"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "beach",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "And a boat sails on the water. Splish, splash!",
-      "props": [
-        "waves",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "boat",
-              "word": "boat"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, I don't need any of those. I can fly with my wings! Which one would you ride?",
-      "props": [
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Let's say them again. Car, bus, train, plane and boat. Things that go!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "carIcon",
-              "word": "Car"
-            },
-            {
-              "icon": "bus",
-              "word": "bus"
-            },
-            {
-              "icon": "train",
-              "word": "train"
-            },
-            {
-              "icon": "plane",
-              "word": "plane"
-            },
-            {
-              "icon": "boat",
-              "word": "boat"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Beep, beep! What goes on the road? Things That Go!"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Hello friends! Let's look at things that go. Vroom, vroom!",
+   "props": [
+    "car"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "A car drives on the road. Beep, beep! A big bus takes lots of people to school and work.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "carIcon",
+       "word": "car"
+      },
+      {
+       "icon": "bus",
+       "word": "bus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "A train goes on long tracks. Choo choo! A plane flies high in the sky. Zoom!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "train",
+       "word": "train"
+      },
+      {
+       "icon": "plane",
+       "word": "plane"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "And a boat sails on the water. Splish, splash!",
+   "props": [
+    "waves",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "boat",
+       "word": "boat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, I don't need any of those. I can fly with my wings! Which one would you ride?",
+   "props": [
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Let's say them again. Car, bus, train, plane and boat. Things that go!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "carIcon",
+       "word": "Car"
+      },
+      {
+       "icon": "bus",
+       "word": "bus"
+      },
+      {
+       "icon": "train",
+       "word": "train"
+      },
+      {
+       "icon": "plane",
+       "word": "plane"
+      },
+      {
+       "icon": "boat",
+       "word": "boat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Beep, beep! What goes on the road?",
+  "from": 1
+ }
 }

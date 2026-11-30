@@ -1,199 +1,222 @@
 {
-  "id": "ep299",
-  "title": "Proud of Our Town",
-  "lesson": "When neighbours work together, our town becomes cleaner, safer and happier for everyone.",
-  "scenes": [
+ "id": "ep299",
+ "title": "Proud of Our Town",
+ "lesson": "When neighbours work together, our town becomes cleaner, safer and happier for everyone.",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "The park was full of litter, and the flowers were dry.",
-      "props": [
-        "litter"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
     },
     {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko said, Let's ask our friends and neighbours to help clean the park!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "friends"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.45,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.65,
-          "mood": "happy"
-        },
-        {
-          "who": "grandpa",
-          "x": 0.85,
-          "mood": "happy"
-        }
-      ],
-      "text": "On Saturday, everyone came! They picked up litter and watered the flowers.",
-      "props": [
-        "bins",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "flower",
-              "word": "flowers"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Ranger Rosa planted new trees, and the kids painted the benches.",
-      "props": [
-        "sprout",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tree",
-              "word": "trees"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "parkBusy",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "kai",
-          "x": 0.8,
-          "mood": "happy"
-        }
-      ],
-      "text": "The park was beautiful again! Poko said, Our town is the best!",
-      "props": [
-        "flowerGrow",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. When neighbours work together, our town becomes cleaner, safer and happier for everyone.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "together"
-            },
-            {
-              "icon": "house",
-              "word": "town"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [],
+   "text": "The park is full of rubbish! Our Clean, Happy Town!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "The park was full of litter, and the flowers were dry.",
+   "props": [
+    "litter"
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko said, Let's ask our friends and neighbours to help clean the park!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "friends"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "text": "On Saturday, everyone came! They picked up litter and watered the flowers.",
+   "props": [
+    "bins",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "flower",
+       "word": "flowers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Ranger Rosa planted new trees, and the kids painted the benches.",
+   "props": [
+    "sprout",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tree",
+       "word": "trees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "text": "The park was beautiful again! Poko said, Our town is the best!",
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. When neighbours work together, our town becomes cleaner, safer and happier for everyone.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "together"
+      },
+      {
+       "icon": "house",
+       "word": "town"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "The park is full of rubbish!",
+  "from": 1
+ }
 }

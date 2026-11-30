@@ -1,7 +1,7 @@
 import { Composition } from "remotion";
 import { IconSheet } from "./IconSheet";
 import { Episode, EpisodeScript, FPS, Timing } from "./Episode";
-import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, CompilationThumbX, Logo } from "./Branding";
+import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, CompilationThumbX, FaceThumb, CompilationThumbX, Logo } from "./Branding";
 import ep01 from "../episodes/ep01.json";
 import ep01Timing from "./episodes/ep01.timing.json";
 import ep02 from "../episodes/ep02.json";
@@ -977,6 +977,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb5" component={CompilationThumb5} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb6" component={CompilationThumb6} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb7" component={CompilationThumb7} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="FaceThumb" component={FaceThumb} defaultProps={{ words: "Safety\nStories!", mood: "surprised" as const, bg: "#FF6B6B" }} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* generated thumbs */}
     <Composition id="thumb8" component={CompilationThumbX} defaultProps={{"line1": "10 Feelings", "line2": "Stories", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb9" component={CompilationThumbX} defaultProps={{"line1": "10 Safety", "line2": "Rules", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
@@ -1004,16 +1005,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb28" component={CompilationThumbX} defaultProps={{"line1": "Nature", "line2": "Friends", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb29" component={CompilationThumbX} defaultProps={{"line1": "Kind", "line2": "Hearts", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb30" component={CompilationThumbX} defaultProps={{"line1": "300", "line2": "Stories!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix1" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix2" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Lessons!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix3" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "mama"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix4" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Fun!", "guest": "grandma"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix5" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix6" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Lessons!", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix7" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "grandpa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix8" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Fun!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix9" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
-    <Composition id="thumbmix10" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumbsongs2" component={CompilationThumbX} defaultProps={{"line1": "8 New", "line2": "Songs!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* end generated thumbs */}
   </>

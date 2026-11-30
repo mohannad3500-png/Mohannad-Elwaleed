@@ -1,179 +1,202 @@
 {
-  "id": "ep129",
-  "title": "The Night Sky",
-  "lesson": "At night, the moon and stars shine in the sky. Look up and make a wish!",
-  "scenes": [
+ "id": "ep129",
+ "title": "The Night Sky",
+ "lesson": "At night, the moon and stars shine in the sky. Look up and make a wish!",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko looked out of his window. Tiki, why is it dark at night?",
-      "props": [
-        "stars"
-      ]
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
     },
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, The Earth slowly turns around. When our side turns away from the sun, it gets dark. That's night!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "sun",
-              "word": "sun"
-            },
-            {
-              "icon": "moon",
-              "word": "night"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised",
-          "speaking": true
-        }
-      ],
-      "text": "Poko said, Look at the moon! It's so bright and round tonight!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "moon",
-              "word": "moon"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And the stars are giant suns, very, very far away. That's why they look so tiny!",
-      "props": [
-        "stars",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "star",
-              "word": "stars"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko made a wish on the brightest star, and snuggled into bed. Goodnight, moon. Goodnight, stars.",
-      "props": [
-        "nightlight"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. At night, the moon and stars shine in the sky. Look up and make a wish!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "moon",
-              "word": "moon"
-            },
-            {
-              "icon": "star",
-              "word": "stars"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Why does it get dark at night? The Night Sky for Kids!"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko looked out of his window. Tiki, why is it dark at night?",
+   "props": [
+    "stars"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, The Earth slowly turns around. When our side turns away from the sun, it gets dark. That's night!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "sun"
+      },
+      {
+       "icon": "moon",
+       "word": "night"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised",
+     "speaking": true
+    }
+   ],
+   "text": "Poko said, Look at the moon! It's so bright and round tonight!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "moon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And the stars are giant suns, very, very far away. That's why they look so tiny!",
+   "props": [
+    "stars",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "stars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko made a wish on the brightest star, and snuggled into bed. Goodnight, moon. Goodnight, stars.",
+   "props": [
+    "nightlight"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. At night, the moon and stars shine in the sky. Look up and make a wish!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "moon"
+      },
+      {
+       "icon": "star",
+       "word": "stars"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Why does it get dark at night?",
+  "from": 1
+ }
 }

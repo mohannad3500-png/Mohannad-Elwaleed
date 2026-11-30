@@ -1,186 +1,210 @@
 {
-  "id": "ep125",
-  "title": "Camping in the Garden",
-  "lesson": "Adventures can be close to home. Stay with your grown-up, and enjoy the night sky!",
-  "scenes": [
+ "id": "ep125",
+ "title": "Camping in the Garden",
+ "lesson": "Adventures can be close to home. Stay with your grown-up, and enjoy the night sky!",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Mama put up a tent in the garden. Tonight, they were going camping!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tent",
-              "word": "tent"
-            }
-          ]
-        }
-      ]
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
     },
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "When it got dark, Poko heard funny noises. Hoo, hoo! Crick, crick! Poko felt a little scared.",
-      "props": [
-        "stars"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama turned on a flashlight. That's just an owl, and the crickets singing. You're safe with me.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "flashlight",
-              "word": "flashlight"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Look up! Poko looked up and saw hundreds of twinkling stars, and a big round moon.",
-      "props": [
-        "stars",
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "star",
-              "word": "stars"
-            },
-            {
-              "icon": "moon",
-              "word": "moon"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Mama counted stars until Poko fell asleep, snug in his sleeping bag.",
-      "props": [
-        "stars"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Adventures can be close to home. Stay with your grown-up, and enjoy the night sky!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "tent",
-              "word": "Adventures"
-            },
-            {
-              "icon": "star",
-              "word": "sky"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [
+    "stars"
+   ],
+   "text": "Hoo, hoo! What's that noise in the dark garden? Camping in the Garden!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Mama put up a tent in the garden. Tonight, they were going camping!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tent",
+       "word": "tent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "When it got dark, Poko heard funny noises. Hoo, hoo! Crick, crick! Poko felt a little scared.",
+   "props": [
+    "stars"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama turned on a flashlight. That's just an owl, and the crickets singing. You're safe with me.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "flashlight",
+       "word": "flashlight"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Look up! Poko looked up and saw hundreds of twinkling stars, and a big round moon.",
+   "props": [
+    "stars",
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "star",
+       "word": "stars"
+      },
+      {
+       "icon": "moon",
+       "word": "moon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Mama counted stars until Poko fell asleep, snug in his sleeping bag.",
+   "props": [
+    "stars"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Adventures can be close to home. Stay with your grown-up, and enjoy the night sky!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "tent",
+       "word": "Adventures"
+      },
+      {
+       "icon": "star",
+       "word": "sky"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Hoo, hoo! What's that noise in the dark garden?",
+  "from": 1
+ }
 }

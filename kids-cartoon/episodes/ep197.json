@@ -1,169 +1,192 @@
 {
-  "id": "ep197",
-  "title": "Make a Toy From a Box",
-  "lesson": "Before you throw something away, think! Can you reuse it to make something new?",
-  "scenes": [
+ "id": "ep197",
+ "title": "Make a Toy From a Box",
+ "lesson": "Before you throw something away, think! Can you reuse it to make something new?",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Mama got a new fridge. It came in a giant cardboard box!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Mama was going to throw the box away. Tiki said, Wait! Could we reuse it?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "recycle",
-              "word": "reuse"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko said, Let's make a rocket ship! They cut a door, drew windows, and painted it red.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "rocket"
-            },
-            {
-              "icon": "window",
-              "word": "windows"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        }
-      ],
-      "text": "They added paper stars and a cardboard tube for the engine.",
-      "props": [
-        "paperStars"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        }
-      ],
-      "text": "Poko climbed inside. Three, two, one, blast off! Best toy ever!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "rocket",
-              "word": "blast"
-            }
-          ]
-        },
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Before you throw something away, think! Can you reuse it to make something new?",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "recycle",
-              "word": "reuse"
-            },
-            {
-              "icon": "star",
-              "word": "new"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
     }
-  ]
+   ],
+   "props": [],
+   "text": "Wait! Don't throw that box away! Make a Toy From a Box!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Mama got a new fridge. It came in a giant cardboard box!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Mama was going to throw the box away. Tiki said, Wait! Could we reuse it?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "recycle",
+       "word": "reuse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko said, Let's make a rocket ship! They cut a door, drew windows, and painted it red.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "rocket"
+      },
+      {
+       "icon": "window",
+       "word": "windows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    }
+   ],
+   "text": "They added paper stars and a cardboard tube for the engine.",
+   "props": [
+    "paperStars"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    }
+   ],
+   "text": "Poko climbed inside. Three, two, one, blast off! Best toy ever!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "rocket",
+       "word": "blast"
+      }
+     ]
+    },
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Before you throw something away, think! Can you reuse it to make something new?",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "recycle",
+       "word": "reuse"
+      },
+      {
+       "icon": "star",
+       "word": "new"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Wait! Don't throw that box away!",
+  "from": 1
+ }
 }

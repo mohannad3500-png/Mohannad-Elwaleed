@@ -1,187 +1,209 @@
 {
-  "id": "ep119",
-  "title": "Taking Care of a Pet",
-  "lesson": "Pets need food, water, love and gentle hands every day.",
-  "scenes": [
+ "id": "ep119",
+ "title": "Taking Care of a Pet",
+ "lesson": "Pets need food, water, love and gentle hands every day.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mimi",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Mimi the kitten came to stay with Poko for a whole week!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking",
-          "speaking": true
-        },
-        {
-          "who": "mimi",
-          "x": 0.7,
-          "mood": "sad"
-        }
-      ],
-      "text": "Poko said, Mimi looks sad. What does she need? Tiki said, Pets need food and water every day.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "water",
-              "word": "water"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mimi",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko filled Mimi's bowl with food and fresh water. Mimi ate it all up. Purr!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "plate",
-              "word": "bowl"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mimi",
-          "x": 0.7,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Mimi needs gentle hands too. Stroke her softly, from her head to her tail.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hand",
-              "word": "gentle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "mimi",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Every day, Poko fed Mimi, played with her, and gave her lots of love. Taking care of a pet is a big job!",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Pets need food, water, love and gentle hands every day.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "water",
-              "word": "water"
-            },
-            {
-              "icon": "heart",
-              "word": "love"
-            },
-            {
-              "icon": "hand",
-              "word": "gentle"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "sad"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Mimi looks sad! What does she need? Taking Care of a Pet!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Mimi the kitten came to stay with Poko for a whole week!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking",
+     "speaking": true
+    },
+    {
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "sad"
+    }
+   ],
+   "text": "Poko said, Mimi looks sad. What does she need? Tiki said, Pets need food and water every day.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "water",
+       "word": "water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko filled Mimi's bowl with food and fresh water. Mimi ate it all up. Purr!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "plate",
+       "word": "bowl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Mimi needs gentle hands too. Stroke her softly, from her head to her tail.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "gentle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "mimi",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Every day, Poko fed Mimi, played with her, and gave her lots of love. Taking care of a pet is a big job!",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Pets need food, water, love and gentle hands every day.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "water",
+       "word": "water"
+      },
+      {
+       "icon": "heart",
+       "word": "love"
+      },
+      {
+       "icon": "hand",
+       "word": "gentle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Mimi looks sad! What does she need?",
+  "from": 1
+ }
 }

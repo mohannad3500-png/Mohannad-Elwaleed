@@ -1,201 +1,222 @@
 {
-  "id": "ep20",
-  "title": "Poko Makes a New Friend",
-  "lesson": "Say hello, ask a new friend to play, and include everyone.",
-  "scenes": [
+ "id": "ep20",
+ "title": "Poko Makes a New Friend",
+ "lesson": "Say hello, ask a new friend to play, and include everyone.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.3,
-          "mood": "happy"
-        },
-        {
-          "who": "lulu",
-          "x": 0.55,
-          "mood": "happy"
-        },
-        {
-          "who": "bobo",
-          "x": 0.88,
-          "mood": "sad"
-        }
-      ],
-      "text": "Poko and Lulu were playing tag at the park. Under a tree, a new bear cub sat all alone."
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
     },
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "thinking"
-        },
-        {
-          "who": "bobo",
-          "x": 0.85,
-          "mood": "sad"
-        }
-      ],
-      "text": "He looked sad. Poko wondered, How would I feel if I had nobody to play with?"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "brave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.65,
-          "y": 0.5,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Poko, you can make a new friend! Just walk over and say hello.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "wave",
-              "word": "hello"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "toX": 0.6,
-          "mood": "happy",
-          "action": "walk",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.85,
-          "mood": "surprised"
-        }
-      ],
-      "text": "Poko said, Hi! My name is Poko. What's your name? The cub said, I'm Bobo. I just moved here."
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.6,
-          "mood": "happy",
-          "speaking": true
-        },
-        {
-          "who": "bobo",
-          "x": 0.85,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko said, Do you want to play tag with us, Bobo? Bobo smiled a big smile. Yes, please!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "friends",
-              "word": "play"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.25,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "lulu",
-          "x": 0.5,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.75,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "Now there were three friends playing together. Tag! You're it! Everybody was laughing.",
-      "props": [
-        "hearts"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Remember, friends. Say hello. Ask, do you want to play? Everyone feels happy when they are included.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "wave",
-              "word": "hello"
-            },
-            {
-              "icon": "friends",
-              "word": "play"
-            },
-            {
-              "icon": "heart",
-              "word": "happy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "bobo",
-          "x": 0.68,
-          "mood": "happy",
-          "action": "jump"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "bobo",
+     "x": 0.85,
+     "mood": "sad"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Somebody at the park has nobody to play with! Making a New Friend!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.88,
+     "mood": "sad"
+    }
+   ],
+   "text": "Poko and Lulu were playing tag at the park. Under a tree, a new bear cub sat all alone."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.85,
+     "mood": "sad"
+    }
+   ],
+   "text": "He looked sad. Poko wondered, How would I feel if I had nobody to play with?"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "y": 0.5,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Poko, you can make a new friend! Just walk over and say hello.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wave",
+       "word": "hello"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "toX": 0.6,
+     "mood": "happy",
+     "action": "walk",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "text": "Poko said, Hi! My name is Poko. What's your name? The cub said, I'm Bobo. I just moved here."
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.6,
+     "mood": "happy",
+     "speaking": true
+    },
+    {
+     "who": "bobo",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko said, Do you want to play tag with us, Bobo? Bobo smiled a big smile. Yes, please!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "friends",
+       "word": "play"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "Now there were three friends playing together. Tag! You're it! Everybody was laughing.",
+   "props": [
+    "hearts"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Remember, friends. Say hello. Ask, do you want to play? Everyone feels happy when they are included.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wave",
+       "word": "hello"
+      },
+      {
+       "icon": "friends",
+       "word": "play"
+      },
+      {
+       "icon": "heart",
+       "word": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "x": 0.68,
+     "mood": "happy",
+     "action": "jump"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Somebody at the park has nobody to play with!",
+  "from": 1
+ }
 }

@@ -1,182 +1,205 @@
 {
-  "id": "ep253",
-  "title": "Deepavali Lights",
-  "lesson": "Deepavali is the festival of lights. Light wins over dark, and kindness wins over unkindness.",
-  "scenes": [
+ "id": "ep253",
+ "title": "Deepavali Lights",
+ "lesson": "Deepavali is the festival of lights. Light wins over dark, and kindness wins over unkindness.",
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Rosa said, Poko, come and celebrate Deepavali with us! It's the festival of lights!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "candle",
-              "word": "lights"
-            }
-          ]
-        }
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
     },
     {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Rosa lit little oil lamps all around the house. They glowed so beautifully.",
-      "props": [
-        "stars"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Outside, they made a kolam picture on the floor with coloured rice. Red, yellow, green and blue!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "dotRed",
-              "word": "Red"
-            },
-            {
-              "icon": "dotYellow",
-              "word": "yellow"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "rosa",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Rosa said, The lights remind us that good and kindness always shine brightest.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "heart",
-              "word": "kindness"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "action": "jump",
-          "speaking": true
-        }
-      ],
-      "text": "They shared sweet treats. Poko said, Happy Deepavali, Rosa!",
-      "props": [
-        "fireworks",
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Deepavali is the festival of lights. Light wins over dark, and kindness wins over unkindness.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "candle",
-              "word": "lights"
-            },
-            {
-              "icon": "heart",
-              "word": "kindness"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "stars"
+   ],
+   "text": "Tiny lamps are glowing everywhere! Deepavali Festival of Lights!"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Rosa said, Poko, come and celebrate Deepavali with us! It's the festival of lights!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "candle",
+       "word": "lights"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Rosa lit little oil lamps all around the house. They glowed so beautifully.",
+   "props": [
+    "stars"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Outside, they made a kolam picture on the floor with coloured rice. Red, yellow, green and blue!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "dotRed",
+       "word": "Red"
+      },
+      {
+       "icon": "dotYellow",
+       "word": "yellow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "rosa",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Rosa said, The lights remind us that good and kindness always shine brightest.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "kindness"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "action": "jump",
+     "speaking": true
+    }
+   ],
+   "text": "They shared sweet treats. Poko said, Happy Deepavali, Rosa!",
+   "props": [
+    "fireworks",
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Deepavali is the festival of lights. Light wins over dark, and kindness wins over unkindness.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "candle",
+       "word": "lights"
+      },
+      {
+       "icon": "heart",
+       "word": "kindness"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Tiny lamps are glowing everywhere!",
+  "from": 1
+ }
 }

@@ -1,174 +1,190 @@
 {
-  "id": "ep213",
-  "title": "Bee Sting",
-  "lesson": "Stay calm around bees, don't swat them. If you get stung, tell a grown-up straight away.",
-  "scenes": [
+ "id": "ep213",
+ "title": "Bee Sting",
+ "lesson": "Stay calm around bees, don't swat them. If you get stung, tell a grown-up straight away.",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
     {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko was playing near the flowers. Buzz, buzz! A bee flew by.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bee",
-              "word": "bee"
-            },
-            {
-              "icon": "flower",
-              "word": "flowers"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        }
-      ],
-      "text": "Poko waved his arms to swat the bee. Ouch! The bee stung his hand!"
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "It hurts! Poko cried. Tiki said, Let's tell Mama right away.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "hand",
-              "word": "Mama"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama washed his hand and put on something cold. Next time, stay calm and walk away slowly. Bees only sting when they're scared.",
-      "props": [
-        "bubbles"
-      ]
-    },
-    {
-      "bg": "park",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Poko said, I'll be calm around bees. They're busy making honey!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bee",
-              "word": "bees"
-            }
-          ]
-        },
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Stay calm around bees, don't swat them. If you get stung, tell a grown-up straight away.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bee",
-              "word": "bees"
-            },
-            {
-              "icon": "hand",
-              "word": "grown"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
     }
-  ]
+   ],
+   "props": [],
+   "text": "Ouch! A bee stung Poko! What To Do If a Bee Stings!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko was playing near the flowers. Buzz, buzz! A bee flew by.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bee",
+       "word": "bee"
+      },
+      {
+       "icon": "flower",
+       "word": "flowers"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    }
+   ],
+   "text": "Poko waved his arms to swat the bee. Ouch! The bee stung his hand!"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "It hurts! Poko cried. Tiki said, Let's tell Mama right away.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "hand",
+       "word": "Mama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama washed his hand and put on something cold. Next time, stay calm and walk away slowly. Bees only sting when they're scared.",
+   "props": [
+    "bubbles"
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Poko said, I'll be calm around bees. They're busy making honey!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bee",
+       "word": "bees"
+      }
+     ]
+    },
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Stay calm around bees, don't swat them. If you get stung, tell a grown-up straight away.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bee",
+       "word": "bees"
+      },
+      {
+       "icon": "hand",
+       "word": "grown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Ouch! A bee stung Poko!",
+  "from": 1
+ }
 }

@@ -1,196 +1,221 @@
 {
-  "id": "ep90",
-  "title": "Hazy Day",
-  "lesson": "On a hazy day, stay indoors, keep windows closed, and wear a mask outside.",
-  "scenes": [
+ "id": "ep90",
+ "title": "Hazy Day",
+ "lesson": "On a hazy day, stay indoors, keep windows closed, and wear a mask outside.",
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "surprised"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "One morning, the sky looked grey and smoky. Poko could not see the sun.",
-      "props": [
-        "smoke"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
     },
     {
-      "bg": "street",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly"
-        }
-      ],
-      "text": "Poko coughed. The air smells funny, and my eyes feel itchy!",
-      "props": [
-        "smoke"
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, This is haze. The air is dirty today. Let's stay indoors and close the windows.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "house",
-              "word": "indoors"
-            },
-            {
-              "icon": "window",
-              "word": "windows"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "brave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.7,
-          "y": 0.45,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, And if you have to go outside, wear a mask, and drink lots of water!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "mask",
-              "word": "mask"
-            },
-            {
-              "icon": "water",
-              "word": "water"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "home",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "mama",
-          "x": 0.7,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko and Mama played games and read books inside, until the sky was blue again.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "book",
-              "word": "books"
-            }
-          ]
-        },
-        "sparkles"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. On a hazy day, stay indoors, keep windows closed, and wear a mask outside.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "house",
-              "word": "indoors"
-            },
-            {
-              "icon": "window",
-              "word": "windows"
-            },
-            {
-              "icon": "mask",
-              "word": "mask"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
     }
-  ]
+   ],
+   "props": [
+    "smoke"
+   ],
+   "text": "Cough, cough! The air smells funny today! Hazy Day Safety!"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "One morning, the sky looked grey and smoky. Poko could not see the sun.",
+   "props": [
+    "smoke"
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly"
+    }
+   ],
+   "text": "Poko coughed. The air smells funny, and my eyes feel itchy!",
+   "props": [
+    "smoke"
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, This is haze. The air is dirty today. Let's stay indoors and close the windows.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "word": "indoors"
+      },
+      {
+       "icon": "window",
+       "word": "windows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "y": 0.45,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, And if you have to go outside, wear a mask, and drink lots of water!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "mask",
+       "word": "mask"
+      },
+      {
+       "icon": "water",
+       "word": "water"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko and Mama played games and read books inside, until the sky was blue again.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "book",
+       "word": "books"
+      }
+     ]
+    },
+    "sparkles"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. On a hazy day, stay indoors, keep windows closed, and wear a mask outside.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "house",
+       "word": "indoors"
+      },
+      {
+       "icon": "window",
+       "word": "windows"
+      },
+      {
+       "icon": "mask",
+       "word": "mask"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Cough, cough! The air smells funny today!",
+  "from": 1
+ }
 }

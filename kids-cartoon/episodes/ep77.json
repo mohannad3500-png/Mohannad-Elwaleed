@@ -1,168 +1,192 @@
 {
-  "id": "ep77",
-  "title": "Bad Dreams",
-  "lesson": "Bad dreams are not real. Tell a grown-up, cuddle up, and think happy thoughts.",
-  "scenes": [
+ "id": "ep77",
+ "title": "Bad Dreams",
+ "lesson": "Bad dreams are not real. Tell a grown-up, cuddle up, and think happy thoughts.",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "surprised"
-        }
-      ],
-      "text": "In the middle of the night, Poko woke up. He had a bad dream about a big, scary monster!",
-      "props": [
-        "nightlight"
-      ]
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
     },
     {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "sad",
-          "speaking": true
-        },
-        {
-          "who": "mama",
-          "x": 0.68,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko called, Mama! Mama came in and sat on his bed. I had a scary dream.",
-      "props": [
-        "nightlight"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "thinking"
-        },
-        {
-          "who": "mama",
-          "x": 0.68,
-          "mood": "happy",
-          "speaking": true
-        }
-      ],
-      "text": "Mama said, Dreams are not real, Poko. You are safe in your bed, and I am close by.",
-      "props": [
-        "nightlight"
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.35,
-          "mood": "happy"
-        },
-        {
-          "who": "tiki",
-          "x": 0.65,
-          "y": 0.4,
-          "action": "fly",
-          "speaking": true
-        }
-      ],
-      "text": "Tiki said, Let's think of happy things! Ice cream, and the beach, and rainbows!",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "faceHappy",
-              "word": "happy"
-            },
-            {
-              "icon": "sun",
-              "word": "beach"
-            },
-            {
-              "icon": "star",
-              "word": "rainbows"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "bedroom",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy"
-        }
-      ],
-      "text": "Poko cuddled his teddy, thought happy thoughts, and fell fast asleep.",
-      "props": [
-        "teddy",
-        "stars"
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "wave"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.5,
-          "action": "fly"
-        }
-      ],
-      "text": "Remember, friends. Bad dreams are not real. Tell a grown-up, cuddle up, and think happy thoughts.",
-      "props": [
-        {
-          "kind": "icons",
-          "items": [
-            {
-              "icon": "bed",
-              "word": "dreams"
-            },
-            {
-              "icon": "speech",
-              "word": "Tell"
-            },
-            {
-              "icon": "faceHappy",
-              "word": "happy"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "bg": "sunset",
-      "cast": [
-        {
-          "who": "poko",
-          "x": 0.4,
-          "mood": "happy",
-          "action": "jump"
-        },
-        {
-          "who": "tiki",
-          "x": 0.68,
-          "y": 0.48,
-          "action": "fly"
-        }
-      ],
-      "text": "See you next time with Poko and Tiki. Bye bye!"
+     "who": "mama",
+     "x": 0.68,
+     "mood": "happy"
     }
-  ]
+   ],
+   "props": [
+    "nightlight"
+   ],
+   "text": "Poko woke up from a scary dream! Bad Dreams!"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "surprised"
+    }
+   ],
+   "text": "In the middle of the night, Poko woke up. He had a bad dream about a big, scary monster!",
+   "props": [
+    "nightlight"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad",
+     "speaking": true
+    },
+    {
+     "who": "mama",
+     "x": 0.68,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko called, Mama! Mama came in and sat on his bed. I had a scary dream.",
+   "props": [
+    "nightlight"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.68,
+     "mood": "happy",
+     "speaking": true
+    }
+   ],
+   "text": "Mama said, Dreams are not real, Poko. You are safe in your bed, and I am close by.",
+   "props": [
+    "nightlight"
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "y": 0.4,
+     "action": "fly",
+     "speaking": true
+    }
+   ],
+   "text": "Tiki said, Let's think of happy things! Ice cream, and the beach, and rainbows!",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceHappy",
+       "word": "happy"
+      },
+      {
+       "icon": "sun",
+       "word": "beach"
+      },
+      {
+       "icon": "star",
+       "word": "rainbows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "text": "Poko cuddled his teddy, thought happy thoughts, and fell fast asleep.",
+   "props": [
+    "teddy",
+    "stars"
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "wave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.5,
+     "action": "fly"
+    }
+   ],
+   "text": "Remember, friends. Bad dreams are not real. Tell a grown-up, cuddle up, and think happy thoughts.",
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bed",
+       "word": "dreams"
+      },
+      {
+       "icon": "speech",
+       "word": "Tell"
+      },
+      {
+       "icon": "faceHappy",
+       "word": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "x": 0.68,
+     "y": 0.48,
+     "action": "fly"
+    }
+   ],
+   "text": "See you next time with Poko and Tiki. Bye bye!"
+  }
+ ],
+ "hook": {
+  "text": "Poko woke up from a scary dream!",
+  "from": 1
+ }
 }
