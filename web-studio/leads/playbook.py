@@ -24,7 +24,7 @@ def main():
             'preview': SITE + '/preview/' + slug(name) + '/' if name in PREVIEWS else '',
             'maps': 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(name + ' ' + address),
             'presence': presence, 'dead': 'business.site' in link,
-            'lang': 'ar' if arabic_first(kind) else ('ms' if t == 'clinic' else 'en'),
+            'lang': 'ar' if arabic_first(kind) else ('ms' if t == 'clinic' or 'malay' in kind.lower() else 'en'),
             'prio': 'A' if sc >= 8 else ('B' if sc >= 4 else 'C'),
         })
     tpl = open(os.path.join(HERE, 'playbook_template.html'), encoding='utf-8').read()

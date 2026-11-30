@@ -54,7 +54,8 @@ def is_arab(kind):
 
 def arabic_first(kind):
     """Arab-run cuisines: Arabic message and Arabic-first preview. Turkish and Iranian get English."""
-    return any(w in kind.lower() for w in ('arab', 'syrian', 'egyptian'))
+    k = kind.lower()
+    return 'malay-run' not in k and any(w in k for w in ('arab', 'syrian', 'egyptian'))
 
 
 # ---------- preview pages ----------
