@@ -41,7 +41,7 @@ def zone(area):
 
 def main():
     rows = []
-    for lead in sorted(LEADS, key=lambda l: -score(l)):
+    for lead in sorted([l for l in LEADS if is_mobile(l[4])], key=lambda l: -score(l)):  # WhatsApp numbers only
         name, kind, area, address, phone, presence, link, ar_name = lead
         t = template_for(kind)
         sc = score(lead)

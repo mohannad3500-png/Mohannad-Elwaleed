@@ -249,7 +249,8 @@ def main():
     head = ['Priority', 'Business', 'Type', 'Area', 'Address', 'Phone', 'WhatsApp', 'Website now',
             'Preview site', 'Google Maps', 'Opening message', 'Status', 'Date contacted', 'Next step', 'Notes']
     ws.append(head)
-    rows = sorted(LEADS, key=lambda l: -score(l))
+    # WhatsApp numbers only (mobile, 601...). Landlines stay in leads_data.py for calls or walk-ins later.
+    rows = sorted([l for l in LEADS if is_mobile(l[4])], key=lambda l: -score(l))
     for i, lead in enumerate(rows, start=2):
         name, kind, area, address, phone, presence, link, ar_name = lead
         wa = 'https://wa.me/' + digits(phone) if is_mobile(phone) else 'Landline: call or visit'
