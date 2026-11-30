@@ -1,3 +1,5 @@
+import re
+
 """Cuisine profiles for preview sites, so each business sees a sample menu that fits its food.
 
 Each profile overrides the demo template's menu and a few text keys in all three languages.
@@ -178,3 +180,47 @@ def palette_css(prof):
     return ('<style>/* cuisine palette */:root{--night:%s;--night-2:%s;--brass:%s;--pom:%s;--accent:%s;--accent-ink:%s;--lattice:none}'
             '.hero::after{background:radial-gradient(ellipse at center,%s55,transparent 65%%)}header.top{background:var(--night)}</style>\n</head>') % (
         c['night'], c['night-2'], c['brass'], c['pom'], c['pom'], c['accent-ink'], c['pom'])
+
+
+# Hadrami / Yemeni restaurants keep the Arab design but get their own dishes.
+RESTAURANT['hadrami'] = {
+    'text': {
+        'eyebrow': {'en': 'Hadrami &amp; Yemeni kitchen · Jalan Ampang', 'ar': 'مطبخ حضرمي ويمني · جالان أمبانغ', 'ms': 'Masakan Hadhrami &amp; Yaman · Jalan Ampang'},
+        'h1': {'en': 'Mandi and haneeth, the Hadrami way.', 'ar': 'مندي وحنيذ على الأصول الحضرمية.', 'ms': 'Mandi dan haneeth, cara Hadhrami.'},
+        'lead': {'en': 'Lamb and chicken slow-cooked in the taboon, fahsa bubbling in stone pots, and Adeni tea to finish. Made for sharing with family and friends.',
+                 'ar': 'لحم ودجاج مطهو على مهل في التنور، وفحسة تغلي في الحجر، وشاي عدني في الختام. لنتشاركها مع الأهل والأصدقاء.',
+                 'ms': 'Kambing dan ayam dimasak perlahan dalam tanur, fahsa dalam periuk batu, dan teh Adeni sebagai penutup. Untuk dikongsi bersama keluarga dan rakan.'},
+    },
+    'courses': courses({'en': 'Mandi & madhbi', 'ar': 'مندي ومظبي', 'ms': 'Mandi & madhbi'}, {'en': 'Yemeni dishes', 'ar': 'أطباق يمنية', 'ms': 'Hidangan Yaman'},
+                       {'en': 'Sides & bread', 'ar': 'مقبلات وخبز', 'ms': 'Sampingan & roti'}, {'en': 'Sweets & tea', 'ar': 'حلويات وشاي', 'ms': 'Manisan & teh'}),
+    'menu': [
+        item('mandil', 'grill', 55, 'Lamb mandi', 'مندي لحم', 'Mandi kambing', 'Lamb slow-cooked in the taboon over smoked rice.', 'لحم مطهو على مهل في التنور على أرز مدخّن.', 'Kambing dimasak perlahan dalam tanur atas nasi salai.', ['sig']),
+        item('mandic', 'grill', 30, 'Chicken mandi', 'مندي دجاج', 'Mandi ayam', 'Half chicken, mandi rice, tomato sauce.', 'نصف دجاجة مع أرز المندي والدقّوس.', 'Separuh ayam, nasi mandi, sos tomato.'),
+        item('madhbi', 'grill', 58, 'Lamb madhbi', 'مظبي لحم', 'Madhbi kambing', 'Lamb grilled on hot stones.', 'لحم مشوي على الحجر الساخن.', 'Kambing dibakar atas batu panas.', ['sig']),
+        item('haneeth', 'main', 60, 'Haneeth', 'حنيذ', 'Haneeth', 'Slow-roasted lamb, tender to the bone.', 'لحم مشوي ببطء حتى يذوب من العظم.', 'Kambing dipanggang perlahan, lembut hingga ke tulang.'),
+        item('fahsa', 'main', 28, 'Fahsa', 'فحسة', 'Fahsa', 'Shredded lamb stew served bubbling in a stone pot.', 'مرق لحم مقطّع يُقدَّم يغلي في المقلى الحجري.', 'Gulai kambing dihidang mendidih dalam periuk batu.', ['hot']),
+        item('saltah', 'main', 22, 'Saltah', 'سلتة', 'Saltah', 'Yemeni stew topped with fenugreek froth.', 'مرق يمني بالحلبة المخفوقة.', 'Gulai Yaman dengan buih halba.'),
+        item('bread', 'mezze', 4, 'Tannour bread', 'خبز تنور', 'Roti tanur', 'Baked to order.', 'يُخبز عند الطلب.', 'Dibakar mengikut pesanan.', ['veg']),
+        item('sahawiq', 'mezze', 5, 'Sahawiq', 'سحاوق', 'Sahawiq', 'Fresh Yemeni chilli and tomato dip.', 'سحاوق طازج بالطماطم والفلفل.', 'Sambal Yaman segar dengan tomato dan cili.', ['hot', 'veg']),
+        item('masoub', 'sweet', 15, 'Masoub', 'معصوب', 'Masoub', 'Banana, bread, honey, cream and dates.', 'موز وخبز وعسل وقشطة وتمر.', 'Pisang, roti, madu, krim dan kurma.', ['veg']),
+        item('adeni', 'sweet', 4, 'Adeni tea', 'شاي عدني', 'Teh Adeni', 'Spiced milk tea.', 'شاي بالحليب والبهارات.', 'Teh susu berempah.'),
+    ],
+}
+_old_rp = restaurant_profile
+
+
+def restaurant_profile(kind):  # noqa: F811
+    return _old_rp(kind)
+
+
+def thai_or_malay_by_name(name, kind):  # noqa: F811
+    n = name.lower()
+    if any(w in n for w in ('hadram', 'hadhram', 'socotra', 'tareem', 'mukalla', 'bab al-mandab')) or re.search(r"\b(saba|sana'?a)\b", n):
+        return 'hadrami'
+    if any(w in n for w in ('thai', 'mookata', 'tom yam', 'tomyam')):
+        return 'thai'
+    if any(w in n for w in ('nasi', 'warung', 'kandar', 'lemak', 'kukus', 'roti john', 'patin')) and 'arab' not in n:
+        return 'malay'
+    if any(w in n for w in ('noodle', 'hokkien', 'mee', 'kopitiam', 'chicken rice')):
+        return 'chinese'
+    return restaurant_profile(kind)

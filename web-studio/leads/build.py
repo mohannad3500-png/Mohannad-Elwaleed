@@ -18,7 +18,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 import json
 
 from leads_data import LEADS, NEXT10, TOP10
-from profiles import CAFE_LOCAL, GENERIC_GROUP, GENERIC_REVIEWS, RESTAURANT, palette_css, thai_or_malay_by_name
+from profiles import CAFE_LOCAL, GENERIC_GROUP, GENERIC_REVIEWS, PALETTE, RESTAURANT, palette_css, thai_or_malay_by_name
 
 FIRST20 = TOP10 + NEXT10          # contacted first; ranked higher
 PREVIEWS = [l[0] for l in LEADS]  # every business gets a preview
@@ -130,7 +130,8 @@ def apply_profile(s, tpl, name, kind):
         for key, vals in {**P['text'], **GENERIC_REVIEWS, **GENERIC_GROUP}.items():
             s = set_key(s, key, vals)
         assert s.count('</head>') == 1
-        s = s.replace('</head>', palette_css(prof))
+        if prof in PALETTE:
+            s = s.replace('</head>', palette_css(prof))
     elif tpl == 'cafe':
         s, n = re.subn(r'\{id:"dalla".*?\},\n', json.dumps(CAFE_LOCAL['swap_item'], ensure_ascii=False) + ',\n', s, count=1)
         if n != 1:
