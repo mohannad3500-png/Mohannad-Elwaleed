@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Klinik Pergigian Ooi Dan Rakan-Rakan · Preview — Klinik Pergigian Ooi Dan Rakan-Rakan</title>
+<meta name="description" content="Demo clinic website: appointment picker, doctor filters (female, Arabic-speaking), payment checker, live hours. English, Arabic and Malay.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../shared/kit.css">
+<style>
+/* Layout: calm two-column hero with a live "today" card; booking is a three-step panel; everything else is quiet cards on a mist ground. */
+:root{
+  --ocean:#0b3a53; --ocean-2:#11506f; --mint:#d9f0e8; --mist:#f3f7f6; --coral:#c2412d; --sand:#f6efe4;
+  --bg:var(--mist); --surface:#fff; --ink:#0b2433; --muted:#4e6573; --line:#dbe6e5; --field:#fff;
+  --accent:var(--ocean); --accent-ink:#fff; --soft:var(--mint);
+  --font:"Figtree",system-ui,sans-serif; --font-display:"Fraunces",Georgia,serif; --font-ar:"IBM Plex Sans Arabic",system-ui,sans-serif;
+}
+h1,h2,h3{line-height:1.12;margin:0 0 .45em;letter-spacing:-.015em}
+h1,h2{font-family:var(--font-display);font-weight:600}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3{font-family:var(--font-ar);font-weight:700;letter-spacing:0;line-height:1.35}
+
+.topbar{background:var(--ocean);color:#cfe2ea;font-size:.88rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px;padding-block:8px}
+.topbar b{color:#fff;user-select:all}
+.topbar .em{color:#ffc2b6;font-weight:700}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:14px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto;min-width:0}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{display:block;font-size:1.08rem;line-height:1.2}
+.brand small{display:block;color:var(--muted);font-size:.75rem;font-weight:600}
+.nav .links{display:none;gap:22px}
+.nav .links a{text-decoration:none;font-weight:600;color:var(--muted)}
+.nav .links a:hover{color:var(--ink)}
+.nav .status,.book-top{display:none}
+@media (min-width:1060px){.nav .links{display:flex}.nav .status{display:inline-flex}.book-top{display:inline-flex;padding:10px 16px;border-radius:12px}}
+@media (max-width:420px){.brand small{display:none}}
+
+.hero{background:linear-gradient(180deg,#fff 0%,var(--mist) 100%)}
+.hero .wrap{display:grid;gap:34px;padding-block:52px 56px}
+@media (min-width:960px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:center;padding-block:76px}}
+.hero .wrap>*{min-width:0}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--mint);color:var(--ocean);font-weight:700;font-size:.85rem;padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(2.3rem,5.6vw,3.9rem);margin-top:18px;overflow-wrap:break-word}
+.hero p.lead{font-size:1.12rem;color:var(--muted);max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font-size:.92rem}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--ocean-2);flex:none}
+.today{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 24px 60px rgba(11,58,83,.10)}
+.today h2{font:700 1.15rem var(--font);margin:0 0 14px}
+html[dir="rtl"] .today h2{font-family:var(--font-ar)}
+.meter{display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:16px;background:var(--mint)}
+.meter b{font:600 2.3rem/1 var(--font-display);color:var(--ocean);font-variant-numeric:tabular-nums}
+.meter span{color:var(--ocean);font-weight:600}
+.bars{display:flex;align-items:end;gap:4px;height:46px;margin:16px 0 4px}
+.bars i{flex:1;border-radius:4px 4px 0 0;background:#c9dedd}
+.bars i.now{background:var(--ocean)}
+.bars-legend{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted)}
+.next{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.next small{display:block;color:var(--muted)}
+.next b{font-size:1.05rem}
+.sample{font-size:.75rem;color:var(--muted);margin-top:12px}
+
+section{padding-block:72px}
+.head{max-width:680px;margin-bottom:28px}
+.head h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}
+.head p{color:var(--muted);margin:0}
+
+.services{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.svc .ic{width:46px;height:46px;border-radius:14px;background:var(--mint);color:var(--ocean);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:1.1rem;margin:6px 0 0}
+.svc p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.svc .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.svc .fee{font-weight:800;font-variant-numeric:tabular-nums}
+.svc button{border:0;background:none;color:var(--ocean-2);font-weight:700;padding:6px 0;text-decoration:underline;text-underline-offset:3px}
+
+.docs{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));margin-top:18px}
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+.doc .av{grid-row:span 2;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1.05rem}
+.doc h3{font-size:1.05rem;margin:0}
+.doc .role{color:var(--muted);font-size:.88rem}
+.doc .meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.doc .meta span{font-size:.75rem;font-weight:700;background:var(--mist);border:1px solid var(--line);padding:3px 8px;border-radius:999px}
+.doc .days{grid-column:1/-1;color:var(--muted);font-size:.85rem;margin-top:4px}
+.empty{color:var(--muted);padding:16px 0}
+
+.book{background:var(--ocean);color:#e5f0f4}
+.book .head p{color:#b6d0dc}
+.book-grid{display:grid;gap:22px}
+@media (min-width:980px){.book-grid{grid-template-columns:1.3fr .7fr;align-items:start}}
+.book-grid>*{min-width:0}
+.panel{background:var(--surface);color:var(--ink);border-radius:24px;padding:24px}
+.step{display:grid;gap:10px;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.step h3{display:flex;align-items:center;gap:10px;font-size:1.05rem;margin:0}
+.step h3 span.n{width:26px;height:26px;border-radius:50%;background:var(--ocean);color:#fff;display:grid;place-items:center;font-size:.82rem;flex:none}
+.periods{display:grid;gap:10px}
+.periods .p small{display:block;color:var(--muted);font-weight:700;font-size:.78rem;margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em}
+html[dir="rtl"] .periods .p small{letter-spacing:0}
+.datechips button{display:grid;text-align:center;min-width:62px;padding:8px 10px;line-height:1.25}
+.datechips small{font-weight:600;opacity:.75;font-size:.75rem}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--muted)}
+.check input{margin-top:3px;width:18px;height:18px;accent-color:var(--ocean);flex:none}
+.privacy{font-size:.85rem;color:var(--muted);background:var(--mist);border-radius:12px;padding:10px 12px;margin-top:12px}
+.side{display:grid;gap:14px}
+.side .card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:20px}
+.side h3{font-size:1.05rem;color:#fff}
+.side select{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:#0e4562;color:#fff}
+.side .result{margin-top:12px;padding:12px 14px;border-radius:12px;background:rgba(217,240,232,.12);color:#e5f0f4;font-size:.93rem}
+.side ol{margin:0;padding-inline-start:20px;color:#b6d0dc}
+.side ol li{margin-bottom:6px}
+
+.info{display:grid;gap:16px}
+@media (min-width:900px){.info{grid-template-columns:1fr 1fr 1fr}}
+.info>*{min-width:0}
+.card2{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card2 h3{font-size:1.1rem}
+.emergency{background:#fff6f4;border-color:#f2c9c0}
+.emergency h3{color:var(--coral)}
+.emergency .num{font:600 2.6rem/1 var(--font-display);color:var(--coral);margin:6px 0 10px}
+.mapcard{display:grid;place-items:center;align-content:center;gap:8px;text-align:center;min-height:220px;border-radius:20px;text-decoration:none;color:#fff;padding:22px;background:
+  repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 1px,transparent 1px 36px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 36px),var(--ocean-2)}
+.mapcard svg{width:40px;height:40px;color:var(--mint)}
+
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);margin:10px 0 0}
+
+footer{background:#fff;border-top:1px solid var(--line);color:var(--muted);padding-block:30px 100px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<div class="ribbon"><span data-t="ribbon">Demo website · fictional clinic, not medical advice.</span> <a href="../../index.html" data-back data-t="all_demos">See all demos</a></div>
+<div class="topbar"><div class="wrap"><span><span data-t="call">Call</span> <bdi dir="ltr"><b>+60 18-293 2397</b></bdi></span><span class="em" data-t="emergency_top">Emergency? Call 999</span></div></div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0b3a53"/><path d="M20 30c-6-4-10-8-10-13a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 5-4 9-10 13z" fill="#d9f0e8"/><path d="M20 15v9M15.5 19.5h9" stroke="#0b3a53" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span><b data-t="brand">Klinik Pergigian Ooi Dan Rakan-Rakan</b><small data-t="brand_sub">General practice · Klang Bukit Tinggi</small></span>
+    </a>
+    <nav class="links" aria-label="Main"><a href="#services" data-t="nav_services">Services</a><a href="#doctors" data-t="nav_doctors">Doctors</a><a href="#visit" data-t="nav_visit">Hours</a><a href="#faq" data-t="nav_faq">FAQ</a></nav>
+    <span class="status" data-open-status><i></i><span data-open-text></span></span>
+    <div class="langs" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ms">BM</button><button type="button" data-set-lang="ar">عربي</button></div>
+    <a class="btn btn-primary book-top" href="#book" data-t="book">Book</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="pill" data-t="pill">Walk-ins welcome · appointments seen first</span>
+        <h1 data-t="h1">A family doctor who speaks your language.</h1>
+        <p class="lead" data-t="lead">Check-ups, children's vaccinations, health screening and medicals for students and workers. Doctors who speak English, Bahasa Melayu and Arabic, and a female doctor every evening.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#book" data-t="cta_book">Book an appointment</a>
+          <a class="btn" href="#services" data-t="cta_services">See services &amp; fees</a>
+        </div>
+        <div class="trust">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-t="trust1">Licence no. [client to add]</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-t="trust2">Insurance &amp; company panels</span></span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-t="trust3">Wheelchair access</span></span>
+        </div>
+      </div>
+      <aside class="today" aria-labelledby="today-h">
+        <h2 id="today-h" data-t="today_title">Right now at the clinic</h2>
+        <div class="meter"><b data-wait></b><span data-t="wait_label">minutes estimated wait for walk-ins</span></div>
+        <div class="bars" data-bars aria-hidden="true"></div>
+        <div class="bars-legend"><span data-t="bars_am">9 am</span><span data-t="bars_pm">9 pm</span></div>
+        <div class="next"><div><small data-t="next_label">Next free appointment</small><b data-next></b></div><a class="btn btn-primary" href="#book" style="padding:10px 16px" data-t="take_it">Book it</a></div>
+        <div class="sample" data-t="sample_note">Sample figures for the demo. A real site shows the clinic's own queue.</div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="head"><h2 data-t="svc_title">Services and fees</h2><p data-t="svc_sub">Fees are a guide and include the consultation. The doctor tells you the cost before any extra test or medicine.</p></div>
+      <div class="services" data-services></div>
+    </div>
+  </section>
+
+  <section id="doctors" style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><h2 data-t="doc_title">Our doctors</h2><p data-t="doc_sub">Filter by what matters to you. Profiles are placeholders; a real site shows each doctor's name, qualifications and MMC number with their permission.</p></div>
+      <div class="chips" data-chips id="doc-filter"></div>
+      <div class="docs" data-docs></div>
+    </div>
+  </section>
+
+  <section id="book" class="book">
+    <div class="wrap">
+      <div class="head"><h2 data-t="book_title">Book an appointment</h2><p data-t="book_sub">Three quick steps. We confirm on WhatsApp, usually within the hour.</p></div>
+      <div class="book-grid">
+        <form class="panel" data-wa-form="wa_title" id="book-form">
+          <div class="step">
+            <h3><span class="n">1</span><span data-t="s1">What do you need?</span></h3>
+            <div class="grid2">
+              <div class="field"><label for="a-service" data-t="f_service">Service</label><select id="a-service" data-label="f_service"></select></div>
+              <div class="field"><label for="a-doctor" data-t="f_doctor">Doctor</label><select id="a-doctor" data-label="f_doctor"></select></div>
+            </div>
+          </div>
+          <div class="step">
+            <h3><span class="n">2</span><span data-t="s2">Pick a time</span></h3>
+            <div class="chips datechips" data-chips data-label="f_day" id="a-day"></div>
+            <div class="periods" id="a-slots" data-chips data-label="f_time"></div>
+          </div>
+          <div class="step" style="border:0;margin:0;padding:0">
+            <h3><span class="n">3</span><span data-t="s3">Your details</span></h3>
+            <div class="grid2">
+              <div class="field"><label for="a-name" data-t="f_name">Patient's name</label><input id="a-name" required autocomplete="name" data-label="f_name"></div>
+              <div class="field"><label for="a-phone" data-t="f_phone">WhatsApp number</label><input id="a-phone" type="tel" dir="ltr" required autocomplete="tel" data-label="f_phone" placeholder="+60 …"></div>
+              <label class="check full"><input type="checkbox" required><span data-t="consent">I agree the clinic may contact me on WhatsApp about this appointment.</span></label>
+            </div>
+            <div class="privacy" data-t="privacy">Please don't write symptoms or medical details here. Tell the doctor in person. Your details are used only to arrange your visit (privacy notice: [client link]).</div>
+            <p style="margin:18px 0 0"><button class="btn btn-primary btn-block" type="submit" data-t="send">Request appointment on WhatsApp</button></p>
+            <div class="sent" data-sent hidden role="status"><span data-t="sent">WhatsApp is ready with your request. Press send there.</span><br></div>
+          </div>
+        </form>
+        <div class="side">
+          <div class="card">
+            <h3 data-t="pay_title">How will you pay?</h3>
+            <select id="pay" aria-label="Payment" data-pay></select>
+            <div class="result" data-pay-result></div>
+          </div>
+          <div class="card">
+            <h3 data-t="bring_title">Bring with you</h3>
+            <ol><li data-t="bring1">IC, MyKad or passport</li><li data-t="bring2">Insurance or panel card</li><li data-t="bring3">Child's health book (for vaccinations)</li><li data-t="bring4">Your current medicines</li></ol>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="head"><h2 data-t="visit_title">Hours &amp; location</h2></div>
+      <div class="info">
+        <div class="card2"><h3 data-t="hours_title">Opening hours</h3><table class="hours"><tbody data-hours></tbody></table><p style="margin-bottom:0"><span class="status" data-open-status><i></i><span data-open-text></span></span></p></div>
+        <div class="card2 emergency"><h3 data-t="em_title">In an emergency</h3><div class="num">999</div><p style="margin:0" data-t="em_body">Chest pain, difficulty breathing, serious injury or loss of consciousness: call 999 or go to the nearest hospital emergency department. Don't wait for an appointment.</p></div>
+        <a class="mapcard" href="https://www.google.com/maps/search/?api=1&query=Klinik+Pergigian+Ooi+Dan+Rakan-Rakan+25-1+Lorong+Batu+Nilam+3A%2C+41200" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <b data-t="map_cta">Open in Google Maps</b><span data-t="address">25-1 Lorong Batu Nilam 3A, 41200</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap" style="max-width:860px">
+      <div class="head"><h2 data-t="faq_title">Common questions</h2></div>
+      <details><summary data-t="q1">Can I walk in without an appointment?</summary><p data-t="a1">Yes. Patients with appointments are seen first, so check the estimated wait above before you come.</p></details>
+      <details><summary data-t="q2">Do you see international students?</summary><p data-t="a2">Yes. Bring your passport and student card, and your student insurance card if you have one. We can explain in Arabic, English or Malay.</p></details>
+      <details><summary data-t="q3">Can I see a female doctor?</summary><p data-t="a3">Yes. Choose "Female doctor" when you book, or ask at the counter. A female doctor is on duty Monday to Friday evenings.</p></details>
+      <details><summary data-t="q4">Can I get a medical certificate (MC)?</summary><p data-t="a4">The doctor decides after seeing you. Certificates can't be issued without a consultation.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>© <span data-year></span> <span data-t="brand">Klinik Pergigian Ooi Dan Rakan-Rakan</span> · <span data-t="footer_note">demo. General information only; not a substitute for seeing a doctor.</span></span><a href="#" data-t="privacy_link">Privacy notice</a></div></footer>
+
+<script>
+window.SITE = {
+  whatsapp: "60182932397",
+  defaultLang: "en",
+  titleKey: "doc_title_t",
+  hours: {0:[["09:00","13:00"]],1:[["08:30","22:00"]],2:[["08:30","22:00"]],3:[["08:30","22:00"]],4:[["08:30","22:00"]],5:[["08:30","12:15"],["14:45","22:00"]],6:[["09:00","18:00"]]},
+  services: [
+    {id:"gp",fee:45,icon:'<path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/>',name:{en:"General consultation",ar:"استشارة عامة",ms:"Konsultasi am"},desc:{en:"Fever, cough, stomach problems, skin conditions and follow-ups.",ar:"الحمى والسعال ومشاكل المعدة والأمراض الجلدية والمتابعة.",ms:"Demam, batuk, masalah perut, kulit dan rawatan susulan."}},
+    {id:"kids",fee:0,icon:'<circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/><path d="M9 7h.01M15 7h.01"/>',name:{en:"Children's vaccinations",ar:"تطعيمات الأطفال",ms:"Imunisasi kanak-kanak"},desc:{en:"Following the national schedule. Bring your child's health book.",ar:"حسب الجدول الوطني. أحضر كتيّب صحة الطفل.",ms:"Mengikut jadual kebangsaan. Bawa buku rekod kesihatan anak."}},
+    {id:"screen",fee:120,icon:'<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',name:{en:"Health screening",ar:"فحص صحي شامل",ms:"Saringan kesihatan"},desc:{en:"Blood tests, blood pressure, sugar and cholesterol.",ar:"تحاليل الدم والضغط والسكر والكوليسترول.",ms:"Ujian darah, tekanan darah, gula dan kolesterol."}},
+    {id:"medical",fee:80,icon:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6M9 11h2"/>',name:{en:"Student & work medicals",ar:"فحوصات الطلاب والعمل",ms:"Pemeriksaan pelajar & kerja"},desc:{en:"Check-ups and certificates for university and employment, where the clinic is approved.",ar:"فحوصات وشهادات للجامعة والعمل، حيث تكون العيادة معتمدة.",ms:"Pemeriksaan dan sijil untuk universiti dan pekerjaan, jika klinik diluluskan."}},
+    {id:"women",fee:55,icon:'<circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 18h6"/>',name:{en:"Women's health",ar:"صحة المرأة",ms:"Kesihatan wanita"},desc:{en:"With a female doctor. Pregnancy tests and family planning advice.",ar:"مع طبيبة. اختبارات الحمل واستشارات تنظيم الأسرة.",ms:"Bersama doktor wanita. Ujian kehamilan dan nasihat perancangan keluarga."}},
+    {id:"chronic",fee:45,icon:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3"/>',name:{en:"Diabetes & blood pressure",ar:"السكري والضغط",ms:"Diabetes & darah tinggi"},desc:{en:"Regular reviews and medicine refills.",ar:"مراجعات دورية وصرف الأدوية.",ms:"Pemeriksaan berkala dan ubat bulanan."}}
+  ],
+  doctors: [
+    {id:"d1",init:"A",color:"#11506f",female:false,langs:["EN","BM"],role:{en:"Medical officer · clinic lead",ar:"طبيب عام · مدير العيادة",ms:"Pegawai perubatan · ketua klinik"},days:{en:"Mon–Sat, mornings",ar:"الإثنين–السبت، صباحًا",ms:"Isnin–Sabtu, pagi"}},
+    {id:"d2",init:"S",color:"#b0533f",female:true,langs:["EN","AR","BM"],role:{en:"Medical officer · women & children",ar:"طبيبة عامة · النساء والأطفال",ms:"Pegawai perubatan · wanita & kanak-kanak"},days:{en:"Mon–Fri, evenings",ar:"الإثنين–الجمعة، مساءً",ms:"Isnin–Jumaat, petang"}},
+    {id:"d3",init:"M",color:"#2f6f5a",female:false,langs:["EN","AR"],role:{en:"Medical officer · screening & medicals",ar:"طبيب عام · الفحوصات الشاملة",ms:"Pegawai perubatan · saringan & pemeriksaan"},days:{en:"Weekends",ar:"عطلة نهاية الأسبوع",ms:"Hujung minggu"}},
+    {id:"d4",init:"N",color:"#6b4f8a",female:true,langs:["EN","BM"],role:{en:"Medical officer",ar:"طبيبة عامة",ms:"Pegawai perubatan"},days:{en:"Mon–Fri, afternoons",ar:"الإثنين–الجمعة، بعد الظهر",ms:"Isnin–Jumaat, tengah hari"}}
+  ],
+  pay: [
+    {id:"cash",name:{en:"Cash, card or DuitNow QR",ar:"نقدًا أو بالبطاقة أو DuitNow QR",ms:"Tunai, kad atau DuitNow QR"},res:{en:"Pay at the counter after your visit.",ar:"ادفع عند الكاشير بعد الزيارة.",ms:"Bayar di kaunter selepas rawatan."}},
+    {id:"panel",name:{en:"My employer's company panel",ar:"لوحة الشركة التي أعمل بها",ms:"Panel syarikat majikan saya"},res:{en:"Bring your staff card. We check your company is on our panel list when you arrive.",ar:"أحضر بطاقة الموظف. نتحقق من أن شركتك ضمن قائمتنا عند وصولك.",ms:"Bawa kad pekerja. Kami semak sama ada syarikat anda dalam senarai panel kami."}},
+    {id:"ins",name:{en:"Medical insurance or takaful card",ar:"بطاقة تأمين طبي أو تكافل",ms:"Kad insurans atau takaful perubatan"},res:{en:"Bring your card and IC. If your insurer isn't on our panel, pay first and claim later with our receipt.",ar:"أحضر البطاقة والهوية. إن لم تكن شركتك ضمن قائمتنا، ادفع ثم استرد المبلغ بإيصالنا.",ms:"Bawa kad dan IC. Jika penanggung insurans anda bukan panel kami, bayar dahulu dan tuntut kemudian dengan resit kami."}},
+    {id:"student",name:{en:"International student insurance",ar:"تأمين الطالب الدولي",ms:"Insurans pelajar antarabangsa"},res:{en:"Bring your passport, student card and insurance card. We give you an itemised receipt for your claim.",ar:"أحضر الجواز وبطاقة الطالب وبطاقة التأمين. نعطيك إيصالًا مفصّلًا للمطالبة.",ms:"Bawa pasport, kad pelajar dan kad insurans. Kami beri resit terperinci untuk tuntutan anda."}}
+  ],
+  dict: {
+    en:{doc_title_t:"Klinik Pergigian Ooi Dan Rakan-Rakan",skip:"Skip to content",ribbon:"Preview made for Klinik Pergigian Ooi Dan Rakan-Rakan by Mohannad Web Studio. Menu or services, prices and details are samples until you send yours. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"See all demos",call:"Call",emergency_top:"Emergency? Call 999",brand:"Klinik Pergigian Ooi Dan Rakan-Rakan",brand_sub:"General practice · Klang Bukit Tinggi",nav_services:"Services",nav_doctors:"Doctors",nav_visit:"Hours",nav_faq:"FAQ",book:"Book",
+      pill:"Walk-ins welcome · appointments seen first",h1:"A family doctor who speaks your language.",lead:"Check-ups, children's vaccinations, health screening and medicals for students and workers. Doctors who speak English, Bahasa Melayu and Arabic, and a female doctor every weekday evening.",cta_book:"Book an appointment",cta_services:"See services &amp; fees",trust1:"Licence no. [client to add]",trust2:"Insurance &amp; company panels",trust3:"Wheelchair access",
+      today_title:"Right now at the clinic",wait_label:"minutes estimated wait for walk-ins",bars_am:"9 am",bars_pm:"9 pm",next_label:"Next free appointment",take_it:"Book it",sample_note:"Sample figures for the demo. A real site shows the clinic's own queue.",closed_now:"Clinic closed",
+      svc_title:"Services and fees",svc_sub:"Fees are a guide and include the consultation. The doctor tells you the cost before any extra test or medicine.",from:"From {fee}",ask_fee:"Ask for fees",book_this:"Book this",
+      doc_title:"Our doctors",doc_sub:"Filter by what matters to you. Profiles are placeholders; a real site shows each doctor's name, qualifications and MMC number with their permission.",f_all:"All doctors",f_female:"Female doctor",f_ar:"Speaks Arabic",f_bm:"Speaks Malay",doc_name:"Dr. [Name]",no_docs:"No doctor matches. Try another filter.",any_doctor:"Any available doctor",
+      book_title:"Book an appointment",book_sub:"Three quick steps. We confirm on WhatsApp, usually within the hour.",s1:"What do you need?",s2:"Pick a time",s3:"Your details",f_service:"Service",f_doctor:"Doctor",f_day:"Day",f_time:"Time",morning:"Morning",afternoon:"Afternoon",evening:"Evening",today:"Today",f_name:"Patient's name",f_phone:"WhatsApp number",
+      consent:"I agree the clinic may contact me on WhatsApp about this appointment.",privacy:"Please don't write symptoms or medical details here. Tell the doctor in person. Your details are used only to arrange your visit (privacy notice: [client link]).",send:"Request appointment on WhatsApp",sent:"WhatsApp is ready with your request. Press send there.",open_whatsapp:"Open WhatsApp →",wa_title:"Appointment request — Klinik Pergigian Ooi Dan Rakan-Rakan",no_slots:"Closed this day. Pick another day.",
+      pay_title:"How will you pay?",bring_title:"Bring with you",bring1:"IC, MyKad or passport",bring2:"Insurance or panel card",bring3:"Child's health book (for vaccinations)",bring4:"Your current medicines",
+      visit_title:"Hours &amp; location",hours_title:"Opening hours",em_title:"In an emergency",em_body:"Chest pain, difficulty breathing, serious injury or loss of consciousness: call 999 or go to the nearest hospital emergency department. Don't wait for an appointment.",map_cta:"Open in Google Maps",address:"25-1 Lorong Batu Nilam 3A, 41200",
+      faq_title:"Common questions",q1:"Can I walk in without an appointment?",a1:"Yes. Patients with appointments are seen first, so check the estimated wait above before you come.",q2:"Do you see international students?",a2:"Yes. Bring your passport and student card, and your student insurance card if you have one. We can explain in Arabic, English or Malay.",q3:"Can I see a female doctor?",a3:"Yes. Choose a female doctor when you book, or ask at the counter. A female doctor is on duty Monday to Friday evenings.",q4:"Can I get a medical certificate (MC)?",a4:"The doctor decides after seeing you. Certificates can't be issued without a consultation.",
+      footer_note:"demo. General information only; not a substitute for seeing a doctor.",privacy_link:"Privacy notice",open_until:"Open now · until {time}",closed_opens:"Closed · opens {when}",closed:"Closed",tomorrow:"tomorrow"},
+    ar:{doc_title_t:"Klinik Pergigian Ooi Dan Rakan-Rakan",skip:"انتقل إلى المحتوى",ribbon:"نموذج مُعدّ لـKlinik Pergigian Ooi Dan Rakan-Rakan من مهند لتصميم المواقع. القائمة أو الخدمات والأسعار والتفاصيل أمثلة حتى ترسل بياناتك. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">راسل مهند ←</a>",all_demos:"كل النماذج",call:"اتصل",emergency_top:"حالة طارئة؟ اتصل على ٩٩٩",brand:"Klinik Pergigian Ooi Dan Rakan-Rakan",brand_sub:"طب عام · Klang Bukit Tinggi",nav_services:"الخدمات",nav_doctors:"الأطباء",nav_visit:"المواعيد",nav_faq:"أسئلة شائعة",book:"احجز",
+      pill:"نستقبل بدون موعد · أصحاب المواعيد أولًا",h1:"طبيب عائلة يتحدث لغتك.",lead:"فحوصات عامة، تطعيمات الأطفال، فحوصات شاملة، وفحوصات للطلاب والعاملين. أطباء يتحدثون العربية والإنجليزية والملايوية، وطبيبة كل مساء في أيام الأسبوع.",cta_book:"احجز موعدًا",cta_services:"الخدمات والأسعار",trust1:"رقم الترخيص [يضيفه العميل]",trust2:"شركات التأمين ولوحات الشركات",trust3:"مدخل للكراسي المتحركة",
+      today_title:"الآن في العيادة",wait_label:"دقيقة انتظار تقريبًا لمن يحضر بدون موعد",bars_am:"٩ ص",bars_pm:"٩ م",next_label:"أقرب موعد متاح",take_it:"احجزه",sample_note:"أرقام نموذجية للعرض. الموقع الحقيقي يعرض طابور العيادة الفعلي.",closed_now:"العيادة مغلقة",
+      svc_title:"الخدمات والأسعار",svc_sub:"الأسعار تقريبية وتشمل الكشف. يخبرك الطبيب بالتكلفة قبل أي فحص أو دواء إضافي.",from:"من {fee}",ask_fee:"اسأل عن الرسوم",book_this:"احجز هذه الخدمة",
+      doc_title:"أطباؤنا",doc_sub:"صفِّ حسب ما يهمك. الملفات نموذجية؛ الموقع الحقيقي يعرض اسم كل طبيب ومؤهلاته ورقم تسجيله بموافقته.",f_all:"كل الأطباء",f_female:"طبيبة",f_ar:"يتحدث العربية",f_bm:"يتحدث الملايوية",doc_name:"د. [الاسم]",no_docs:"لا يوجد طبيب مطابق. جرّب خيارًا آخر.",any_doctor:"أي طبيب متاح",
+      book_title:"احجز موعدًا",book_sub:"ثلاث خطوات سريعة. نؤكد عبر واتساب، عادةً خلال ساعة.",s1:"ماذا تحتاج؟",s2:"اختر الوقت",s3:"بياناتك",f_service:"الخدمة",f_doctor:"الطبيب",f_day:"اليوم",f_time:"الوقت",morning:"صباحًا",afternoon:"بعد الظهر",evening:"مساءً",today:"اليوم",f_name:"اسم المريض",f_phone:"رقم واتساب",
+      consent:"أوافق على تواصل العيادة معي عبر واتساب بخصوص هذا الموعد.",privacy:"يُرجى عدم كتابة الأعراض أو التفاصيل الطبية هنا، وأخبر الطبيب بها مباشرة. تُستخدم بياناتك فقط لترتيب زيارتك (إشعار الخصوصية: [رابط العميل]).",send:"أرسل طلب الموعد عبر واتساب",sent:"واتساب جاهز وفيه طلبك. اضغط إرسال هناك.",open_whatsapp:"افتح واتساب ←",wa_title:"طلب موعد — Klinik Pergigian Ooi Dan Rakan-Rakan",no_slots:"العيادة مغلقة في هذا اليوم. اختر يومًا آخر.",
+      pay_title:"كيف ستدفع؟",bring_title:"أحضر معك",bring1:"الهوية أو جواز السفر",bring2:"بطاقة التأمين أو الشركة",bring3:"كتيّب صحة الطفل (للتطعيمات)",bring4:"أدويتك الحالية",
+      visit_title:"المواعيد والموقع",hours_title:"ساعات العمل",em_title:"في الحالات الطارئة",em_body:"ألم في الصدر، صعوبة في التنفس، إصابة خطيرة أو فقدان الوعي: اتصل على ٩٩٩ أو توجّه إلى أقرب قسم طوارئ. لا تنتظر موعدًا.",map_cta:"افتح في خرائط Google",address:"25-1 Lorong Batu Nilam 3A, 41200",
+      faq_title:"أسئلة شائعة",q1:"هل يمكنني الحضور بدون موعد؟",a1:"نعم. يُقدَّم أصحاب المواعيد أولًا، لذلك راجع وقت الانتظار التقريبي أعلاه قبل الحضور.",q2:"هل تستقبلون الطلاب الدوليين؟",a2:"نعم. أحضر جواز السفر وبطاقة الطالب وبطاقة تأمين الطالب إن وُجدت. نشرح لك بالعربية أو الإنجليزية أو الملايوية.",q3:"هل يمكنني مراجعة طبيبة؟",a3:"نعم. اختر طبيبة عند الحجز أو اطلب ذلك عند الاستقبال. تتوفر طبيبة مساء الإثنين إلى الجمعة.",q4:"هل يمكنني الحصول على إجازة مرضية؟",a4:"يقرّر الطبيب ذلك بعد الكشف. لا تُصدر الشهادة بدون استشارة.",
+      footer_note:"نموذج. معلومات عامة فقط ولا تغني عن مراجعة الطبيب.",privacy_link:"إشعار الخصوصية",open_until:"مفتوح الآن · حتى {time}",closed_opens:"مغلق · يفتح {when}",closed:"مغلق",tomorrow:"غدًا"},
+    ms:{doc_title_t:"Klinik Pergigian Ooi Dan Rakan-Rakan",skip:"Langkau ke kandungan",ribbon:"Pratonton untuk Klinik Pergigian Ooi Dan Rakan-Rakan oleh Mohannad Web Studio. Menu atau perkhidmatan, harga dan butiran adalah contoh sehingga anda hantar milik anda. <a href=\"https://wa.me/601162210600\" target=\"_blank\" rel=\"noopener\">WhatsApp Mohannad →</a>",all_demos:"Lihat semua demo",call:"Hubungi",emergency_top:"Kecemasan? Hubungi 999",brand:"Klinik Pergigian Ooi Dan Rakan-Rakan",brand_sub:"Amalan am · Klang Bukit Tinggi",nav_services:"Perkhidmatan",nav_doctors:"Doktor",nav_visit:"Waktu",nav_faq:"Soalan lazim",book:"Tempah",
+      pill:"Walk-in dialu-alukan · temujanji didahulukan",h1:"Doktor keluarga yang bercakap bahasa anda.",lead:"Pemeriksaan am, imunisasi kanak-kanak, saringan kesihatan dan pemeriksaan untuk pelajar dan pekerja. Doktor berbahasa Inggeris, Melayu dan Arab, dan doktor wanita setiap petang hari bekerja.",cta_book:"Buat temujanji",cta_services:"Lihat perkhidmatan &amp; caj",trust1:"No. lesen [diisi pelanggan]",trust2:"Panel insurans &amp; syarikat",trust3:"Akses kerusi roda",
+      today_title:"Sekarang di klinik",wait_label:"minit anggaran menunggu untuk walk-in",bars_am:"9 pg",bars_pm:"9 mlm",next_label:"Temujanji kosong seterusnya",take_it:"Tempah",sample_note:"Angka contoh untuk demo. Laman sebenar memaparkan giliran klinik.",closed_now:"Klinik tutup",
+      svc_title:"Perkhidmatan dan caj",svc_sub:"Caj adalah anggaran dan termasuk konsultasi. Doktor akan maklumkan kos sebelum sebarang ujian atau ubat tambahan.",from:"Dari {fee}",ask_fee:"Tanya caj",book_this:"Tempah ini",
+      doc_title:"Doktor kami",doc_sub:"Tapis mengikut keperluan anda. Profil ini contoh; laman sebenar memaparkan nama, kelayakan dan nombor MMC doktor dengan izin mereka.",f_all:"Semua doktor",f_female:"Doktor wanita",f_ar:"Berbahasa Arab",f_bm:"Berbahasa Melayu",doc_name:"Dr. [Nama]",no_docs:"Tiada doktor yang sepadan. Cuba penapis lain.",any_doctor:"Mana-mana doktor",
+      book_title:"Buat temujanji",book_sub:"Tiga langkah mudah. Kami sahkan melalui WhatsApp, biasanya dalam masa sejam.",s1:"Apa yang anda perlukan?",s2:"Pilih masa",s3:"Butiran anda",f_service:"Perkhidmatan",f_doctor:"Doktor",f_day:"Hari",f_time:"Masa",morning:"Pagi",afternoon:"Tengah hari",evening:"Petang",today:"Hari ini",f_name:"Nama pesakit",f_phone:"Nombor WhatsApp",
+      consent:"Saya bersetuju klinik menghubungi saya melalui WhatsApp tentang temujanji ini.",privacy:"Jangan tulis simptom atau butiran perubatan di sini. Beritahu doktor secara bersemuka. Butiran anda hanya digunakan untuk mengatur lawatan (notis privasi: [pautan pelanggan]).",send:"Hantar permintaan melalui WhatsApp",sent:"WhatsApp sedia dengan permintaan anda. Tekan hantar di sana.",open_whatsapp:"Buka WhatsApp →",wa_title:"Permintaan temujanji — Klinik Pergigian Ooi Dan Rakan-Rakan",no_slots:"Tutup pada hari ini. Pilih hari lain.",
+      pay_title:"Bagaimana anda akan bayar?",bring_title:"Bawa bersama",bring1:"IC, MyKad atau pasport",bring2:"Kad insurans atau panel",bring3:"Buku kesihatan anak (untuk imunisasi)",bring4:"Ubat yang sedang diambil",
+      visit_title:"Waktu &amp; lokasi",hours_title:"Waktu operasi",em_title:"Kecemasan",em_body:"Sakit dada, sesak nafas, kecederaan serius atau pengsan: hubungi 999 atau pergi ke jabatan kecemasan hospital terdekat. Jangan tunggu temujanji.",map_cta:"Buka di Google Maps",address:"25-1 Lorong Batu Nilam 3A, 41200",
+      faq_title:"Soalan lazim",q1:"Boleh saya datang tanpa temujanji?",a1:"Boleh. Pesakit bertemujanji didahulukan, jadi semak anggaran masa menunggu di atas sebelum datang.",q2:"Adakah klinik menerima pelajar antarabangsa?",a2:"Ya. Bawa pasport, kad pelajar dan kad insurans pelajar jika ada. Kami boleh menerangkan dalam bahasa Arab, Inggeris atau Melayu.",q3:"Boleh saya berjumpa doktor wanita?",a3:"Boleh. Pilih doktor wanita semasa menempah, atau minta di kaunter. Doktor wanita bertugas petang Isnin hingga Jumaat.",q4:"Boleh saya dapatkan sijil cuti sakit (MC)?",a4:"Doktor akan memutuskan selepas pemeriksaan. Sijil tidak boleh dikeluarkan tanpa konsultasi.",
+      footer_note:"demo. Maklumat am sahaja; bukan pengganti berjumpa doktor.",privacy_link:"Notis privasi",open_until:"Dibuka sekarang · hingga {time}",closed_opens:"Tutup · dibuka {when}",closed:"Tutup",tomorrow:"esok"}
+  }
+};
+</script>
+<script src="../../shared/kit.js"></script>
+<script>
+(function () {
+  var S = window.SITE, K = window.Kit;
+  var LOC = {en:'en-MY', ar:'ar', ms:'ms-MY'};
+  var filter = 'all', dayIdx = 0;
+
+  /* "right now" card: sample wait by hour, shaped like a real clinic day */
+  var curve = [10,15,25,30,20,10,10,15,25,35,40,30,15]; /* 9am..9pm */
+  function renderToday() {
+    var n = K.nowKL(), h = Math.floor(n.min / 60), st = isOpenAt(n.day, n.min);
+    var idx = Math.min(12, Math.max(0, h - 9));
+    document.querySelector('[data-wait]').textContent = st ? curve[idx] : '';
+    document.querySelector('[data-wait]').hidden = !st;
+    document.querySelector('.meter span').textContent = st ? K.t('wait_label') : K.t('closed_now');
+    var bars = document.querySelector('[data-bars]'); bars.innerHTML = '';
+    curve.forEach(function (v, i) { var b = document.createElement('i'); b.style.height = (v / 40 * 100) + '%'; if (st && i === idx) b.className = 'now'; bars.appendChild(b); });
+    var nx = nextSlot();
+    document.querySelector('[data-next]').textContent = nx ? nx.label : '';
+  }
+  function ranges(d) { return S.hours[d] || []; }
+  function toMin(s) { var p = s.split(':'); return +p[0] * 60 + +p[1]; }
+  function isOpenAt(d, m) { return ranges(d).some(function (r) { return m >= toMin(r[0]) && m < toMin(r[1]); }); }
+  function slotsFor(d, offset) {
+    var out = [], nowMin = K.nowKL().min;
+    ranges(d).forEach(function (r) {
+      for (var m = toMin(r[0]) + 30; m <= toMin(r[1]) - 45; m += 45) {
+        if (offset === 0 && m <= nowMin + 30) continue;
+        out.push(m);
+      }
+    });
+    return out;
+  }
+  function hhmm(m) { return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0'); }
+  function dayLabel(i, short) {
+    var d = new Date(Date.now() + i * 864e5);
+    if (i === 0) return K.t('today');
+    if (i === 1 && !short) return K.t('tomorrow');
+    return new Intl.DateTimeFormat(LOC[K.lang()], {weekday:'short', timeZone:'Asia/Kuala_Lumpur'}).format(d);
+  }
+  function nextSlot() {
+    var today = K.nowKL().day;
+    for (var i = 0; i < 7; i++) {
+      var s = slotsFor((today + i) % 7, i).filter(function (m, k) { return !booked(i, k); });
+      if (s.length) return { label: dayLabel(i) + ' · ' + K.fmtTime(hhmm(s[0])) };
+    }
+  }
+  function booked(i, k) { return (k * 5 + i * 3) % 4 === 0; } /* sample: some slots taken */
+
+  /* services */
+  function renderServices() {
+    var box = document.querySelector('[data-services]'); box.innerHTML = '';
+    S.services.forEach(function (s) {
+      var el = document.createElement('article'); el.className = 'svc';
+      el.innerHTML = '<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + s.icon + '</svg></div><h3></h3><p></p><div class="row"><span class="fee"></span><button type="button"></button></div>';
+      el.querySelector('h3').textContent = K.L(s.name);
+      el.querySelector('p').textContent = K.L(s.desc);
+      el.querySelector('.fee').textContent = s.fee ? K.t('from', {fee: K.money(s.fee)}) : K.t('ask_fee');
+      var b = el.querySelector('button'); b.textContent = K.t('book_this');
+      b.addEventListener('click', function () { document.getElementById('a-service').value = s.id; document.getElementById('book').scrollIntoView(); document.getElementById('a-service').focus({preventScroll:true}); });
+      box.appendChild(el);
+    });
+    var sel = document.getElementById('a-service'), keep = sel.value; sel.innerHTML = '';
+    S.services.forEach(function (s) { var o = document.createElement('option'); o.value = s.id; o.textContent = K.L(s.name); sel.appendChild(o); });
+    if (keep) sel.value = keep;
+  }
+
+  /* doctors + filter */
+  var FILTERS = [['all','f_all'],['female','f_female'],['ar','f_ar'],['bm','f_bm']];
+  function renderFilter() {
+    var box = document.getElementById('doc-filter'); box.innerHTML = '';
+    FILTERS.forEach(function (f) { var b = document.createElement('button'); b.type = 'button'; b.dataset.f = f[0]; b.textContent = K.t(f[1]); b.setAttribute('aria-pressed', f[0] === filter); box.appendChild(b); });
+  }
+  document.getElementById('doc-filter').addEventListener('kit:chip', function (e) { filter = e.detail.dataset.f; renderDocs(); });
+  function match(d) {
+    return filter === 'all' || (filter === 'female' && d.female) || (filter === 'ar' && d.langs.indexOf('AR') > -1) || (filter === 'bm' && d.langs.indexOf('BM') > -1);
+  }
+  function renderDocs() {
+    var box = document.querySelector('[data-docs]'); box.innerHTML = '';
+    var list = S.doctors.filter(match);
+    if (!list.length) { box.innerHTML = '<p class="empty"></p>'; box.firstChild.textContent = K.t('no_docs'); }
+    list.forEach(function (d) {
+      var el = document.createElement('article'); el.className = 'doc';
+      el.innerHTML = '<div class="av" aria-hidden="true"></div><h3></h3><span class="role"></span><div class="meta"></div><div class="days"></div>';
+      el.querySelector('.av').textContent = d.init; el.querySelector('.av').style.background = d.color;
+      el.querySelector('h3').textContent = K.t('doc_name');
+      el.querySelector('.role').textContent = K.L(d.role);
+      el.querySelector('.days').textContent = K.L(d.days);
+      var tags = d.langs.slice(); if (d.female) tags.unshift(K.t('f_female'));
+      tags.forEach(function (t) { var s = document.createElement('span'); s.textContent = t; el.querySelector('.meta').appendChild(s); });
+      box.appendChild(el);
+    });
+    var sel = document.getElementById('a-doctor'), keep = sel.value; sel.innerHTML = '';
+    [{id:'any'}].concat(S.doctors).forEach(function (d) {
+      var o = document.createElement('option'); o.value = d.id;
+      o.textContent = d.id === 'any' ? K.t('any_doctor') : K.t('doc_name') + ' (' + d.init + ') · ' + K.L(d.role).split(' · ')[0] + (d.female ? ' · ' + K.t('f_female') : '');
+      sel.appendChild(o);
+    });
+    if (keep) sel.value = keep;
+  }
+
+  /* booking picker */
+  function renderDays() {
+    var box = document.getElementById('a-day'); box.innerHTML = '';
+    var today = K.nowKL().day;
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(Date.now() + i * 864e5), b = document.createElement('button');
+      b.type = 'button'; b.dataset.i = i; b.setAttribute('aria-pressed', i === dayIdx);
+      b.innerHTML = '<span></span><small></small>';
+      b.children[0].textContent = dayLabel(i, true);
+      b.children[1].textContent = new Intl.DateTimeFormat(LOC[K.lang()], {day:'numeric', month:'short', timeZone:'Asia/Kuala_Lumpur'}).format(d);
+      box.appendChild(b);
+    }
+  }
+  document.getElementById('a-day').addEventListener('kit:chip', function (e) { dayIdx = +e.detail.dataset.i; renderSlots(); });
+  function renderSlots() {
+    var box = document.getElementById('a-slots'); box.innerHTML = '';
+    var d = (K.nowKL().day + dayIdx) % 7, all = slotsFor(d, dayIdx), first = true;
+    if (!all.length) { var p = document.createElement('p'); p.className = 'empty'; p.textContent = K.t('no_slots'); box.appendChild(p); return; }
+    [['morning',0,720],['afternoon',720,1020],['evening',1020,1440]].forEach(function (per) {
+      var mins = all.filter(function (m) { return m >= per[1] && m < per[2]; });
+      if (!mins.length) return;
+      var wrap = document.createElement('div'); wrap.className = 'p';
+      wrap.innerHTML = '<small></small><div class="chips"></div>'; wrap.firstChild.textContent = K.t(per[0]);
+      mins.forEach(function (m) {
+        var k = all.indexOf(m), b = document.createElement('button'); b.type = 'button';
+        b.textContent = K.fmtTime(hhmm(m)); b.disabled = booked(dayIdx, k);
+        var on = !b.disabled && first; if (on) first = false;
+        b.setAttribute('aria-pressed', on);
+        wrap.lastChild.appendChild(b);
+      });
+      box.appendChild(wrap);
+    });
+  }
+  /* time chips live in nested groups, so handle selection across the whole slot box */
+  document.getElementById('a-slots').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || b.disabled) return;
+    this.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+  });
+  document.getElementById('book-form').extraLines = function () {
+    var t = document.querySelector('#a-slots button[aria-pressed="true"]');
+    return t ? [K.t('f_time') + ': ' + t.textContent] : [];
+  };
+  document.getElementById('a-slots').removeAttribute('data-label');
+
+  /* payment helper */
+  function renderPay() {
+    var sel = document.querySelector('[data-pay]'), keep = sel.value; sel.innerHTML = '';
+    S.pay.forEach(function (p) { var o = document.createElement('option'); o.value = p.id; o.textContent = K.L(p.name); sel.appendChild(o); });
+    if (keep) sel.value = keep;
+    showPay();
+  }
+  function showPay() {
+    var id = document.querySelector('[data-pay]').value, p = S.pay.filter(function (x) { return x.id === id; })[0];
+    document.querySelector('[data-pay-result]').textContent = K.L(p.res);
+  }
+  document.querySelector('[data-pay]').addEventListener('change', showPay);
+
+  document.addEventListener('kit:lang', function () { renderServices(); renderFilter(); renderDocs(); renderDays(); renderSlots(); renderPay(); renderToday(); });
+})();
+</script>
+</body>
+</html>
