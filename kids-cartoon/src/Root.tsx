@@ -266,8 +266,28 @@ import ep21 from "../episodes/ep21.json";
 import ep21Timing from "./episodes/ep21.timing.json";
 import ep210 from "../episodes/ep210.json";
 import ep210Timing from "./episodes/ep210.timing.json";
+import ep211 from "../episodes/ep211.json";
+import ep211Timing from "./episodes/ep211.timing.json";
+import ep212 from "../episodes/ep212.json";
+import ep212Timing from "./episodes/ep212.timing.json";
+import ep213 from "../episodes/ep213.json";
+import ep213Timing from "./episodes/ep213.timing.json";
+import ep214 from "../episodes/ep214.json";
+import ep214Timing from "./episodes/ep214.timing.json";
+import ep215 from "../episodes/ep215.json";
+import ep215Timing from "./episodes/ep215.timing.json";
+import ep216 from "../episodes/ep216.json";
+import ep216Timing from "./episodes/ep216.timing.json";
+import ep217 from "../episodes/ep217.json";
+import ep217Timing from "./episodes/ep217.timing.json";
+import ep218 from "../episodes/ep218.json";
+import ep218Timing from "./episodes/ep218.timing.json";
+import ep219 from "../episodes/ep219.json";
+import ep219Timing from "./episodes/ep219.timing.json";
 import ep22 from "../episodes/ep22.json";
 import ep22Timing from "./episodes/ep22.timing.json";
+import ep220 from "../episodes/ep220.json";
+import ep220Timing from "./episodes/ep220.timing.json";
 import ep23 from "../episodes/ep23.json";
 import ep23Timing from "./episodes/ep23.timing.json";
 import ep24 from "../episodes/ep24.json";
@@ -579,7 +599,17 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep209 as EpisodeScript, timing: ep209Timing as Timing },
   { script: ep21 as EpisodeScript, timing: ep21Timing as Timing },
   { script: ep210 as EpisodeScript, timing: ep210Timing as Timing },
+  { script: ep211 as EpisodeScript, timing: ep211Timing as Timing },
+  { script: ep212 as EpisodeScript, timing: ep212Timing as Timing },
+  { script: ep213 as EpisodeScript, timing: ep213Timing as Timing },
+  { script: ep214 as EpisodeScript, timing: ep214Timing as Timing },
+  { script: ep215 as EpisodeScript, timing: ep215Timing as Timing },
+  { script: ep216 as EpisodeScript, timing: ep216Timing as Timing },
+  { script: ep217 as EpisodeScript, timing: ep217Timing as Timing },
+  { script: ep218 as EpisodeScript, timing: ep218Timing as Timing },
+  { script: ep219 as EpisodeScript, timing: ep219Timing as Timing },
   { script: ep22 as EpisodeScript, timing: ep22Timing as Timing },
+  { script: ep220 as EpisodeScript, timing: ep220Timing as Timing },
   { script: ep23 as EpisodeScript, timing: ep23Timing as Timing },
   { script: ep24 as EpisodeScript, timing: ep24Timing as Timing },
   { script: ep25 as EpisodeScript, timing: ep25Timing as Timing },
@@ -704,6 +734,12 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb22" component={CompilationThumbX} defaultProps={{"line1": "Stay Safe", "line2": "Stories", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb23" component={CompilationThumbX} defaultProps={{"line1": "Healthy", "line2": "Habits", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb24" component={CompilationThumbX} defaultProps={{"line1": "Learn", "line2": "With Poko", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb25" component={CompilationThumbX} defaultProps={{"line1": "Our", "line2": "Helpers", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb26" component={CompilationThumbX} defaultProps={{"line1": "Family", "line2": "Fun", "guest": "grandma"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb27" component={CompilationThumbX} defaultProps={{"line1": "School", "line2": "Days", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb28" component={CompilationThumbX} defaultProps={{"line1": "Nature", "line2": "Friends", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb29" component={CompilationThumbX} defaultProps={{"line1": "Kind", "line2": "Hearts", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumb30" component={CompilationThumbX} defaultProps={{"line1": "300", "line2": "Stories!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* end generated thumbs */}
   </>
 );
