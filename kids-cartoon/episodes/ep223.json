@@ -1,0 +1,166 @@
+{
+  "id": "ep223",
+  "title": "Eat Your Breakfast",
+  "lesson": "Breakfast gives your body energy to play and learn all morning.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko was in a hurry. I'm not hungry, Mama. I want to play!",
+      "props": [
+        "breakfast"
+      ]
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad"
+        }
+      ],
+      "text": "At the park, Poko felt tired and wobbly. His tummy rumbled. He couldn't run at all."
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Your body is like a car. Breakfast is the fuel that makes it go!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "carIcon",
+              "word": "car"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko went home, and ate some eggs, toast and a banana.",
+      "props": [
+        "breakfast",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "egg",
+              "word": "eggs"
+            },
+            {
+              "icon": "banana",
+              "word": "banana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        }
+      ],
+      "text": "Now Poko ran fast and jumped high! I've got lots of energy now!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Breakfast gives your body energy to play and learn all morning.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plate",
+              "word": "Breakfast"
+            },
+            {
+              "icon": "star",
+              "word": "energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

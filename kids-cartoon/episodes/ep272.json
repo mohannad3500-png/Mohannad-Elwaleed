@@ -1,0 +1,174 @@
+{
+  "id": "ep272",
+  "title": "Turtles on the Beach",
+  "lesson": "Sea turtles lay their eggs on the beach. Keep the beach clean, and give turtles lots of space.",
+  "scenes": [
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Ranger Rosa said, Shh! Tonight, a mother sea turtle is coming to lay her eggs!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "turtle",
+              "word": "turtle"
+            },
+            {
+              "icon": "egg",
+              "word": "eggs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        }
+      ],
+      "text": "Slowly, a big turtle crawled up the sand, and dug a hole with her flippers.",
+      "props": [
+        "waves"
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Rosa whispered, We stay back, and keep our lights off, so we don't scare her."
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Weeks later, tiny baby turtles hatched, and ran to the sea! Rosa said, Plastic on the beach can hurt them.",
+      "props": [
+        "waves",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "small",
+              "word": "tiny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "beach",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko picked up every bit of rubbish he could find. For the turtles!",
+      "props": [
+        "litter",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bin",
+              "word": "rubbish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Sea turtles lay their eggs on the beach. Keep the beach clean, and give turtles lots of space.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "turtle",
+              "word": "turtles"
+            },
+            {
+              "icon": "bin",
+              "word": "clean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

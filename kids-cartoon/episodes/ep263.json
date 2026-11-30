@@ -1,0 +1,188 @@
+{
+  "id": "ep263",
+  "title": "Lunch Time at School",
+  "lesson": "At lunch time, wash your hands, sit down to eat, and clean up after yourself.",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Ring! It's lunch time! Miss Daisy said, First, let's wash our hands.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "soap",
+              "word": "wash"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko sat with Lulu and opened his lunch box. Rice, chicken and cucumber. Yum!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plate",
+              "word": "lunch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "lulu",
+          "x": 0.7,
+          "mood": "sad",
+          "speaking": true
+        }
+      ],
+      "text": "Lulu said, Oh no! I forgot my spoon. Poko said, You can use my extra one!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "share",
+              "word": "use"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "When they finished, they put their rubbish in the bin, and wiped the table.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bin",
+              "word": "bin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, Full tummy, clean table. Now it's play time!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. At lunch time, wash your hands, sit down to eat, and clean up after yourself.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "soap",
+              "word": "wash"
+            },
+            {
+              "icon": "plate",
+              "word": "eat"
+            },
+            {
+              "icon": "bin",
+              "word": "clean"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

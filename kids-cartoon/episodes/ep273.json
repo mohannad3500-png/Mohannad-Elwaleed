@@ -1,0 +1,172 @@
+{
+  "id": "ep273",
+  "title": "The Rainforest",
+  "lesson": "Rainforests are home to so many animals. We must take care of the trees!",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Ranger Rosa took Poko into the rainforest. It's warm, wet and green!",
+      "props": [
+        "rain"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Listen! Birds singing, frogs croaking, and insects buzzing!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "ear",
+              "word": "Listen"
+            },
+            {
+              "icon": "bee",
+              "word": "insects"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Rosa said, The tall trees are home to monkeys, hornbills, and even orangutans!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "tree",
+              "word": "trees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko asked, What happens if the trees get cut down? Rosa said, The animals lose their homes."
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, I'll take care of the forest. I'll plant trees when I grow up!",
+      "props": [
+        "sprout",
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Rainforests are home to so many animals. We must take care of the trees!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "tree",
+              "word": "trees"
+            },
+            {
+              "icon": "heart",
+              "word": "care"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

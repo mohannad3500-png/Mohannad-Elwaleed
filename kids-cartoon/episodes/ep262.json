@@ -1,0 +1,184 @@
+{
+  "id": "ep262",
+  "title": "School Trip to the Zoo",
+  "lesson": "On a trip, stay with your group and your teacher, and listen to the rules.",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy said, Today is our school trip to the zoo! Stay with your group, and hold your buddy's hand.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "group"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.82,
+          "mood": "happy"
+        }
+      ],
+      "text": "They saw monkeys swinging, and a giant elephant spraying water!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "big",
+              "word": "giant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised",
+          "speaking": true
+        }
+      ],
+      "text": "Poko saw a peacock, and wanted to run after it. Ooh! Pretty feathers!"
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "kai",
+          "x": 0.6,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Kai held his hand. Poko, stay with the group! Poko stopped. You're right, Kai.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hand",
+              "word": "hand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "parkBusy",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.8,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy said, Well done, everyone, for staying together! What a great trip!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. On a trip, stay with your group and your teacher, and listen to the rules.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "group"
+            },
+            {
+              "icon": "ear",
+              "word": "listen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "ep234",
+  "title": "Our Solar System",
+  "lesson": "We live on planet Earth. Earth and the other planets travel around the sun.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko climbed into his cardboard rocket. Three, two, one, blast off into space!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "rocket",
+              "word": "rocket"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Look! That's our planet, Earth. It has blue oceans and green land.",
+      "props": [
+        "stars"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "And there's the sun! It's a giant ball of fire. Earth goes all the way around it.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "sun"
+            },
+            {
+              "icon": "fire",
+              "word": "fire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "thinking",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, There are lots of other planets too! Some are hot, some are cold, and one has rings!",
+      "props": [
+        "stars"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        }
+      ],
+      "text": "Back home, Poko said, Space is amazing! But I love Earth the most!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. We live on planet Earth. Earth and the other planets travel around the sun.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "sun",
+              "word": "sun"
+            },
+            {
+              "icon": "rocket",
+              "word": "planets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

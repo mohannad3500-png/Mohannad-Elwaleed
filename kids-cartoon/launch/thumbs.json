@@ -1,82 +1,132 @@
 {
- "8": {
-  "line1": "10 Feelings",
-  "line2": "Stories",
-  "guest": "lulu"
- },
- "9": {
-  "line1": "10 Safety",
-  "line2": "Rules",
-  "guest": "bobo"
- },
- "10": {
-  "line1": "10 Healthy",
-  "line2": "Body Tips",
-  "guest": "doc"
- },
- "11": {
-  "line1": "10 Clever",
-  "line2": "Lessons",
-  "guest": "teacher"
- },
- "12": {
-  "line1": "10 Good",
-  "line2": "Manners",
-  "guest": "mama"
- },
- "13": {
-  "line1": "10 Nature",
-  "line2": "Adventures",
-  "guest": "rosa"
- },
- "14": {
-  "line1": "10 Family",
-  "line2": "Stories",
-  "guest": "grandpa"
- },
- "15": {
-  "line1": "10 School",
-  "line2": "Stories",
-  "guest": "kai"
- },
- "16": {
-  "line1": "10 Smart",
-  "line2": "Stories",
-  "guest": "teacher"
- },
- "17": {
-  "line1": "10 Stay Safe",
-  "line2": "Stories",
-  "guest": "mama"
- },
- "18": {
-  "line1": "10 Kindness",
-  "line2": "Stories",
-  "guest": "kai"
- },
- "19": {
-  "line1": "10 Fun",
-  "line2": "Days Out",
-  "guest": "grandma"
- },
- "20": {
-  "line1": "10 Happy",
-  "line2": "Stories",
-  "guest": "lulu"
- },
- "s1": {
-  "line1": "1 Hour of",
-  "line2": "Stories",
-  "guest": "lulu"
- },
- "s2": {
-  "line1": "1 More Hour",
-  "line2": "of Stories",
-  "guest": "kai"
- },
- "songs1": {
-  "line1": "Sing Along",
-  "line2": "Songs!",
-  "guest": "lulu"
- }
+  "8": {
+    "line1": "10 Feelings",
+    "line2": "Stories",
+    "guest": "lulu"
+  },
+  "9": {
+    "line1": "10 Safety",
+    "line2": "Rules",
+    "guest": "bobo"
+  },
+  "10": {
+    "line1": "10 Healthy",
+    "line2": "Body Tips",
+    "guest": "doc"
+  },
+  "11": {
+    "line1": "10 Clever",
+    "line2": "Lessons",
+    "guest": "teacher"
+  },
+  "12": {
+    "line1": "10 Good",
+    "line2": "Manners",
+    "guest": "mama"
+  },
+  "13": {
+    "line1": "10 Nature",
+    "line2": "Adventures",
+    "guest": "rosa"
+  },
+  "14": {
+    "line1": "10 Family",
+    "line2": "Stories",
+    "guest": "grandpa"
+  },
+  "15": {
+    "line1": "10 School",
+    "line2": "Stories",
+    "guest": "kai"
+  },
+  "16": {
+    "line1": "10 Smart",
+    "line2": "Stories",
+    "guest": "teacher"
+  },
+  "17": {
+    "line1": "10 Stay Safe",
+    "line2": "Stories",
+    "guest": "mama"
+  },
+  "18": {
+    "line1": "10 Kindness",
+    "line2": "Stories",
+    "guest": "kai"
+  },
+  "19": {
+    "line1": "10 Fun",
+    "line2": "Days Out",
+    "guest": "grandma"
+  },
+  "20": {
+    "line1": "10 Happy",
+    "line2": "Stories",
+    "guest": "lulu"
+  },
+  "s1": {
+    "line1": "1 Hour of",
+    "line2": "Stories",
+    "guest": "lulu"
+  },
+  "s2": {
+    "line1": "1 More Hour",
+    "line2": "of Stories",
+    "guest": "kai"
+  },
+  "songs1": {
+    "line1": "Sing Along",
+    "line2": "Songs!",
+    "guest": "lulu"
+  },
+  "21": {
+    "line1": "Big",
+    "line2": "Feelings",
+    "guest": "kai"
+  },
+  "22": {
+    "line1": "Stay Safe",
+    "line2": "Stories",
+    "guest": "bobo"
+  },
+  "23": {
+    "line1": "Healthy",
+    "line2": "Habits",
+    "guest": "lulu"
+  },
+  "24": {
+    "line1": "Learn",
+    "line2": "With Poko",
+    "guest": "kai"
+  },
+  "25": {
+    "line1": "Our",
+    "line2": "Helpers",
+    "guest": "bobo"
+  },
+  "26": {
+    "line1": "Family",
+    "line2": "Fun",
+    "guest": "grandma"
+  },
+  "27": {
+    "line1": "School",
+    "line2": "Days",
+    "guest": "teacher"
+  },
+  "28": {
+    "line1": "Nature",
+    "line2": "Friends",
+    "guest": "rosa"
+  },
+  "29": {
+    "line1": "Kind",
+    "line2": "Hearts",
+    "guest": "lulu"
+  },
+  "30": {
+    "line1": "300",
+    "line2": "Stories!",
+    "guest": "kai"
+  }
 }

@@ -1,0 +1,164 @@
+{
+  "id": "ep274",
+  "title": "Make Compost",
+  "lesson": "Fruit and vegetable scraps can become compost, a special soil that helps plants grow.",
+  "scenes": [
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko was going to throw banana peels and apple cores in the bin.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "banana",
+              "word": "banana"
+            },
+            {
+              "icon": "apple",
+              "word": "apple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "kitchen",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandma said, Wait! Let's put them in the compost bin instead!"
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "In the garden, worms and tiny bugs eat the scraps, and turn them into rich, dark soil.",
+      "props": [
+        "sprout"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        }
+      ],
+      "text": "A few months later, they spread the compost on the garden. The plants grew big and strong!",
+      "props": [
+        "flowerGrow",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "plants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, Our food scraps helped the flowers grow! Amazing!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Fruit and vegetable scraps can become compost, a special soil that helps plants grow.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "apple",
+              "word": "Fruit"
+            },
+            {
+              "icon": "flower",
+              "word": "plants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

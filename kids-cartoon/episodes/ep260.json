@@ -1,0 +1,171 @@
+{
+  "id": "ep260",
+  "title": "Grandpa's Birthday",
+  "lesson": "Grandparents love spending time with you. A surprise made with love is the best present!",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Mama whispered, It's Grandpa's birthday. Let's plan a surprise party!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cake",
+              "word": "birthday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko blew up balloons, and made a big banner. Happy Birthday, Grandpa!",
+      "props": [
+        "balloon"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Grandma baked a cake with lots of candles.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cake",
+              "word": "cake"
+            },
+            {
+              "icon": "candle",
+              "word": "candles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "surprised"
+        }
+      ],
+      "text": "Grandpa came in. Surprise! Grandpa laughed and laughed.",
+      "props": [
+        "fireworks"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandpa said, This is my best birthday ever, because you're all here!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Grandparents love spending time with you. A surprise made with love is the best present!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cake",
+              "word": "surprise"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

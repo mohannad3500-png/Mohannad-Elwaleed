@@ -1,0 +1,197 @@
+{
+  "id": "ep257",
+  "title": "Family Photo Day",
+  "lesson": "Every family is different and special. Love is what makes a family.",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.6,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.85,
+          "mood": "happy"
+        }
+      ],
+      "text": "It was family photo day! Everyone put on their best clothes."
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.5,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        },
+        {
+          "who": "baby",
+          "x": 0.88,
+          "mood": "happy"
+        }
+      ],
+      "text": "Mama, Grandma, Grandpa, baby, Poko, and of course Tiki!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "baby"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko said, Kai's family is different. He lives with his grandpa. Is that a family too?"
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Yes! Every family is different. Love is what makes a family!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "heart",
+              "word": "Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "mama",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.8,
+          "mood": "happy"
+        }
+      ],
+      "text": "Say cheese! Click! What a happy family photo!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "faceHappy",
+              "word": "cheese"
+            }
+          ]
+        },
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Every family is different and special. Love is what makes a family.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "family"
+            },
+            {
+              "icon": "heart",
+              "word": "Love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

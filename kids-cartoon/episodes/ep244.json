@@ -1,0 +1,171 @@
+{
+  "id": "ep244",
+  "title": "Visiting the Farm Helper",
+  "lesson": "Farmers work hard to grow our food. Thank you, farmers, for our fruit, vegetables and milk!",
+  "scenes": [
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko asked, Where does my food come from? The shop? Tiki said, Before the shop, it comes from a farm!"
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandpa took Poko to his friend's farm. Farmer Rosa grows carrots and corn!",
+      "props": [
+        "veggies",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "carrot",
+              "word": "carrots"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Rosa said, I get up early to feed the cows and the chickens. The cows give us milk!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cow",
+              "word": "cows"
+            },
+            {
+              "icon": "egg",
+              "word": "chickens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko helped pick some carrots. Pull, pull, pop!",
+      "props": [
+        "veggies"
+      ]
+    },
+    {
+      "bg": "park",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "rosa",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko said, Thank you, Farmer Rosa, for growing our food!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Farmers work hard to grow our food. Thank you, farmers, for our fruit, vegetables and milk!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "carrot",
+              "word": "food"
+            },
+            {
+              "icon": "cow",
+              "word": "milk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

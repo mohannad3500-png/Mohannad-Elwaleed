@@ -1,0 +1,174 @@
+{
+  "id": "ep241",
+  "title": "Thank You, Firefighters",
+  "lesson": "Firefighters are brave helpers who put out fires and keep us safe. Thank you, firefighters!",
+  "scenes": [
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Nee naw, nee naw! A big red fire engine raced down the street!"
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko asked, Where are they going? Mama said, To help someone. Firefighters put out fires!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fire",
+              "word": "fires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "bobo",
+          "x": 0.7,
+          "mood": "happy",
+          "helmet": true
+        }
+      ],
+      "text": "Later, they visited the fire station. Firefighter Bobo showed them the long hose and the tall ladder."
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "bobo",
+          "x": 0.7,
+          "mood": "happy",
+          "helmet": true
+        }
+      ],
+      "text": "Bobo said, We also teach people about fire safety. Never play with matches!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "matches",
+              "word": "matches"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "wave",
+          "speaking": true
+        }
+      ],
+      "text": "Poko waved. Thank you, firefighters, for keeping us safe!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "helperHat",
+              "word": "firefighters"
+            }
+          ]
+        },
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Firefighters are brave helpers who put out fires and keep us safe. Thank you, firefighters!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "fire",
+              "word": "fires"
+            },
+            {
+              "icon": "helperHat",
+              "word": "helpers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

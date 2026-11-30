@@ -1,0 +1,182 @@
+{
+  "id": "ep259",
+  "title": "A New Baby Cousin",
+  "lesson": "Babies are tiny and need gentle hands and quiet voices.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko had a new baby cousin! Can I hold her? Can I play with her?"
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "surprised"
+        },
+        {
+          "who": "mama",
+          "x": 0.6,
+          "mood": "happy"
+        },
+        {
+          "who": "baby",
+          "x": 0.82,
+          "mood": "happy"
+        }
+      ],
+      "text": "The baby was so tiny! She had tiny hands and tiny feet.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "small",
+              "word": "tiny"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.6,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "baby",
+          "x": 0.82,
+          "mood": "happy"
+        }
+      ],
+      "text": "Mama said, Babies need gentle hands, and quiet voices. Shh, she's sleepy.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hand",
+              "word": "gentle"
+            },
+            {
+              "icon": "shh",
+              "word": "quiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "baby",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko sat on the sofa. Mama helped him hold the baby very carefully."
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "baby",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko whispered, Hello, little one. I'm your big cousin Poko. The baby smiled!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Babies are tiny and need gentle hands and quiet voices.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hand",
+              "word": "gentle"
+            },
+            {
+              "icon": "shh",
+              "word": "quiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

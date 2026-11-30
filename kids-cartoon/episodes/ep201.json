@@ -1,0 +1,187 @@
+{
+  "id": "ep201",
+  "title": "Feeling Nervous",
+  "lesson": "Feeling nervous is okay. Take a slow breath, and remember you can do hard things.",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Today Poko had to show his drawing to the whole class. My tummy feels wobbly, he said."
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, That's a nervous feeling. Lots of people feel nervous before something new.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "faceScared",
+              "word": "nervous"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "brave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Let's take a slow breath. Smell the flower, blow out the candle.",
+      "props": [
+        "breathIn",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "flower"
+            },
+            {
+              "icon": "candle",
+              "word": "candle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "brave",
+          "speaking": true
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko stood up and said, This is my family. Here is Mama, and here is Tiki!",
+      "props": [
+        "crayons"
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy"
+        }
+      ],
+      "text": "Everyone clapped! Poko felt proud. The wobbly feeling flew away.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "clap",
+              "word": "clapped"
+            }
+          ]
+        },
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Feeling nervous is okay. Take a slow breath, and remember you can do hard things.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "faceScared",
+              "word": "nervous"
+            },
+            {
+              "icon": "wind",
+              "word": "breath"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

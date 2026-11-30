@@ -1,0 +1,189 @@
+{
+  "id": "ep252",
+  "title": "Chinese New Year",
+  "lesson": "At Chinese New Year, families get together, wish each other good luck, and say thank you for red packets.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Kai said, Come to my house for Chinese New Year! Gong xi fa cai!",
+      "props": [
+        "fireworks"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "surprised"
+        },
+        {
+          "who": "kai",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Red lanterns hung everywhere. Red is a lucky colour!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "dotRed",
+              "word": "Red"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "grandpa",
+          "x": 0.8,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Kai's grandpa gave each child a red packet. Poko said, Thank you! Happy New Year!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "packet"
+            },
+            {
+              "icon": "please",
+              "word": "Thank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "They ate oranges for good luck, and watched the lion dance. Boom, boom, boom!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "orange",
+              "word": "oranges"
+            },
+            {
+              "icon": "music",
+              "word": "dance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, I love learning about my friends' festivals!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. At Chinese New Year, families get together, wish each other good luck, and say thank you for red packets.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "friends",
+              "word": "families"
+            },
+            {
+              "icon": "please",
+              "word": "thank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

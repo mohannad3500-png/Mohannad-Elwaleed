@@ -1,0 +1,191 @@
+{
+  "id": "ep249",
+  "title": "The Vet",
+  "lesson": "Vets are doctors for animals. They help our pets stay healthy and happy.",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "mimi",
+          "x": 0.7,
+          "mood": "sad"
+        }
+      ],
+      "text": "Mimi the kitten wasn't eating. Poko was worried. Is Mimi sick?",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "cat",
+              "word": "Mimi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, Let's take Mimi to the vet. A vet is a doctor for animals!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "doctor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "thinking"
+        },
+        {
+          "who": "doc",
+          "x": 0.6,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mimi",
+          "x": 0.82,
+          "mood": "sad"
+        }
+      ],
+      "text": "Dr Doc gently checked Mimi's ears, eyes and tummy. Mimi has a little tummy ache.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "ear",
+              "word": "ears"
+            },
+            {
+              "icon": "eyes",
+              "word": "eyes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "clinic",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "doc",
+          "x": 0.65,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "This medicine will help. Give her lots of water and rest.",
+      "props": [
+        "medicine"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "mimi",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "A few days later, Mimi was playing again! Poko said, Thank you, Dr Doc!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Vets are doctors for animals. They help our pets stay healthy and happy.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "doctor",
+              "word": "doctors"
+            },
+            {
+              "icon": "cat",
+              "word": "pets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

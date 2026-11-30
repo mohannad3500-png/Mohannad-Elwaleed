@@ -1,0 +1,168 @@
+{
+  "id": "ep296",
+  "title": "Saying Goodbye at the Airport",
+  "lesson": "Goodbyes can feel sad. You can stay close with calls, pictures, and lots of love.",
+  "scenes": [
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "sad"
+        }
+      ],
+      "text": "Grandma's visit was over. Today she was flying home on a big plane.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plane",
+              "word": "plane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        }
+      ],
+      "text": "Poko held her hand tight. I don't want you to go, Grandma!"
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandma said, I'll miss you too. But we can talk on video every Sunday!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "phone",
+              "word": "video"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko gave her a picture he drew. Grandma gave him a big, long hug.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "hug",
+              "word": "hug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "wave",
+          "speaking": true
+        }
+      ],
+      "text": "Poko waved at the plane in the sky. Bye, Grandma! See you on Sunday!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Goodbyes can feel sad. You can stay close with calls, pictures, and lots of love.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "plane",
+              "word": "Goodbyes"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "ep270",
+  "title": "Label Your Things",
+  "lesson": "Put your name on your things. Then if they get lost, they can find their way back to you!",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "sad",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko couldn't find his blue water bottle anywhere! It's gone!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "waterBottle",
+              "word": "bottle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy showed him the lost property box. There were five blue water bottles inside!"
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        }
+      ],
+      "text": "Poko said, They all look the same! Which one is mine?"
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "At home, Mama said, Let's write your name on all your things. Your bottle, your bag, your jumper.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "book",
+              "word": "name"
+            },
+            {
+              "icon": "bag",
+              "word": "bag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "jump",
+          "speaking": true
+        }
+      ],
+      "text": "Now Poko's things always come back to him. That one says Poko! It's mine!",
+      "props": [
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Put your name on your things. Then if they get lost, they can find their way back to you!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "waterBottle",
+              "word": "things"
+            },
+            {
+              "icon": "book",
+              "word": "name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

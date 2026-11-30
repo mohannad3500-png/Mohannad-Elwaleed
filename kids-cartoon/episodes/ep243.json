@@ -1,0 +1,170 @@
+{
+  "id": "ep243",
+  "title": "The Postman",
+  "lesson": "Letters travel a long way to reach the people we love. Thank you, postman!",
+  "scenes": [
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko drew a picture for Grandma, who lived far away. How can I send it to her?",
+      "props": [
+        "crayons"
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Mama said, Let's put it in an envelope, write her address, and add a stamp.",
+      "props": [
+        "houseNumber"
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        }
+      ],
+      "text": "They dropped the letter into the red post box. Plop!"
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "bobo",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "The next day, Bobo the postman collected it, and took it all the way to Grandma's house.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "house",
+              "word": "house"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "grandma",
+          "x": 0.7,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Grandma phoned. Poko, I got your picture! I love it! Thank you, postman!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "phone",
+              "word": "phoned"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Letters travel a long way to reach the people we love. Thank you, postman!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "Letters"
+            },
+            {
+              "icon": "heart",
+              "word": "love"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

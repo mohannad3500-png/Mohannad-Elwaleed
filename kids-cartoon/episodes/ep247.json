@@ -1,0 +1,181 @@
+{
+  "id": "ep247",
+  "title": "Thank You, Teacher",
+  "lesson": "Teachers help us learn new things every day. A thank you can make them very happy!",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy"
+        }
+      ],
+      "text": "Miss Daisy helped Poko learn to read, and write his name, and count to twenty.",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "book",
+              "word": "read"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking",
+          "speaking": true
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly"
+        }
+      ],
+      "text": "Poko whispered, Tiki, how can I say thank you to Miss Daisy?"
+    },
+    {
+      "bg": "home",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, Let's make her a card! Poko drew flowers and wrote, Thank you, Miss Daisy!",
+      "props": [
+        "crayons",
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "flower",
+              "word": "flowers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "surprised"
+        }
+      ],
+      "text": "Poko gave her the card. Thank you for teaching me!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "gift",
+              "word": "card"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy hugged the card. This makes me so happy, Poko!",
+      "props": [
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Teachers help us learn new things every day. A thank you can make them very happy!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "book",
+              "word": "learn"
+            },
+            {
+              "icon": "heart",
+              "word": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "ep238",
+  "title": "Musical Instruments",
+  "lesson": "Music can be loud or soft, fast or slow. You can make music with drums, bells, or even your hands!",
+  "scenes": [
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "teacher",
+          "x": 0.75,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Miss Daisy said, Today is music day! Choose an instrument!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "music",
+              "word": "music"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "speaking": true
+        }
+      ],
+      "text": "Poko picked a drum. Boom, boom, boom! That's loud!"
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "lulu",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Lulu picked the bells. Ting, ting, ting! That's soft and pretty."
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "thinking"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, You can make music with your hands too! Clap, clap, clap!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "clap",
+              "word": "Clap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "classroom",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.3,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "lulu",
+          "x": 0.55,
+          "mood": "happy"
+        },
+        {
+          "who": "kai",
+          "x": 0.8,
+          "mood": "happy"
+        }
+      ],
+      "text": "Everyone played together. What a happy band!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "music",
+              "word": "band"
+            }
+          ]
+        },
+        "sparkles"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Music can be loud or soft, fast or slow. You can make music with drums, bells, or even your hands!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "music",
+              "word": "Music"
+            },
+            {
+              "icon": "clap",
+              "word": "hands"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}

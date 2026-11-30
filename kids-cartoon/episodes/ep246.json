@@ -1,0 +1,168 @@
+{
+  "id": "ep246",
+  "title": "The Bus Driver",
+  "lesson": "Bus drivers take us where we need to go. Say hello, sit down, and say thank you when you get off!",
+  "scenes": [
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy"
+        },
+        {
+          "who": "mama",
+          "x": 0.7,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko and Mama waited at the bus stop. Here comes the bus!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bus",
+              "word": "bus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "wave",
+          "speaking": true
+        },
+        {
+          "who": "grandpa",
+          "x": 0.75,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko said, Hello, Mr Driver! The bus driver smiled. Hello! Please sit down and hold on."
+    },
+    {
+      "bg": "car",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        },
+        {
+          "who": "tiki",
+          "x": 0.7,
+          "y": 0.45,
+          "action": "fly",
+          "speaking": true
+        }
+      ],
+      "text": "Tiki said, The bus driver has a big job. He drives lots of people safely around the town!"
+    },
+    {
+      "bg": "car",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy"
+        }
+      ],
+      "text": "Poko sat nicely and looked out of the window. The park, the shop, the school!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "window",
+              "word": "window"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "street",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.35,
+          "mood": "happy",
+          "action": "wave",
+          "speaking": true
+        }
+      ],
+      "text": "At their stop, Poko said, Thank you, Mr Driver! Bye bye!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "please",
+              "word": "Thank"
+            }
+          ]
+        },
+        "hearts"
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "wave"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.5,
+          "action": "fly"
+        }
+      ],
+      "text": "Remember, friends. Bus drivers take us where we need to go. Say hello, sit down, and say thank you when you get off!",
+      "props": [
+        {
+          "kind": "icons",
+          "items": [
+            {
+              "icon": "bus",
+              "word": "Bus"
+            },
+            {
+              "icon": "please",
+              "word": "thank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bg": "sunset",
+      "cast": [
+        {
+          "who": "poko",
+          "x": 0.4,
+          "mood": "happy",
+          "action": "jump"
+        },
+        {
+          "who": "tiki",
+          "x": 0.68,
+          "y": 0.48,
+          "action": "fly"
+        }
+      ],
+      "text": "See you next time with Poko and Tiki. Bye bye!"
+    }
+  ]
+}
