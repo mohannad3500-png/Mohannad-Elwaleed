@@ -1,0 +1,175 @@
+{
+ "id": "song12",
+ "title": "The Feelings Song",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceHappy",
+       "word": "smile"
+      },
+      {
+       "icon": "faceSad",
+       "word": "sad,"
+      },
+      {
+       "icon": "hug",
+       "word": "hug,"
+      }
+     ]
+    }
+   ],
+   "text": "When I'm happy, I smile so wide, When I'm sad, I ask for a hug,"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "faceAngry",
+       "word": "angry,"
+      },
+      {
+       "icon": "flower",
+       "word": "breathe"
+      },
+      {
+       "icon": "faceScared",
+       "word": "scared,"
+      }
+     ]
+    }
+   ],
+   "text": "When I'm angry, I breathe in slow, When I'm scared, I tell a grownup I know! All"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "feelings"
+      },
+      {
+       "icon": "speech",
+       "word": "talk"
+      }
+     ]
+    }
+   ],
+   "text": "my feelings are okay, I can talk about them every day! All"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "kai",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 100
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 100
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "feelings"
+      },
+      {
+       "icon": "speech",
+       "word": "talk"
+      }
+     ]
+    }
+   ],
+   "text": "my feelings are okay, I can talk about them every day!"
+  }
+ ]
+}

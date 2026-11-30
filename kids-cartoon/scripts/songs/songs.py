@@ -161,3 +161,6 @@ SONGS = [
         "tags": "road safety song, crossing the road song, safety song for kids",
     },
 ]
+
+from songs_more import MORE  # noqa: E402  (song07-song14)
+SONGS += MORE

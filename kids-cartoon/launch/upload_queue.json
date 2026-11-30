@@ -1,5 +1,5 @@
 {
- "about": "YouTube drafts waiting to be sent through vidIQ, in release order. Free plan: 3 uploads a day. Each item has publishAt (date) and publishTime (MYT). Each upload day take the first 3 items with done=false and hold!=true. For each: if musicSwapped=false import videoUrl with vidiq_video_upload and send media together with publishAt; for compilations also upload thumbUrl and pass thumbnailImageId. Always set publishAt=<date>T<publishTime>:00+08:00 with vidiq_social_post_draft_update, then read the revision with vidiq_social_post_draft_get and publish. Mark done. Items with createDraft=true have no draft yet: import videoUrl with vidiq_video_upload, take title/text/tags from launch/new_drafts.json (run python3 scripts/new_drafts.py first if the label is missing), upload thumbUrl for compilations, and create the draft with vidiq_social_post_draft_create (YouTube, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, privacyStatus public, categoryId 27, publishAt), record its postId, then publish.",
+ "about": "YouTube drafts waiting to be sent through vidIQ, in release order. Free plan: 3 uploads a day. Each item has publishAt (date) and publishTime (MYT). Each upload day take the first 3 items with done=false and hold!=true. For each: if musicSwapped=false import videoUrl with vidiq_video_upload and send media together with publishAt; for compilations also upload thumbUrl and pass thumbnailImageId. Always set publishAt=<date>T<publishTime>:00+08:00 with vidiq_social_post_draft_update, then read the revision with vidiq_social_post_draft_get and publish. Mark done. Items with createDraft=true have no draft yet: import videoUrl with vidiq_video_upload, take title/text/tags from launch/new_drafts.json (run python3 scripts/new_drafts.py first if the label is missing), upload thumbUrl for compilations, and create the draft with vidiq_social_post_draft_create (YouTube, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, privacyStatus public, categoryId 27, publishAt), record its postId, then publish. Search-first titles: items with \"title\" and titleSet=false already have a draft; send that title in the same vidiq_social_post_draft_update call (destinations=[{platform YOUTUBE, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, title}]) and set titleSet=true. Items with \"build\" (20-minute mixes) need their video made first if videos/<label>.mp4 is missing: run the build command once the three compilations it joins are upgraded, then python3 scripts/new_drafts.py, commit and push, then import.",
  "items": [
   {
    "label": "ep05",
@@ -39,7 +39,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep08.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Say NO to Strangers | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep09",
@@ -49,7 +51,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep09.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Hot Sunny Day Safety | Drink Water! for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep10",
@@ -59,7 +63,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep10.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "When You Feel Angry | Calm Down Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "song01",
@@ -79,7 +85,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep11.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Water Safety at the Beach | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_1",
@@ -90,7 +98,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_1.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Safety Stories for Kids | What To Do If You Get Lost & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep12",
@@ -100,7 +110,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep12.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Going to the Doctor | Brave Check-Up Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep13",
@@ -110,7 +122,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep13.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Please and Thank You | Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep14",
@@ -120,7 +134,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep14.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Scared of the Dark? | Bedtime Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep15",
@@ -130,7 +146,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep15.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Tidy Up Your Toys | Clean Up Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep16",
@@ -140,7 +158,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep16.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Eat Your Vegetables! | Healthy Food Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep17",
@@ -150,7 +170,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep17.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Always Tell the Truth | Honesty Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep18",
@@ -160,7 +182,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep18.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Thunderstorm Safety for Kids | Kids Cartoon | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "song02",
@@ -180,7 +204,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep19.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Be Gentle With Animals | Meet a Kitten for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep20",
@@ -190,7 +216,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep20.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Making a New Friend | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep21",
@@ -200,7 +228,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep21.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Wear Your Helmet! | Bike Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_2",
@@ -211,7 +241,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_2.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb2.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "More Life Lessons for Kids | Water Safety at the Beach, Going to the Doctor & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep22",
@@ -221,7 +253,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep22.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Don't Litter! | Recycling Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep23",
@@ -231,7 +265,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep23.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Wait Your Turn | Playground Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep24",
@@ -241,7 +277,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep24.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Save Water! | Turn Off the Tap for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "song03",
@@ -261,7 +299,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep25.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Morning Routine for Kids | Get Ready for School | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep26",
@@ -271,7 +311,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep26.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Helping at Home | Family Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep27",
@@ -281,7 +323,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep27.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Cover Your Sneeze! | Healthy Habits for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep28",
@@ -291,7 +335,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep28.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Tell a Grown-Up When You're Hurt | First Aid for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep29",
@@ -301,7 +347,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep29.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Why Sleep Is Important | Bedtime Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep30",
@@ -311,7 +359,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep30.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Never Give Up! | Try Again Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep31",
@@ -321,7 +371,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep31.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Happy New Year! | New Year Wish for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_3",
@@ -332,7 +384,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_3.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb3.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Good Habits for Kids | Wear Your Helmet!, Don't Litter! & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep32",
@@ -342,7 +396,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep32.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Medicine Is Not Candy | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "song04",
@@ -362,7 +418,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep33.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Hot Stove Safety | Kitchen Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep34",
@@ -372,7 +430,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep34.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Learn Your Address! | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep35",
@@ -382,7 +442,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep35.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "It's Okay to Feel Sad | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep36",
@@ -392,7 +454,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep36.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Buckle Up! | Car Seat Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep37",
@@ -402,7 +466,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep37.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Scissors Safety | Craft Time Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep38",
@@ -412,7 +478,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep38.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Everyone Is Special | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_1",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 1",
+   "publishAt": "2026-12-19",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_1.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix1.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "song05",
@@ -432,7 +512,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep39.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Don't Touch the Plug! | Electricity Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep40",
@@ -442,7 +524,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep40.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Be a Good Sport | Winning and Losing for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep41",
@@ -452,7 +536,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep41.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Ask Before You Borrow | Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_4",
@@ -463,7 +549,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_4.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb4.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Safety Lessons for Kids | Happy New Year!, Medicine Is Not Candy & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep42",
@@ -473,7 +561,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep42.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Visiting the Dentist | Healthy Teeth for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep43",
@@ -483,7 +573,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep43.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Say Excuse Me! | Don't Interrupt for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep44",
@@ -493,7 +585,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep44.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Screen Time Breaks | Healthy Habits for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep45",
@@ -503,7 +597,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep45.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Thank You, Helpers! | Community Helpers for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep46",
@@ -513,7 +609,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep46.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Rainy Day Safety | Umbrella Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "song06",
@@ -533,7 +631,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep47.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Stand Up for a Friend | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep48",
@@ -543,7 +643,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep48.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "First Day of School | Brave Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep49",
@@ -553,7 +655,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep49.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Look After Your Things | Responsibility for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep50",
@@ -563,7 +667,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep50.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Plant a Seed! | Nature Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep51",
@@ -573,7 +679,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep51.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Healthy Snacks for Kids | Fruit Story | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_5",
@@ -584,7 +692,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_5.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb5.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Kind Habits for Kids | Ask Before You Borrow, Visiting the Dentist & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep52",
@@ -594,7 +704,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep52.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Greeting Grandma | Respect for Elders for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "songs_compilation_1",
@@ -614,7 +726,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep53.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Mosquito Safety for Kids | Stop the Bites | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep54",
@@ -624,7 +738,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep54.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Helping a Neighbour | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep55",
@@ -634,7 +750,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep55.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Poko Becomes a Big Brother | New Baby Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep56",
@@ -644,7 +762,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep56.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Climbing Safely | Playground Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep57",
@@ -654,7 +774,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep57.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Surprises vs Secrets | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep58",
@@ -664,7 +786,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep58.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Learn Colours With Poko! | Red, Blue, Yellow, Green for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep59",
@@ -674,7 +798,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep59.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Count to 10 With Poko! | Counting Apples for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep60",
@@ -684,7 +810,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep60.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Sharing With Neighbours | Cookie Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep61",
@@ -694,7 +822,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep61.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Don't Open the Door! | Stranger Safety at Home for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_6",
@@ -705,7 +835,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_6.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb6.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Learning Stories for Kids | Healthy Snacks for Kids, Greeting Grandma & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep62",
@@ -715,7 +847,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep62.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Waiting Patiently | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep63",
@@ -725,7 +859,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep63.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Learn Shapes With Poko! | Circle, Square, Triangle, Star for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep64",
@@ -735,7 +871,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep64.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Use Kind Words | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep65",
@@ -745,7 +883,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep65.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Hold Hands in the Car Park | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "season_1",
@@ -765,7 +905,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep66.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "It's Okay to Ask for Help | Feelings Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep67",
@@ -775,7 +917,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep67.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Good Listening | School Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep68",
@@ -785,7 +929,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep68.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Poko's Wobbly Tooth | Losing a Baby Tooth Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song07",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-03",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song07.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep69",
@@ -795,7 +951,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep69.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Saying Thank You for Dinner | Gratitude Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep70",
@@ -805,7 +963,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep70.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Opposites With Poko! | Up and Down, Big and Small for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_2",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 2",
+   "publishAt": "2027-01-04",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_2.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix2.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep71",
@@ -815,7 +987,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep71.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Feeling Jealous | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_7",
@@ -826,7 +1000,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_7.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb7.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Fun Lessons for Kids | Don't Open the Door!, Waiting Patiently & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep72",
@@ -836,7 +1012,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep72.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Hands Are Not for Hitting | Calm Down Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep73",
@@ -846,7 +1024,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep73.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Making Mistakes Is Okay | Growth Mindset Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep74",
@@ -856,7 +1036,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep74.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Missing Mama at School | Goodbye Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep75",
@@ -866,7 +1048,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep75.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Including Everyone | Friendship Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep76",
@@ -876,7 +1060,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep76.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Cheering Up a Friend | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song08",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-07",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song08.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep77",
@@ -886,7 +1082,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep77.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Bad Dreams | Bedtime Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep78",
@@ -896,7 +1094,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep78.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Name Your Feelings | Happy, Sad, Angry, Scared for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep79",
@@ -906,7 +1106,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep79.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Keeping Promises | Story About Trust for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "season_2",
@@ -926,7 +1128,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep80.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Forgiving a Friend | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep81",
@@ -936,7 +1140,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep81.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Walk, Don't Run by the Pool! | Water Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_8",
@@ -947,7 +1153,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_8.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb8.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Feelings Stories for Kids | Feeling Jealous, Hands Are Not for Hitting & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep82",
@@ -957,7 +1165,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep82.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Cleaning Bottles Are Not Drinks! | Home Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep83",
@@ -967,7 +1177,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep83.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Matches Are Not Toys! | Fire Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep84",
@@ -977,7 +1189,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep84.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Keep Small Things Out of Your Mouth! | Choking Safety for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song09",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-11",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song09.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep85",
@@ -987,7 +1211,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep85.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Escalator Safety for Kids | at the Mall | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep86",
@@ -997,7 +1223,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep86.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Swing Safety | Playground Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep87",
@@ -1007,7 +1235,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep87.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Walk on the Pavement | Road Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep88",
@@ -1017,7 +1247,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep88.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Food Allergies | Ask Before You Share Food for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep89",
@@ -1027,7 +1259,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep89.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Staying Safe Online | Internet Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep90",
@@ -1037,7 +1271,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep90.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Hazy Day Safety | Stay Indoors When the Air Is Smoky for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep91",
@@ -1047,7 +1283,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep91.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Potty Time! | Toilet Training Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_9",
@@ -1058,7 +1296,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_9.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb9.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Safety Rules for Kids | Walk, Don't Run by the Pool! & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep92",
@@ -1068,7 +1308,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep92.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Bath Time! | Keep Clean Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep93",
@@ -1078,7 +1320,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep93.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Getting a Shot | Brave Vaccine Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep94",
@@ -1088,7 +1332,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep94.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Staying Home When You're Sick | Health Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song10",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-16",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song10.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep95",
@@ -1098,7 +1354,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep95.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Let's Exercise With Poko! | Jump, Run and Stretch for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep96",
@@ -1108,7 +1366,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep96.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Drink Water Every Day! | Healthy Habits for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep97",
@@ -1118,7 +1378,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep97.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Chew Your Food Slowly | Eating Habits for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep98",
@@ -1128,7 +1390,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep98.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Getting Dressed by Myself | Independence Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_3",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 3",
+   "publishAt": "2027-01-18",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_3.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix3.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep99",
@@ -1138,7 +1414,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep99.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Calm Yoga for Kids | Breathing and Stretching | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep100",
@@ -1148,7 +1426,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep100.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Learn Parts of the Body With Poko! | Head, Eyes, Ears, Nose for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep101",
@@ -1158,7 +1438,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep101.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "The Five Senses for Kids | See, Hear, Smell, Taste, Touch | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_10",
@@ -1169,7 +1451,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_10.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb10.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Healthy Body Stories for Kids | Potty Time!, Bath Time! & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep102",
@@ -1179,7 +1463,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep102.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Animal Sounds With Poko! | Moo, Quack, Meow, Woof, Baa for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep103",
@@ -1189,7 +1475,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep103.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Learn Fruit Names With Poko! | Apple, Banana, Orange, Grapes for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep104",
@@ -1199,7 +1487,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep104.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Things That Go! | Car, Bus, Train, Plane, Boat for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song11",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-21",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song11.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep105",
@@ -1209,7 +1509,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep105.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Weather Words for Kids | Sunny, Rainy, Windy, Cloudy | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep106",
@@ -1219,7 +1521,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep106.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Days of the Week for Kids | Monday to Sunday | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep107",
@@ -1229,7 +1533,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep107.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "How a Caterpillar Becomes a Butterfly | Nature Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep108",
@@ -1239,7 +1545,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep108.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Count Down From 10 With Poko! | Rocket Blast Off for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep109",
@@ -1249,7 +1557,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep109.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "More Opposites With Poko! | Hot and Cold, Wet and Dry, Fast and Slow for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep110",
@@ -1259,7 +1569,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep110.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Where Does Rain Come From? | The Water Cycle for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep111",
@@ -1269,7 +1581,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep111.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Knock Before You Enter | Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_11",
@@ -1280,7 +1594,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_11.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb11.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Learning Stories for Kids | The Five Senses for Kids, Animal Sounds With Poko! & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep112",
@@ -1290,7 +1606,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep112.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Inside Voice, Outside Voice | Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep113",
@@ -1300,7 +1618,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep113.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Waiting in Line | Patience and Manners Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep114",
@@ -1310,7 +1630,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep114.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Table Manners for Kids | Mealtime Story | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song12",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-26",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song12.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep115",
@@ -1320,7 +1652,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep115.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Being a Good Guest | Visiting a Friend's House for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep116",
@@ -1330,7 +1664,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep116.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Holding the Door for Others | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep117",
@@ -1340,7 +1676,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep117.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Don't Waste Food | Take Only What You Can Eat for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep118",
@@ -1350,7 +1688,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep118.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Save Electricity! | Turn Off the Lights for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep119",
@@ -1360,7 +1700,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep119.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Taking Care of a Pet | and Mimi the Kitten for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep120",
@@ -1370,7 +1712,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep120.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Visiting the Library | Book Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep121",
@@ -1380,7 +1724,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep121.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Bees Are Helpers | Stay Calm Around Bees for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_12",
@@ -1391,7 +1737,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_12.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb12.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Good Manners Stories for Kids | Knock Before You Enter & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep122",
@@ -1401,7 +1749,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep122.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Beach Clean-Up | Help the Ocean Animals for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep123",
@@ -1411,7 +1761,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep123.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Be Gentle With Little Bugs | Nature Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep124",
@@ -1421,7 +1773,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep124.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Flying a Kite Safely | Windy Day Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song13",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-01-31",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song13.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep125",
@@ -1431,7 +1795,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep125.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Camping in the Garden | Night Adventure for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep126",
@@ -1441,7 +1807,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep126.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Sink or Float? | Bath Time Science for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep127",
@@ -1451,7 +1819,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep127.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Ocean Friends | Fish, Crab and Turtle for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep128",
@@ -1461,7 +1831,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep128.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Leave the Flowers for Everyone | Nature Story for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_4",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 4",
+   "publishAt": "2027-02-02",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_4.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix4.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep129",
@@ -1471,7 +1855,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep129.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "The Night Sky for Kids | Moon and Stars | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep130",
@@ -1481,7 +1867,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep130.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Rainy Day Fun | Indoor Games for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep131",
@@ -1491,7 +1879,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep131.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Grandpa's Stories | Respect and Listening for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_13",
@@ -1502,7 +1892,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_13.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb13.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Nature Adventures for Kids | Bees Are Helpers, Beach Clean-Up & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep132",
@@ -1512,7 +1904,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep132.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Poko's Birthday Party | Saying Thank You for Gifts for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep133",
@@ -1522,7 +1916,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep133.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Making a Gift for a Friend | Giving Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep134",
@@ -1532,7 +1928,19 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep134.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "When a Friend Moves Away | Saying Goodbye for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "song14",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-02-05",
+   "publishTime": "08:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/song14.mp4",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep135",
@@ -1542,7 +1950,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep135.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Haircut Time | Brave at the Barber for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep136",
@@ -1552,7 +1962,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep136.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Sleepover at Grandma's | Brave Night Away for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep137",
@@ -1562,7 +1974,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep137.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Saving Money in a Piggy Bank | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep138",
@@ -1572,7 +1986,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep138.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Playing With the Baby | Big Brother Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep139",
@@ -1582,7 +1998,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep139.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Family Dinner Together | Sharing Our Day for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep140",
@@ -1592,7 +2010,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep140.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Saying I Love You | Family Love Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep141",
@@ -1602,7 +2022,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep141.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Show and Tell | Brave Speaking Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_14",
@@ -1613,7 +2035,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_14.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb14.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Family Stories for Kids | Grandpa's Stories, Poko's Birthday Party & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep142",
@@ -1623,7 +2047,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep142.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Raise Your Hand! | Classroom Manners for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep143",
@@ -1633,7 +2059,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep143.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Pack Your School Bag | Getting Ready Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep144",
@@ -1643,7 +2071,20 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep144.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Teamwork Makes the Dream Work | Working Together for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "songs_compilation_2",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-02-10",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/songs_compilation_2.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_songs2.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep145",
@@ -1653,7 +2094,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep145.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Making Up After a Fight | Friendship Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep146",
@@ -1663,7 +2106,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep146.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Healthy Lunch Box | Food for Energy for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep147",
@@ -1673,7 +2118,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep147.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Following Instructions | Listening at School for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep148",
@@ -1683,7 +2130,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep148.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "School Bus Safety | Sit Down and Buckle Up for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep149",
@@ -1693,7 +2142,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep149.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Helping a Classmate | Kindness at School for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep150",
@@ -1703,7 +2154,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep150.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Sports Day | Try Your Best and Cheer for Friends for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep151",
@@ -1713,7 +2166,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep151.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "A Healthy Plate for Kids | Fruit, Vegetables, Grains and Milk | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_15",
@@ -1724,7 +2179,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_15.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb15.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "School Stories for Kids | Show and Tell, Raise Your Hand! & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep152",
@@ -1734,7 +2191,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep152.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Count the Ducks 1 to 5 | Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep153",
@@ -1744,7 +2203,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep153.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Learn More Colours With Poko! | Purple, Orange, Pink, Brown, Black, White for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep154",
@@ -1754,7 +2215,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep154.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Morning, Afternoon and Night | Times of Day for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep155",
@@ -1764,7 +2227,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep155.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Where Do Animals Live? | Animal Homes for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep156",
@@ -1774,7 +2239,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep156.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Position Words for Kids | Up, Down, In, Out | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep157",
@@ -1784,7 +2251,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep157.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Dress for the Weather | Sunny, Rainy and Cold Days for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep158",
@@ -1794,7 +2263,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep158.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Sounds Around Us | Listening Game for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_5",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 5",
+   "publishAt": "2027-02-17",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_5.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix5.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep159",
@@ -1804,7 +2287,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep159.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "What Do You Want to Be When You Grow Up? | Jobs for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep160",
@@ -1814,7 +2299,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep160.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Count to 5 With Poko's Toys | Numbers for Toddlers | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep161",
@@ -1824,7 +2311,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep161.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Stray Dog Safety for Kids | Stay Calm and Walk Away | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_16",
@@ -1835,7 +2324,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_16.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb16.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Fun Learning Stories for Kids | A Healthy Plate for Kids & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep162",
@@ -1845,7 +2336,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep162.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Kitchen Knife Safety for Kids | Sharp Things | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep163",
@@ -1855,7 +2348,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep163.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Window and Balcony Safety | Home Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep164",
@@ -1865,7 +2360,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep164.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Hot Drink Safety | Kitchen Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep165",
@@ -1875,7 +2372,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep165.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Fire Drill at School | Fire Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep166",
@@ -1885,7 +2384,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep166.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Hide and Seek Safety | Safe Hiding Places for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep167",
@@ -1895,7 +2396,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep167.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Learn Your Grown-Up's Phone Number | Safety Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep168",
@@ -1905,7 +2408,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep168.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Learning to Swim | Brave at Swimming Lessons for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep169",
@@ -1915,7 +2420,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep169.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Door Safety for Kids | Mind Your Fingers | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep170",
@@ -1925,7 +2432,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep170.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Poko's Safety Quiz | Test Your Safety Rules! for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep171",
@@ -1935,7 +2444,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep171.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Helping Grandpa Carry the Shopping | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_17",
@@ -1946,7 +2457,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_17.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb17.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Stay Safe Stories for Kids | Stray Dog Safety for Kids & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep172",
@@ -1956,7 +2469,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep172.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Saying Hello to Someone New | Making Friends for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep173",
@@ -1966,7 +2481,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep173.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Being Fair | Sharing Equally Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep174",
@@ -1976,7 +2493,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep174.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Don't Laugh When Someone Falls | Kindness Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep175",
@@ -1986,7 +2505,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep175.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Writing Thank You Notes | Gratitude Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep176",
@@ -1996,7 +2517,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep176.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Saying No to a Dare | Brave Choices for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep177",
@@ -2006,7 +2529,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep177.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Helping Mama Cook | Kitchen Helper Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep178",
@@ -2016,7 +2541,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep178.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Being Patient With Little Ones | Big Brother Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep179",
@@ -2026,7 +2553,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep179.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "We All Like Different Things | Celebrating Differences for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep180",
@@ -2036,7 +2565,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep180.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "The Kindness Chain | One Kind Act Spreads for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep181",
@@ -2046,7 +2577,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep181.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Picnic in the Park | Share and Clean Up for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_18",
@@ -2057,7 +2590,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_18.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb18.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Kindness Stories for Kids | Helping Grandpa Carry the Shopping & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep182",
@@ -2067,7 +2602,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep182.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "A Day at the Beach | Sun and Sea Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep183",
@@ -2077,7 +2614,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep183.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Visiting the Farm | Meet the Farm Animals for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep184",
@@ -2087,7 +2626,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep184.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Riding the Train | Train Safety for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep185",
@@ -2097,7 +2638,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep185.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Going on a Plane | First Flight for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep186",
@@ -2107,7 +2650,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep186.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "At the Supermarket | Shopping Rules for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep187",
@@ -2117,7 +2662,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep187.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Fireworks Safety for Kids | Festival Night | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep188",
@@ -2127,7 +2674,21 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep188.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Making a Card for Mama | I Love You Mama for Kids | Poko & Tiki",
+   "titleSet": false
+  },
+  {
+   "label": "mix_6",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 6",
+   "publishAt": "2027-03-04",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_6.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix6.png",
+   "done": false,
+   "musicSwapped": true
   },
   {
    "label": "ep189",
@@ -2137,7 +2698,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep189.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "The Sandcastle and the Waves | Try Again Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep190",
@@ -2147,7 +2710,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep190.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Lost and Found Teddy | Retrace Your Steps for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep191",
@@ -2157,7 +2722,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep191.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "The Gratitude Jar | Being Thankful Every Day for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "compilation_19",
@@ -2168,7 +2735,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_19.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb19.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Fun Days Out for Kids | Picnic in the Park, A Day at the Beach & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep192",
@@ -2178,7 +2747,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep192.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Chores Are for Everyone | Helping at Home for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep193",
@@ -2188,7 +2759,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep193.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Look What I Can Do! | Growing Up Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep194",
@@ -2198,7 +2771,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep194.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Trying New Food | Just One Bite Story for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep195",
@@ -2208,7 +2783,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep195.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Lift Safety for Kids | Elevator Rules | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep196",
@@ -2218,7 +2795,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep196.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Listen to Your Body | Tired, Hungry, Thirsty for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep197",
@@ -2228,7 +2807,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep197.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Make a Toy From a Box | Reuse and Create for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep198",
@@ -2238,7 +2819,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep198.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "When Plans Change | Flexible Thinking for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep199",
@@ -2248,7 +2831,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep199.mp4",
    "musicSwapped": false,
-   "publishTime": "10:00"
+   "publishTime": "10:00",
+   "title": "Plant a Tree! | Help Our Planet for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep200",
@@ -2258,7 +2843,9 @@
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep200.mp4",
    "musicSwapped": false,
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "title": "Poko's 200th Story Party! | Celebrating 200 Stories for Kids | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep201",
@@ -2279,7 +2866,9 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_20.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb20.png",
    "musicSwapped": false,
-   "publishTime": "13:00"
+   "publishTime": "13:00",
+   "title": "Best Poko & Tiki Stories for Kids | The Gratitude Jar, Chores Are for Everyone & More | Poko & Tiki",
+   "titleSet": false
   },
   {
    "label": "ep202",
@@ -2459,6 +3048,18 @@
    "publishAt": "2027-03-19",
    "publishTime": "17:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep218.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "mix_7",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 7",
+   "publishAt": "2027-03-19",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_7.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix7.png",
    "done": false,
    "musicSwapped": true
   },
@@ -2796,6 +3397,18 @@
    "musicSwapped": true
   },
   {
+   "label": "mix_8",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 8",
+   "publishAt": "2027-04-03",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_8.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix8.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
    "label": "ep249",
    "postId": null,
    "createDraft": true,
@@ -3129,6 +3742,18 @@
    "musicSwapped": true
   },
   {
+   "label": "mix_9",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 9",
+   "publishAt": "2027-04-18",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_9.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix9.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
    "label": "ep279",
    "postId": null,
    "createDraft": true,
@@ -3378,6 +4003,18 @@
    "publishTime": "13:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_30.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb30.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "mix_10",
+   "postId": null,
+   "createDraft": true,
+   "build": "python3 scripts/build_mix.py 10",
+   "publishAt": "2027-05-03",
+   "publishTime": "18:30",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_10.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix10.png",
    "done": false,
    "musicSwapped": true
   }

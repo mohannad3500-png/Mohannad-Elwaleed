@@ -617,6 +617,22 @@ import song05 from "../episodes/song05.json";
 import song05Timing from "./episodes/song05.timing.json";
 import song06 from "../episodes/song06.json";
 import song06Timing from "./episodes/song06.timing.json";
+import song07 from "../episodes/song07.json";
+import song07Timing from "./episodes/song07.timing.json";
+import song08 from "../episodes/song08.json";
+import song08Timing from "./episodes/song08.timing.json";
+import song09 from "../episodes/song09.json";
+import song09Timing from "./episodes/song09.timing.json";
+import song10 from "../episodes/song10.json";
+import song10Timing from "./episodes/song10.timing.json";
+import song11 from "../episodes/song11.json";
+import song11Timing from "./episodes/song11.timing.json";
+import song12 from "../episodes/song12.json";
+import song12Timing from "./episodes/song12.timing.json";
+import song13 from "../episodes/song13.json";
+import song13Timing from "./episodes/song13.timing.json";
+import song14 from "../episodes/song14.json";
+import song14Timing from "./episodes/song14.timing.json";
 const SONGS = [
   { script: song01 as EpisodeScript, timing: song01Timing as Timing },
   { script: song02 as EpisodeScript, timing: song02Timing as Timing },
@@ -624,6 +640,14 @@ const SONGS = [
   { script: song04 as EpisodeScript, timing: song04Timing as Timing },
   { script: song05 as EpisodeScript, timing: song05Timing as Timing },
   { script: song06 as EpisodeScript, timing: song06Timing as Timing },
+  { script: song07 as EpisodeScript, timing: song07Timing as Timing },
+  { script: song08 as EpisodeScript, timing: song08Timing as Timing },
+  { script: song09 as EpisodeScript, timing: song09Timing as Timing },
+  { script: song10 as EpisodeScript, timing: song10Timing as Timing },
+  { script: song11 as EpisodeScript, timing: song11Timing as Timing },
+  { script: song12 as EpisodeScript, timing: song12Timing as Timing },
+  { script: song13 as EpisodeScript, timing: song13Timing as Timing },
+  { script: song14 as EpisodeScript, timing: song14Timing as Timing },
 ];
 
 export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
@@ -980,6 +1004,17 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="thumb28" component={CompilationThumbX} defaultProps={{"line1": "Nature", "line2": "Friends", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb29" component={CompilationThumbX} defaultProps={{"line1": "Kind", "line2": "Hearts", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     <Composition id="thumb30" component={CompilationThumbX} defaultProps={{"line1": "300", "line2": "Stories!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix1" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix2" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Lessons!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix3" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "mama"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix4" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Fun!", "guest": "grandma"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix5" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "bobo"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix6" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Lessons!", "guest": "rosa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix7" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "grandpa"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix8" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Fun!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix9" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "kai"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbmix10" component={CompilationThumbX} defaultProps={{"line1": "20 Min", "line2": "Stories!", "guest": "teacher"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
+    <Composition id="thumbsongs2" component={CompilationThumbX} defaultProps={{"line1": "8 New", "line2": "Songs!", "guest": "lulu"}} durationInFrames={1} fps={FPS} width={1280} height={720} />
     {/* end generated thumbs */}
   </>
 );

@@ -50,6 +50,12 @@ def bell(m, dur, gain):  # bright glockenspiel that doubles the tune
     return gain * s * env(n, 0.002, 3.2)
 
 
+def marimba(m, dur, gain):  # woody mallet for the playful songs
+    n = int(dur * SR); t = np.arange(n) / SR; f = sing.hz(m)
+    s = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(2 * np.pi * f * 3.9 * t) * np.exp(-t * 18)
+    return 1.3 * gain * s * env(n, 0.002, 7.0)
+
+
 def bass(m, dur, gain):
     n = int(dur * SR); t = np.arange(n) / SR; f = sing.hz(m)
     s = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t)
@@ -103,10 +109,14 @@ def build(song):
             last = bar == len(chord_seq) - 1
             if last and beat > 0: continue
             hold = 4 * b if last else b * 0.95
-            for nt in tri: add(band, t0, keys(48 + nt, hold, 0.05 if beat else 0.065))
-            if beat in (0, 2): add(band, t0, bass(36 + root, 2 * b if not last else 4 * b, 0.22)); add(band, t0, kick(0.42))
-            if beat in (1, 3) and not last: add(band, t0, clap(0.22))
-            if not last:
+            soft, inst = song.get("soft"), marimba if song.get("keys") == "marimba" else keys
+            if soft and beat in (1, 3) and not last:  # lullaby: gentle broken chord, no drums
+                add(band, t0, keys(60 + tri[beat // 2 + 1], b * 1.9, 0.04)); continue
+            for nt in tri: add(band, t0, inst(48 + nt, (2 * b if soft and not last else hold), 0.05 if beat else 0.065))
+            if beat in (0, 2): add(band, t0, bass(36 + root, 2 * b if not last else 4 * b, 0.16 if soft else 0.22))
+            if beat in (0, 2) and not soft: add(band, t0, kick(0.42))
+            if beat in (1, 3) and not last and not soft: add(band, t0, clap(0.22))
+            if not last and not soft:
                 add(band, t0, shaker(0.5)); add(band, t0 + b / 2, shaker(0.35))
     words, line_spans = [], []
     t = intro * b

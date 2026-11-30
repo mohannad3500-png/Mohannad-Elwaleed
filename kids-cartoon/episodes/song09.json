@@ -1,0 +1,237 @@
+{
+ "id": "song09",
+ "title": "The Animal Sounds Song",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cow",
+       "word": "cow"
+      },
+      {
+       "icon": "duck",
+       "word": "duck"
+      }
+     ]
+    }
+   ],
+   "text": "The cow says moo, moo, moo! The duck says quack, quack, quack! The"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sheep",
+       "word": "sheep"
+      },
+      {
+       "icon": "dog",
+       "word": "dog"
+      }
+     ]
+    }
+   ],
+   "text": "sheep says baa, baa, baa! The dog says woof, woof, woof! The"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cat",
+       "word": "cat"
+      },
+      {
+       "icon": "music",
+       "word": "song"
+      }
+     ]
+    }
+   ],
+   "text": "cat says meow, meow! Sing the animal song with me! The"
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "kai",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cow",
+       "word": "cow"
+      },
+      {
+       "icon": "duck",
+       "word": "duck"
+      }
+     ]
+    }
+   ],
+   "text": "cow says moo, moo, moo! The duck says quack, quack, quack! The"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sheep",
+       "word": "sheep"
+      },
+      {
+       "icon": "dog",
+       "word": "dog"
+      }
+     ]
+    }
+   ],
+   "text": "sheep says baa, baa, baa! The dog says woof, woof, woof!"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "cat",
+       "word": "cat"
+      },
+      {
+       "icon": "music",
+       "word": "song"
+      }
+     ]
+    }
+   ],
+   "text": "The cat says meow, meow! Sing the animal song with me!"
+  }
+ ]
+}

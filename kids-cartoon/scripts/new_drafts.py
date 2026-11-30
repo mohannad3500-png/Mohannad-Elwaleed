@@ -40,5 +40,64 @@ for c in range(21, 31):
                                "\n\nMore stories: subscribe to Poko & Tiki for a new story every day!\n\n#kidsstories #cartoonforkids #learningforkids #pokoandtiki",
                                "tags": ["kids stories", "cartoon for kids", "Poko and Tiki", "learning for kids", "cartoon compilation",
                                         "preschool learning", "moral stories for kids", "safety for kids"]}
+
+# Sing-along songs 7-14 and their compilation.
+import sys
+sys.path.insert(0, str(ROOT / "scripts/songs"))
+from songs_more import MORE
+SONG_TITLES = {
+    "song07": "Good Night Song | Bedtime Lullaby for Kids | Poko & Tiki",
+    "song08": "Clean Up Song | Tidy Up Song for Kids | Poko & Tiki",
+    "song09": "Animal Sounds Song | Farm Animals for Toddlers | Poko & Tiki",
+    "song10": "Yummy Fruit Song | Learn Fruits and Colours for Kids | Poko & Tiki",
+    "song11": "Shapes Song | Circle, Square, Triangle for Kids | Poko & Tiki",
+    "song12": "Feelings Song | Emotions Song for Kids | Poko & Tiki",
+    "song13": "Weather Song | Sunny, Rainy, Windy for Kids | Poko & Tiki",
+    "song14": "Please and Thank You Song | Manners Song for Kids | Poko & Tiki",
+}
+chapters, t = [], 0.0
+for sg in MORE:
+    words = [" ".join(x.split(":")[0].replace("~", "") for x in sg["lines"][k][0].split() if not x.startswith("_"))
+             for k in dict.fromkeys(sg["order"])]
+    out[sg["id"]] = {"title": SONG_TITLES[sg["id"]],
+                     "text": f"{sg['lesson']}\n\nSing along with Poko the little blue bear and Tiki the bird! Every word lights up so little ones "
+                             "can read and sing along. For children aged 2 to 7.\n\nLyrics:\n" + "\n".join(words) +
+                             "\n\nSubscribe to Poko & Tiki for a new story or song every day!\n\n#kidssongs #singalong #nurseryrhymes #pokoandtiki #shorts",
+                     "tags": [x.strip() for x in sg["tags"].split(",")] + ["kids songs", "sing along", "songs for kids", "Poko and Tiki", "cartoon for kids"]}
+    chapters.append(f"{int(t)//60}:{int(t)%60:02d} {sg['title']}")
+    t += json.loads((ROOT / "src/episodes" / f"{sg['id']}.timing.json").read_text())["duration"]
+if (ROOT / "videos/songs_compilation_2.mp4").exists():
+    out["songs_compilation_2"] = {
+        "title": "Kids Songs Sing Along | Good Night, Clean Up, Animal Sounds & More | Poko & Tiki",
+        "text": "Eight new sing-along songs with Poko the little blue bear and Tiki the bird: a bedtime lullaby, tidying up, animal sounds, "
+                "fruits, shapes, feelings, the weather and magic words. Every word lights up so children can sing along.\n\n"
+                "Songs in this video:\n" + "\n".join(chapters) +
+                "\n\nSubscribe to Poko & Tiki for a new story or song every day!\n\n#kidssongs #singalong #nurseryrhymes #pokoandtiki",
+        "tags": ["kids songs", "sing along songs for kids", "nursery rhymes", "good night song", "clean up song", "animal sounds song",
+                 "shapes song", "feelings song", "weather song", "Poko and Tiki"]}
+
+# 20-minute mixes (three compilations each) for watching on the TV.
+for k in range(1, 11):
+    f = ROOT / f"videos/mix_{k}.mp4"
+    if not f.exists():
+        continue
+    t, ch, themes = 0.0, [], []
+    for c in range(3 * k - 2, 3 * k + 1):
+        key = "compilation" if c == 1 else f"compilation{c}"
+        theme = re.sub(r"^\d+\s+", "", v[key]["title"].split(" | ")[0]).replace(" for Kids", "")
+        themes.append(theme)
+        for n in range(10 * c - 9, 10 * c + 1):
+            ch.append(f"{int(t)//3600}:{int(t)%3600//60:02d}:{int(t)%60:02d} {eps[f'ep{n:02d}']['title'].split(' | ')[0]}" if t >= 3600
+                      else f"{int(t)//60}:{int(t)%60:02d} {eps[f'ep{n:02d}']['title'].split(' | ')[0]}")
+            t += dur(ROOT / "videos" / f"ep{n:02d}.mp4")
+    mins = round(dur(f) / 60)
+    out[f"mix_{k}"] = {"title": f"{mins} Minutes of Kids Stories | {', '.join(themes[:2])} & More | Poko & Tiki",
+                       "text": f"{mins} minutes of happy cartoon stories with Poko the little blue bear and Tiki the bird: 30 stories in one video, "
+                               "perfect for the TV, car rides and quiet time. Every story teaches one simple life or safety lesson for children aged 2 to 7.\n\n"
+                               "Stories in this video:\n" + "\n".join(ch) +
+                               "\n\nSubscribe to Poko & Tiki for a new story every day!\n\n#kidsstories #cartoonforkids #storiesforkids #pokoandtiki",
+                       "tags": ["kids stories", "stories for kids", "cartoon for kids", "kids cartoon compilation", "20 minutes kids stories",
+                                "bedtime stories for kids", "moral stories for kids", "preschool learning", "Poko and Tiki", "learning for kids"]}
+
 (ROOT / "launch/new_drafts.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
 print(len(out), "drafts ready")

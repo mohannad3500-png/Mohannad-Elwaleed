@@ -1,0 +1,192 @@
+{
+ "id": "song13",
+ "title": "The Weather Song",
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "Sunny"
+      },
+      {
+       "icon": "sunHat",
+       "word": "sunhat"
+      },
+      {
+       "icon": "rainIcon",
+       "word": "Rainy"
+      },
+      {
+       "icon": "umbrella",
+       "word": "umbrella"
+      }
+     ]
+    }
+   ],
+   "text": "Sunny day, sunny day, put your sunhat on! Rainy day, rainy day, umbrella time! Windy"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wind",
+       "word": "Windy"
+      },
+      {
+       "icon": "kite",
+       "word": "kite!"
+      },
+      {
+       "icon": "snowflake",
+       "word": "Snowy"
+      },
+      {
+       "icon": "cloud",
+       "word": "weather"
+      }
+     ]
+    }
+   ],
+   "text": "day, fly a kite! Snowy day, What's the weather like today?"
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "sun",
+       "word": "Sunny"
+      },
+      {
+       "icon": "sunHat",
+       "word": "sunhat"
+      },
+      {
+       "icon": "rainIcon",
+       "word": "Rainy"
+      },
+      {
+       "icon": "umbrella",
+       "word": "umbrella"
+      }
+     ]
+    }
+   ],
+   "text": "Sunny day, sunny day, put your sunhat on! Rainy day, rainy day, umbrella time!"
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "wind",
+       "word": "Windy"
+      },
+      {
+       "icon": "kite",
+       "word": "kite!"
+      },
+      {
+       "icon": "snowflake",
+       "word": "Snowy"
+      },
+      {
+       "icon": "cloud",
+       "word": "weather"
+      }
+     ]
+    }
+   ],
+   "text": "Windy day, fly a kite! Snowy day, What's the weather like today?"
+  }
+ ]
+}

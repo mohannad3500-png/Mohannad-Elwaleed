@@ -1,0 +1,160 @@
+{
+ "id": "song11",
+ "title": "The Shapes Song",
+ "scenes": [
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeCircle",
+       "word": "circle"
+      },
+      {
+       "icon": "shapeSquare",
+       "word": "square"
+      }
+     ]
+    }
+   ],
+   "text": "A circle is round, round, round, A square has four sides the same, A"
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "teacher",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeTriangle",
+       "word": "triangle"
+      },
+      {
+       "icon": "star",
+       "word": "everywhere!"
+      }
+     ]
+    }
+   ],
+   "text": "triangle has three points, one, two, three! Shapes, shapes, shapes are everywhere! A"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.4,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeCircle",
+       "word": "circle"
+      },
+      {
+       "icon": "shapeSquare",
+       "word": "square"
+      }
+     ]
+    }
+   ],
+   "text": "circle is round, round, round, A square has four sides the same, A"
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "kai",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "shapeTriangle",
+       "word": "triangle"
+      },
+      {
+       "icon": "star",
+       "word": "everywhere!"
+      }
+     ]
+    }
+   ],
+   "text": "triangle has three points, one, two, three! Shapes, shapes, shapes are everywhere!"
+  }
+ ]
+}

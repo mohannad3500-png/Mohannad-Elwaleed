@@ -1,0 +1,153 @@
+{
+ "id": "song07",
+ "title": "The Good Night Song",
+ "scenes": [
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 84
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 84
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "night,"
+      },
+      {
+       "icon": "star",
+       "word": "stars"
+      }
+     ]
+    }
+   ],
+   "text": "Good night, good night, the stars are bright, Close your sleepy eyes,"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 84
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 84
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bed",
+       "word": "yawning,"
+      },
+      {
+       "icon": "heart",
+       "word": "dreams,"
+      }
+     ]
+    }
+   ],
+   "text": "Poko is yawning, Tiki too, Sweet dreams, my friend, good night to you! Good"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 84
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 84
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 84
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "moon",
+       "word": "night,"
+      },
+      {
+       "icon": "star",
+       "word": "stars"
+      }
+     ]
+    }
+   ],
+   "text": "night, good night, the stars are bright, Close your sleepy eyes, Poko"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 84
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 84
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "bed",
+       "word": "yawning,"
+      },
+      {
+       "icon": "heart",
+       "word": "dreams,"
+      }
+     ]
+    }
+   ],
+   "text": "is yawning, Tiki too, Sweet dreams, my friend, good night to you!"
+  }
+ ]
+}

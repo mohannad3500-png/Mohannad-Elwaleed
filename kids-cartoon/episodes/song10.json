@@ -1,0 +1,176 @@
+{
+ "id": "song10",
+ "title": "The Yummy Fruit Song",
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "apple",
+       "word": "Apples"
+      },
+      {
+       "icon": "banana",
+       "word": "bananas"
+      },
+      {
+       "icon": "orange",
+       "word": "Oranges"
+      },
+      {
+       "icon": "grapes",
+       "word": "grapes"
+      }
+     ]
+    }
+   ],
+   "text": "Apples are red, bananas are yellow, Oranges are orange, grapes are purple Yummy,"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "good"
+      },
+      {
+       "icon": "watermelon",
+       "word": "rainbow"
+      }
+     ]
+    }
+   ],
+   "text": "yummy, fruit is good for you, Eat a rainbow every day!"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.42,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "apple",
+       "word": "Apples"
+      },
+      {
+       "icon": "banana",
+       "word": "bananas"
+      },
+      {
+       "icon": "orange",
+       "word": "Oranges"
+      },
+      {
+       "icon": "grapes",
+       "word": "grapes"
+      }
+     ]
+    }
+   ],
+   "text": "Apples are red, bananas are yellow, Oranges are orange, grapes are purple"
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 104
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 104
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "heart",
+       "word": "good"
+      },
+      {
+       "icon": "watermelon",
+       "word": "rainbow"
+      }
+     ]
+    }
+   ],
+   "text": "Yummy, yummy, fruit is good for you, Eat a rainbow every day!"
+  }
+ ]
+}

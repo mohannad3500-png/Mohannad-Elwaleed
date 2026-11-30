@@ -1,0 +1,122 @@
+{
+ "id": "song08",
+ "title": "The Clean Up Song",
+ "scenes": [
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toyBox",
+       "word": "toys"
+      },
+      {
+       "icon": "calendar",
+       "word": "day!"
+      }
+     ]
+    }
+   ],
+   "text": "Clean up, clean up, put your toys away! Clean up, clean up, we can play another day! Blocks"
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.45,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toyBox",
+       "word": "box,"
+      },
+      {
+       "icon": "book",
+       "word": "Books"
+      },
+      {
+       "icon": "star",
+       "word": "treat!"
+      }
+     ]
+    }
+   ],
+   "text": "go in the big toy box, Books go on the shelf so neat, Helping out is such a treat! Clean"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 112
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 112
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "toyBox",
+       "word": "toys"
+      },
+      {
+       "icon": "clap",
+       "word": "play"
+      }
+     ]
+    }
+   ],
+   "text": "up, clean up, put your toys away! Clean up, clean up, we can play another day!"
+  }
+ ]
+}

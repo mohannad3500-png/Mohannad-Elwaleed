@@ -1,0 +1,190 @@
+{
+ "id": "song14",
+ "title": "The Please and Thank You Song",
+ "scenes": [
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "kai",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "please",
+       "word": "please,"
+      },
+      {
+       "icon": "ball2",
+       "word": "turn,"
+      },
+      {
+       "icon": "heart",
+       "word": "thank"
+      }
+     ]
+    }
+   ],
+   "text": "Say please, say please, when you want a turn, Say thank you, say thank you, it's so nice to learn! Excuse"
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "teacher",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "speech",
+       "word": "Excuse"
+      },
+      {
+       "icon": "hug",
+       "word": "sorry,"
+      },
+      {
+       "icon": "star",
+       "word": "Magic"
+      }
+     ]
+    }
+   ],
+   "text": "me, I'm sorry, too, Magic words for me and you! Say"
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "please",
+       "word": "please,"
+      },
+      {
+       "icon": "ball2",
+       "word": "turn,"
+      },
+      {
+       "icon": "heart",
+       "word": "thank"
+      }
+     ]
+    }
+   ],
+   "text": "please, say please, when you want a turn, Say thank you, say thank you, it's so nice to learn! Excuse"
+  },
+  {
+   "bg": "parkBusy",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.32,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "lulu",
+     "x": 0.68,
+     "action": "dance",
+     "mood": "happy",
+     "bpm": 108
+    },
+    {
+     "who": "tiki",
+     "x": 0.72,
+     "y": 0.42,
+     "action": "fly",
+     "bpm": 108
+    }
+   ],
+   "props": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "icon": "speech",
+       "word": "Excuse"
+      },
+      {
+       "icon": "friends",
+       "word": "Magic"
+      },
+      {
+       "icon": "star",
+       "word": "you!"
+      }
+     ]
+    }
+   ],
+   "text": "me, I'm sorry, too, Magic words for me and you!"
+  }
+ ]
+}
