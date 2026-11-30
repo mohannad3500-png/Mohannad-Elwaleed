@@ -87,21 +87,37 @@ select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 .steps li b{display:block}
 .note{font-size:.85rem;color:var(--muted)}
 .empty{color:var(--muted);padding:30px 10px;text-align:center}
+.note.warn{color:var(--warn);font-weight:700}
+#routelist{display:grid;gap:8px;margin-top:10px}
+.route{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--panel)}
+.route summary{cursor:pointer;font-weight:800}
+.route ol{margin:8px 0;padding-inline-start:22px;display:grid;gap:4px}
+.route ol button{border:0;background:none;padding:0;font:inherit;color:var(--accent);font-weight:700;cursor:pointer;text-align:start}
+.route .done{opacity:.5;text-decoration:line-through}
 </style>
 
 <div class="wrap">
   <h1>Mohannad Sales Playbook</h1>
-  <p class="sub">Pick a business, then go stage by stage. Every message is ready in Arabic, English and Malay. Tap <b>Send on WhatsApp</b>, read it once, change a word so it sounds like you, and press send.</p>
+  <p class="sub">Pick a business, then go stage by stage. First contact has <b>no link</b>: ask, wait for their reply, then send the link. Landlines get a call script, and every business gets a walk-in opener. Messages are ready in Arabic, English and Malay; change a word so it sounds like you.</p>
 
   <details class="rules">
-    <summary>Five rules that keep this honest (and make it work)</summary>
+    <summary>Rules that keep your WhatsApp safe and your name good</summary>
     <ul>
+      <li><b>No link in the first message.</b> Ask first, send the link only after they reply. Links from unknown numbers are the main reason people press Report.</li>
+      <li><b>At most 10 new chats a day</b>, spread through the day. The page counts them for you. Replies to people who wrote back don't count.</li>
+      <li>Use <b>WhatsApp Business</b> with your photo, a short description ("Websites for restaurants, cafés and clinics in KL") and your site link mohannad-web-studio.netlify.app.</li>
+      <li>If WhatsApp ever shows a restriction, stop starting new chats until it ends. Never use a second number, WhatsApp mods or bulk-sending tools to get around it.</li>
+      <li>Landlines: call or walk in. Walking in with the preview on your phone wins the most deals.</li>
+      <li>One first message, one follow-up after 3 days, then stop. If someone says no, mark them "Not interested" and never message again.</li>
       <li>Never claim past clients, reviews or results you don't have. "I'm new and building my first client list" is true, and owners respect it.</li>
-      <li>One message, one follow-up after 3 days, then stop. If someone says no, mark them "Not interested" and never message again.</li>
-      <li>Send each message yourself, one by one, never as a bulk broadcast.</li>
-      <li>Check the business on Google Maps first. Listing data can be old.</li>
-      <li>If an owner asks you to remove their preview, tell me and I'll take it down the same day.</li>
+      <li>Check the business on Google Maps first. Listing data can be old. If an owner asks you to remove their preview, tell me and I'll take it down the same day.</li>
     </ul>
+  </details>
+
+  <details class="rules" id="routes">
+    <summary>Walk-in routes: visit 8 to 10 businesses on the same streets in one afternoon</summary>
+    <p class="note">Pick one area, open the route in Google Maps, and go between 3 and 5 pm. Businesses you've already contacted are left out of the map route. Tap a name to see its walk-in opener.</p>
+    <div id="routelist"></div>
   </details>
 
   <div class="layout">
@@ -137,25 +153,55 @@ var ACT = {restaurant:{en:"order or book a table",ar:"يطلب الزبون أو
 
 /* ---------- message library ---------- */
 var M = {
+/* First message: short, no link. The link goes only after they reply, so the chat is wanted and nobody reports it. */
 first: {
-  en: "Hi! I'm Mohannad I live here in KL and build websites for {biz}.\n\nI came across {name} on Google Maps and {seen}. So I made you a free preview with your name on it. Try it: when you {act}, it goes straight to your own WhatsApp.\n{preview}\n\nNo cost and no obligation. If you like it, I'd be happy to show you how it works in 5 minutes.",
-  ar: "السلام عليكم ورحمة الله\nأنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}. فجهّزت لكم نموذجًا مجانيًا باسمكم. جرّبوه: عندما {act} يصل الطلب مباشرة إلى واتساب حقكم.\n{preview}\n\nبدون أي تكلفة أو التزام. إذا أعجبكم، يسعدني أشرح لكم طريقة عمله في ٥ دقائق.",
-  ms: "Salam, hi! Saya Mohannad Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya terjumpa {name} di Google Maps dan {seen}. Jadi saya buatkan satu pratonton percuma dengan nama anda. Cuba: bila {act}, ia terus masuk WhatsApp anda sendiri.\n{preview}\n\nTiada kos, tiada komitmen. Kalau suka, saya boleh tunjukkan cara ia berfungsi dalam 5 minit."
+  en: "Hi, I'm Mohannad. I live in KL and build websites for {biz}.\n\nI saw {name} on Google Maps and {seen}, so I made a free sample website with your name on it.\n\nCan I send you the link?",
+  ar: "السلام عليكم، أنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}، فجهّزت لكم نموذج موقع مجاني باسمكم.\n\nهل تسمحون لي أرسل لكم الرابط؟",
+  ms: "Salam, saya Mohannad. Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya nampak {name} di Google Maps dan {seen}, jadi saya siapkan satu contoh laman web percuma dengan nama anda.\n\nBoleh saya hantar pautannya?"
 },
 firstNoPreview: {
-  en: "Hi! I'm Mohannad I live here in KL and build websites for {biz}.\n\nI came across {name} on Google Maps and {seen}. Would you like me to make you a free preview with your name on it? Your {cust} would {act} and it comes straight to your WhatsApp. Here's an example: {site}\n\nNo cost, no obligation. Just reply \"yes\" and I'll send it within 48 hours.",
-  ar: "السلام عليكم ورحمة الله\nأنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}. هل تحبون أجهّز لكم نموذجًا مجانيًا باسمكم؟ {act} ويصلكم الطلب على واتساب مباشرة. هذا مثال: {site}\n\nبدون تكلفة ولا التزام. فقط ردّوا بـ«نعم» وأرسله خلال ٤٨ ساعة.",
-  ms: "Salam, hi! Saya Mohannad Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya terjumpa {name} di Google Maps dan {seen}. Nak saya buatkan pratonton percuma dengan nama anda? {cust} boleh {act} dan ia terus masuk WhatsApp anda. Contoh: {site}\n\nTiada kos, tiada komitmen. Balas \"ya\" dan saya hantar dalam 48 jam."
+  en: "Hi, I'm Mohannad. I live in KL and build websites for {biz}.\n\nI saw {name} on Google Maps and {seen}. Would you like me to make a free sample website with your name on it? No cost and no obligation.",
+  ar: "السلام عليكم، أنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}. هل تحبون أجهّز لكم نموذج موقع مجاني باسمكم؟ بدون أي تكلفة أو التزام.",
+  ms: "Salam, saya Mohannad. Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya nampak {name} di Google Maps dan {seen}. Nak saya buatkan satu contoh laman web percuma dengan nama anda? Tiada kos, tiada komitmen."
 },
 seen: {
-  none: {en:"noticed there's no website on your listing", ar:"لاحظت أنه لا يوجد لكم موقع إلكتروني", ms:"perasan tiada laman web pada senarai anda"},
-  dead: {en:"noticed the website link on your listing doesn't open any more (Google closed those business.site pages in 2024)", ar:"لاحظت أن رابط الموقع في صفحتكم لم يعد يفتح، لأن Google أغلقت مواقع business.site في ٢٠٢٤", ms:"perasan pautan laman web pada senarai anda tidak boleh dibuka lagi (Google menutup laman business.site pada 2024)"},
-  weak: {en:"noticed your listing only links to an ordering or link page, not your own website", ar:"لاحظت أن صفحتكم فيها رابط تطبيق طلبات أو صفحة روابط فقط، وليس موقعًا خاصًا بكم", ms:"perasan senarai anda hanya ada pautan aplikasi pesanan, bukan laman web sendiri"}
+  none: {en:"noticed there's no website on it", ar:"لاحظت أنه لا يوجد لكم موقع إلكتروني", ms:"perasan tiada laman web di situ"},
+  dead: {en:"noticed your website link there no longer opens", ar:"لاحظت أن رابط موقعكم هناك لم يعد يفتح", ms:"perasan pautan laman web anda di situ tidak boleh dibuka lagi"},
+  weak: {en:"noticed it only links to a delivery or link page, not a website of your own", ar:"لاحظت أنه فيها رابط تطبيق طلبات أو صفحة روابط فقط، وليس موقعًا خاصًا بكم", ms:"perasan ia hanya ada pautan aplikasi penghantaran, bukan laman web sendiri"}
 },
+/* Stage 2: only after they reply. Now the link is welcome. */
+link: {
+  en: "Thank you! Here it is:\n{preview}\n\nTry it like a customer: {try}, and see it arrive on WhatsApp ready to confirm.{deadnote}\n\nNo cost and no obligation. Tell me what you think, and if you like it I can explain how it works in 5 minutes.",
+  ar: "شكرًا لكم، تفضلوا:\n{preview}\n\nجرّبوه كأنكم زبون: {try}، وشوفوا كيف يصل على واتساب جاهزًا للتأكيد.{deadnote}\n\nبدون أي تكلفة أو التزام. قولوا لي رأيكم، وإذا أعجبكم أشرح لكم طريقة عمله في ٥ دقائق.",
+  ms: "Terima kasih! Ini dia:\n{preview}\n\nCuba macam pelanggan: {try}, dan lihat ia masuk ke WhatsApp, sedia untuk disahkan.{deadnote}\n\nTiada kos, tiada komitmen. Beritahu pendapat anda, dan kalau suka saya boleh terangkan cara ia berfungsi dalam 5 minit."
+},
+linkNoPreview: {
+  en: "Thank you! I'll build it with your name and send it within 48 hours.\n\nMeanwhile, here are working examples you can try: {site}/#demos",
+  ar: "شكرًا لكم! راح أجهّزه باسمكم وأرسله خلال ٤٨ ساعة.\n\nوإلى ذلك الوقت، هذه نماذج تعمل تقدرون تجربونها: {site}/#demos",
+  ms: "Terima kasih! Saya akan siapkan dengan nama anda dan hantar dalam 48 jam.\n\nSementara itu, ini contoh yang berfungsi untuk dicuba: {site}/#demos"
+},
+deadnote: {en:"\n\n(Your old link stopped working because Google closed all business.site pages in 2024, so customers who tap it get an error.)",
+  ar:"\n\n(الرابط القديم توقف لأن Google أغلقت كل مواقع business.site في ٢٠٢٤، فاللي يضغط عليه يطلع له خطأ.)",
+  ms:"\n\n(Pautan lama anda berhenti kerana Google menutup semua laman business.site pada 2024, jadi pelanggan yang tekan akan nampak ralat.)"},
 follow: {
-  en: "Hi again! Just checking you saw the preview I made for {name}\n{link}\n\nNo pressure at all. If now isn't a good time, just tell me and I won't bother you again.",
-  ar: "السلام عليكم مرة ثانية حبيت أتأكد إنكم شفتوا النموذج اللي جهزته لـ{name}:\n{link}\n\nبدون أي ضغط. إذا الوقت غير مناسب، قولوا لي وما راح أزعجكم مرة ثانية.",
-  ms: "Hi lagi! Nak pastikan anda dah tengok pratonton yang saya buat untuk {name}\n{link}\n\nTiada tekanan langsung. Kalau masa tak sesuai, beritahu saja dan saya tak akan ganggu lagi."
+  en: "Hi again, Mohannad here. Just checking you saw my message about the free sample website for {name}.\n\nIf you'd like to see it, reply \"yes\" and I'll send the link. If not, no problem at all, I won't message again.",
+  ar: "السلام عليكم مرة ثانية، معكم مهند. حبيت أتأكد إنكم شفتوا رسالتي عن نموذج الموقع المجاني لـ{name}.\n\nإذا تحبون تشوفونه، ردّوا بـ«نعم» وأرسل لكم الرابط. وإذا لا، ما في أي مشكلة، وما راح أراسلكم مرة ثانية.",
+  ms: "Salam lagi, Mohannad di sini. Nak pastikan anda nampak mesej saya tentang contoh laman web percuma untuk {name}.\n\nKalau nak tengok, balas \"ya\" dan saya hantar pautannya. Kalau tidak, tiada masalah, saya tak akan mesej lagi."
+},
+followLink: {
+  en: "Hi again! Did you get a chance to try the sample for {name}?\n{link}\n\nNo pressure at all. If now isn't a good time, just tell me and I won't bother you again.",
+  ar: "السلام عليكم مرة ثانية، هل لحقتم تجربون نموذج {name}؟\n{link}\n\nبدون أي ضغط. إذا الوقت غير مناسب، قولوا لي وما راح أزعجكم مرة ثانية.",
+  ms: "Salam lagi! Sempat cuba contoh untuk {name}?\n{link}\n\nTiada tekanan langsung. Kalau masa tak sesuai, beritahu saja dan saya tak akan ganggu lagi."
+},
+call: {
+  en: "Hello, is this {name}? My name is Mohannad, I build websites for {biz} here in KL.\n\nI saw you on Google Maps and made a free sample website with your name on it. Could I send it to the owner or manager on WhatsApp? Which number should I use?\n\n(If the owner isn't there: \"No problem, when is a good time to call back?\")",
+  ar: "السلام عليكم، هذا {name}؟ معكم مهند، أصمم مواقع {biz} هنا في كوالالمبور.\n\nشفت صفحتكم في خرائط Google وجهّزت لكم نموذج موقع مجاني باسمكم. ممكن أرسله لصاحب المحل أو المدير على واتساب؟ على أي رقم أرسله؟\n\n(إذا صاحب المحل مو موجود: «ولا يهمك، متى وقت مناسب أتصل مرة ثانية؟»)",
+  ms: "Hello, ini {name}? Nama saya Mohannad, saya buat laman web untuk {biz} di KL.\n\nSaya nampak kedai anda di Google Maps dan siapkan satu contoh laman web percuma dengan nama anda. Boleh saya hantar kepada pemilik atau pengurus di WhatsApp? Nombor mana saya patut guna?\n\n(Kalau pemilik tiada: \"Tak apa, bila masa sesuai untuk saya telefon semula?\")"
+},
+walkin: {
+  en: "Hi, sorry to bother you. I'm Mohannad, I build websites for {biz} around here.\n\nI made a free sample website for {name}. Can I show you on my phone? It takes one minute.",
+  ar: "السلام عليكم، آسف على الإزعاج. أنا مهند، أصمم مواقع {biz} في المنطقة.\n\nجهّزت نموذج موقع مجاني لـ{name}، ممكن أوريكم إياه على جوالي؟ ياخذ دقيقة وحدة.",
+  ms: "Hi, maaf mengganggu. Saya Mohannad, saya buat laman web untuk {biz} di kawasan ini.\n\nSaya dah siapkan contoh laman web percuma untuk {name}. Boleh saya tunjuk di telefon saya? Satu minit saja."
 },
 replies: [
   {k:"price", t:"\"Interested, how much?\"", why:"Answer the price clearly, then move straight to a visit. The founder price is real: you are taking on your first 3 businesses.",
@@ -217,15 +263,19 @@ review: {
 };
 var ACT2 = {restaurant:{en:"orders and table bookings",ar:"الطلبات وحجوزات الطاولات",ms:"pesanan dan tempahan meja"}, cafe:{en:"pickup orders",ar:"طلبات الاستلام",ms:"pesanan ambil sendiri"}, clinic:{en:"appointment requests",ar:"طلبات المواعيد",ms:"permintaan temujanji"}};
 
+var TRY = {restaurant:{en:"place an order or book a table",ar:"اطلبوا أو احجزوا طاولة",ms:"buat pesanan atau tempah meja"}, cafe:{en:"place a pickup order",ar:"اطلبوا طلب استلام",ms:"buat pesanan ambil sendiri"}, clinic:{en:"book an appointment",ar:"احجزوا موعدًا",ms:"buat temujanji"}};
+
 var STAGES = [
-  {k:"first", t:"1. First message", s:"Day 1"},
-  {k:"follow", t:"2. Follow-up", s:"Day 3, once"},
-  {k:"replies", t:"3. They replied", s:"Pick the reply"},
-  {k:"visit", t:"4. The visit", s:"15 minutes"},
-  {k:"close", t:"5. Close", s:"Confirm in writing"},
-  {k:"after", t:"6. After yes", s:"Build and grow"}
+  {k:"first", t:"1. First contact", s:"No link yet"},
+  {k:"link", t:"2. Send the link", s:"After they reply"},
+  {k:"follow", t:"3. Follow-up", s:"Day 3, once"},
+  {k:"replies", t:"4. Their answer", s:"Pick the reply"},
+  {k:"visit", t:"5. The visit", s:"15 minutes"},
+  {k:"close", t:"6. Close", s:"Confirm in writing"},
+  {k:"after", t:"7. After yes", s:"Build and grow"}
 ];
-var STATUS = [["new","Not contacted"],["messaged","Messaged"],["replied","Replied"],["won","Won"],["no","Not interested"]];
+var STATUS = [["new","Not contacted"],["messaged","First message sent"],["link","Link sent"],["replied","Talking"],["visit","Visit booked"],["won","Won"],["no","Not interested"]];
+var DAILY_LIMIT = 10;
 
 /* ---------- state ---------- */
 var state = {filter:"preview", q:"", id:null, lang:null, stage:"first"};
@@ -238,6 +288,7 @@ function fill(tpl, L, lang){
   var seen = M.seen[L.dead ? "dead" : (L.presence === "weak" ? "weak" : "none")][lang];
   var map = {name:name, preview:L.preview, link:L.preview || SITE, site:SITE, calc:SITE + "/#money",
     biz:BIZ[L.t][lang], cust:CUST[L.t][lang], act:ACT[L.t][lang], act2:ACT2[L.t][lang], seen:seen,
+    "try":TRY[L.t][lang], deadnote:L.dead ? M.deadnote[lang] : "",
     pkg:o.pkg[lang], full:o.full, founder:o.founder};
   return tpl.replace(/\{(\w+)\}/g, function (m, k) { return map[k] != null ? map[k] : m; });
 }
@@ -269,7 +320,21 @@ function renderList(){
 }
 
 /* ---------- message card ---------- */
-function card(title, when, text, L, lang, why){
+/* New chats started today: WhatsApp restricts numbers that open too many chats with strangers. */
+function today(){ var d = new Date(); return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+function daily(){ var d = store._daily; return (d && d.date === today()) ? d.n : 0; }
+function bumpDaily(L){
+  var started = store._started || {};
+  if (started[L.id]) return;
+  started[L.id] = 1; store._started = started;
+  store._daily = {date: today(), n: daily() + 1};
+  if (!store[L.id] || store[L.id] === "new") store[L.id] = "messaged";
+  saveStore(); setTimeout(render, 300);
+}
+
+/* opts: {newChat: true} counts toward the daily limit; {noSend: true} shows only Copy (call and walk-in scripts). */
+function card(title, when, text, L, lang, why, opts){
+  opts = opts || {};
   var c = document.createElement("article"); c.className = "card";
   c.innerHTML = "<h3></h3>" + (when ? "<div class=\"when\"></div>" : "") + "<div class=\"msg\"></div><div class=\"actions\"></div>" + (why ? "<div class=\"why\"></div>" : "");
   c.querySelector("h3").textContent = title;
@@ -277,10 +342,17 @@ function card(title, when, text, L, lang, why){
   var m = c.querySelector(".msg"); m.textContent = text; if (lang === "ar") m.setAttribute("dir", "rtl");
   if (why) c.querySelector(".why").textContent = why;
   var acts = c.querySelector(".actions");
-  var link = wa(L, text);
+  var link = opts.noSend ? "" : wa(L, text);
+  var started = (store._started || {})[L.id];
+  if (link && opts.newChat && daily() >= DAILY_LIMIT && !started) {
+    var stop = document.createElement("span"); stop.className = "note warn";
+    stop.textContent = "You've started " + DAILY_LIMIT + " new chats today. Stop here and continue tomorrow, so WhatsApp doesn't restrict your number.";
+    acts.appendChild(stop); link = "";
+  }
   if (link) {
     var a = document.createElement("a"); a.className = "btn primary"; a.href = link; a.target = "_blank"; a.rel = "noopener";
     a.textContent = "Send on WhatsApp";
+    if (opts.newChat) a.addEventListener("click", function () { bumpDaily(L); });
     acts.appendChild(a);
   }
   var cp = document.createElement("button"); cp.type = "button"; cp.className = "btn";
@@ -290,14 +362,50 @@ function card(title, when, text, L, lang, why){
     try { navigator.clipboard.writeText(text).then(done, function () { selectText(m); }); } catch (e) { selectText(m); }
   });
   acts.appendChild(cp);
-  if (!L.wa) { var n = document.createElement("span"); n.className = "note"; n.textContent = "Landline: call or visit, and read this out or send it by SMS."; acts.appendChild(n); }
+  if (!L.wa && !opts.noSend) { var n = document.createElement("span"); n.className = "note"; n.textContent = "Landline: no WhatsApp. Use the call or walk-in script."; acts.appendChild(n); }
   return c;
 }
 function selectText(el){ var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
 
+/* ---------- walk-in routes ---------- */
+function streetKey(a){ return a.replace(/^[\d\-A-Za-z]*\d[\w\-]*,?\s*/, "").replace(/,.*$/, "").toLowerCase(); }
+function renderRoutes(){
+  var box = document.getElementById("routelist"); box.innerHTML = "";
+  var areas = {};
+  LEADS.forEach(function (L) { (areas[L.zone] = areas[L.zone] || []).push(L); });
+  Object.keys(areas).sort(function (a, b) { return areas[b].length - areas[a].length; }).forEach(function (area) {
+    var key = function (L) { return L.area.toLowerCase() + '|' + streetKey(L.addr); };
+    var list = areas[area].slice().sort(function (a, b) { return key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0; });
+    var open = list.filter(function (L) { return (store[L.id] || "new") === "new"; });
+    var d = document.createElement("details"); d.className = "route";
+    var s = document.createElement("summary"); s.textContent = area + " · " + list.length + " businesses · " + open.length + " not contacted";
+    d.appendChild(s);
+    var ol = document.createElement("ol");
+    list.forEach(function (L) {
+      var li = document.createElement("li"), b = document.createElement("button");
+      b.type = "button"; b.textContent = L.name;
+      if ((store[L.id] || "new") !== "new") li.className = "done";
+      b.addEventListener("click", function () { state.id = L.id; state.lang = null; state.stage = "first"; render(); document.getElementById("main").scrollIntoView({behavior:"smooth", block:"start"}); });
+      li.appendChild(b); li.appendChild(document.createTextNode(" · " + L.kind + " · " + L.area + ", " + L.addr));
+      ol.appendChild(li);
+    });
+    d.appendChild(ol);
+    var stops = open.slice(0, 10).map(function (L) { return L.name + ", " + L.addr; });
+    if (stops.length) {
+      var url = "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination=" + encodeURIComponent(stops[stops.length - 1]) +
+        (stops.length > 1 ? "&waypoints=" + encodeURIComponent(stops.slice(0, -1).join("|")) : "");
+      var a = document.createElement("a"); a.className = "btn"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = "Open walking route in Google Maps (" + stops.length + " stops) ↗";
+      d.appendChild(a);
+    }
+    box.appendChild(d);
+  });
+}
+
 /* ---------- main ---------- */
 function render(){
   renderList();
+  renderRoutes();
   var main = document.getElementById("main"); main.innerHTML = "";
   var L = LEADS.filter(function (x) { return x.id === state.id; })[0];
   if (!L) { main.innerHTML = "<div class=\"lead empty\">Pick a business on the left to see every message for it.</div>"; return; }
@@ -336,12 +444,29 @@ function render(){
   var st = state.stage;
   if (st === "first") {
     var tpl = L.preview ? M.first[lang] : M.firstNoPreview[lang];
-    main.appendChild(card("First message", "Send between 10 am and 12 pm, or 3 and 5 pm. Not during lunch or dinner rush.", fill(tpl, L, lang), L, lang,
-      L.preview ? "Their preview is the hook: when they press Order, their own phone buzzes. Mark them \"Messaged\" after sending." :
-      "No preview yet. If they say yes, tell me their name and I'll build one within a day."));
+    var callCard = card("Phone call script", "Call between 3 and 5 pm, when it's quiet. Ask for the owner or manager.", fill(M.call[lang], L, lang), L, lang,
+      "Get a WhatsApp number from the call, then send stage 2 (the link) to that number. They agreed, so it's a wanted chat.", {noSend:true});
+    var walkCard = card("Walk-in opener", "Go between 3 and 5 pm with their preview already open on your phone.", fill(M.walkin[lang], L, lang), L, lang,
+      "Walking in works best of all. Use the Walk-in routes at the top to visit 8 to 10 businesses on the same street in one afternoon. Then follow stage 5.", {noSend:true});
+    if (L.wa) {
+      var d = document.createElement("p"); d.className = "note"; d.textContent = "New chats started today: " + daily() + " of " + DAILY_LIMIT + ".";
+      main.appendChild(d);
+      main.appendChild(card("First WhatsApp message (no link)", "Between 10 am and 12 pm, or 3 and 5 pm. Not during the lunch or dinner rush.", fill(tpl, L, lang), L, lang,
+        "No link in the first message: links from unknown numbers are what get you reported. Wait for their reply, then send stage 2.", {newChat:true}));
+      main.appendChild(walkCard);
+    } else {
+      main.appendChild(callCard);
+      main.appendChild(walkCard);
+    }
+  } else if (st === "link") {
+    main.appendChild(card(L.preview ? "Send the link" : "They said yes: promise the preview", "Only after they reply to your first message or the call.",
+      fill(L.preview ? M.link[lang] : M.linkNoPreview[lang], L, lang), L, lang,
+      L.preview ? "Now the link is welcome. Set their status to \"Link sent\"." : "Tell me their name and I'll build their preview within a day."));
   } else if (st === "follow") {
-    main.appendChild(card("Follow-up", "3 days after the first message, only if they haven't replied. Send it once, then stop.", fill(M.follow[lang], L, lang), L, lang,
-      "The \"I won't bother you again\" line is a promise. Keep it."));
+    main.appendChild(card("No reply to the first message", "3 days later, once. Still no link.", fill(M.follow[lang], L, lang), L, lang,
+      "The \"I won't message again\" line is a promise. Keep it. No reply after this means stop."));
+    main.appendChild(card("They got the link, then went quiet", "3 days after the link, once.", fill(M.followLink[lang], L, lang), L, lang,
+      "They already replied to you, so a link here is fine."));
   } else if (st === "replies") {
     M.replies.forEach(function (r) {
       var src = (r.clinic && L.t === "clinic") ? r.clinic : r;
@@ -351,7 +476,7 @@ function render(){
   } else if (st === "visit") {
     var v = document.createElement("article"); v.className = "card";
     v.innerHTML = "<h3>The 15-minute visit</h3><div class=\"when\">Go between 3 and 5 pm. Phone charged, their preview already open.</div><ol class=\"steps\">" +
-      "<li><b>Say hello, keep it short.</b>\"Hi, I'm Mohannad, I messaged you about the website. I was nearby, do you have 5 minutes?\"</li>" +
+      "<li><b>Say hello, keep it short.</b>\"Hi, I'm Mohannad, I build websites for businesses around here and made a sample for you. Do you have 5 minutes?\"</li>" +
       "<li><b>Hand them your phone with their preview open.</b>Ask them to press Order or Book and send it. Their own phone buzzes with the order. Let that moment land; don't talk over it.</li>" +
       "<li><b>Ask three questions, then listen.</b>How do customers order or book now? How many orders a day come through delivery apps? Do you get Arab tourists or students, or expats?</li>" +
       "<li><b>Show their numbers.</b>Open the calculator and set the sliders to what they just told you. The yearly commission figure does the selling.</li>" +

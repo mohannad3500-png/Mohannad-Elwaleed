@@ -198,33 +198,29 @@ def build_preview(lead):
 
 # ---------- opening messages ----------
 def message(lead, preview_url):
+    """First contact for the spreadsheet: short, no link. The link goes only after they reply."""
     name, kind, area, address, phone, presence, link, ar_name = lead
     dead = 'business.site' in link
+    t = template_for(kind)
+    if not is_mobile(phone):
+        return ('LANDLINE - call 3-5 pm: "Hello, is this ' + name + '? My name is Mohannad, I build websites here in KL. '
+                'I made a free sample website with your name on it. Could I send it to the owner on WhatsApp? Which number should I use?"')
     if arabic_first(kind):
-        line = ('لاحظت أن رابط موقعكم على Google لم يعد يعمل، فقد أوقفت Google هذه المواقع.' if dead else
-                'لاحظت أنه لا يوجد موقع إلكتروني لـ{n} على Google Maps.').format(n=ar_name or name)
-        msg = ('السلام عليكم، أنا مهند، أصمم مواقع للمطاعم في كوالالمبور. ' + line +
-               ' صمّمت لكم نموذجًا مجانيًا بالعربية والإنجليزية والملايوية، يستقبل الطلبات والحجوزات على واتساب مباشرة' +
-               (': ' + preview_url if preview_url else '.') +
-               ' هل يناسبكم أن أعرضه عليكم في ٥ دقائق؟')
-        return msg
-    if template_for(kind) == 'clinic':
-        return ('Salam / Hi, saya Mohannad, pereka laman web untuk klinik di Lembah Klang. '
-                'I noticed ' + name + ' has no website on Google Maps, so patients can only call. '
-                'I build simple clinic sites in Malay, English and Arabic where patients pick an appointment time and it arrives on your WhatsApp'
-                + (' (a free preview for you: ' + preview_url + ')' if preview_url else '') +
-                '. Boleh saya tunjukkan dalam 5 minit?')
-    line = ("your Google listing links to an ordering page but there's no website" if presence == 'weak'
-            else "there's no website on your Google Maps listing")
-    if template_for(kind) == 'restaurant':
-        return ('Hi! I\'m Mohannad, I build websites for restaurants in KL. I noticed ' + line.replace('your', name + "'s", 1) +
-                '. I make sites in English, Malay and Arabic where customers order or book a table and it lands on your WhatsApp with the total'
-                + (' — I made you a free preview: ' + preview_url if preview_url else '') +
-                '. Can I show you in 5 minutes?')
-    return ('Hi! I\'m Mohannad, I build websites for cafés in KL. Love ' + name + ', and I noticed ' + line +
-            '. I make sites where customers order ahead and it lands on your WhatsApp with the total, no app commission'
-            + (' — I made you a free preview: ' + preview_url if preview_url else '') +
-            '. Can I show you in 5 minutes?')
+        seen = 'لاحظت أن رابط موقعكم هناك لم يعد يفتح' if dead else 'لاحظت أنه لا يوجد لكم موقع إلكتروني'
+        return ('السلام عليكم، أنا مهند، أسكن في كوالالمبور وأصمم مواقع المطاعم. مررت على صفحة ' + (ar_name or name) +
+                ' في خرائط Google و' + seen + '، فجهّزت لكم نموذج موقع مجاني باسمكم. هل تسمحون لي أرسل لكم الرابط؟')
+    biz = {'clinic': 'clinics', 'cafe': 'cafés', 'restaurant': 'restaurants'}[t]
+    seen = ('noticed your website link there no longer opens' if dead else
+            'noticed it only links to a delivery or link page, not a website of your own' if presence == 'weak' else
+            "noticed there's no website on it")
+    if t == 'clinic' or 'malay' in kind.lower():
+        mbiz = {'clinic': 'klinik', 'cafe': 'kafe', 'restaurant': 'restoran'}[t]
+        mseen = ('perasan pautan laman web anda di situ tidak boleh dibuka lagi' if dead else
+                 'perasan tiada laman web sendiri di situ')
+        return ('Salam, saya Mohannad. Saya tinggal di KL dan buat laman web untuk ' + mbiz + '. Saya nampak ' + name +
+                ' di Google Maps dan ' + mseen + ', jadi saya siapkan satu contoh laman web percuma dengan nama anda. Boleh saya hantar pautannya?')
+    return ("Hi, I'm Mohannad. I live in KL and build websites for " + biz + '. I saw ' + name + ' on Google Maps and ' + seen +
+            ', so I made a free sample website with your name on it. Can I send you the link?')
 
 
 # ---------- spreadsheet ----------

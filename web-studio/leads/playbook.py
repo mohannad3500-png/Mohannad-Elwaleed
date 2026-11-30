@@ -11,6 +11,33 @@ from leads_data import LEADS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
+ZONES = [  # (zone, keywords matched against the area name), checked in order
+    ('Klang', ['klang']),
+    ('Shah Alam', ['shah alam', 'ttdi jaya']),
+    ('Gombak & Batu Caves', ['melewar', 'gombak', 'batu caves']),
+    ('Ampang & Jelatek', ['ampang', 'jelatek', 'kemensah']),
+    ('Kajang & Bangi', ['bangi', 'kajang']),
+    ('Cheras & Maluri', ['cheras', 'alam damai', 'connaught', 'midah', 'segar', 'cuepacs', 'bukit mewah', 'maluri', 'pandan', 'tun razak']),
+    ('KL city centre', ['kl city', 'klcc', 'bukit bintang', 'chinatown', 'pudu', 'kampung baru']),
+    ('Petaling Jaya', ['pj', 'paramount', 'damansara jaya']),
+    ('Subang & USJ', ['ss15', 'usj']),
+    ('Puchong', ['puchong', 'bandar puteri']),
+    ('Mont Kiara & Hartamas', ['mont kiara', 'hartamas']),
+    ('Bangsar', ['bangsar', 'lucky garden']),
+    ('Seri Kembangan', ['kembangan', 'the mines']),
+    ('Cyberjaya & Putrajaya', ['cyberjaya', 'putrajaya']),
+    ('Wangsa Maju', ['wangsa']),
+]
+
+
+def zone(area):
+    a = area.lower()
+    for z, keys in ZONES:
+        if any(k in a for k in keys):
+            return z
+    return area
+
+
 
 def main():
     rows = []
@@ -19,7 +46,7 @@ def main():
         t = template_for(kind)
         sc = score(lead)
         rows.append({
-            'id': slug(name), 'name': name, 'ar': ar_name, 't': t, 'kind': kind, 'area': area, 'phone': phone,
+            'id': slug(name), 'name': name, 'addr': address, 'zone': zone(area), 'ar': ar_name, 't': t, 'kind': kind, 'area': area, 'phone': phone,
             'wa': digits(phone) if is_mobile(phone) else '',
             'preview': SITE + '/preview/' + slug(name) + '/' if name in PREVIEWS else '',
             'maps': 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(name + ' ' + address),
