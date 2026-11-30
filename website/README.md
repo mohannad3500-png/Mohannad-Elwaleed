@@ -34,7 +34,7 @@ cd website && python3 -m http.server 8000
 - [ ] Only signed institutions are named as partners anywhere
 - [ ] Founder name, story and city confirmed (task F1) on `about.html` and `ar/about.html`
 - [ ] Brand colours confirmed from the logo file (task M2); update `assets/site.css` tokens
-- [ ] Domain registered (task W1); it is currently written as `www.mhninternationalroute.com`
+- [ ] Domain registered (task W1); it is currently written as `mhn-international-route.netlify.app` (free address)
       in canonical, hreflang and Open Graph tags — replace across all pages if different
 - [ ] Business email replaces the Gmail address if one is set up
 - [ ] Analytics: replace `G-XXXXXXXXXX` with the real Google Analytics ID (57 pages). Until then
