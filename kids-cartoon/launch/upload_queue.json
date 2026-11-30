@@ -1,5 +1,5 @@
 {
- "about": "YouTube drafts waiting to be sent through vidIQ, in release order. Free plan: 3 uploads a day. Each item has publishAt (date) and publishTime (MYT). Each upload day take the first 3 items with done=false and hold!=true. For each: if musicSwapped=false import videoUrl with vidiq_video_upload and send media together with publishAt; for compilations also upload thumbUrl and pass thumbnailImageId. Always set publishAt=<date>T<publishTime>:00+08:00 with vidiq_social_post_draft_update, then read the revision with vidiq_social_post_draft_get and publish. Mark done.",
+ "about": "YouTube drafts waiting to be sent through vidIQ, in release order. Free plan: 3 uploads a day. Each item has publishAt (date) and publishTime (MYT). Each upload day take the first 3 items with done=false and hold!=true. For each: if musicSwapped=false import videoUrl with vidiq_video_upload and send media together with publishAt; for compilations also upload thumbUrl and pass thumbnailImageId. Always set publishAt=<date>T<publishTime>:00+08:00 with vidiq_social_post_draft_update, then read the revision with vidiq_social_post_draft_get and publish. Mark done. Items with createDraft=true have no draft yet: import videoUrl with vidiq_video_upload, take title/text/tags from launch/new_drafts.json (run python3 scripts/new_drafts.py first if the label is missing), upload thumbUrl for compilations, and create the draft with vidiq_social_post_draft_create (YouTube, platformAccountId UCk7-m8Ei6uOKeJHlrkyMTyQ, privacyStatus public, categoryId 27, publishAt), record its postId, then publish.",
  "items": [
   {
    "label": "ep05",
@@ -2261,6 +2261,16 @@
    "publishTime": "17:00"
   },
   {
+   "label": "ep201",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-11",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep201.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
    "label": "compilation_20",
    "postId": "ddf70b65-7396-475f-a622-b194c92f4fc6",
    "revision": "read with vidiq_social_post_draft_get",
@@ -2270,6 +2280,1106 @@
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb20.png",
    "musicSwapped": false,
    "publishTime": "13:00"
+  },
+  {
+   "label": "ep202",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-11",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep202.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep203",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-12",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep203.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep204",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-12",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep204.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep205",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-13",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep205.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep206",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-13",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep206.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep207",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-14",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep207.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep208",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-14",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep208.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep209",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-15",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep209.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep210",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-15",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep210.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep211",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-16",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep211.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_21",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-16",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_21.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb21.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep212",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-16",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep212.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep213",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-17",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep213.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep214",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-17",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep214.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep215",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-18",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep215.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep216",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-18",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep216.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep217",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-19",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep217.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep218",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-19",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep218.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep219",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-20",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep219.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep220",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-20",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep220.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep221",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-21",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep221.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_22",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-21",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_22.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb22.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep222",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-21",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep222.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep223",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-22",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep223.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep224",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-22",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep224.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep225",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-23",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep225.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep226",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-23",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep226.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep227",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-24",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep227.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep228",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-24",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep228.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep229",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-25",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep229.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep230",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-25",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep230.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep231",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-26",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep231.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_23",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-26",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_23.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb23.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep232",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-26",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep232.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep233",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-27",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep233.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep234",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-27",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep234.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep235",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-28",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep235.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep236",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-28",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep236.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep237",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-29",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep237.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep238",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-29",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep238.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep239",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-30",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep239.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep240",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-30",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep240.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep241",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-31",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep241.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_24",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-31",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_24.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb24.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep242",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-03-31",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep242.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep243",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-01",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep243.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep244",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-01",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep244.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep245",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-02",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep245.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep246",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-02",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep246.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep247",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-03",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep247.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep248",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-03",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep248.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep249",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-04",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep249.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep250",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-04",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep250.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep251",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-05",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep251.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_25",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-05",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_25.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb25.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep252",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-05",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep252.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep253",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-06",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep253.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep254",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-06",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep254.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep255",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-07",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep255.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep256",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-07",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep256.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep257",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-08",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep257.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep258",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-08",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep258.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep259",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-09",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep259.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep260",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-09",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep260.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep261",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-10",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep261.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_26",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-10",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_26.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb26.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep262",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-10",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep262.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep263",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-11",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep263.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep264",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-11",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep264.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep265",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-12",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep265.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep266",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-12",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep266.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep267",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-13",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep267.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep268",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-13",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep268.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep269",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-14",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep269.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep270",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-14",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep270.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep271",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-15",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep271.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_27",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-15",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_27.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb27.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep272",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-15",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep272.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep273",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-16",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep273.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep274",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-16",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep274.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep275",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-17",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep275.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep276",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-17",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep276.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep277",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-18",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep277.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep278",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-18",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep278.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep279",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-19",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep279.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep280",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-19",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep280.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep281",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-20",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep281.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_28",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-20",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_28.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb28.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep282",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-20",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep282.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep283",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-21",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep283.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep284",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-21",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep284.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep285",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-22",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep285.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep286",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-22",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep286.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep287",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-23",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep287.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep288",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-23",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep288.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep289",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-24",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep289.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep290",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-24",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep290.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep291",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-25",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep291.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_29",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-25",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_29.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb29.png",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep292",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-25",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep292.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep293",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-26",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep293.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep294",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-26",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep294.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep295",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-27",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep295.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep296",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-27",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep296.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep297",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-28",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep297.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep298",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-28",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep298.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep299",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-29",
+   "publishTime": "10:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep299.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "ep300",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-29",
+   "publishTime": "17:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep300.mp4",
+   "done": false,
+   "musicSwapped": true
+  },
+  {
+   "label": "compilation_30",
+   "postId": null,
+   "createDraft": true,
+   "publishAt": "2027-04-30",
+   "publishTime": "13:00",
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_30.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb30.png",
+   "done": false,
+   "musicSwapped": true
   }
  ]
 }
