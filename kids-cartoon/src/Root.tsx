@@ -332,8 +332,28 @@ import ep24 from "../episodes/ep24.json";
 import ep24Timing from "./episodes/ep24.timing.json";
 import ep240 from "../episodes/ep240.json";
 import ep240Timing from "./episodes/ep240.timing.json";
+import ep241 from "../episodes/ep241.json";
+import ep241Timing from "./episodes/ep241.timing.json";
+import ep242 from "../episodes/ep242.json";
+import ep242Timing from "./episodes/ep242.timing.json";
+import ep243 from "../episodes/ep243.json";
+import ep243Timing from "./episodes/ep243.timing.json";
+import ep244 from "../episodes/ep244.json";
+import ep244Timing from "./episodes/ep244.timing.json";
+import ep245 from "../episodes/ep245.json";
+import ep245Timing from "./episodes/ep245.timing.json";
+import ep246 from "../episodes/ep246.json";
+import ep246Timing from "./episodes/ep246.timing.json";
+import ep247 from "../episodes/ep247.json";
+import ep247Timing from "./episodes/ep247.timing.json";
+import ep248 from "../episodes/ep248.json";
+import ep248Timing from "./episodes/ep248.timing.json";
+import ep249 from "../episodes/ep249.json";
+import ep249Timing from "./episodes/ep249.timing.json";
 import ep25 from "../episodes/ep25.json";
 import ep25Timing from "./episodes/ep25.timing.json";
+import ep250 from "../episodes/ep250.json";
+import ep250Timing from "./episodes/ep250.timing.json";
 import ep26 from "../episodes/ep26.json";
 import ep26Timing from "./episodes/ep26.timing.json";
 import ep27 from "../episodes/ep27.json";
@@ -672,7 +692,17 @@ export const EPISODES: { script: EpisodeScript; timing: Timing }[] = [
   { script: ep239 as EpisodeScript, timing: ep239Timing as Timing },
   { script: ep24 as EpisodeScript, timing: ep24Timing as Timing },
   { script: ep240 as EpisodeScript, timing: ep240Timing as Timing },
+  { script: ep241 as EpisodeScript, timing: ep241Timing as Timing },
+  { script: ep242 as EpisodeScript, timing: ep242Timing as Timing },
+  { script: ep243 as EpisodeScript, timing: ep243Timing as Timing },
+  { script: ep244 as EpisodeScript, timing: ep244Timing as Timing },
+  { script: ep245 as EpisodeScript, timing: ep245Timing as Timing },
+  { script: ep246 as EpisodeScript, timing: ep246Timing as Timing },
+  { script: ep247 as EpisodeScript, timing: ep247Timing as Timing },
+  { script: ep248 as EpisodeScript, timing: ep248Timing as Timing },
+  { script: ep249 as EpisodeScript, timing: ep249Timing as Timing },
   { script: ep25 as EpisodeScript, timing: ep25Timing as Timing },
+  { script: ep250 as EpisodeScript, timing: ep250Timing as Timing },
   { script: ep26 as EpisodeScript, timing: ep26Timing as Timing },
   { script: ep27 as EpisodeScript, timing: ep27Timing as Timing },
   { script: ep28 as EpisodeScript, timing: ep28Timing as Timing },
