@@ -37,7 +37,7 @@ export const SubtitleLine: React.FC<{ chunk: Chunk; fpsStart: number }> = ({ chu
     <div
       style={{
         position: "absolute",
-        top: 470,
+        top: 390,
         left: 70,
         right: 70,
         textAlign: "center",
@@ -51,12 +51,19 @@ export const SubtitleLine: React.FC<{ chunk: Chunk; fpsStart: number }> = ({ chu
         textShadow: "0 8px 0 rgba(59,31,92,0.35)",
       }}
     >
+      <span
+        style={{
+          display: "inline-block", background: "rgba(59,31,92,0.78)", borderRadius: 48, padding: "14px 34px 20px",
+          boxShadow: "0 10px 30px rgba(59,31,92,0.25)",
+        }}
+      >
       {chunk.words.map((w, i) => (
         <span key={i} style={{ color: now >= w.s && now < w.e + 0.05 ? "#FFE14D" : "white" }}>
           {w.w}
           {i < chunk.words.length - 1 ? " " : ""}
         </span>
       ))}
+      </span>
     </div>
   );
 };

@@ -24,7 +24,24 @@ def write_wav(p, x):
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
-SFX = {k: read_wav(ROOT / f"public/audio/{k}.wav") for k in ("pop", "whoosh", "chime")}
+SFX = {k: read_wav(ROOT / f"public/audio/{k}.wav")
+       for k in ("pop", "whoosh", "chime", "boing", "steps", "tweet", "sparkle", "sad", "tada", "swish")}
+BG_THEME = {"bedroom": 5, "beach": 6, "classroom": 7, "street": 8, "car": 8, "bathroom": 10, "kitchen": 10}
+CYCLE = [1, 4, 2, 9, 3, 7]
+
+
+def pick_theme(n, script):
+    """Music that suits where the story happens: a lullaby at bedtime, steel drums at the beach, a careful
+    pizzicato for road safety, and so on; other stories rotate through the cheerful themes."""
+    from collections import Counter
+    bgs = Counter(s["bg"] for s in script["scenes"] if s["bg"] != "sunset")
+    for bg, _ in bgs.most_common():
+        if bg in BG_THEME:
+            return BG_THEME[bg]
+        if bg in ("park", "parkBusy"):
+            return 9 if n % 2 else 4
+        break
+    return CYCLE[n % len(CYCLE)]
 norm = lambda w: re.sub(r"[^a-z0-9']", "", w.lower())
 
 
@@ -50,9 +67,24 @@ def episode_mix(eid):
     def put(x, t, g):
         i = int(t * SR); sfx[i:i + len(x)] += g * x[: len(sfx) - i]
 
+    tiki_seen = sad_done = False
     for k, (sc, tm) in enumerate(zip(script["scenes"], timing["scenes"])):
         if k > 0:
-            put(SFX["whoosh"], max(0, tm["start"] - 0.2), 0.35)
+            # Same transition order as Episode.tsx: wipe, iris, slide, pop.
+            put(SFX["swish" if k % 4 in (1, 3) else "whoosh"], max(0, tm["start"] - 0.25), 0.3)
+        span = tm["end"] - tm["start"]
+        for c in sc["cast"]:
+            if c["who"] == "tiki" and not tiki_seen:
+                put(SFX["tweet"], tm["start"] + 0.4, 0.22); tiki_seen = True
+            if c.get("action") == "jump":
+                for j in range(int(span / 0.6)):
+                    put(SFX["boing"], tm["start"] + 0.15 + j * 0.6, 0.12)
+            if c.get("toX") is not None or c.get("action") == "walk":
+                j = 0
+                while j * 0.32 < span * 0.6:
+                    put(SFX["steps"], tm["start"] + j * 0.32, 0.18 if j % 2 else 0.13); j += 1
+            if c.get("mood") == "sad" and not sad_done and c["who"] != "tiki":
+                put(SFX["sad"], tm["start"] + 0.2, 0.16); sad_done = True
         for p in sc.get("props", []):
             if isinstance(p, dict):
                 for it in p["items"]:
@@ -60,9 +92,10 @@ def episode_mix(eid):
                     if w:
                         put(SFX["pop"], w["s"], 0.5)
             elif p in ("sparkles", "hearts", "fireworks", "rainbow"):
-                put(SFX["chime"], tm["start"] + 0.3, 0.3)
+                put(SFX["sparkle"], tm["start"] + 0.3, 0.28)
+    put(SFX["tada"], max(0, dur - 2.6), 0.3)  # the end card pops in
     sfx_path = MIX / f"{eid}_sfx.wav"; write_wav(sfx_path, sfx[:N])
-    theme = ROOT / f"public/audio/theme{n % 3 + 1}.wav"
+    theme = ROOT / f"public/audio/theme{pick_theme(n, script)}.wav"
     voice = MIX / f"{eid}_voice.wav"
     run("ffmpeg", "-y", "-v", "error", "-i", str(ROOT / f"out/{eid}.mp4"), "-vn", "-ac", "1", "-ar", str(SR), str(voice))
     fade = max(0.0, dur - 1.5)
