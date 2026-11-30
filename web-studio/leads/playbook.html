@@ -1,0 +1,382 @@
+<title>Mohannad Sales Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Alexandria:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: a pocket tool. Pick a business on the left (top on phones), then walk the conversation stage by stage; every message has Copy and Send. */
+:root{
+  --bg:#f4f5f8; --panel:#ffffff; --ink:#151827; --muted:#5d6273; --line:#e1e3ea;
+  --accent:#0e9f87; --accent-ink:#ffffff; --soft:#e3f6f2; --violet:#5b45d6; --warn:#b4541a; --warn-soft:#fdf0e6;
+  --font:"Manrope",system-ui,sans-serif; --font-ar:"Alexandria","Manrope",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0d0f18; --panel:#161a27; --ink:#eef0f7; --muted:#a0a5b8; --line:#2a2f42;
+  --accent:#2dd4b5; --accent-ink:#04110e; --soft:#12302b; --violet:#9d8cff; --warn:#f0a36b; --warn-soft:#3a2516; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0d0f18; --panel:#161a27; --ink:#eef0f7; --muted:#a0a5b8; --line:#2a2f42;
+  --accent:#2dd4b5; --accent-ink:#04110e; --soft:#12302b; --violet:#9d8cff; --warn:#f0a36b; --warn-soft:#3a2516; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--font);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+.wrap{max-width:1180px;margin-inline:auto}
+h1{font-size:1.6rem;margin:0 0 4px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:1.15rem;margin:0 0 10px}
+h3{font-size:1rem;margin:0}
+.sub{color:var(--muted);margin:0 0 16px;max-width:62ch}
+a{color:var(--violet)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.rules{background:var(--warn-soft);border-radius:14px;padding:12px 16px;margin-bottom:18px;font-size:.92rem}
+.rules summary{cursor:pointer;font-weight:800;color:var(--warn)}
+.rules ul{margin:8px 0 0;padding-inline-start:20px}
+
+.layout{display:grid;gap:18px}
+@media (min-width:920px){.layout{grid-template-columns:330px 1fr;align-items:start}}
+.layout>*{min-width:0}
+
+.side{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px}
+@media (min-width:920px){.side{position:sticky;top:12px;max-height:calc(100vh - 24px);display:flex;flex-direction:column}}
+.side input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.filters button{border:1px solid var(--line);background:none;border-radius:999px;padding:5px 11px;font-size:.82rem;font-weight:700;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{list-style:none;margin:0;padding:0;overflow-y:auto;max-height:300px}
+@media (min-width:920px){.list{max-height:none;flex:1}}
+.list button{width:100%;text-align:start;background:none;border:0;border-radius:10px;padding:9px 10px;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:2px 8px}
+.list button:hover{background:var(--bg)}
+.list button[aria-current="true"]{background:var(--soft)}
+.list b{font-size:.93rem;overflow-wrap:anywhere}
+.list small{color:var(--muted);grid-column:1}
+.st{grid-row:1/3;grid-column:2;align-self:center;font-size:.7rem;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--bg);color:var(--muted);white-space:nowrap}
+.st.s-messaged{background:#e7e3ff;color:#4632b8}.st.s-replied{background:#fff2cc;color:#7a5a00}.st.s-won{background:#d9f5e5;color:#126b3c}.st.s-no{background:#f3e1e1;color:#8a2c2c}
+.count{color:var(--muted);font-size:.8rem;margin:4px 2px 8px}
+
+.main{display:grid;gap:16px}
+.lead{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.lead-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:start}
+.lead h2{font-size:1.35rem;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tag{font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--bg);color:var(--muted)}
+.tag.a{background:var(--soft);color:var(--accent)}
+.tag.w{background:var(--warn-soft);color:var(--warn)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{font-weight:700;font-size:.88rem}
+.ctrl{display:grid;gap:8px;justify-items:end}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg button{border:0;background:none;border-radius:999px;padding:5px 11px;font-weight:800;font-size:.82rem;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:700}
+
+.stages{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.stages button{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:8px 13px;font-weight:800;cursor:pointer;font-size:.88rem}
+.stages button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.stages small{display:block;font-weight:600;opacity:.75;font-size:.72rem}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:10px}
+.card .when{color:var(--muted);font-size:.85rem}
+.msg{white-space:pre-wrap;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:.95rem;overflow-wrap:anywhere}
+.msg[dir="rtl"]{font-family:var(--font-ar);line-height:1.8}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:none;border-radius:10px;padding:8px 13px;font-weight:800;font-size:.88rem;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn .ok{display:none}
+.btn.done .ok{display:inline}.btn.done .lbl{display:none}
+.why{font-size:.85rem;color:var(--muted);border-inline-start:3px solid var(--violet);padding-inline-start:10px}
+.steps{margin:0;padding-inline-start:20px;display:grid;gap:8px}
+.steps li b{display:block}
+.note{font-size:.85rem;color:var(--muted)}
+.empty{color:var(--muted);padding:30px 10px;text-align:center}
+</style>
+
+<div class="wrap">
+  <h1>Mohannad Sales Playbook</h1>
+  <p class="sub">Pick a business, then go stage by stage. Every message is ready in Arabic, English and Malay. Tap <b>Send on WhatsApp</b>, read it once, change a word so it sounds like you, and press send.</p>
+
+  <details class="rules">
+    <summary>Five rules that keep this honest (and make it work)</summary>
+    <ul>
+      <li>Never claim past clients, reviews or results you don't have. "I'm new and building my first client list" is true, and owners respect it.</li>
+      <li>One message, one follow-up after 3 days, then stop. If someone says no, mark them "Not interested" and never message again.</li>
+      <li>Send each message yourself, one by one, never as a bulk broadcast.</li>
+      <li>Check the business on Google Maps first. Listing data can be old.</li>
+      <li>If an owner asks you to remove their preview, tell me and I'll take it down the same day.</li>
+    </ul>
+  </details>
+
+  <div class="layout">
+    <aside class="side" aria-label="Businesses">
+      <input id="q" type="search" placeholder="Search name or area" aria-label="Search businesses">
+      <div class="filters" id="filters" role="group" aria-label="Filter">
+        <button type="button" data-f="preview" aria-pressed="true">Has preview</button>
+        <button type="button" data-f="all" aria-pressed="false">All</button>
+        <button type="button" data-f="restaurant" aria-pressed="false">Restaurants</button>
+        <button type="button" data-f="cafe" aria-pressed="false">Cafés</button>
+        <button type="button" data-f="clinic" aria-pressed="false">Clinics</button>
+      </div>
+      <div class="count" id="count"></div>
+      <ul class="list" id="list"></ul>
+    </aside>
+
+    <section class="main" id="main" aria-live="polite"></section>
+  </div>
+</div>
+
+<script>
+var LEADS = [{"id": "the-hut-restaurant", "name": "The Hut Restaurant", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 11-6438 3821", "wa": "601164383821", "preview": "https://mohannad-web-studio.netlify.app/preview/the-hut-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=The+Hut+Restaurant+283+Jalan+Ampang%2C+50480", "presence": "weak", "dead": true, "lang": "ar", "prio": "A"}, {"id": "madinah-restaurant-cafe", "name": "Madinah Restaurant & Café", "ar": "مطعم المدينة", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 11-1111 3772", "wa": "601111113772", "preview": "https://mohannad-web-studio.netlify.app/preview/madinah-restaurant-cafe/", "maps": "https://www.google.com/maps/search/?api=1&query=Madinah+Restaurant+%26+Caf%C3%A9+6-L1+Jalan+Ampang+Putra%2C+68000", "presence": "weak", "dead": true, "lang": "ar", "prio": "A"}, {"id": "saray-aljasmine-restaurant", "name": "Saray Aljasmine Restaurant", "ar": "مطعم سراي الياسمين", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 18-292 3063", "wa": "60182923063", "preview": "https://mohannad-web-studio.netlify.app/preview/saray-aljasmine-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Saray+Aljasmine+Restaurant+6+Jalan+Dagang+B%2F1%2C+Taman+Dagang%2C+68000", "presence": "weak", "dead": true, "lang": "ar", "prio": "A"}, {"id": "hadramot-village", "name": "Hadramot Village", "ar": "قرية حضرموت", "t": "restaurant", "kind": "Arab restaurant", "area": "Bukit Bintang", "phone": "+60 17-279 7269", "wa": "60172797269", "preview": "https://mohannad-web-studio.netlify.app/preview/hadramot-village/", "maps": "https://www.google.com/maps/search/?api=1&query=Hadramot+Village+Jalan+Sultan+Ismail%2C+Bukit+Bintang%2C+55100+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "sumer-restaurant", "name": "Sumer Restaurant", "ar": "مطعم سومر", "t": "restaurant", "kind": "Arab restaurant", "area": "Bukit Bintang", "phone": "+60 12-657 8614", "wa": "60126578614", "preview": "https://mohannad-web-studio.netlify.app/preview/sumer-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Sumer+Restaurant+45+Jalan+Sultan+Ismail%2C+Bukit+Bintang%2C+50200+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "akalat-bghdad-restaurant", "name": "Akalat Bghdad Restaurant", "ar": "مطعم اكلات بغداد", "t": "restaurant", "kind": "Arab restaurant", "area": "Pudu", "phone": "+60 14-640 2484", "wa": "60146402484", "preview": "https://mohannad-web-studio.netlify.app/preview/akalat-bghdad-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Akalat+Bghdad+Restaurant+127+Jalan+Imbi%2C+Pudu%2C+50200+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "paradise-reyan-restaurant", "name": "Paradise Reyan Restaurant", "ar": "مطعم جنة الريان", "t": "restaurant", "kind": "Arab restaurant", "area": "Pudu", "phone": "+60 17-494 6034", "wa": "60174946034", "preview": "https://mohannad-web-studio.netlify.app/preview/paradise-reyan-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Paradise+Reyan+Restaurant+Berjaya+Times+Square%2C+55100+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "shawrmat", "name": "Shawrmat", "ar": "شاورمات", "t": "restaurant", "kind": "Arab restaurant", "area": "Pudu", "phone": "+60 11-1123 7600", "wa": "601111237600", "preview": "https://mohannad-web-studio.netlify.app/preview/shawrmat/", "maps": "https://www.google.com/maps/search/?api=1&query=Shawrmat+410+Jalan+Pudu%2C+55200+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "grand-hisar-turkish-restaurant", "name": "Grand Hisar Turkish Restaurant", "ar": "", "t": "restaurant", "kind": "Turkish restaurant", "area": "KLCC", "phone": "+60 17-388 3860", "wa": "60173883860", "preview": "https://mohannad-web-studio.netlify.app/preview/grand-hisar-turkish-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Grand+Hisar+Turkish+Restaurant+Persiaran+Stonor%2C+50450+KL", "presence": "none", "dead": false, "lang": "en", "prio": "A"}, {"id": "papa-kanafa", "name": "Papa Kanafa", "ar": "بابا كنافة", "t": "restaurant", "kind": "Arab sweets & café", "area": "Kampung Baru", "phone": "+60 18-974 9688", "wa": "60189749688", "preview": "https://mohannad-web-studio.netlify.app/preview/papa-kanafa/", "maps": "https://www.google.com/maps/search/?api=1&query=Papa+Kanafa+18+Jalan+Raja+Muda+Musa%2C+Kampung+Baru%2C+50300+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "restoran-jannat-saba", "name": "Restoran Jannat Saba", "ar": "مطعم جنة سبأ", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 12-322 6244", "wa": "60123226244", "preview": "https://mohannad-web-studio.netlify.app/preview/restoran-jannat-saba/", "maps": "https://www.google.com/maps/search/?api=1&query=Restoran+Jannat+Saba+9+Jalan+Excella+1%2C+Taman+Putra+Sulaiman%2C+68000", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "al-andalus-ampang-restaurant", "name": "Al-Andalus Ampang Restaurant", "ar": "مطعم الأندلس", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 13-310 2502", "wa": "60133102502", "preview": "https://mohannad-web-studio.netlify.app/preview/al-andalus-ampang-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Al-Andalus+Ampang+Restaurant+Jalan+Ampang+Putra%2C+Taman+Putra+Sulaiman%2C+68000", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "yasmeen-arabic-cafe", "name": "Yasmeen Arabic Cafe", "ar": "مقهى ياسمين", "t": "restaurant", "kind": "Arab café", "area": "Ampang", "phone": "+60 19-398 3475", "wa": "60193983475", "preview": "https://mohannad-web-studio.netlify.app/preview/yasmeen-arabic-cafe/", "maps": "https://www.google.com/maps/search/?api=1&query=Yasmeen+Arabic+Cafe+Jalan+Kolam+Air+Lama+1%2C+Taman+Dato+Ahmad+Razali%2C+68000", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "hadramawt-kingdom-restaurant", "name": "Hadramawt Kingdom Restaurant", "ar": "مطعم مملكة حضرموت", "t": "restaurant", "kind": "Arab restaurant", "area": "Wangsa Maju", "phone": "+60 11-1100 0046", "wa": "601111000046", "preview": "https://mohannad-web-studio.netlify.app/preview/hadramawt-kingdom-restaurant/", "maps": "https://www.google.com/maps/search/?api=1&query=Hadramawt+Kingdom+Restaurant+Jalan+Hilir+7%2C+Taman+Angsana+Hilir%2C+53300", "presence": "none", "dead": false, "lang": "ar", "prio": "A"}, {"id": "drip-drip-cafe", "name": "Drip Drip Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 12-506 0878", "wa": "60125060878", "preview": "https://mohannad-web-studio.netlify.app/preview/drip-drip-cafe/", "maps": "https://www.google.com/maps/search/?api=1&query=Drip+Drip+Cafe+2+Jalan+Telawi+3%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "A"}, {"id": "peep-coffee", "name": "Peep Coffee", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 18-465 0733", "wa": "60184650733", "preview": "https://mohannad-web-studio.netlify.app/preview/peep-coffee/", "maps": "https://www.google.com/maps/search/?api=1&query=Peep+Coffee+33+Jalan+Telawi+3%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "A"}, {"id": "soffle", "name": "Soffle", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 12-382 3264", "wa": "60123823264", "preview": "https://mohannad-web-studio.netlify.app/preview/soffle/", "maps": "https://www.google.com/maps/search/?api=1&query=Soffle+Jalan+Kiara%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "A"}, {"id": "slow-wood-coffee", "name": "Slow Wood Coffee", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 10-231 2036", "wa": "60102312036", "preview": "https://mohannad-web-studio.netlify.app/preview/slow-wood-coffee/", "maps": "https://www.google.com/maps/search/?api=1&query=Slow+Wood+Coffee+4+Jalan+Kiara+1%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "A"}, {"id": "koo-dental-clinic", "name": "Koo Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Connaught", "phone": "+60 17-680 0961", "wa": "60176800961", "preview": "https://mohannad-web-studio.netlify.app/preview/koo-dental-clinic/", "maps": "https://www.google.com/maps/search/?api=1&query=Koo+Dental+Clinic+177+Jalan+Sarjana%2C+Taman+Connaught%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "A"}, {"id": "klinik-naurah", "name": "Klinik Naurah", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "Bandar Tun Razak", "phone": "+60 11-2338 4388", "wa": "601123384388", "preview": "https://mohannad-web-studio.netlify.app/preview/klinik-naurah/", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Naurah+Jalan+Jujur%2C+Bandar+Tun+Razak%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "A"}, {"id": "hadramot-village-mytown", "name": "Hadramot Village MyTown", "ar": "قرية حضرموت", "t": "restaurant", "kind": "Arab restaurant", "area": "Taman Maluri", "phone": "+60 11-2807 2669", "wa": "601128072669", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Hadramot+Village+MyTown+Taman+Maluri+%28MyTown%29%2C+55100+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "big-pan", "name": "Big Pan", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "KL City", "phone": "+60 12-698 7315", "wa": "60126987315", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Big+Pan+50300+Kuala+Lumpur", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "turkish-kebab-house", "name": "Turkish Kebab House", "ar": "", "t": "restaurant", "kind": "Turkish restaurant", "area": "KL City", "phone": "+60 17-614 0891", "wa": "60176140891", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Turkish+Kebab+House+Jalan+Melaka%2C+50100+KL", "presence": "none", "dead": false, "lang": "en", "prio": "B"}, {"id": "wrapn-go", "name": "Wrapn'Go", "ar": "", "t": "restaurant", "kind": "Egyptian restaurant", "area": "KL City", "phone": "+60 12-334 2018", "wa": "60123342018", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Wrapn%27Go+50+Jalan+Hang+Kasturi%2C+50000+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "arababa", "name": "Arababa", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "Jalan Ampang", "phone": "+60 17-688 2459", "wa": "60176882459", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Arababa+Jalan+Ampang%2C+50400+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "shawarma-mood", "name": "Shawarma Mood", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "Desa Pandan", "phone": "+60 19-715 2006", "wa": "60197152006", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Shawarma+Mood+Jalan+3%2F76D%2C+Desa+Pandan%2C+55000", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "turkish-kebab-doner", "name": "Turkish Kebab Doner", "ar": "", "t": "restaurant", "kind": "Turkish restaurant", "area": "Desa Pandan", "phone": "+60 11-3709 8037", "wa": "601137098037", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Turkish+Kebab+Doner+2+Jalan+Kijing%2C+Desa+Pandan%2C+55000", "presence": "none", "dead": false, "lang": "en", "prio": "B"}, {"id": "maryam-restaurant", "name": "Maryam Restaurant", "ar": "مطعم مريم", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 14-601 2926", "wa": "60146012926", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Maryam+Restaurant+Jalan+Ampang%2C+Kampung+Melayu+Ampang%2C+68000", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "gerai-nasi-arab-palestine", "name": "Gerai Nasi Arab Palestine", "ar": "نسي عربي فلسطين", "t": "restaurant", "kind": "Arab food stall", "area": "Ampang AU3", "phone": "+60 19-462 2024", "wa": "60194622024", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Gerai+Nasi+Arab+Palestine+41+Jalan+AU+3%2F1%2C+Taman+Sepakat%2C+54200", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "damascus-original", "name": "Damascus Original", "ar": "دمشق الأصلي", "t": "restaurant", "kind": "Syrian restaurant", "area": "KL City", "phone": "+60 11-6935 2119", "wa": "601169352119", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Damascus+Original+11+Menara+Aras+Raya%2C+50100+KL", "presence": "weak", "dead": false, "lang": "ar", "prio": "B"}, {"id": "ayat-restaurant", "name": "AYAT Restaurant", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "Ampang", "phone": "+60 17-221 1979", "wa": "60172211979", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=AYAT+Restaurant+3-1+Jalan+Excella+1%2C+Taman+Putra+Sulaiman%2C+68000", "presence": "weak", "dead": false, "lang": "ar", "prio": "B"}, {"id": "joe-kabab-parsi", "name": "Joe Kabab Parsi", "ar": "", "t": "restaurant", "kind": "Iranian restaurant", "area": "Ampang", "phone": "+60 19-326 6896", "wa": "60193266896", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Joe+Kabab+Parsi+Taman+Dato+Ahmad+Razali%2C+68000", "presence": "weak", "dead": false, "lang": "en", "prio": "B"}, {"id": "tehran-restaurant", "name": "Tehran Restaurant", "ar": "", "t": "restaurant", "kind": "Iranian restaurant", "area": "Ampang", "phone": "+60 11-6930 3321", "wa": "601169303321", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Tehran+Restaurant+1+Jalan%2C+Taman+Ampang+Utama%2C+68000", "presence": "weak", "dead": false, "lang": "en", "prio": "B"}, {"id": "ziyafat-restaurant", "name": "Ziyafat Restaurant", "ar": "مطعم ضيافات", "t": "restaurant", "kind": "Arab restaurant", "area": "Bukit Bintang", "phone": "+60 3-2141 2827", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Ziyafat+Restaurant+22+Jalan+Bukit+Bintang%2C+50200+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "arabesque", "name": "Arabesque", "ar": "", "t": "restaurant", "kind": "Arab restaurant", "area": "Chinatown", "phone": "+60 3-2022 1795", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Arabesque+89+Jalan+Petaling%2C+50000+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "naeb-fine-iranian-cuisine", "name": "Naeb Fine Iranian Cuisine", "ar": "", "t": "restaurant", "kind": "Iranian restaurant", "area": "Ampang Point", "phone": "+60 3-4257 3615", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Naeb+Fine+Iranian+Cuisine+30+Jalan+Mamanda+7%2C+Ampang+Point%2C+68000", "presence": "none", "dead": false, "lang": "en", "prio": "B"}, {"id": "restaurant-hadramawt-chef", "name": "Restaurant Hadramawt Chef", "ar": "مطعم شيف حضرموت", "t": "restaurant", "kind": "Arab restaurant", "area": "Jelatek", "phone": "+60 3-4266 3691", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Hadramawt+Chef+Jalan+Jelatek%2C+55000+Ampang", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "al-umdah-restaurant", "name": "Al-Umdah Restaurant", "ar": "مطعم العمده", "t": "restaurant", "kind": "Arab restaurant", "area": "Jelatek", "phone": "+60 3-4265 3198", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Al-Umdah+Restaurant+Jalan+Jelatek%2C+54100+KL", "presence": "none", "dead": false, "lang": "ar", "prio": "B"}, {"id": "jinny-s-cafe", "name": "Jinny's Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Lucky Garden", "phone": "+60 12-205 6762", "wa": "60122056762", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Jinny%27s+Cafe+5+Lorong+Ara+Kiri+1%2C+Lucky+Garden%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "the-perch-coffee", "name": "The Perch Coffee", "ar": "", "t": "cafe", "kind": "Café", "area": "Lucky Garden", "phone": "+60 10-365 1486", "wa": "60103651486", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=The+Perch+Coffee+Persiaran+Ara+Kiri%2C+Lucky+Garden%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "proper", "name": "Proper", "ar": "", "t": "cafe", "kind": "Café", "area": "Lucky Garden", "phone": "+60 16-200 2714", "wa": "60162002714", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Proper+Persiaran+Ara+Kiri%2C+Lucky+Garden%2C+59100", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "betterdays-slow-coffee-bar", "name": "Betterdays Slow Coffee Bar", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 13-301 5010", "wa": "60133015010", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Betterdays+Slow+Coffee+Bar+58+Lorong+Maarof%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "micasa-cafe", "name": "Micasa Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 19-341 8893", "wa": "60193418893", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Micasa+Cafe+Jalan+Kiara+3%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "see-cafe", "name": "See Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 17-348 3288", "wa": "60173483288", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=See+Cafe+10+Jalan+Kiara%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "provisions", "name": "Provisions", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 18-207 9610", "wa": "60182079610", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Provisions+LG3-01%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "noriter-cafe", "name": "Noriter Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 10-295 3099", "wa": "60102953099", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Noriter+Cafe+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "nonna-pmk", "name": "Nonna@pmk", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 13-683 8835", "wa": "60136838835", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Nonna%40pmk+Jalan+Kiara+1%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "mrs-lovett-s-pies-tarts-soups", "name": "Mrs Lovett's Pies Tarts Soups", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 14-229 8498", "wa": "60142298498", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Mrs+Lovett%27s+Pies+Tarts+Soups+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "patisserie-rui", "name": "Patisserie Rui", "ar": "", "t": "cafe", "kind": "Patisserie", "area": "Mont Kiara", "phone": "+60 12-317 7290", "wa": "60123177290", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Patisserie+Rui+Jalan+Duta+Kiara%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "cubica-coffee", "name": "Cubica Coffee", "ar": "", "t": "cafe", "kind": "Café", "area": "Sri Hartamas", "phone": "+60 17-611 2636", "wa": "60176112636", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Cubica+Coffee+14+Jalan+Sri+Hartamas+18%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "lockdown-cafe", "name": "Lockdown Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Sri Hartamas", "phone": "+60 14-669 6396", "wa": "60146696396", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Lockdown+Cafe+22+Jalan+24%2F70A%2C+Desa+Sri+Hartamas%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "klinik-pergigian-tham", "name": "Klinik Pergigian Tham", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Segar", "phone": "+60 17-381 7138", "wa": "60173817138", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Pergigian+Tham+8+Jalan+Manis+2%2C+Taman+Segar%2C+56100", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "lumiere-dental-clinic-cheras", "name": "Lumiere Dental Clinic Cheras", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Midah", "phone": "+60 16-215 3188", "wa": "60162153188", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Lumiere+Dental+Clinic+Cheras+2+Jalan+Midah+Tengah+1%2C+Taman+Midah%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-pakar-kanak-kanak-dr-lai", "name": "Klinik Pakar Kanak-Kanak Dr. Lai", "ar": "", "t": "clinic", "kind": "Child specialist", "area": "Taman Cuepacs", "phone": "+60 11-1638 1962", "wa": "601116381962", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Pakar+Kanak-Kanak+Dr.+Lai+7+Jalan+Perniagaan+Masria+1%2C+43200+Cheras", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "goh-and-kee-dental-clinic", "name": "Goh and Kee Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 11-1234 5289", "wa": "601112345289", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Goh+and+Kee+Dental+Clinic+Jalan+SS2%2F67%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "dr-melissa-lee-rong", "name": "Dr Melissa Lee Rong", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Damansara Jaya", "phone": "+60 16-321 2833", "wa": "60163212833", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Dr+Melissa+Lee+Rong+14+Jalan+SS22%2F44%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "oralis-dental-clinic", "name": "Oralis Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS23 PJ", "phone": "+60 17-600 8857", "wa": "60176008857", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Oralis+Dental+Clinic+44+Jalan+SS23%2F1%2C+Taman+Sea%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "ophir-eye-centre", "name": "Ophir Eye Centre", "ar": "", "t": "clinic", "kind": "Eye clinic", "area": "Taman Paramount", "phone": "+60 12-398 2470", "wa": "60123982470", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Ophir+Eye+Centre+Jalan+21%2F12%2C+Taman+Paramount%2C+46300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "dr-koh-hy-dentist", "name": "Dr Koh HY Dentist", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 10-888 2167", "wa": "60108882167", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Dr+Koh+HY+Dentist+155+Jalan+SS2%2F72%2C+SS2%2C+46300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "bunny-dental-clinic", "name": "Bunny Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Damansara Jaya", "phone": "+60 13-610 0886", "wa": "60136100886", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Bunny+Dental+Clinic+29+Jalan+SS22%2F19%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "hani-coffee-and-roastery", "name": "Hani Coffee and Roastery", "ar": "", "t": "cafe", "kind": "Café", "area": "Lucky Garden", "phone": "+60 11-3302 4233", "wa": "601133024233", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Hani+Coffee+and+Roastery+20+Lorong+Ara+Kiri+2%2C+Lucky+Garden%2C+59000", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "lucky-toast-bangsar", "name": "Lucky Toast Bangsar", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 11-5990 3129", "wa": "601159903129", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Lucky+Toast+Bangsar+17+Jalan+Telawi+3%2C+Bangsar%2C+59000", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "belakang-bus-cafe-x-pitboybbq", "name": "Belakang Bus Cafe x Pitboybbq", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 12-600 8589", "wa": "60126008589", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Belakang+Bus+Cafe+x+Pitboybbq+4+Jalan+Kiara%2C+Arcoris%2C+50480", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "so-moreish-cafe", "name": "So Moreish Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 18-969 6261", "wa": "60189696261", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=So+Moreish+Cafe+Jalan+Kiara+2%2C+Mont+Kiara%2C+50480", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "kopi-express-mont-kiara", "name": "Kopi Express Mont Kiara", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 12-383 6761", "wa": "60123836761", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Kopi+Express+Mont+Kiara+Jalan+1%2F70C%2C+Mont+Kiara%2C+50480", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "ideal-dental-clinic-alam-damai", "name": "Ideal Dental Clinic (Alam Damai)", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Alam Damai", "phone": "+60 11-3606 2525", "wa": "601136062525", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Ideal+Dental+Clinic+%28Alam+Damai%29+36+Jalan+Alam+Damai+1%2C+43200", "presence": "weak", "dead": false, "lang": "ms", "prio": "C"}, {"id": "bespoke-clinic", "name": "Bespoke Clinic", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "Taman Segar", "phone": "+60 10-283 0990", "wa": "60102830990", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Bespoke+Clinic+7+Jalan+Manis+3%2C+Taman+Segar%2C+43200", "presence": "weak", "dead": false, "lang": "ms", "prio": "C"}, {"id": "ja-dental-surgery", "name": "JA Dental Surgery", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 10-286 3168", "wa": "60102863168", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=JA+Dental+Surgery+Jalan+SS2%2F6%2C+SS2%2C+47300+PJ", "presence": "weak", "dead": false, "lang": "ms", "prio": "C"}, {"id": "smile-haven-dental-clinic", "name": "Smile Haven Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Damansara Jaya", "phone": "+60 12-329 8869", "wa": "60123298869", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Smile+Haven+Dental+Clinic+29+Jalan+SS22%2F11%2C+47400+PJ", "presence": "weak", "dead": false, "lang": "ms", "prio": "C"}, {"id": "chawan-at-bangsar", "name": "Chawan at Bangsar", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2287 5507", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Chawan+at+Bangsar+69+Jalan+Telawi+3%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "the-duck-cafe", "name": "The Duck Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2201 6639", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=The+Duck+Cafe+Bangsar+Village%2C+59100", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "coffee-stain-bangsar", "name": "Coffee Stain, Bangsar", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-3102 3990", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Coffee+Stain%2C+Bangsar+51G%2C+Bangsar%2C+59100", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "little-bangsar", "name": "Little Bangsar", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2284 6233", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Little+Bangsar+4+Jalan+Telawi+8%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "fiction-food", "name": "Fiction Food", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2201 6707", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Fiction+Food+17+Jalan+Telawi+2%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "urban-daybreak-cafe", "name": "Urban Daybreak Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2303 0172", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Urban+Daybreak+Cafe+Jalan+Telawi+5%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "smirk-cafe", "name": "Smirk Cafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2202 2774", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Smirk+Cafe+28+Jalan+Telawi%2C+Bangsar%2C+59000", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "warmloaf", "name": "Warmloaf", "ar": "", "t": "cafe", "kind": "Bakery café", "area": "Mont Kiara", "phone": "+60 3-2739 3540", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Warmloaf+1+Jalan+Kiara+5%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "23-5-coffee-roastery", "name": "23.5 Coffee Roastery", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 3-6413 5935", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=23.5+Coffee+Roastery+Jalan+Kiara+5%2C+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "arete-kafe", "name": "Arete Kafe", "ar": "", "t": "cafe", "kind": "Café", "area": "Mont Kiara", "phone": "+60 3-6411 8337", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Arete+Kafe+Mont+Kiara%2C+50480", "presence": "none", "dead": false, "lang": "en", "prio": "C"}, {"id": "dr-alvin-baby-and-child-specialist-clinic", "name": "Dr. Alvin Baby and Child Specialist Clinic", "ar": "", "t": "clinic", "kind": "Child specialist", "area": "Taman Connaught", "phone": "+60 3-9133 8880", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Dr.+Alvin+Baby+and+Child+Specialist+Clinic+187+Jalan+Sarjana%2C+Taman+Connaught%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-pergigian-chong-rakan", "name": "Klinik Pergigian Chong & Rakan", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Segar", "phone": "+60 3-9132 6395", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Pergigian+Chong+%26+Rakan+27+Jalan+Manis+6%2C+Taman+Segar%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-gigi-yungh", "name": "Klinik Gigi Yungh", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Segar", "phone": "+60 3-9131 9128", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Gigi+Yungh+31+Jalan+Manis+6%2C+Taman+Segar%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-care", "name": "Klinik Care", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "Desa Tun Razak", "phone": "+60 3-9171 5580", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Care+34+Jalan+10%2F118B%2C+Desa+Tun+Razak%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-dr-hawa", "name": "Klinik Dr. Hawa", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "Alam Damai", "phone": "+60 3-9105 7024", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Dr.+Hawa+20+Jalan+Damai+Raya+2%2C+Alam+Damai%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "my-babysteps-child-specialist-clinic", "name": "My Babysteps Child Specialist Clinic", "ar": "", "t": "clinic", "kind": "Child specialist", "area": "Taman Bukit Mewah", "phone": "+60 3-9134 2247", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=My+Babysteps+Child+Specialist+Clinic+161+Jalan+Lancang%2C+56100", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "charles-dental-journey", "name": "Charles' Dental Journey", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Midah", "phone": "+60 3-9130 8151", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Charles%27+Dental+Journey+Jalan+Midah+1%2C+Taman+Midah%2C+56000", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-medipulse", "name": "Klinik Medipulse", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "Cheras Makmur", "phone": "+60 3-9133 6131", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Medipulse+Jalan+5%2F101C%2C+Taman+Cheras+Makmur%2C+56100", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-pergigian-mh-ding", "name": "Klinik Pergigian MH Ding", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 3-7865 2763", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Pergigian+MH+Ding+Jalan+SS2%2F64%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "yap-dental-surgery", "name": "Yap Dental Surgery", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 3-7865 7015", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Yap+Dental+Surgery+Jalan+SS2%2F61%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "mak-dental-surgery", "name": "Mak Dental Surgery", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 3-7876 5527", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Mak+Dental+Surgery+Jalan+SS2%2F55%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-pergigian-lim", "name": "Klinik Pergigian Lim", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 3-7874 0525", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Pergigian+Lim+82+Jalan+SS2%2F61%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "tan-dental-clinic", "name": "Tan Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS2 PJ", "phone": "+60 3-7876 6812", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Tan+Dental+Clinic+Jalan+SS2%2F67%2C+SS2%2C+47300+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "the-urban-clinic", "name": "The Urban Clinic", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "SS23 PJ", "phone": "+60 3-7886 5688", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=The+Urban+Clinic+Jalan+SS23%2F15%2C+Taman+Sea%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "hauz-of-smile-dental-care", "name": "Hauz of Smile Dental Care", "ar": "", "t": "clinic", "kind": "Dentist", "area": "SS23 PJ", "phone": "+60 3-7887 2900", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Hauz+of+Smile+Dental+Care+11+Jalan+SS23%2F11%2C+Taman+Sea%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "klinik-ling", "name": "Klinik Ling", "ar": "", "t": "clinic", "kind": "GP clinic", "area": "SS24 PJ", "phone": "+60 3-7805 3706", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Klinik+Ling+21+Jalan+SS24%2F11%2C+Taman+Megah%2C+47301+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "lai-dental-clinic", "name": "Lai Dental Clinic", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Damansara Jaya", "phone": "+60 3-7497 8883", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Lai+Dental+Clinic+2+Jalan+SS22%2F25%2C+47400+PJ", "presence": "none", "dead": false, "lang": "ms", "prio": "C"}, {"id": "fittie-sense", "name": "Fittie Sense", "ar": "", "t": "cafe", "kind": "Café", "area": "Bangsar", "phone": "+60 3-2858 4023", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Fittie+Sense+3+Jalan+Telawi+2%2C+Bangsar%2C+59000", "presence": "weak", "dead": false, "lang": "en", "prio": "C"}, {"id": "mydental", "name": "Mydental", "ar": "", "t": "clinic", "kind": "Dentist", "area": "Taman Segar", "phone": "+60 3-9134 5100", "wa": "", "preview": "", "maps": "https://www.google.com/maps/search/?api=1&query=Mydental+1-M+Jalan+Manis+4%2C+Taman+Segar%2C+56000", "presence": "weak", "dead": false, "lang": "ms", "prio": "C"}];
+var SITE = "https://mohannad-web-studio.netlify.app";
+/* Founder offer: change these numbers in one place if you decide different prices. */
+var OFFER = {
+  restaurant: {pkg:{en:"Orders & Bookings",ar:"الطلبات والحجوزات",ms:"Pesanan & Tempahan"}, full:"RM 2,490", founder:"RM 1,490"},
+  cafe:       {pkg:{en:"Orders & Bookings",ar:"الطلبات والحجوزات",ms:"Pesanan & Tempahan"}, full:"RM 2,490", founder:"RM 1,490"},
+  clinic:     {pkg:{en:"Clinic",ar:"العيادات",ms:"Klinik"}, full:"RM 2,990", founder:"RM 1,790"}
+};
+var CUST = {restaurant:{en:"customers",ar:"الزبائن",ms:"pelanggan"}, cafe:{en:"customers",ar:"الزبائن",ms:"pelanggan"}, clinic:{en:"patients",ar:"المرضى",ms:"pesakit"}};
+var BIZ = {restaurant:{en:"restaurants",ar:"المطاعم",ms:"restoran"}, cafe:{en:"cafés",ar:"المقاهي",ms:"kafe"}, clinic:{en:"clinics",ar:"العيادات",ms:"klinik"}};
+var ACT = {restaurant:{en:"order or book a table",ar:"يطلب الزبون أو يحجز طاولة",ms:"memesan atau tempah meja"}, cafe:{en:"order ahead",ar:"يطلب الزبون مسبقًا",ms:"pesan awal"}, clinic:{en:"pick an appointment time",ar:"يختار المريض موعده",ms:"pilih masa temujanji"}};
+
+/* ---------- message library ---------- */
+var M = {
+first: {
+  en: "Hi! I'm Mohannad 👋 I live here in KL and build websites for {biz}.\n\nI came across {name} on Google Maps and {seen}. So I made you a free preview with your name on it. Try it: when you {act}, it goes straight to your own WhatsApp.\n{preview}\n\nNo cost and no obligation. If you like it, I'd be happy to show you how it works in 5 minutes.",
+  ar: "السلام عليكم ورحمة الله 🌿\nأنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}. فجهّزت لكم نموذجًا مجانيًا باسمكم. جرّبوه: عندما {act} يصل الطلب مباشرة إلى واتساب حقكم.\n{preview}\n\nبدون أي تكلفة أو التزام. إذا أعجبكم، يسعدني أشرح لكم طريقة عمله في ٥ دقائق.",
+  ms: "Salam, hi! Saya Mohannad 👋 Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya terjumpa {name} di Google Maps dan {seen}. Jadi saya buatkan satu pratonton percuma dengan nama anda. Cuba: bila {act}, ia terus masuk WhatsApp anda sendiri.\n{preview}\n\nTiada kos, tiada komitmen. Kalau suka, saya boleh tunjukkan cara ia berfungsi dalam 5 minit."
+},
+firstNoPreview: {
+  en: "Hi! I'm Mohannad 👋 I live here in KL and build websites for {biz}.\n\nI came across {name} on Google Maps and {seen}. Would you like me to make you a free preview with your name on it? Your {cust} would {act} and it comes straight to your WhatsApp. Here's an example: {site}\n\nNo cost, no obligation. Just reply \"yes\" and I'll send it within 48 hours.",
+  ar: "السلام عليكم ورحمة الله 🌿\nأنا مهند، أسكن في كوالالمبور وأصمم مواقع {biz}.\n\nمررت على صفحة {name} في خرائط Google و{seen}. هل تحبون أجهّز لكم نموذجًا مجانيًا باسمكم؟ {act} ويصلكم الطلب على واتساب مباشرة. هذا مثال: {site}\n\nبدون تكلفة ولا التزام. فقط ردّوا بـ«نعم» وأرسله خلال ٤٨ ساعة.",
+  ms: "Salam, hi! Saya Mohannad 👋 Saya tinggal di KL dan buat laman web untuk {biz}.\n\nSaya terjumpa {name} di Google Maps dan {seen}. Nak saya buatkan pratonton percuma dengan nama anda? {cust} boleh {act} dan ia terus masuk WhatsApp anda. Contoh: {site}\n\nTiada kos, tiada komitmen. Balas \"ya\" dan saya hantar dalam 48 jam."
+},
+seen: {
+  none: {en:"noticed there's no website on your listing", ar:"لاحظت أنه لا يوجد لكم موقع إلكتروني", ms:"perasan tiada laman web pada senarai anda"},
+  dead: {en:"noticed the website link on your listing doesn't open any more (Google closed those business.site pages in 2024)", ar:"لاحظت أن رابط الموقع في صفحتكم لم يعد يفتح، لأن Google أغلقت مواقع business.site في ٢٠٢٤", ms:"perasan pautan laman web pada senarai anda tidak boleh dibuka lagi (Google menutup laman business.site pada 2024)"},
+  weak: {en:"noticed your listing only links to an ordering or link page, not your own website", ar:"لاحظت أن صفحتكم فيها رابط تطبيق طلبات أو صفحة روابط فقط، وليس موقعًا خاصًا بكم", ms:"perasan senarai anda hanya ada pautan aplikasi pesanan, bukan laman web sendiri"}
+},
+follow: {
+  en: "Hi again! Just checking you saw the preview I made for {name} 🙂\n{link}\n\nNo pressure at all. If now isn't a good time, just tell me and I won't bother you again.",
+  ar: "السلام عليكم مرة ثانية 🙂 حبيت أتأكد إنكم شفتوا النموذج اللي جهزته لـ{name}:\n{link}\n\nبدون أي ضغط. إذا الوقت غير مناسب، قولوا لي وما راح أزعجكم مرة ثانية.",
+  ms: "Hi lagi! Nak pastikan anda dah tengok pratonton yang saya buat untuk {name} 🙂\n{link}\n\nTiada tekanan langsung. Kalau masa tak sesuai, beritahu saja dan saya tak akan ganggu lagi."
+},
+replies: [
+  {k:"price", t:"\"Interested, how much?\"", why:"Answer the price clearly, then move straight to a visit. The founder price is real: you are taking on your first 3 businesses.",
+   en:"Thank you, really happy you like it! 🙏\n\nFor {name} I'd suggest the {pkg} package: your own website in Malay, English and Arabic, {act2} straight to your WhatsApp, and your Google Maps listing set up properly.\n\nThe normal price is {full}. I'm taking on my first 3 businesses now, so for you it's {founder}, and you only pay after you've seen the finished site and you're happy with it.\n\nCan I come by this week for 15 minutes to see your menu and take a few photos?",
+   ar:"شكرًا جزيلًا، سعيد إنه أعجبكم 🙏\n\nأقترح لـ{name} باقة {pkg}: موقعكم الخاص بالعربية والإنجليزية والملايوية، و{act2} مباشرة على واتساب، مع ترتيب صفحتكم على خرائط Google.\n\nالسعر المعتاد {full}. لأني أبدأ الآن مع أول ٣ أنشطة فقط، يكون السعر لكم {founder}، ولا تدفعون إلا بعد ما تشوفون الموقع جاهز وتكونون راضين عنه.\n\nهل يناسبكم أمرّ عليكم هذا الأسبوع ١٥ دقيقة أشوف القائمة وآخذ بعض الصور؟",
+   ms:"Terima kasih, gembira anda suka! 🙏\n\nUntuk {name} saya cadangkan pakej {pkg}: laman web sendiri dalam Bahasa Melayu, Inggeris dan Arab, {act2} terus ke WhatsApp anda, dan senarai Google Maps anda disusun dengan betul.\n\nHarga biasa {full}. Saya sedang ambil 3 perniagaan pertama sekarang, jadi untuk anda {founder}, dan anda hanya bayar selepas tengok laman siap dan berpuas hati.\n\nBoleh saya singgah minggu ini 15 minit untuk tengok menu dan ambil beberapa gambar?"},
+  {k:"expensive", t:"\"Too expensive\"", why:"Agree first, then show the numbers. Send them to the calculator so they see their own money.",
+   en:"I completely understand, every ringgit counts. 🙏\n\nOne way to look at it: if 10 regulars a day order direct instead of through a delivery app, at about RM 30 each, you keep around RM 75 a day in commission. That pays for the site in about 3 weeks.\n\nYou can try your own numbers here: {calc}\n\nAnd if it's still too much right now, there's a one-page Starter for RM 990.",
+   ar:"أفهمكم تمامًا، كل رينغيت له قيمته 🙏\n\nطريقة بسيطة للحساب: لو ١٠ زبائن دائمين يوميًا طلبوا منكم مباشرة بدل تطبيق التوصيل، بمعدل ٣٠ رينغيت للطلب، توفّرون حوالي ٧٥ رينغيت عمولة كل يوم. يعني الموقع يغطي تكلفته في حوالي ٣ أسابيع.\n\nتقدرون تجربون أرقامكم هنا: {calc}\n\nوإذا كان ما زال كثيرًا الآن، عندي باقة صفحة واحدة بـ٩٩٠ رينغيت.",
+   ms:"Saya faham sangat, setiap ringgit penting. 🙏\n\nCuba kira begini: kalau 10 pelanggan tetap sehari pesan terus berbanding melalui aplikasi penghantaran, lebih kurang RM 30 setiap pesanan, anda simpan kira-kira RM 75 komisen sehari. Laman ini bayar dirinya dalam kira-kira 3 minggu.\n\nBoleh cuba angka anda sendiri di sini: {calc}\n\nKalau masih terlalu mahal sekarang, ada pakej Permulaan satu halaman RM 990.",
+   clinic:{
+   en:"I completely understand. 🙏\n\nThink of it this way: if the site brings in even one or two extra patients a week from Google, it pays for itself within a few months, and it keeps working every day after that.\n\nIf you'd rather start small, there's a one-page Starter for RM 990: services, hours, map and a WhatsApp button.",
+   ar:"أفهمكم تمامًا 🙏\n\nلو جلب الموقع مريضًا أو اثنين إضافيين في الأسبوع من Google، فهو يغطي تكلفته خلال أشهر قليلة، ويستمر في العمل كل يوم بعدها.\n\nوإذا تحبون تبدؤون بشيء أبسط، عندي باقة صفحة واحدة بـ٩٩٠ رينغيت: الخدمات والمواعيد والخريطة وزر واتساب.",
+   ms:"Saya faham sangat. 🙏\n\nCuba fikir begini: kalau laman ini bawa satu atau dua pesakit tambahan seminggu dari Google, ia bayar dirinya dalam beberapa bulan, dan terus berfungsi setiap hari selepas itu.\n\nKalau nak mula kecil, ada pakej Permulaan satu halaman RM 990: perkhidmatan, waktu, peta dan butang WhatsApp."}},
+  {k:"apps", t:"\"We already have GrabFood / Instagram\"", why:"Never attack what they use. Position the site as the place for regulars and Google searchers.",
+   en:"That's great, keep them! 👍 Delivery apps are good for finding new customers.\n\nThe website is for the people who already love you: your regulars order direct, so you keep the full price, and people searching on Google find your menu, hours and location in their own language.\n\nInstagram is great for photos, but customers can't order with a total or book a table there.",
+   ar:"ممتاز، خلّوها 👍 تطبيقات التوصيل مفيدة لجلب زبائن جدد.\n\nالموقع للناس اللي يحبونكم أصلًا: الزبائن الدائمون يطلبون منكم مباشرة فتحتفظون بالسعر كاملًا، واللي يبحثون في Google يلاقون القائمة والمواعيد والموقع بلغتهم.\n\nإنستغرام ممتاز للصور، لكن ما يقدر الزبون يطلب منه مع المجموع أو يحجز طاولة.",
+   ms:"Bagus, kekalkan! 👍 Aplikasi penghantaran bagus untuk cari pelanggan baharu.\n\nLaman web ini untuk orang yang dah sayang kedai anda: pelanggan tetap pesan terus, jadi anda simpan harga penuh, dan orang yang cari di Google jumpa menu, waktu dan lokasi dalam bahasa mereka.\n\nInstagram bagus untuk gambar, tapi pelanggan tak boleh pesan dengan jumlah atau tempah meja di situ."},
+  {k:"info", t:"\"Send me more info\"", why:"Send everything in one message, then ask for a specific time. A vague \"let me know\" goes nowhere.",
+   en:"Of course! Everything is on one page here: {site}\n\nYour own preview again: {link}\nThree working demos you can try: {site}/#demos\n\nWhat's a good time for a quick 10-minute call or visit this week? Weekday afternoons work well for me.",
+   ar:"أكيد! كل شيء موجود في صفحة واحدة: {site}\n\nونموذجكم الخاص مرة ثانية: {link}\nوثلاثة نماذج تعمل تقدرون تجربونها: {site}/#demos\n\nمتى يناسبكم اتصال أو زيارة قصيرة ١٠ دقائق هذا الأسبوع؟ العصر في أيام الأسبوع يناسبني.",
+   ms:"Boleh! Semua ada dalam satu halaman: {site}\n\nPratonton anda sendiri: {link}\nTiga demo yang berfungsi untuk dicuba: {site}/#demos\n\nBila masa sesuai untuk panggilan atau singgah 10 minit minggu ini? Petang hari bekerja sesuai untuk saya."},
+  {k:"real", t:"\"Who are you? Is this real?\"", why:"Be fully honest about being new. The free preview is your proof: they see real work before paying anything.",
+   en:"Fair question! 🙂 I'm Mohannad, originally from Sudan, living in KL. I'm new and building my first client list, which is why I make a free preview first: you see real, working pages before paying anything.\n\nEverything you see is live and working: {site}\n\nAnd you pay nothing until the finished site is ready and you're happy. I'm also happy to meet you in person.",
+   ar:"سؤال في محله 🙂 أنا مهند، من السودان وأسكن في كوالالمبور. أنا في بداية مشواري وأبني أول قائمة عملاء، ولهذا أجهّز نموذجًا مجانيًا أولًا: تشوفون عملًا حقيقيًا يعمل قبل ما تدفعون أي شيء.\n\nكل شيء تشوفونه يعمل فعلًا: {site}\n\nولا تدفعون شيئًا إلا بعد ما يكون الموقع جاهزًا وتكونون راضين. ويسعدني ألتقي بكم شخصيًا.",
+   ms:"Soalan yang adil! 🙂 Saya Mohannad, asal dari Sudan, tinggal di KL. Saya baru bermula dan sedang bina senarai pelanggan pertama, sebab itu saya buat pratonton percuma dulu: anda nampak kerja sebenar yang berfungsi sebelum bayar apa-apa.\n\nSemua yang anda lihat berfungsi: {site}\n\nAnda tak bayar apa-apa sehingga laman siap dan anda berpuas hati. Saya juga boleh jumpa secara bersemuka."},
+  {k:"later", t:"\"Not now / we're busy\"", why:"Respect it, keep the door open, and give one real reason for timing.",
+   en:"No problem at all, I know how busy it gets. 🙏 I'll keep your preview online so you can look whenever you like: {link}\n\nCan I check back with you in a couple of weeks? If you'd like the site ready before Ramadan (around 8 February), mid-January is the latest to start.",
+   ar:"ولا يهمكم، أعرف كم يكون الشغل كثير 🙏 راح أخلي النموذج موجودًا تشوفونه متى ما حبيتوا: {link}\n\nهل يناسبكم أتواصل معكم بعد أسبوعين؟ وإذا تحبون يكون الموقع جاهزًا قبل رمضان (تقريبًا ٨ فبراير)، فآخر وقت للبدء منتصف يناير.",
+   ms:"Tiada masalah, saya faham sibuknya. 🙏 Saya biarkan pratonton anda dalam talian untuk dilihat bila-bila: {link}\n\nBoleh saya hubungi semula dalam dua minggu? Kalau nak laman siap sebelum Ramadan (sekitar 8 Februari), pertengahan Januari paling lewat untuk mula."},
+  {k:"someone", t:"\"My nephew / friend makes websites\"", why:"Be gracious. Owners remember who was kind. Many come back when the nephew gets busy.",
+   en:"That's great, it's always good to work with family! 😊 Feel free to show him the preview as an idea, no problem at all.\n\nAnd if he's ever too busy, you know where to find me. All the best with {name}!",
+   ar:"ممتاز، دائمًا الشغل مع الأهل أفضل 😊 تقدرون تعرضون عليه النموذج كفكرة، ما في أي مشكلة.\n\nوإذا انشغل في أي وقت، تعرفون كيف توصلون لي. كل التوفيق لـ{name}!",
+   ms:"Bagus, memang seronok bekerja dengan keluarga! 😊 Boleh tunjuk pratonton itu kepadanya sebagai idea, tiada masalah.\n\nKalau dia sibuk nanti, anda tahu cari saya di mana. Semoga maju jaya {name}!"},
+  {k:"cheaper", t:"\"Can you do it cheaper?\"", why:"Don't cut the price again. Offer a smaller package or easier payment instead.",
+   en:"I understand. The {founder} is already my founder price for the first 3 businesses, so I can't go lower on the full package.\n\nTwo options: the one-page Starter for RM 990, or the full package where you pay half when you approve the site and half one month later. Which works better for you?",
+   ar:"أفهمكم. سعر {founder} هو أصلًا سعر البداية لأول ٣ أنشطة، فما أقدر أنزل أكثر في الباقة الكاملة.\n\nعندي خياران: باقة صفحة واحدة بـ٩٩٠ رينغيت، أو الباقة الكاملة تدفعون نصفها عند الموافقة على الموقع والنصف بعد شهر. أيهما أنسب لكم؟",
+   ms:"Saya faham. {founder} itu sudah harga pengasas untuk 3 perniagaan pertama, jadi saya tak boleh turunkan lagi untuk pakej penuh.\n\nDua pilihan: pakej Permulaan satu halaman RM 990, atau pakej penuh di mana anda bayar separuh bila luluskan laman dan separuh sebulan kemudian. Mana lebih sesuai?"},
+  {k:"no", t:"\"Not interested\"", why:"Thank them and stop. Mark them Not interested. Tell me and I'll take their preview down.",
+   en:"Thank you for letting me know, I really appreciate it. 🙏 I'll take the preview down. All the best with {name}!",
+   ar:"شكرًا لكم على الرد، أقدّر ذلك كثيرًا 🙏 راح أحذف النموذج. كل التوفيق لـ{name}!",
+   ms:"Terima kasih kerana memberitahu, saya hargai. 🙏 Saya akan padam pratonton itu. Semoga maju jaya {name}!"}
+],
+close: {
+  en: "Great, thank you for trusting me! 🎉 Here's what we agreed, so we're both clear:\n\n• Website for {name}: {pkg} package\n• Malay, English and Arabic\n• {act2} straight to your WhatsApp\n• Google Maps listing set up\n• Ready in about 7 days after I receive your menu and photos\n• Price {founder}, paid only after you approve the finished site\n\nCould you reply \"OK\" to confirm? Then I'll send the list of what I need from you.",
+  ar: "ممتاز، شكرًا على ثقتكم 🎉 هذا ما اتفقنا عليه حتى يكون كل شيء واضحًا:\n\n• موقع {name}: باقة {pkg}\n• بالعربية والإنجليزية والملايوية\n• {act2} مباشرة على واتساب\n• ترتيب صفحتكم على خرائط Google\n• جاهز خلال حوالي ٧ أيام من استلام القائمة والصور\n• السعر {founder}، ويُدفع فقط بعد موافقتكم على الموقع الجاهز\n\nممكن تردّون بـ«موافق» للتأكيد؟ بعدها أرسل لكم قائمة ما أحتاجه.",
+  ms: "Bagus, terima kasih kerana percaya! 🎉 Ini yang kita setuju supaya jelas:\n\n• Laman web untuk {name}: pakej {pkg}\n• Bahasa Melayu, Inggeris dan Arab\n• {act2} terus ke WhatsApp anda\n• Senarai Google Maps disusun\n• Siap dalam kira-kira 7 hari selepas saya terima menu dan gambar\n• Harga {founder}, dibayar hanya selepas anda luluskan laman siap\n\nBoleh balas \"OK\" untuk sahkan? Lepas itu saya hantar senarai apa yang saya perlukan."
+},
+need: {
+  en: "Thank you! 🙏 To build {name}'s site I just need:\n\n1. Your menu or list of services with prices (photos are fine)\n2. Opening hours\n3. Your logo, if you have one\n4. 5 to 10 good photos (I can come and take them)\n5. The WhatsApp number orders should go to\n6. Your Google Maps link\n\nSend whatever is easy now, and I'll start today.",
+  ar: "شكرًا 🙏 حتى أبدأ موقع {name} أحتاج فقط:\n\n١. القائمة أو الخدمات مع الأسعار (الصور تكفي)\n٢. أوقات العمل\n٣. الشعار إن وجد\n٤. من ٥ إلى ١٠ صور جيدة (أقدر آجي وأصوّر)\n٥. رقم الواتساب اللي توصل له الطلبات\n٦. رابط صفحتكم على خرائط Google\n\nأرسلوا اللي يتيسّر الآن، وأبدأ اليوم.",
+  ms: "Terima kasih! 🙏 Untuk bina laman {name}, saya cuma perlukan:\n\n1. Menu atau senarai perkhidmatan dengan harga (gambar pun boleh)\n2. Waktu operasi\n3. Logo, jika ada\n4. 5 hingga 10 gambar yang bagus (saya boleh datang ambil)\n5. Nombor WhatsApp untuk terima pesanan\n6. Pautan Google Maps anda\n\nHantar apa yang mudah dulu, saya mula hari ini."
+},
+review: {
+  en: "Your site is live! 🎉 {name}, thank you for being one of my first clients.\n\nIf you're happy with it, could you do me two small favours?\n1. A one-line review I can show other owners (your name and business, or anonymous, your choice)\n2. If you know another owner who could use this, I'd be grateful for an introduction.\n\nAnd anything you want changed, just message me.",
+  ar: "موقعكم صار جاهزًا 🎉 {name}، شكرًا لأنكم من أوائل عملائي.\n\nإذا أنتم راضون، ممكن خدمتين بسيطتين؟\n١. سطر واحد عن تجربتكم أعرضه على أصحاب الأنشطة (باسمكم أو بدون اسم، كما تحبون)\n٢. إذا تعرفون صاحب نشاط آخر يحتاج هذا، أكون ممتنًا لو عرّفتوني عليه.\n\nوأي تعديل تحتاجونه، راسلوني.",
+  ms: "Laman anda sudah aktif! 🎉 {name}, terima kasih kerana jadi antara pelanggan pertama saya.\n\nKalau berpuas hati, boleh tolong dua perkara kecil?\n1. Satu ayat ulasan yang boleh saya tunjuk kepada pemilik lain (dengan nama atau tanpa nama, ikut anda)\n2. Kalau kenal pemilik lain yang perlukan ini, saya amat hargai jika diperkenalkan.\n\nApa-apa perubahan, mesej saja saya."
+}
+};
+var ACT2 = {restaurant:{en:"orders and table bookings",ar:"الطلبات وحجوزات الطاولات",ms:"pesanan dan tempahan meja"}, cafe:{en:"pickup orders",ar:"طلبات الاستلام",ms:"pesanan ambil sendiri"}, clinic:{en:"appointment requests",ar:"طلبات المواعيد",ms:"permintaan temujanji"}};
+
+var STAGES = [
+  {k:"first", t:"1. First message", s:"Day 1"},
+  {k:"follow", t:"2. Follow-up", s:"Day 3, once"},
+  {k:"replies", t:"3. They replied", s:"Pick the reply"},
+  {k:"visit", t:"4. The visit", s:"15 minutes"},
+  {k:"close", t:"5. Close", s:"Confirm in writing"},
+  {k:"after", t:"6. After yes", s:"Build and grow"}
+];
+var STATUS = [["new","Not contacted"],["messaged","Messaged"],["replied","Replied"],["won","Won"],["no","Not interested"]];
+
+/* ---------- state ---------- */
+var state = {filter:"preview", q:"", id:null, lang:null, stage:"first"};
+var store = {};
+try { store = JSON.parse(localStorage.getItem("pb-status") || "{}"); } catch (e) { store = {}; }
+function saveStore(){ try { localStorage.setItem("pb-status", JSON.stringify(store)); } catch (e) {} }
+
+function fill(tpl, L, lang){
+  var o = OFFER[L.t], name = (lang === "ar" && L.ar) ? L.ar : L.name;
+  var seen = M.seen[L.dead ? "dead" : (L.presence === "weak" ? "weak" : "none")][lang];
+  var map = {name:name, preview:L.preview, link:L.preview || SITE, site:SITE, calc:SITE + "/#money",
+    biz:BIZ[L.t][lang], cust:CUST[L.t][lang], act:ACT[L.t][lang], act2:ACT2[L.t][lang], seen:seen,
+    pkg:o.pkg[lang], full:o.full, founder:o.founder};
+  return tpl.replace(/\{(\w+)\}/g, function (m, k) { return map[k] != null ? map[k] : m; });
+}
+function wa(L, text){ return L.wa ? "https://wa.me/" + L.wa + "?text=" + encodeURIComponent(text) : ""; }
+
+/* ---------- list ---------- */
+function visible(){
+  var q = state.q.toLowerCase();
+  return LEADS.filter(function (L) {
+    if (state.filter === "preview" && !L.preview) return false;
+    if (["restaurant","cafe","clinic"].indexOf(state.filter) > -1 && L.t !== state.filter) return false;
+    return !q || (L.name + " " + L.area + " " + (L.ar || "")).toLowerCase().indexOf(q) > -1;
+  });
+}
+function renderList(){
+  var ul = document.getElementById("list"), items = visible();
+  ul.innerHTML = "";
+  document.getElementById("count").textContent = items.length + " businesses";
+  items.forEach(function (L) {
+    var li = document.createElement("li"), b = document.createElement("button"), st = store[L.id] || "new";
+    b.type = "button"; b.setAttribute("aria-current", L.id === state.id);
+    b.innerHTML = "<b></b><span class=\"st s-" + st + "\"></span><small></small>";
+    b.querySelector("b").textContent = L.name;
+    b.querySelector("small").textContent = L.kind + " · " + L.area + (L.preview ? " · preview" : "");
+    b.querySelector(".st").textContent = STATUS.filter(function (s) { return s[0] === st; })[0][1];
+    b.addEventListener("click", function () { state.id = L.id; state.lang = null; state.stage = "first"; render(); document.getElementById("main").scrollIntoView({behavior:"smooth", block:"start"}); });
+    li.appendChild(b); ul.appendChild(li);
+  });
+}
+
+/* ---------- message card ---------- */
+function card(title, when, text, L, lang, why){
+  var c = document.createElement("article"); c.className = "card";
+  c.innerHTML = "<h3></h3>" + (when ? "<div class=\"when\"></div>" : "") + "<div class=\"msg\"></div><div class=\"actions\"></div>" + (why ? "<div class=\"why\"></div>" : "");
+  c.querySelector("h3").textContent = title;
+  if (when) c.querySelector(".when").textContent = when;
+  var m = c.querySelector(".msg"); m.textContent = text; if (lang === "ar") m.setAttribute("dir", "rtl");
+  if (why) c.querySelector(".why").textContent = why;
+  var acts = c.querySelector(".actions");
+  var link = wa(L, text);
+  if (link) {
+    var a = document.createElement("a"); a.className = "btn primary"; a.href = link; a.target = "_blank"; a.rel = "noopener";
+    a.textContent = "Send on WhatsApp";
+    acts.appendChild(a);
+  }
+  var cp = document.createElement("button"); cp.type = "button"; cp.className = "btn";
+  cp.innerHTML = "<span class=\"lbl\">Copy</span><span class=\"ok\">Copied ✓</span>";
+  cp.addEventListener("click", function () {
+    var done = function () { cp.classList.add("done"); setTimeout(function () { cp.classList.remove("done"); }, 1600); };
+    try { navigator.clipboard.writeText(text).then(done, function () { selectText(m); }); } catch (e) { selectText(m); }
+  });
+  acts.appendChild(cp);
+  if (!L.wa) { var n = document.createElement("span"); n.className = "note"; n.textContent = "Landline: call or visit, and read this out or send it by SMS."; acts.appendChild(n); }
+  return c;
+}
+function selectText(el){ var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+
+/* ---------- main ---------- */
+function render(){
+  renderList();
+  var main = document.getElementById("main"); main.innerHTML = "";
+  var L = LEADS.filter(function (x) { return x.id === state.id; })[0];
+  if (!L) { main.innerHTML = "<div class=\"lead empty\">Pick a business on the left to see every message for it.</div>"; return; }
+  var lang = state.lang || L.lang;
+
+  var head = document.createElement("div"); head.className = "lead";
+  head.innerHTML = "<div class=\"lead-top\"><div><h2></h2><div class=\"tags\"></div><div class=\"links\"></div></div><div class=\"ctrl\"><div class=\"seg\" role=\"group\" aria-label=\"Message language\"></div><select aria-label=\"Status\"></select></div></div>";
+  head.querySelector("h2").textContent = L.name + (L.ar ? "  ·  " + L.ar : "");
+  var tags = head.querySelector(".tags");
+  [[L.kind,""],[L.area,""],[L.phone,""],[L.prio === "A" ? "Priority A" : "Priority " + L.prio, L.prio === "A" ? "a" : ""],[L.dead ? "Google site dead" : (L.presence === "weak" ? "Weak web link" : "No website"), "w"]].forEach(function (t) {
+    var s = document.createElement("span"); s.className = "tag " + t[1]; s.textContent = t[0]; tags.appendChild(s);
+  });
+  var links = head.querySelector(".links");
+  [[L.preview, "Their preview site"], [L.maps, "Check on Google Maps"], [SITE + "/#money", "Calculator"]].forEach(function (x) {
+    if (!x[0]) return; var a = document.createElement("a"); a.href = x[0]; a.target = "_blank"; a.rel = "noopener"; a.textContent = x[1] + " ↗"; links.appendChild(a);
+  });
+  var seg = head.querySelector(".seg");
+  [["ar","عربي"],["en","EN"],["ms","BM"]].forEach(function (x) {
+    var b = document.createElement("button"); b.type = "button"; b.textContent = x[1]; b.setAttribute("aria-pressed", x[0] === lang);
+    b.addEventListener("click", function () { state.lang = x[0]; render(); }); seg.appendChild(b);
+  });
+  var sel = head.querySelector("select");
+  STATUS.forEach(function (s) { var o = document.createElement("option"); o.value = s[0]; o.textContent = s[1]; sel.appendChild(o); });
+  sel.value = store[L.id] || "new";
+  sel.addEventListener("change", function () { store[L.id] = sel.value; saveStore(); renderList(); });
+  main.appendChild(head);
+
+  var tabs = document.createElement("div"); tabs.className = "stages"; tabs.setAttribute("role", "group"); tabs.setAttribute("aria-label", "Stage");
+  STAGES.forEach(function (s) {
+    var b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", s.k === state.stage);
+    b.innerHTML = "<span></span><small></small>"; b.children[0].textContent = s.t; b.children[1].textContent = s.s;
+    b.addEventListener("click", function () { state.stage = s.k; render(); }); tabs.appendChild(b);
+  });
+  main.appendChild(tabs);
+
+  var st = state.stage;
+  if (st === "first") {
+    var tpl = L.preview ? M.first[lang] : M.firstNoPreview[lang];
+    main.appendChild(card("First message", "Send between 10 am and 12 pm, or 3 and 5 pm. Not during lunch or dinner rush.", fill(tpl, L, lang), L, lang,
+      L.preview ? "Their preview is the hook: when they press Order, their own phone buzzes. Mark them \"Messaged\" after sending." :
+      "No preview yet. If they say yes, tell me their name and I'll build one within a day."));
+  } else if (st === "follow") {
+    main.appendChild(card("Follow-up", "3 days after the first message, only if they haven't replied. Send it once, then stop.", fill(M.follow[lang], L, lang), L, lang,
+      "The \"I won't bother you again\" line is a promise. Keep it."));
+  } else if (st === "replies") {
+    M.replies.forEach(function (r) {
+      var src = (r.clinic && L.t === "clinic") ? r.clinic : r;
+      if (r.k === "apps" && L.t === "clinic") return;
+      main.appendChild(card(r.t, "", fill(src[lang], L, lang), L, lang, r.why));
+    });
+  } else if (st === "visit") {
+    var v = document.createElement("article"); v.className = "card";
+    v.innerHTML = "<h3>The 15-minute visit</h3><div class=\"when\">Go between 3 and 5 pm. Phone charged, their preview already open.</div><ol class=\"steps\">" +
+      "<li><b>Say hello, keep it short.</b>\"Hi, I'm Mohannad, I messaged you about the website. I was nearby, do you have 5 minutes?\"</li>" +
+      "<li><b>Hand them your phone with their preview open.</b>Ask them to press Order or Book and send it. Their own phone buzzes with the order. Let that moment land; don't talk over it.</li>" +
+      "<li><b>Ask three questions, then listen.</b>How do customers order or book now? How many orders a day come through delivery apps? Do you get Arab tourists or students, or expats?</li>" +
+      "<li><b>Show their numbers.</b>Open the calculator and set the sliders to what they just told you. The yearly commission figure does the selling.</li>" +
+      "<li><b>Make the offer once, clearly.</b>The package, the founder price, and \"you only pay when you've seen the finished site and you're happy\".</li>" +
+      "<li><b>Ask for the yes.</b>\"Shall I start? I just need a photo of your menu and your logo.\" Then stay quiet and let them answer.</li>" +
+      "<li><b>If they hesitate,</b>agree a day to check back, and leave the preview with them. Send the follow-up that evening so they have it in writing.</li>" +
+      "</ol><div class=\"why\">Never promise results like \"double your sales\". Promise what you control: the site, the languages, the WhatsApp orders, 7 days, and that they pay only when happy.</div>";
+    main.appendChild(v);
+  } else if (st === "close") {
+    main.appendChild(card("Confirm the deal in writing", "Send right after they say yes, in person or on WhatsApp.", fill(M.close[lang], L, lang), L, lang,
+      "A written \"OK\" on WhatsApp is your simple agreement. Keep the chat. Then tell me the business name and I'll start the real site."));
+  } else if (st === "after") {
+    main.appendChild(card("Ask for what you need", "Right after they confirm.", fill(M.need[lang], L, lang), L, lang, "Send me everything they send you. I build the real site from their preview."));
+    main.appendChild(card("When the site is live", "On launch day, after they approve and pay.", fill(M.review[lang], L, lang), L, lang,
+      "Your first review and first introduction are worth more than the payment. They make the next 10 sales easier."));
+  }
+}
+
+document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; renderList(); });
+document.getElementById("filters").addEventListener("click", function (e) {
+  var b = e.target.closest("button"); if (!b) return;
+  state.filter = b.getAttribute("data-f");
+  this.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+  renderList();
+});
+state.id = (LEADS.filter(function (L) { return L.preview; })[0] || LEADS[0]).id;
+render();
+</script>
