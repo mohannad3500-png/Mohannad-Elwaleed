@@ -36,36 +36,36 @@
    "postId": "c2883b07-f367-4200-9d22-35d7d60dca14",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-01",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep08.mp4",
-   "musicSwapped": false,
-   "publishTime": "17:00",
+   "musicSwapped": true,
+   "publishTime": "17:25",
    "title": "Poko Meets a STRANGER at the Park! 😟 | Safety Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep09",
    "postId": "19c6b254-ba64-42fb-80cd-67273968d1ad",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-02",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep09.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Gets DIZZY on a Hot Day! 🥵 | Drink Water for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep10",
    "postId": "0d2af65c-2203-45d5-9c3f-91127b2af2c1",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-03",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep10.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Feels SO ANGRY! 😠 | Calm Down Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep11",
