@@ -66,3 +66,21 @@ End card: logo · **راسلنا على واتساب** · WhatsApp +60 11-6221 0
 4. Speak like you're sending a voice note to a friend's younger brother: warm, smiling, not too fast.
 5. Record lines 1–2 and 10–11 **on camera**. Lines 3–9 can be voice only.
 6. Send the files as they are (don't compress them in WhatsApp). Google Drive is best.
+
+---
+
+## Final recording version (about 35 s): use this one
+
+A real person records it. Teleprompter: https://claude.ai/artifact/KaJcoHWxikiJi3qVknKhpq
+
+| # | Shot | Arabic |
+|---|---|---|
+| 1 | On camera | حابب تدرس بالإنجليزي… في بلد مسلم… وبميزانية واضحة؟ |
+| 2 | On camera | خلّيني أقولك عن ماليزيا. |
+| 3 | Voice | أغلب برامج الجامعات الخاصة هناك بالإنجليزي، والأكل الحلال في كل مكان. |
+| 4 | Voice | وغالبًا فيه ثلاث دفعات في السنة: فبراير، أبريل، وسبتمبر. |
+| 5 | Voice | إحنا في MHN نساعدك تختار جامعات معتمدة تناسب معدلك وميزانيتك. |
+| 6 | Voice | ما نوعدك بقبول مضمون، لكن نوضّح لك التكلفة كاملة من البداية. |
+| 7 | Voice | ولو جامعة بتدفع لنا عمولة، نقول لك اسمها قبل ما تقدّم. |
+| 8 | On camera | الاستشارة الأولى مجانية، بالعربي أو بالإنجليزي. |
+| 9 | On camera | راسلنا على واتساب… الرقم على الشاشة. |
