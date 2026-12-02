@@ -72,12 +72,12 @@
    "postId": "a41b1760-230e-43ad-b56c-6fa00e58e8be",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-04",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep11.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Runs Into the SEA Alone! 🌊 | Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "mix_safety_1",
@@ -96,12 +96,12 @@
    "postId": "31ca3d3c-8f50-4fca-87c4-ce75ab0bd79f",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-06",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep12.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Is SCARED of the Doctor! 😟 | Brave Check-Up Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep13",
