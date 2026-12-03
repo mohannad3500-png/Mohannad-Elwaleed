@@ -93,28 +93,29 @@
   },
   {
    "label": "mix_safety_1",
-   "postId": null,
-   "createDraft": true,
-   "done": false,
+   "postId": "82362c71-48ed-4a03-bdfa-c4169c913cf9",
+   "createDraft": false,
+   "done": true,
    "musicSwapped": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_safety_1.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix_safety_1.png",
    "build": "python3 scripts/build_mix.py safety_1",
    "publishAt": "2026-12-05",
    "publishTime": "17:00",
-   "note": "First upload was refused by YouTube (over 15 min, channel not verified). Re-upload: if the user confirmed the channel is verified, use this 25-min mix; otherwise use mix_safety_1_short (14 min, build with python3 scripts/build_mix.py safety_1_short) with the same thumbnail."
+   "note": "First upload was refused by YouTube (over 15 min, channel not verified). Re-upload: if the user confirmed the channel is verified, use this 25-min mix; otherwise use mix_safety_1_short (14 min, build with python3 scripts/build_mix.py safety_1_short) with the same thumbnail.",
+   "uploaded": "mix_safety_1_short (13 min, channel not verified)"
   },
   {
    "label": "ep13",
    "postId": "981e2e26-7752-4060-b3f9-6c558b433be5",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-07",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep13.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Forgets His MAGIC WORDS! 😳 | Manners for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "song01",
@@ -122,8 +123,9 @@
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-08",
    "publishTime": "17:00",
-   "done": false,
-   "musicSwapped": true
+   "done": true,
+   "musicSwapped": true,
+   "titleSet": true
   },
   {
    "label": "ep14",
