@@ -176,7 +176,6 @@ LEADS += [
     ("Watak Kopi Cyberjaya", "Café", "Cyberjaya", "23G Lingkaran Cyber Point Barat, 63000", "+60 11-6338 8134", "none", "", ""),
     ("Hailam Kopitiam Cyberjaya", "Café", "Cyberjaya", "63000 Cyberjaya", "+60 19-309 7972", "none", "", ""),
     ("It's A Grind Coffee House", "Café", "Cyberjaya", "Jalan Teknokrat 6, 63000", "+60 3-8311 9488", "none", "", ""),
-    ("Richiamo Coffee CBD 3", "Café", "Cyberjaya", "12 Cyber, CBD Perdana, 63000", "+60 19-818 0761", "weak", "Foodpanda page only", ""),
     ("Boona Coffee", "Café", "Cyberjaya", "63000 Cyberjaya", "+60 11-6369 8986", "none", "", ""),
     ("Kopipedas", "Café", "Cyberjaya", "4811 Persiaran Flora, 63000", "+60 18-774 7558", "none", "", ""),
     ("Cendol Station Cyberjaya", "Dessert café", "Cyberjaya", "5 Jalan Teknokrat 5, 63000", "+60 10-220 3504", "weak", "Foodpanda page only", ""),
