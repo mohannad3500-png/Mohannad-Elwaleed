@@ -132,36 +132,36 @@
    "postId": "44fd6e8a-4839-4bf5-80b1-3c365e596b1d",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-09",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep14.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Is SCARED of the DARK! 😨 | Bedtime Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep15",
    "postId": "dfd34be2-eddc-4b52-91e1-b9aae81e35cf",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-10",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep15.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko's Room Is SO MESSY! 😩 | Clean Up Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep16",
    "postId": "a5d490d0-229f-4ebd-a474-a4b99c278039",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-11",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep16.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko HATES Vegetables! 🤢 | Healthy Food Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "mix_kindness_1",
