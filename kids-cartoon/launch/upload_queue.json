@@ -165,15 +165,16 @@
   },
   {
    "label": "mix_kindness_1",
-   "postId": null,
-   "createDraft": true,
-   "done": false,
+   "postId": "24496795-2454-477d-a4eb-1c5808df736e",
+   "createDraft": false,
+   "done": true,
    "musicSwapped": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_kindness_1.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix_kindness_1.png",
    "build": "python3 scripts/build_mix.py kindness_1",
    "publishAt": "2026-12-12",
-   "publishTime": "17:00"
+   "publishTime": "17:00",
+   "uploaded": "mix_kindness_1_short (13 min, channel not verified)"
   },
   {
    "label": "ep17",
