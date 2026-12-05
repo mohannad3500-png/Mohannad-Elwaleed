@@ -224,3 +224,64 @@ def thai_or_malay_by_name(name, kind):  # noqa: F811
     if any(w in n for w in ('noodle', 'hokkien', 'mee', 'kopitiam', 'chicken rice')):
         return 'chinese'
     return restaurant_profile(kind)
+
+
+# ---------- Dental clinics: the clinic demo is a GP, so dentists get their own services, staff and wording ----------
+_tooth = '<path d="M7 3c-2.5 0-4 2-4 4.5 0 2 .8 3.5 1.5 5.5.6 1.8.8 4 1.5 6.5.4 1.5 2 1.6 2.4 0l1-4c.3-1 1.9-1 2.2 0l1 4c.4 1.6 2 1.5 2.4 0 .7-2.5.9-4.7 1.5-6.5.7-2 1.5-3.5 1.5-5.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/>'
+DENTAL = {
+    'services': [
+        {'id': 'check', 'fee': 50, 'icon': _tooth,
+         'name': {'en': 'Check-up & scaling', 'ar': 'فحص وتنظيف جير', 'ms': 'Pemeriksaan & skaling'},
+         'desc': {'en': 'Full check-up, scaling and polishing, with advice for healthy gums.', 'ar': 'فحص كامل وإزالة الجير والتلميع، مع نصائح لصحة اللثة.', 'ms': 'Pemeriksaan penuh, skaling dan penggilapan, dengan nasihat untuk gusi sihat.'}},
+        {'id': 'filling', 'fee': 80, 'icon': '<circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>',
+         'name': {'en': 'Fillings', 'ar': 'حشوات الأسنان', 'ms': 'Tampalan gigi'},
+         'desc': {'en': 'Tooth-coloured fillings for cavities and chipped teeth.', 'ar': 'حشوات بلون السن للتسوس والكسور الصغيرة.', 'ms': 'Tampalan sewarna gigi untuk gigi berlubang dan sumbing.'}},
+        {'id': 'extract', 'fee': 100, 'icon': '<path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/>',
+         'name': {'en': 'Extractions & wisdom teeth', 'ar': 'خلع الأسنان وأضراس العقل', 'ms': 'Cabutan & gigi bongsu'},
+         'desc': {'en': 'Simple extractions and wisdom tooth assessment, with X-ray if needed.', 'ar': 'خلع بسيط وتقييم أضراس العقل، مع أشعة عند الحاجة.', 'ms': 'Cabutan biasa dan penilaian gigi bongsu, dengan X-ray jika perlu.'}},
+        {'id': 'braces', 'fee': 0, 'icon': '<rect x="3" y="8" width="18" height="8" rx="3"/><path d="M8 8v8M12 8v8M16 8v8"/>',
+         'name': {'en': 'Braces & clear aligners', 'ar': 'تقويم الأسنان والتقويم الشفاف', 'ms': 'Pendakap & aligner jernih'},
+         'desc': {'en': 'Consultation for metal, ceramic or clear aligners. Instalment plans available.', 'ar': 'استشارة للتقويم المعدني أو الخزفي أو الشفاف، مع إمكانية التقسيط.', 'ms': 'Konsultasi pendakap besi, seramik atau aligner jernih. Pelan ansuran disediakan.'}},
+        {'id': 'whiten', 'fee': 600, 'icon': '<path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/>',
+         'name': {'en': 'Teeth whitening', 'ar': 'تبييض الأسنان', 'ms': 'Pemutihan gigi'},
+         'desc': {'en': 'In-clinic whitening after a check-up, so it is safe for your teeth.', 'ar': 'تبييض في العيادة بعد الفحص، حتى يكون آمنًا لأسنانك.', 'ms': 'Pemutihan di klinik selepas pemeriksaan, supaya selamat untuk gigi anda.'}},
+        {'id': 'kids', 'fee': 40, 'icon': '<circle cx="12" cy="7" r="4"/><path d="M5.5 21a6.5 6.5 0 0 1 13 0"/>',
+         'name': {'en': "Children's dentistry", 'ar': 'أسنان الأطفال', 'ms': 'Pergigian kanak-kanak'},
+         'desc': {'en': 'Gentle first visits, fluoride and fissure sealants.', 'ar': 'زيارات أولى لطيفة، فلورايد وسدّ الشقوق.', 'ms': 'Lawatan pertama yang lembut, fluorida dan pengedap fisur.'}},
+    ],
+    # (old, new) replacements in the doctors list and visible text
+    'swaps': [
+        ('Medical officer · clinic lead', 'Dental surgeon · clinic lead'), ('Medical officer · women & children', "Dental surgeon · children's dentistry"),
+        ('Medical officer · screening & medicals', 'Dental surgeon · braces & aligners'), ('"Medical officer"', '"Dental surgeon"'),
+        ('طبيب عام · مدير العيادة', 'طبيب أسنان · مدير العيادة'), ('طبيبة عامة · النساء والأطفال', 'طبيبة أسنان · أسنان الأطفال'),
+        ('طبيب عام · الفحوصات الشاملة', 'طبيب أسنان · التقويم'), ('"طبيبة عامة"', '"طبيبة أسنان"'),
+        ('Pegawai perubatan · ketua klinik', 'Pakar bedah pergigian · ketua klinik'), ('Pegawai perubatan · wanita & kanak-kanak', 'Pakar bedah pergigian · kanak-kanak'),
+        ('Pegawai perubatan · saringan & pemeriksaan', 'Pakar bedah pergigian · pendakap'), ('"Pegawai perubatan"', '"Pakar bedah pergigian"'),
+    ],
+    'text': {
+        'brand_sub': {'en': 'Dental clinic · Cheras, KL', 'ar': 'عيادة أسنان · تشيراس، كوالالمبور', 'ms': 'Klinik pergigian · Cheras, KL'},
+        'pill': {'en': 'Appointments preferred · walk-ins welcome', 'ar': 'المواعيد أفضل · ونستقبل بدون موعد', 'ms': 'Temujanji diutamakan · tanpa temujanji dialu-alukan'},
+        'h1': {'en': 'A gentle dentist, close to home.', 'ar': 'طبيب أسنان لطيف، قريب منك.', 'ms': 'Doktor gigi yang lembut, dekat dengan rumah.'},
+        'lead': {'en': 'Check-ups, scaling, fillings, extractions, braces and whitening. Clear prices before any treatment, and appointments that fit around work and school.',
+                 'ar': 'فحص وتنظيف جير وحشوات وخلع وتقويم وتبييض. أسعار واضحة قبل أي علاج، ومواعيد تناسب العمل والمدرسة.',
+                 'ms': 'Pemeriksaan, skaling, tampalan, cabutan, pendakap dan pemutihan. Harga jelas sebelum rawatan, dan temujanji yang sesuai dengan waktu kerja dan sekolah.'},
+        'svc_sub': {'en': 'Fees are a guide. The dentist explains the treatment and the cost before starting.', 'ar': 'الأسعار تقريبية. يشرح الطبيب العلاج والتكلفة قبل البدء.', 'ms': 'Harga adalah panduan. Doktor gigi menerangkan rawatan dan kos sebelum bermula.'},
+        'doc_title': {'en': 'Our dentists', 'ar': 'أطباء الأسنان', 'ms': 'Doktor gigi kami'},
+        'doc_sub': {'en': "Filter by what matters to you. Profiles are placeholders; a real site shows each dentist's name, qualifications and MDC number with their permission.",
+                    'ar': 'صفِّ حسب ما يهمك. الملفات نموذجية؛ الموقع الحقيقي يعرض اسم كل طبيب ومؤهلاته ورقم تسجيله بموافقته.',
+                    'ms': 'Tapis ikut keutamaan anda. Profil adalah contoh; laman sebenar memaparkan nama, kelayakan dan nombor MDC setiap doktor gigi dengan izin mereka.'},
+        'f_female': {'en': 'Female dentist', 'ar': 'طبيبة أسنان', 'ms': 'Doktor gigi wanita'},
+        'any_doctor': {'en': 'Any available dentist', 'ar': 'أي طبيب أسنان متاح', 'ms': 'Mana-mana doktor gigi'},
+        'bring3': {'en': 'Recent dental X-rays, if you have them', 'ar': 'صور الأشعة السابقة للأسنان إن وُجدت', 'ms': 'X-ray gigi terdahulu, jika ada'},
+        'q2': {'en': 'Does it hurt?', 'ar': 'هل العلاج مؤلم؟', 'ms': 'Adakah ia sakit?'},
+        'a2': {'en': 'We use local anaesthetic where needed and explain each step first. Tell the dentist if you feel nervous.', 'ar': 'نستخدم التخدير الموضعي عند الحاجة ونشرح كل خطوة قبلها. أخبر الطبيب إذا كنت متوترًا.', 'ms': 'Kami guna bius setempat jika perlu dan terangkan setiap langkah dahulu. Beritahu doktor jika anda gementar.'},
+        'q3': {'en': 'Can I see a female dentist?', 'ar': 'هل يمكنني مراجعة طبيبة أسنان؟', 'ms': 'Boleh saya jumpa doktor gigi wanita?'},
+        'a3': {'en': 'Yes. Choose a female dentist when you book, or ask at the counter.', 'ar': 'نعم. اختاري طبيبة عند الحجز أو اطلبي ذلك عند الاستقبال.', 'ms': 'Boleh. Pilih doktor gigi wanita semasa menempah, atau minta di kaunter.'},
+        'q4': {'en': 'Do you offer instalments for braces?', 'ar': 'هل يوجد تقسيط للتقويم؟', 'ms': 'Ada ansuran untuk pendakap?'},
+        'a4': {'en': 'Yes. The dentist gives you a full quote at the consultation, and the payment plan is agreed before treatment starts.', 'ar': 'نعم. يعطيك الطبيب عرض سعر كامل في الاستشارة، ويُتفق على خطة الدفع قبل بدء العلاج.', 'ms': 'Ya. Doktor gigi beri sebut harga penuh semasa konsultasi, dan pelan bayaran dipersetujui sebelum rawatan bermula.'},
+        'em_body': {'en': 'Severe swelling of the face, a knocked-out tooth or bleeding that will not stop: call us right away, or go to the nearest hospital emergency department after hours.',
+                    'ar': 'تورّم شديد في الوجه، أو سقوط سن، أو نزيف لا يتوقف: اتصل بنا فورًا، أو توجّه إلى أقرب قسم طوارئ خارج أوقات العمل.',
+                    'ms': 'Bengkak teruk di muka, gigi tercabut atau pendarahan yang tidak berhenti: hubungi kami segera, atau pergi ke jabatan kecemasan hospital terdekat selepas waktu klinik.'},
+        'footer_note': {'en': 'demo. General information only; not a substitute for seeing a dentist.', 'ar': 'نموذج. معلومات عامة فقط، ولا تغني عن مراجعة طبيب الأسنان.', 'ms': 'demo. Maklumat am sahaja; bukan pengganti berjumpa doktor gigi.'},
+    },
+}

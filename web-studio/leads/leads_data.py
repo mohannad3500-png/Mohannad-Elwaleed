@@ -332,7 +332,7 @@ LEADS += [
     ("Mybraces Orthodontic Dental Clinic", "Dentist", "Klang Bukit Tinggi", "56 Lorong Batu Nilam 21A, 41200", "+60 12-548 1815", "none", "", ""),
     ("Klinik & Surgeri Vijay", "GP clinic", "Klang Desa Utama", "2 Jalan Tun Sambanthan, 41200", "+60 12-203 9450", "none", "", ""),
     ("Klinik Pergigian Kaprii Klang", "Dentist", "Klang Desa Utama", "40 Jalan Serunai 15, 41200", "+60 17-269 6912", "weak", "WhatsApp link only", ""),
-    ("Today's Smile Dental Centre", "Dentist", "Klang Bukit Tinggi", "48-1 Lorong Batu Nilam 4B, 41200", "+60 12-326 2090", "none", "", ""),
+    ("Kheng Dental Clinic Bukit Tinggi", "Dentist", "Klang Bukit Tinggi", "48-1 Lorong Batu Nilam 4B, 41200", "+60 12-326 2090", "weak", "Old website still shows previous name (Today's Smile)", ""),
     ("Klinik Pergigian Faezah", "Dentist", "Klang Sri Andalas", "14 Jalan Sri Sarawak 14, 41200", "+60 3-3324 3743", "weak", "Directory listing only", ""),
     ("Klinik Pergigian C & K", "Dentist", "Klang Bandar Botanic", "63 Jalan Mahogani 5, 41200", "+60 3-3318 3530", "none", "", ""),
     ("Klinik Pakar Kanak-Kanak Dr Lee", "Child specialist", "Klang Bandar Botanic", "65 Jalan Mahogani 1, 41200", "+60 3-3326 2088", "weak", "Directory listing only", ""),
