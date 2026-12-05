@@ -180,24 +180,24 @@
    "postId": "2de9f12a-59cd-4f39-86c0-b86520e018e2",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-13",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep17.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko BROKE Mama's Vase! 😱 | Honesty Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep18",
    "postId": "c9040aee-ec41-485f-8d2b-2548faa9bf69",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-14",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep18.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko and the SCARY Thunderstorm! ⛈️ | Kids Cartoon",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep19",

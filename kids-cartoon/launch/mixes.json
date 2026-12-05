@@ -384,5 +384,25 @@
    "ep34",
    "ep36"
   ]
+ },
+ "kindness_1_short": {
+  "name": "Poko & Tiki Kindness & Manners Stories",
+  "theme": "kindness",
+  "episodes": [
+   "ep04",
+   "ep05",
+   "ep13",
+   "ep17",
+   "ep20",
+   "ep23",
+   "ep26",
+   "ep38",
+   "ep40",
+   "ep41",
+   "ep43",
+   "ep45",
+   "ep47",
+   "ep48"
+  ]
  }
 }
