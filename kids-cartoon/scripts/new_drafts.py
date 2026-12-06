@@ -78,6 +78,29 @@ if (ROOT / "videos/songs_compilation_2.mp4").exists():
         "tags": ["kids songs", "sing along songs for kids", "nursery rhymes", "good night song", "clean up song", "animal sounds song",
                  "shapes song", "feelings song", "weather song", "Poko and Tiki"]}
 
+# Full series episodes (16:9, characters speak in their own voices).
+for sp in sorted((ROOT / "series").glob("s*e*.json")):
+    se = json.loads(sp.read_text())
+    f = ROOT / f"videos/{se['id']}.mp4"
+    if not f.exists():
+        continue
+    tm = json.loads((ROOT / f"src/series/{se['id']}.timing.json").read_text())
+    mins = round(dur(f) / 60)
+    num = int(se["id"].split("e")[1])
+    cast = sorted({l["who"] for sc in se["scenes"] for l in sc["lines"]} - {"narrator"}, key=lambda c: (c not in ("poko", "tiki"), c != "poko", c))
+    names = {"poko": "Poko", "tiki": "Tiki", "lulu": "Lulu", "bobo": "Bobo", "kai": "Kai", "mama": "Mama", "grandma": "Grandma",
+             "grandpa": "Grandpa", "mimi": "Mimi the kitten", "teacher": "the teacher", "doc": "Doctor Bear", "rosa": "Rosa", "baby": "Baby"}
+    who = ", ".join(names.get(c, c.title()) for c in cast)
+    ch = [f"0:00 {se.get('cold', {}).get('teaser', 'Coming up').split('?')[0]}?" if se.get("cold") else "0:00 Intro",
+          f"{int(tm['scenes'][0]['start'])//60}:{int(tm['scenes'][0]['start'])%60:02d} The story begins"]
+    out[se["id"]] = {"title": f"Poko & Tiki: {se['title']} | {mins} Minutes of Cartoons for Kids",
+                     "text": f"Episode {num}: {se['title']}! A brand-new full episode of Poko & Tiki, with {who}. "
+                             f"Funny, gentle and full of heart, made for children aged 2 to 7. Today's lesson: {se['lesson']}\n\n"
+                             + "\n".join(ch) +
+                             "\n\nSubscribe to Poko & Tiki for two new cartoons every day!\n\n#cartoonforkids #kidsstories #fullepisode #pokoandtiki",
+                     "tags": ["cartoon for kids", "kids cartoon full episode", "kids stories", "stories for kids", "Poko and Tiki",
+                              "moral stories for kids", "preschool cartoon", "funny cartoon for kids", "bedtime stories for kids", "learning for kids"]}
+
 # Weekly ~20-minute themed mixes (launch/mixes.json) for watching on the TV.
 MIXES = json.loads((ROOT / "launch/mixes.json").read_text())
 for name, m in MIXES.items():
