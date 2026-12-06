@@ -205,12 +205,12 @@
    "postId": "50a14853-fce7-4f12-abdc-7a0f8c5e4b1d",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-15",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep19.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko SCARES the Kitten! 🐱 | Meet a Kitten for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "song02",
@@ -218,20 +218,21 @@
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-16",
    "publishTime": "17:00",
-   "done": false,
-   "musicSwapped": true
+   "done": true,
+   "musicSwapped": true,
+   "titleSet": true
   },
   {
    "label": "ep20",
    "postId": "47dd3744-bf19-472f-87bf-b8ca547b8883",
    "revision": "read with vidiq_social_post_draft_get",
    "publishAt": "2026-12-17",
-   "done": false,
+   "done": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep20.mp4",
-   "musicSwapped": false,
+   "musicSwapped": true,
    "publishTime": "17:00",
    "title": "Poko Finds a LONELY Friend! 🥺 | Story for Kids",
-   "titleSet": false
+   "titleSet": true
   },
   {
    "label": "ep21",
