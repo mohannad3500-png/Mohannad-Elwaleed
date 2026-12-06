@@ -104,7 +104,7 @@ select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);backgrou
     <summary>Rules that keep your WhatsApp safe and your name good</summary>
     <ul>
       <li><b>No link in the first message.</b> Ask first, send the link only after they reply. Links from unknown numbers are the main reason people press Report.</li>
-      <li><b>At most 10 new chats a day</b>, spread through the day. The page counts them for you. Replies to people who wrote back don't count.</li>
+      <li><b>Set your daily limit for new chats</b> (next to the first message; it starts at 20). Go up step by step: 20 a day this week, 30 next week if there are no warnings. Spread them through the day, a few every hour, never all at once. Replies to people who wrote back don't count.</li>
       <li>Use <b>WhatsApp Business</b> with your photo, a short description ("Websites for restaurants, cafés and clinics in KL") and your site link mohannad-web-studio.netlify.app.</li>
       <li>If WhatsApp ever shows a restriction, stop starting new chats until it ends. Never use a second number, WhatsApp mods or bulk-sending tools to get around it.</li>
       <li>Landlines: call or walk in. Walking in with the preview on your phone wins the most deals.</li>
@@ -275,7 +275,9 @@ var STAGES = [
   {k:"after", t:"7. After yes", s:"Build and grow"}
 ];
 var STATUS = [["new","Not contacted"],["messaged","First message sent"],["link","Link sent"],["replied","Talking"],["visit","Visit booked"],["won","Won"],["no","Not interested"]];
-var DAILY_LIMIT = 10;
+/* Daily new-chat limit: you choose it on the page; saved on your phone. */
+var LIMITS = [10, 15, 20, 25, 30, 40, 50];
+function dailyLimit(){ return store._limit || 20; }
 
 /* ---------- state ---------- */
 var state = {filter:"preview", q:"", id:null, lang:null, stage:"first"};
@@ -344,9 +346,9 @@ function card(title, when, text, L, lang, why, opts){
   var acts = c.querySelector(".actions");
   var link = opts.noSend ? "" : wa(L, text);
   var started = (store._started || {})[L.id];
-  if (link && opts.newChat && daily() >= DAILY_LIMIT && !started) {
+  if (link && opts.newChat && daily() >= dailyLimit() && !started) {
     var stop = document.createElement("span"); stop.className = "note warn";
-    stop.textContent = "You've started " + DAILY_LIMIT + " new chats today. Stop here and continue tomorrow, so WhatsApp doesn't restrict your number.";
+    stop.textContent = "You've reached your limit of " + dailyLimit() + " new chats today. Continue tomorrow, or raise the limit above if WhatsApp has been fine.";
     acts.appendChild(stop); link = "";
   }
   if (link) {
@@ -449,7 +451,14 @@ function render(){
     var walkCard = card("Walk-in opener", "Go between 3 and 5 pm with their preview already open on your phone.", fill(M.walkin[lang], L, lang), L, lang,
       "Walking in works best of all. Use the Walk-in routes at the top to visit 8 to 10 businesses on the same street in one afternoon. Then follow stage 5.", {noSend:true});
     if (L.wa) {
-      var d = document.createElement("p"); d.className = "note"; d.textContent = "New chats started today: " + daily() + " of " + DAILY_LIMIT + ".";
+      var d = document.createElement("p"); d.className = "note";
+      d.appendChild(document.createTextNode("New chats started today: " + daily() + " of "));
+      var ls = document.createElement("select"); ls.setAttribute("aria-label", "Daily limit");
+      LIMITS.forEach(function (n) { var o = document.createElement("option"); o.value = n; o.textContent = n + " a day"; ls.appendChild(o); });
+      ls.value = dailyLimit();
+      ls.addEventListener("change", function () { store._limit = +ls.value; saveStore(); render(); });
+      d.appendChild(ls);
+      if (dailyLimit() > 20) { var w = document.createElement("span"); w.className = "note warn"; w.textContent = " Higher risk: if WhatsApp shows a warning or restriction, drop back to 10 straight away."; d.appendChild(w); }
       main.appendChild(d);
       main.appendChild(card("First WhatsApp message (no link)", "Between 10 am and 12 pm, or 3 and 5 pm. Not during the lunch or dinner rush.", fill(tpl, L, lang), L, lang,
         "No link in the first message: links from unknown numbers are what get you reported. Wait for their reply, then send stage 2.", {newChat:true}));
