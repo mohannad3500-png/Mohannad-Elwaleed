@@ -78,26 +78,27 @@ def time_sentence(words, a):
     return out
 
 
-ep = json.loads(Path(sys.argv[1]).read_text())
-lead_in, gap_sentence, gap_scene = 0.5, 0.35, 0.8
-t, audio, scenes = lead_in, [np.zeros(int(lead_in * SR), np.float32)], []
-for scene in ep["scenes"]:
-    start, words_t = t, []
-    for sent in re.findall(r"[^.?!]+[.?!]+|[^.?!]+$", scene["text"]):
-        words = sent.split()
-        a, _ = k.create(" ".join(words), voice=VOICE, speed=SPEED, lang="en-us")
-        a = trim(a.astype(np.float32))
-        for w, s, e in time_sentence(words, a):
-            words_t.append({"w": w, "s": round(t + s, 3), "e": round(t + e, 3)})
-        t += len(a) / SR
-        audio.append(a)
-        audio.append(np.zeros(int(gap_sentence * SR), np.float32)); t += gap_sentence
-    audio.append(np.zeros(int(gap_scene * SR), np.float32)); t += gap_scene
-    assert [x["w"] for x in words_t] == scene["text"].split()
-    scenes.append({"start": round(start - (lead_in if not scenes else 0), 3), "end": round(t, 3), "words": words_t})
+if __name__ == "__main__":
+    ep = json.loads(Path(sys.argv[1]).read_text())
+    lead_in, gap_sentence, gap_scene = 0.5, 0.35, 0.8
+    t, audio, scenes = lead_in, [np.zeros(int(lead_in * SR), np.float32)], []
+    for scene in ep["scenes"]:
+        start, words_t = t, []
+        for sent in re.findall(r"[^.?!]+[.?!]+|[^.?!]+$", scene["text"]):
+            words = sent.split()
+            a, _ = k.create(" ".join(words), voice=VOICE, speed=SPEED, lang="en-us")
+            a = trim(a.astype(np.float32))
+            for w, s, e in time_sentence(words, a):
+                words_t.append({"w": w, "s": round(t + s, 3), "e": round(t + e, 3)})
+            t += len(a) / SR
+            audio.append(a)
+            audio.append(np.zeros(int(gap_sentence * SR), np.float32)); t += gap_sentence
+        audio.append(np.zeros(int(gap_scene * SR), np.float32)); t += gap_scene
+        assert [x["w"] for x in words_t] == scene["text"].split()
+        scenes.append({"start": round(start - (lead_in if not scenes else 0), 3), "end": round(t, 3), "words": words_t})
 
-out_audio = ROOT / "public" / ep["id"]
-out_audio.mkdir(parents=True, exist_ok=True)
-sf.write(out_audio / "voice.wav", np.concatenate(audio), SR)
-(ROOT / "src/episodes" / f"{ep['id']}.timing.json").write_text(json.dumps({"duration": round(t, 3), "scenes": scenes}))
-print(f"{ep['id']}: {t:.1f}s, {len(scenes)} scenes")
+    out_audio = ROOT / "public" / ep["id"]
+    out_audio.mkdir(parents=True, exist_ok=True)
+    sf.write(out_audio / "voice.wav", np.concatenate(audio), SR)
+    (ROOT / "src/episodes" / f"{ep['id']}.timing.json").write_text(json.dumps({"duration": round(t, 3), "scenes": scenes}))
+    print(f"{ep['id']}: {t:.1f}s, {len(scenes)} scenes")

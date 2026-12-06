@@ -1,6 +1,8 @@
 import { Composition } from "remotion";
 import { IconSheet } from "./IconSheet";
 import { Episode, EpisodeScript, FPS, Timing } from "./Episode";
+import { SERIES } from "./series";
+import { Series } from "./Series";
 import { Banner, CompilationThumb, CompilationThumb2, CompilationThumb3, CompilationThumb4, CompilationThumb5, CompilationThumb6, CompilationThumb7, CompilationThumbX, FaceThumb, CompilationThumbX, Logo } from "./Branding";
 import ep01 from "../episodes/ep01.json";
 import ep01Timing from "./episodes/ep01.timing.json";
@@ -966,6 +968,10 @@ export const RemotionRoot: React.FC = () => (
         width={1080}
         height={1920}
       />
+    ))}
+    {SERIES.map(({ script, timing }) => (
+      <Composition key={script.id} id={script.id} component={Series} defaultProps={{ script, timing }}
+        durationInFrames={Math.ceil(timing.duration * FPS)} fps={FPS} width={1920} height={1080} />
     ))}
     <Composition id="iconsheet" component={IconSheet} durationInFrames={1} fps={FPS} width={2000} height={3700} />
     <Composition id="logo" component={Logo} durationInFrames={1} fps={FPS} width={800} height={800} />

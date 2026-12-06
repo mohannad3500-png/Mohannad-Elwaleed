@@ -1418,5 +1418,37 @@ export const Prop: React.FC<{
       </svg>
     );
   }
+  if (kind === "cake" || kind === "cakeBite" || kind === "cakeGone") {
+    // Grandma's birthday cake on a little table: whole, with a bird-sized bite, or just crumbs.
+    const bite = kind === "cakeBite";
+    const gone = kind === "cakeGone";
+    const flick = Math.sin(frame / 3) * 3;
+    return (
+      <svg style={{ position: "absolute", left: 620, top: 1150 }} width={320} height={500} viewBox="0 0 320 500">
+        <rect x={40} y={250} width={240} height={26} rx={10} fill="#8A5A3B" />
+        <rect x={70} y={276} width={22} height={224} fill="#7A4E33" />
+        <rect x={228} y={276} width={22} height={224} fill="#7A4E33" />
+        <ellipse cx={160} cy={246} rx={120} ry={18} fill="#FFFFFF" stroke="#E0E0E0" strokeWidth={5} />
+        {gone ? (
+          [[110, 238], [150, 242], [190, 236], [130, 232], [175, 244]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={6} fill="#C68B59" />)
+        ) : (
+          <g>
+            <rect x={70} y={150} width={180} height={90} rx={14} fill="#FF8FB1" />
+            <rect x={90} y={90} width={140} height={66} rx={12} fill="#FFC2D4" />
+            <path d="M70 172 Q95 190 120 172 Q145 190 170 172 Q195 190 220 172 Q235 184 250 172" stroke="#FFFFFF" strokeWidth={10} fill="none" strokeLinecap="round" />
+            {[115, 160, 205].map((x, i) => (
+              <g key={i}>
+                <rect x={x - 5} y={50} width={10} height={42} rx={4} fill={["#4D7CFE", "#FFD84D", "#5DBB63"][i]} />
+                <ellipse cx={x} cy={42 + (i % 2 ? flick : -flick) * 0.3} rx={7} ry={12} fill="#FFB703" />
+              </g>
+            ))}
+            {[100, 140, 180, 220].map((x, i) => <circle key={i} cx={x} cy={210} r={9} fill="#E63946" />)}
+            {bite && <path d="M230 90 Q206 108 222 126 Q200 140 226 158 L230 158 Z" fill="#F4D3A0" stroke="#E9B87A" strokeWidth={3} />}
+            {bite && [[262, 236], [275, 244], [250, 242]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={5} fill="#FFC2D4" />)}
+          </g>
+        )}
+      </svg>
+    );
+  }
   return null;
 };

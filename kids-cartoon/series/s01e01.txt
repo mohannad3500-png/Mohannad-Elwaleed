@@ -1,0 +1,313 @@
+id: s01e01
+title: The Case of the Missing Cake
+lesson: Telling the truth, even when it feels hard, is always the right thing to do.
+
+== kitchen | mama 0.22 happy, poko 0.45 happy, tiki 0.6 happy y=0.66 | cake
+narrator: It was a bright and sunny morning in Honey Hill.
+narrator: And in Poko's kitchen, something smelled very, very good.
+poko (surprised): Mama! Is that what I think it is?
+mama: It is! A big strawberry birthday cake, for Grandma!
+tiki {tweet}: Tweet-tastic! Look at those candles! Look at that pink icing!
+poko: Grandma is going to love it!
+mama: Her party starts at sunset. So this cake must stay perfect until then.
+tiki: Perfect. Of course. Totally perfect.
+tiki (thinking): Maybe just a teeny, tiny taste? To make sure it's yummy?
+mama: No tasting, Tiki! Not even a crumb.
+tiki (sad): Not even a crumb of a crumb?
+mama: Not even a crumb of a crumb of a crumb.
+poko: Don't worry, Mama. We'll keep it safe.
+tiki (happy): Safe as a nest!
+
+== kitchen | mama 0.22 happy, poko 0.45 happy, tiki 0.6 happy y=0.66, bobo 0.05 happy 0.35 walk | cake
+narrator: Just then, the door swung open.
+bobo (surprised) {boing} [jump]: Did somebody say cake?
+poko: Bobo! How did you know?
+bobo: My nose knows! My nose always knows!
+bobo (happy): It smelled the cake all the way from my house. It pulled me here like a magnet!
+tiki: Your nose has super powers, Bobo.
+bobo: Can I have a slice? A small one? A medium one? A big one?
+mama: Sorry, Bobo. This cake is for Grandma's birthday party.
+bobo (sad): Aww. Okay.
+bobo (happy): Wait, there's a party? I love parties! Parties have snacks!
+mama: You're invited! Everyone is invited. Party at sunset.
+mama: Now, who wants to help me get ready?
+poko: We do! Let's do this!
+mama: We need flowers, balloons, and a birthday banner.
+poko: Tiki and I will get the balloons!
+bobo: And I will guard the cake!
+mama: Nice try, Bobo. You're coming with us.
+bobo (sad): Worth a try.
+
+== park | poko 0.3 happy 0.35 walk, tiki 0.5 happy, bobo 0.7 happy | balloon
+narrator: So off they went, to the park in the middle of Honey Hill.
+narrator: The balloon cart was full of balloons in every color.
+poko: Red, blue, yellow, green! Which ones should we get?
+tiki: All of them! Grandma deserves all of them!
+bobo: Are any of them snack flavored?
+poko: Balloons aren't food, Bobo.
+bobo (thinking): Not yet. Someone should invent that.
+narrator: Poko picked a bunch of bright balloons, and they floated high above his head.
+tiki {tweet} [fly]: Wheee! I'm flying with the balloons!
+poko (surprised): Careful, Tiki! Don't pop them with your beak!
+tiki: Me? Pop a balloon? I would never!
+narrator: Pop!
+tiki (surprised): Okay, that one was an accident.
+
+== park | poko 0.25 happy, tiki 0.45 happy, bobo 0.6 happy, kai 0.95 happy 0.8 walk | balloon
+narrator: Suddenly, something zoomed across the grass.
+kai {whoosh}: Coming through! Zoom zoom zoom!
+poko: Hi Kai! Where are you going so fast?
+kai: Nowhere! I'm practicing! I'm going to be the fastest bear in Honey Hill!
+bobo: I'm the fastest bear at eating snacks.
+kai: That's not a race, Bobo.
+bobo: It is if you try hard enough.
+poko: Kai, it's Grandma's birthday today. Do you want to come to her party?
+kai: A party? Yes! I'll run there super fast!
+tiki: The party is at sunset. At Poko's house.
+kai: Sunset. Got it. Bye! Zoom!
+narrator: And Kai zoomed away again, faster than the wind.
+tiki: That bear has springs in his feet.
+
+== park | poko 0.25 happy, tiki 0.45 happy, bobo 0.6 happy, lulu 0.85 thinking | flowerGrow
+narrator: Near the flower beds, they found their friend Lulu.
+narrator: She was looking very closely at a leaf with a magnifying glass.
+poko: Hi Lulu! What are you doing?
+lulu (thinking): Shh! I'm investigating.
+tiki: Investi what?
+lulu: Investigating! It means looking for clues to solve a mystery.
+lulu: I'm practicing to be a detective. Detective Lulu!
+bobo: What's the mystery?
+lulu: Who made this hole in this leaf?
+bobo (thinking): Hmm. Was it a hungry bear?
+lulu: No, Bobo. It was a caterpillar. Look, there it is.
+bobo (happy): Smart caterpillar. Leaves are like little salads.
+poko: Lulu, we're picking flowers for Grandma's birthday party. Want to help?
+lulu (happy): I love flowers! And I love parties!
+narrator: So they picked yellow flowers, pink flowers, and purple flowers.
+lulu: These ones are Grandma's favorite. Daisies!
+poko: Perfect! This is going to be the best party ever!
+
+== park | poko 0.25 happy, tiki 0.45 thinking, bobo 0.6 happy, lulu 0.8 happy | flowerGrow
+tiki (thinking): Hey, everyone. I just remembered something.
+poko: What is it, Tiki?
+tiki: I think I left my, um, my, my favorite feather at home.
+lulu: Your favorite feather?
+tiki: Yes! My very special favorite feather. I must go and get it right now.
+poko: Okay, Tiki. We'll meet you back at the house.
+tiki: Great! Bye! Don't wait for me!
+narrator: And Tiki flapped his wings and flew away, very, very fast.
+lulu (thinking): Hmm. That's interesting.
+bobo: What's interesting?
+lulu: Tiki has lots of feathers. Why does he need a favorite one?
+bobo: Maybe it's a snack feather.
+lulu: Feathers aren't snacks, Bobo.
+bobo (sad): Nobody lets me have any fun.
+
+== kitchen | tiki 0.9 happy 0.55 fly y=0.62 | cake
+narrator: Back at Poko's house, the kitchen was quiet. Very quiet.
+narrator: And there on the table, sat the beautiful birthday cake.
+tiki (happy): Hello, cake. It's just you and me now.
+tiki: Don't worry. I'm not going to eat you. I'm just going to look at you.
+tiki (thinking): Look how shiny your icing is. Look at those juicy strawberries.
+tiki: Mama said, not even a crumb. And I promised.
+tiki (thinking): But one teeny tiny nibble? Nobody would even notice.
+tiki: No, Tiki! Be good!
+tiki (thinking): But it smells so sweet.
+tiki: Okay. Just one little bite. Just one.
+narrator: Tiki leaned in closer, and closer, and closer.
+
+== kitchen | tiki 0.55 surprised y=0.62, mimi 0.1 happy 0.3 walk | cakeBite
+narrator: Chomp!
+tiki (happy): Mmm! Oh, that's delicious!
+tiki (surprised): Uh oh. Oh no. There's a big hole in the cake!
+tiki: That was not a teeny tiny bite. That was a big bird bite!
+mimi: Meow?
+tiki (surprised) {boing} [jump]: Aaah! Mimi! You scared my feathers off!
+tiki: Mimi, you didn't see anything. Okay? Nothing at all.
+mimi: Meow.
+tiki (sad): What do I do? What do I do? Mama will be so upset.
+tiki: I have to go. I have to go right now!
+narrator: And Tiki flew out of the window, as fast as he could.
+narrator: But Mimi the kitten stayed in the kitchen. Looking at the cake. And licking her lips.
+
+== home | poko 0.15 happy 0.3 walk, lulu 0.35 happy, bobo 0.55 happy, mama 0.8 happy | balloon
+narrator: A little while later, everyone came back to the house.
+mama: Wonderful! Look at all these balloons and flowers!
+poko: And Lulu helped us pick Grandma's favorite daisies!
+lulu: Daisies mean happy days.
+bobo: And cake means happy tummies.
+mama: Let's put the flowers next to the cake. Poko, can you get the cake?
+poko: Sure, Mama!
+
+== kitchen | poko 0.3 surprised 0.4 walk, lulu 0.15 happy, bobo 0.05 happy | cakeGone
+narrator: But when Poko walked into the kitchen.
+poko (surprised): Mama! Mama! Come quick!
+lulu (surprised): What happened?
+poko: The cake! The birthday cake! It's gone!
+bobo (surprised) {boing} [jump]: Gone? Gone where? Gone how? Gone why?
+poko (sad): There's nothing left but a few pink crumbs.
+bobo (sad): This is the saddest day of my whole life.
+lulu: Wait, everyone! Don't touch anything!
+poko: Why not?
+lulu (brave): Because this is a case for Detective Lulu!
+
+== kitchen | mama 0.55 sad, poko 0.3 sad, lulu 0.15 brave, bobo 0.05 sad | cakeGone
+mama (sad): Oh dear. Grandma's party is in just a few hours.
+mama: I don't have time to bake another cake.
+poko: Don't worry, Mama. We will find it.
+lulu (brave): Every mystery has clues. We just have to look carefully.
+lulu: Clue number one. Pink crumbs on the table.
+lulu: Clue number two. A window, wide open.
+lulu (thinking): And clue number three. Look, on the floor.
+poko: Little footprints!
+bobo: Little footprints, going out of the door!
+lulu: Somebody was here. Somebody with small feet.
+bobo: Not me! My feet are big. Look at them. Big, big feet.
+lulu: Hmm. Bobo. Why is there something pink on your nose?
+bobo (surprised): My nose? Pink?
+poko: Bobo! Did you eat the cake?
+bobo: No! No no no! This is strawberry yogurt! I had it for my snack!
+bobo: Taste it! No wait, don't taste my nose. That's gross.
+lulu: I believe you, Bobo. The yogurt smells different to icing.
+bobo (happy): Phew. My nose is innocent.
+
+== street | poko 0.25 brave 0.3 walk, lulu 0.5 brave, bobo 0.75 happy | houseNumber
+narrator: The detectives followed the little footprints out onto the street.
+lulu: The footprints go this way. Follow me, team!
+poko: Look! It's Kai!
+
+== street | poko 0.25 brave, lulu 0.45 brave, bobo 0.6 happy, kai 0.95 happy 0.8 walk | houseNumber
+kai {whoosh}: Zoom! Hi friends! Is it party time yet?
+lulu: Not yet, Kai. We're solving a mystery. Someone took Grandma's cake.
+kai (surprised): Oh no! That's terrible!
+lulu: Kai, did you run past Poko's house today?
+kai: Yes! I ran past it ten times! I'm practicing, remember?
+lulu (thinking): Hmm. Did you see anyone near the kitchen window?
+kai (thinking): I'm not sure. I was going really, really fast.
+kai: Everything looks blurry when you go that fast.
+poko: Did you see anything at all?
+kai (thinking): Well, I did see something small and yellow flying out of the window.
+lulu: Small and yellow? Flying?
+bobo: A banana!
+lulu: Bananas can't fly, Bobo.
+bobo: Not with that attitude.
+kai: I have to keep practicing. Good luck, detectives! Zoom!
+
+== street | poko 0.3 thinking, lulu 0.5 thinking, bobo 0.7 thinking | houseNumber
+lulu (thinking): Something small. Something yellow. Something that flies.
+poko (thinking): Who do we know that is small, and yellow, and can fly?
+bobo (thinking): A flying banana.
+lulu: It's not a banana, Bobo.
+poko: Hey, look! There's something stuck in the window!
+lulu: Clue number four. A feather! A little yellow feather!
+poko (surprised): A yellow feather? But that looks just like...
+narrator: Just then, someone flew down from the sky.
+
+== street | poko 0.3 thinking, lulu 0.5 thinking, bobo 0.7 happy, tiki 0.9 happy 0.75 fly y=0.62 | houseNumber
+tiki (happy) {tweet}: Hi friends! Oh, what are you doing out here?
+poko: Tiki! Did you find your favorite feather?
+tiki (surprised): My feather? Oh! Yes. No. Maybe. Kind of.
+lulu: Tiki, the birthday cake is missing.
+tiki (surprised): Missing? The cake? Wow. That's so surprising. Very surprising.
+lulu: We found a clue. A small yellow feather. In the kitchen window.
+tiki: A feather? I've never seen a feather in my whole life.
+bobo: Tiki, you're made of feathers.
+tiki: Oh. Right. Ha ha. Good point.
+lulu (thinking): And Kai saw something small and yellow fly out of the window.
+tiki (sad): Did he? Wow. Kai sees a lot of things.
+poko: Tiki, you look worried.
+tiki: Worried? Me? I'm not worried. I'm totally fine. I'm cool as a cucumber.
+bobo: Cucumbers are a snack.
+narrator: But Tiki didn't feel fine. His tummy felt all twisty inside.
+narrator: Because Tiki knew, he hadn't told the truth.
+
+== park | tiki 0.5 sad y=0.62 | sunset
+narrator: Tiki flew up to his favorite branch, high in the big oak tree.
+tiki (sad): Oh, what have I done?
+tiki: I took a bite of Grandma's cake. And I promised I wouldn't.
+tiki (sad): Then I said I didn't know anything. That wasn't true either.
+tiki: Now everyone is sad, and looking everywhere, and it's all because of me.
+tiki (thinking): If I tell them, they might be cross with me.
+tiki (sad): But if I don't tell them, this twisty feeling will never go away.
+tiki: Grandma always says, the truth is like sunshine. It makes everything better.
+tiki (brave): Okay, Tiki. Be brave. You can do this.
+
+== street | poko 0.3 thinking, lulu 0.5 thinking, bobo 0.7 thinking, tiki 0.95 brave 0.8 fly y=0.62 | houseNumber
+tiki (brave): Friends. Wait. I have something to tell you.
+poko: What is it, Tiki?
+tiki (sad): The feather in the window was mine. I went back to the kitchen. And I took a bite of the cake.
+poko (surprised): You did?
+tiki (sad): I'm sorry. I promised not to, and then I did. And then I said I didn't know anything.
+tiki: That wasn't true. I'm really, really sorry.
+lulu (happy): Thank you for telling us the truth, Tiki.
+poko: That was very brave.
+bobo: It's okay, buddy. Cake is very hard to resist. Trust me, I know.
+tiki (happy): You're not cross with me?
+poko: We're a little bit sad about the cake. But we're happy you told the truth.
+lulu (thinking): But wait. Tiki, did you take the whole cake?
+tiki (surprised): No! Just one bite! One big bite. But the rest of the cake was still there!
+lulu: Then this mystery isn't solved yet!
+poko: If Tiki only took one bite, then where is the rest of the cake?
+bobo (surprised): The mystery gets mysterious-er!
+lulu (brave): Back to the footprints, team!
+
+== home | poko 0.2 brave 0.3 walk, lulu 0.4 brave, bobo 0.55 happy, tiki 0.7 happy y=0.62, mimi 0.88 happy | teddy
+narrator: The detectives followed the little footprints all the way back inside, to the living room.
+lulu: The footprints stop right here.
+poko (surprised): Look! It's Mimi!
+narrator: Mimi the kitten was curled up on a cushion. And on her nose was a blob of pink icing.
+bobo: Pink nose! Another pink nose!
+lulu (thinking): Small feet. Pink icing. The little footprints were kitten paw prints!
+poko: Mimi! Did you eat the whole cake?
+mimi: Meow.
+tiki: That's a guilty meow.
+lulu (thinking): But wait. A little kitten can't eat a whole cake. She's too small.
+poko: Then where did the cake go?
+narrator: Just then, the front door opened.
+
+== home | grandma 0.15 happy 0.3 walk, poko 0.45 surprised, lulu 0.6 surprised, bobo 0.75 surprised, tiki 0.9 surprised y=0.62 | teddy
+grandma: Hello, my darlings!
+poko (surprised): Grandma! You're early!
+grandma (happy): I came early to help get ready for the party. Surprise!
+grandma: And when I came in, I found a very naughty little kitten, licking the icing on a cake!
+bobo (surprised): So that's what happened!
+grandma: So I put the cake somewhere safe. In the cupboard, up high, where no kitten can reach.
+lulu (happy): The case is solved! The cake was safe all along!
+poko: Hooray!
+bobo {tada} [jump]: The cake lives!
+tiki (sad): Grandma. I have to tell you something too.
+grandma: What is it, little Tiki?
+tiki (sad): The big bite in your cake. That was me. I'm sorry.
+grandma (happy): Oh, Tiki. Thank you for telling me the truth.
+grandma: Do you know what? A cake with a bite in it is still a cake.
+grandma: But a friend who tells the truth? That's the best present of all.
+tiki (happy) {sparkle}: Really?
+grandma: Really. Now, who wants to help me decorate?
+tiki (happy): Tweet-tastic!
+
+== sunset | grandma 0.5 happy, mama 0.7 happy, poko 0.3 happy, lulu 0.15 happy, bobo 0.85 happy, tiki 0.45 happy y=0.6 | cakeBite
+narrator: That evening, as the sun went down, Grandma's party began.
+narrator: There were balloons. There were daisies. And there was the birthday cake, with just one little bite in it.
+mama: Happy birthday, Grandma!
+poko: Make a wish!
+narrator: Grandma closed her eyes, made a wish, and blew out all the candles.
+grandma {tada}: Whoosh! Thank you, everyone!
+
+== sunset | grandma 0.5 happy, poko 0.3 happy, lulu 0.15 happy, bobo 0.7 happy, kai 0.95 happy 0.85 walk, tiki 0.45 happy y=0.6 | cakeBite
+kai {whoosh}: Zoom! Did I miss the party? Am I too late?
+poko: Just in time, Kai! It's cake time!
+bobo (surprised) {boing} [jump]: Did somebody say cake time?
+grandma: Here you go, Bobo. The very first slice. For the bear with the super nose.
+bobo (happy): This is the happiest day of my whole life!
+lulu: Bobo, this morning you said it was the saddest day of your whole life.
+bobo: Days can change, Lulu. Days can change.
+tiki: Grandma, what did you wish for?
+grandma: I wished for lots more happy days, with all of you.
+tiki (happy): That's my wish too!
+poko: Me too!
+lulu: And me!
+bobo: And me! And also, more cake.
+narrator: And so everyone laughed, and ate cake, and had the very best party in all of Honey Hill.
+narrator: Tiki learned that telling the truth can feel hard. But it always makes things better.
+narrator: Just like sunshine.
+tiki {tweet}: Bye, friends! See you next time!

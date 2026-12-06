@@ -36,9 +36,9 @@ export type Timing = { duration: number; scenes: { start: number; end: number; w
 
 export const FPS = 30;
 const CHAR_GROUND = 1650;
-const BEHIND = ["knock", "crib", "pail", "pailCovered", "sweets", "fruits", "cookies", "medicine", "socket", "socketCovered", "houseNumber", "paperStars", "hotStove", "slide", "bins", "picnic", "table", "breakfast", "car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
+export const BEHIND = ["knock", "cake", "cakeBite", "cakeGone", "crib", "pail", "pailCovered", "sweets", "fruits", "cookies", "medicine", "socket", "socketCovered", "houseNumber", "paperStars", "hotStove", "slide", "bins", "picnic", "table", "breakfast", "car", "trafficLight", "trafficLightGreen", "tower", "towerFallen", "vase", "shadow", "windowRain", "rainbow", "veggies", "nightlight"];
 
-const useFont = () => {
+export const useFont = () => {
   const [handle] = useState(() => delayRender("Loading Fredoka"));
   useEffect(() => {
     const face = new FontFace("Fredoka", `url(${staticFile("fonts/Fredoka.ttf")})`, { weight: "300 700" });
@@ -52,7 +52,7 @@ const useFont = () => {
   }, [handle]);
 };
 
-const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; sceneStart: number; seed: number }> = ({
+export const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; sceneStart: number; seed: number }> = ({
   c,
   sceneFrames,
   words,
@@ -117,9 +117,9 @@ const Character: React.FC<{ c: CastMember; sceneFrames: number; words: Word[]; s
 };
 
 // Each new scene comes in with its own transition, in a fixed order, so every cut feels lively.
-const TRANSITION = 10;
-const WIDE = ["stars", "alarm", "smoke", "hotSun", "clouds", "rain", "lightning", "rainbow", "fireworks", "balloon", "windowRain", "trafficLight", "trafficLightGreen", "clock"];
-const transitionStyle = (k: number, frame: number): React.CSSProperties => {
+export const TRANSITION = 10;
+export const WIDE = ["stars", "alarm", "smoke", "hotSun", "clouds", "rain", "lightning", "rainbow", "fireworks", "balloon", "windowRain", "trafficLight", "trafficLightGreen", "clock"];
+export const transitionStyle = (k: number, frame: number): React.CSSProperties => {
   if (k === 0) return {};
   const p = interpolate(frame, [0, TRANSITION], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
   if (p >= 1) return {};
@@ -136,7 +136,7 @@ const transitionStyle = (k: number, frame: number): React.CSSProperties => {
 };
 
 // Soft floating sparkles in front of the scenery, so every shot has a little gentle movement.
-const Floaters: React.FC<{ seed: number }> = ({ seed }) => {
+export const Floaters: React.FC<{ seed: number }> = ({ seed }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
