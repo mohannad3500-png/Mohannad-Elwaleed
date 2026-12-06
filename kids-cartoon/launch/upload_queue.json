@@ -4980,15 +4980,18 @@
   },
   {
    "label": "s01e01",
-   "postId": null,
-   "createDraft": true,
+   "postId": "cf1ad968-f991-40fd-a406-3e528e243b5d",
+   "createDraft": false,
    "done": false,
    "musicSwapped": true,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/s01e01.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_s01e01.png",
    "publishAt": "2026-12-07",
    "publishTime": "17:00",
-   "series": true
+   "series": true,
+   "publishNow": true,
+   "thumbImageId": "67480547-4996-4455-b1f0-32408dc9db72",
+   "note": "User asked for it to go public immediately. Draft has no publish time: publish it right after 08:00Z Dec 7 (first thing in the run) so it goes public at once."
   }
  ]
 }
