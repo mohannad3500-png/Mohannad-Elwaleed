@@ -1,0 +1,967 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.75,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In Honey Hill, everybody knew Kai. Kai was the fastest bear in town."
+    },
+    {
+     "who": "kai",
+     "text": "Zoom! Zoom! Nobody can catch me!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "poko",
+     "text": "Kai, slow down! You've run around the park ten times!"
+    },
+    {
+     "who": "kai",
+     "text": "Eleven times! And I'm not even tired!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, you're so fast, you could race the wind!"
+    },
+    {
+     "who": "kai",
+     "text": "I did race the wind yesterday. I won.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Is that true?",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Well, the wind didn't say it lost."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "lulu",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, the teacher walked by with a big poster."
+    },
+    {
+     "who": "teacher",
+     "text": "Good morning, friends! On Saturday, we're having the Honey Hill Fun Run! A race all around the park!"
+    },
+    {
+     "who": "kai",
+     "text": "A race! A real race! I'm going to win! I always win!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "text": "Can anybody run in it?"
+    },
+    {
+     "who": "teacher",
+     "text": "Everybody can! And there's a prize for the winner. A shiny gold medal."
+    },
+    {
+     "who": "kai",
+     "text": "A gold medal! That's going to look so good on me!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Good luck, Kai. Maybe we can all run together."
+    },
+    {
+     "who": "kai",
+     "text": "Sure! But I'm going to be at the front. Way, way at the front."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, Kai was practicing on the street. Zoom! Zoom! When somebody zoomed past him."
+    },
+    {
+     "who": "kai",
+     "text": "Whoa! Who was that?",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "Oh, hi Kai! I'm practicing for the Fun Run too!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Nina? You're fast! Really fast!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "Thank you! At my old school, I ran every day.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Hmm. Faster than me?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Kai, it's great that Nina likes running too! Now you have a running buddy!"
+    },
+    {
+     "who": "kai",
+     "text": "Yeah. A running buddy. Sure.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "All week, Kai trained very hard. But he wasn't having fun anymore."
+    },
+    {
+     "who": "kai",
+     "text": "What if Nina wins? I'm the fastest bear in Honey Hill. Everybody says so.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Kai, you seem worried."
+    },
+    {
+     "who": "kai",
+     "text": "I'm not worried! I'm just thinking. About winning. And about not losing."
+    },
+    {
+     "who": "bobo",
+     "text": "I never worry about races. I just run until I see a snack. Then I stop."
+    },
+    {
+     "who": "tiki",
+     "text": "That's why you came last in the egg and spoon race, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "I ate the egg. It was a chocolate egg. Totally worth it.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "brave"
+    },
+    {
+     "who": "nina",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.9,
+     "mood": "happy",
+     "y": 0.55
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Finally, it was Saturday. The day of the big Fun Run."
+    },
+    {
+     "who": "teacher",
+     "text": "Runners, line up at the starting line!"
+    },
+    {
+     "who": "kai",
+     "text": "This is it. I'm going to win.",
+     "mood": "brave"
+    },
+    {
+     "who": "nina",
+     "text": "Good luck, Kai! Let's have fun!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Yeah. Good luck."
+    },
+    {
+     "who": "teacher",
+     "text": "On your marks. Get set. Go!"
+    },
+    {
+     "who": "narrator",
+     "text": "And they were off!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "brave",
+     "toX": 0.8,
+     "action": "walk"
+    },
+    {
+     "who": "nina",
+     "x": 0.3,
+     "mood": "brave",
+     "toX": 0.7,
+     "action": "walk"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.45
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kai shot out in front like a rocket. Nina was right behind him."
+    },
+    {
+     "who": "tiki",
+     "text": "Go Kai! Go Nina! Go everyone!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "narrator",
+     "text": "They ran past the swings. Past the big tree. Past the duck pond."
+    },
+    {
+     "who": "kai",
+     "text": "Nina is getting closer. I have to go faster!",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai ran faster and faster. He was so busy looking back at Nina, that he didn't look where he was going."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then. Kai's foot caught on a tree root."
+    },
+    {
+     "who": "kai",
+     "text": "Whoa! Whoa! Whoooa!",
+     "mood": "surprised",
+     "sfx": "boing"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai tripped, and tumbled, and rolled into a big pile of leaves. Crunch!"
+    },
+    {
+     "who": "kai",
+     "text": "Ow! My knee!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina could see the finish line. She could win the race. But then she heard Kai."
+    },
+    {
+     "who": "nina",
+     "text": "Kai! Are you okay?",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "surprised",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Nina stopped running. She turned around and ran back to Kai."
+    },
+    {
+     "who": "nina",
+     "text": "Kai, are you hurt?"
+    },
+    {
+     "who": "kai",
+     "text": "My knee is scraped. And now I'm going to lose. Go on, Nina. You can still win.",
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "text": "Hmm. No. I'm not leaving my friend behind.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "What? But you could win the gold medal!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "A medal is nice. But a friend is better. Come on. Let's finish together.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina helped Kai stand up. And slowly, step by step, they walked towards the finish line together."
+    },
+    {
+     "who": "tiki",
+     "text": "Everyone! Look!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.2,
+     "action": "walk"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But while Kai and Nina were walking, somebody else came puffing along behind them."
+    },
+    {
+     "who": "bobo",
+     "text": "Puff. Puff. I'm coming. Puff. I saw a picnic at the finish line. Puff."
+    },
+    {
+     "who": "poko",
+     "text": "It's Bobo! Bobo is catching up!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo ran. Bobo puffed. And Bobo crossed the finish line first!"
+    },
+    {
+     "who": "bobo",
+     "text": "I won? I won! Is the picnic for me?",
+     "mood": "surprised",
+     "sfx": "tada"
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo won the race! I can't believe it!"
+    },
+    {
+     "who": "bobo",
+     "text": "The secret is to think about sandwiches. Very fast sandwiches.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Congratulations, Bobo! You win the gold medal!"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody clapped and cheered. Except Kai. Kai looked at the ground. His tummy felt funny."
+    },
+    {
+     "who": "kai",
+     "text": "I didn't win. I always win.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai wanted to stomp his feet. He wanted to say it wasn't fair. He wanted to go home."
+    },
+    {
+     "who": "narrator",
+     "text": "But then Kai looked at Nina."
+    },
+    {
+     "who": "kai",
+     "text": "Nina gave up winning, just to help me. And she isn't sad at all. She's clapping for Bobo.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai took a big breath. And he walked over to Bobo."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Bobo. Well done. You ran a really good race."
+    },
+    {
+     "who": "bobo",
+     "text": "Thanks, Kai! I thought you'd be grumpy.",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "I was a little bit grumpy. But you won fair and square. Good job."
+    },
+    {
+     "who": "bobo",
+     "text": "That's very nice of you, Kai.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And Nina. Thank you for coming back for me. You could have won. But you helped me instead."
+    },
+    {
+     "who": "nina",
+     "text": "That's what friends do.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I'm sorry I was grumpy with you all week. I was scared you'd be faster than me.",
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "text": "That's okay, Kai. I like running with you. You make it fun.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Everybody, I have one more surprise. There's a special prize today. For the kindest runner."
+    },
+    {
+     "who": "lulu",
+     "text": "The kindest runner? Who is it?"
+    },
+    {
+     "who": "teacher",
+     "text": "It goes to Nina. Because she stopped to help a friend."
+    },
+    {
+     "who": "nina",
+     "text": "Me? Thank you!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody cheered for Nina. And Kai cheered the loudest of all."
+    },
+    {
+     "who": "kai",
+     "text": "Hooray for Nina! The kindest and the fastest!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Kai, you're being a really good sport."
+    },
+    {
+     "who": "kai",
+     "text": "Being a good sport feels better than being grumpy. Much better.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After the race, Nina took Kai to see Doctor Bear about his knee."
+    },
+    {
+     "who": "doc",
+     "text": "Let's have a look. Just a little scrape. Let's clean it, and put on a bandage."
+    },
+    {
+     "who": "kai",
+     "text": "Will it sting?",
+     "mood": "brave"
+    },
+    {
+     "who": "doc",
+     "text": "Just a tiny bit. You're a brave bear."
+    },
+    {
+     "who": "kai",
+     "text": "Ow. Okay. That wasn't so bad.",
+     "mood": "brave"
+    },
+    {
+     "who": "doc",
+     "text": "All done! You'll be running again in no time. But remember to look where you're going.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I will, Doctor Bear. Next time, I'll look ahead, not behind.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "And next time, we'll run together. As a team."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, the friends had a picnic to celebrate. Bobo wore his gold medal."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm never taking it off. I'm going to wear it in the bath.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Kai, are you sad you didn't win?"
+    },
+    {
+     "who": "kai",
+     "text": "A little bit. But today I learned something more important than winning.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "What did you learn?"
+    },
+    {
+     "who": "kai",
+     "text": "Winning is fun. But being a good friend is even better. And a good sport says well done, win or lose.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "And racing is more fun with friends.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Nina, want to race to the big tree tomorrow? Just for fun?"
+    },
+    {
+     "who": "nina",
+     "text": "Just for fun. You're on!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Can I come? I'll bring sandwiches. For speed."
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Sometimes you win, and sometimes you don't. But you can always be kind, and say well done."
+    },
+    {
+     "who": "narrator",
+     "text": "That makes you a winner every time."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e10",
+ "title": "Kai and the Big Race",
+ "lesson": "Winning is fun, but being a good friend is even better. Good sports say well done, win or lose.",
+ "cold": {
+  "scene": 6,
+  "from": 0,
+  "to": 5,
+  "teaser": "Will Kai win the big race? Let's find out!"
+ }
+}

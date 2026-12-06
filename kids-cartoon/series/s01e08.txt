@@ -1,0 +1,158 @@
+id: s01e08
+title: Where Is Mr. Buttons?
+lesson: When something is lost, stay calm, think back step by step, and ask your friends for help.
+cold: 2 2-5 | Where did Mr. Buttons go? Let's find out!
+
+== bedroom2 | lulu 0.4 happy, poko 0.65 happy | teddy
+narrator: It was a sunny morning in Honey Hill. And Lulu was getting ready for a very big day.
+lulu (happy): Today is Show and Tell day at school! And I'm bringing my very best friend.
+poko: Who is it?
+lulu (happy): Mr. Buttons! My teddy bear! Grandma made him when I was a baby.
+poko: He has button eyes! And a little red bow tie!
+lulu: He's been with me every single night. He's very brave. He's never scared of the dark.
+poko (happy): Mr. Buttons is the bravest teddy in Honey Hill.
+lulu: Come on, Mr. Buttons. First we go to the park, then to the beach, and then to school!
+
+== park | lulu 0.35 happy, poko 0.2 happy, tiki 0.55 happy y=0.6, bobo 0.75 happy | balloon
+narrator: At the park, Tiki and Bobo were waiting by the swings.
+tiki {tweet}: Good morning! Ooh, who is that handsome fellow?
+lulu (happy): This is Mr. Buttons! He's coming to Show and Tell.
+bobo: Hello, Mr. Buttons. Do you like snacks? I have honey crackers.
+lulu: Teddies don't eat crackers, Bobo.
+bobo: More for me then. Sorry, Mr. Buttons.
+narrator: Lulu sat Mr. Buttons down on the bench, and the friends played on the swings. Higher and higher.
+lulu (happy): Wheee! Look, Mr. Buttons! I'm flying!
+
+== beach | lulu 0.35 happy, poko 0.2 happy, tiki 0.55 happy y=0.6, bobo 0.75 happy, kai 0.9 happy | waves pail
+narrator: Then the friends ran down to the beach, where Kai was building a sandcastle.
+kai: Hey everyone! Want to help? It's going to be the tallest castle ever!
+lulu (happy): Mr. Buttons loves castles! Look, Mr. Buttons.
+narrator: Lulu turned around to show him. But her arms were empty.
+lulu (surprised): Mr. Buttons? Where is Mr. Buttons?
+poko (surprised): Oh no! He's gone!
+
+== beach | lulu 0.35 sad, poko 0.2 surprised, tiki 0.55 surprised y=0.6, bobo 0.75 surprised, kai 0.9 surprised | waves
+lulu (sad): I had him! I know I had him! And now he's lost!
+narrator: Big tears rolled down Lulu's cheeks.
+lulu (sad): What if the waves took him? What if he's floating out to sea all by himself?
+tiki: Don't cry, Lulu! We'll find him!
+bobo: Maybe a seagull took him. Seagulls take everything. One took my sandwich once.
+kai: Bobo, that's not helping.
+bobo: Sorry. Maybe it was a very nice seagull.
+lulu (sad): School starts soon. And I don't have Mr. Buttons for Show and Tell.
+
+== beach | lulu 0.35 sad, poko 0.2 thinking, tiki 0.55 thinking y=0.6, bobo 0.75 thinking, kai 0.9 thinking | waves
+poko (thinking): Wait. Everybody, let's stay calm. When Mama loses her keys, she does something clever.
+lulu (sad): What does she do?
+poko: She takes a big breath. And then she thinks back. Step by step. Where did I go? What did I do?
+kai: Like being a detective!
+tiki: Detective Tiki, reporting for duty!
+poko: Lulu, let's take a big breath together. In. And out.
+narrator: Lulu took a big breath in. And let it out, slowly.
+lulu (thinking): Okay. I feel a little bit better. Let me think.
+
+== beach | lulu 0.35 thinking, poko 0.2 thinking, tiki 0.55 thinking y=0.6, bobo 0.75 thinking, kai 0.9 thinking | waves
+poko: Where did you go this morning?
+lulu (thinking): First, I was in my bedroom. Then I walked to the park. Then we came to the beach.
+kai: So Mr. Buttons could be at the park, on the road, or here at the beach.
+tiki: Let's search the beach first! Detectives, spread out!
+narrator: The friends looked everywhere. Behind the rocks. Under the towels. Inside Kai's sandcastle.
+bobo (surprised): I found something!
+lulu (surprised): Mr. Buttons?
+bobo: No. A cracker. I dropped it yesterday. It's a bit sandy. I'll save it for later.
+kai: Bobo!
+
+== beach | lulu 0.35 sad, poko 0.2 thinking, tiki 0.55 thinking y=0.6, bobo 0.75 happy, kai 0.9 thinking | waves
+lulu (sad): He's not here.
+poko (thinking): Then let's think again. Lulu, when did you last hold Mr. Buttons?
+lulu (thinking): I held him when we got to the park. And then.
+narrator: Lulu closed her eyes and thought very hard.
+lulu (surprised): And then I put him on the bench! So I could go on the swings!
+tiki (surprised): The bench! He's at the park!
+kai {whoosh}: Come on! I'll race you there! Zoom!
+
+== park | lulu 0.4 surprised 0.2 walk, poko 0.25 surprised, tiki 0.55 surprised y=0.6, bobo 0.7 surprised, kai 0.85 surprised | flowerGrow
+narrator: The friends ran all the way back to the park. They ran to the bench.
+lulu (surprised): He's not on the bench!
+narrator: The bench was empty. There was no teddy. Not even a button.
+lulu (sad): Now he's really gone.
+bobo (thinking): Hmm. Wait. Look on the ground. Little footprints. And a red thread.
+tiki (surprised): A clue! A real clue! Bobo, you're a great detective!
+bobo (happy): I am? I mean, yes. I am. My nose is very good at clues.
+poko: The footprints go this way! Towards the big tree!
+
+== park | lulu 0.3 thinking, poko 0.15 thinking, tiki 0.5 thinking y=0.6, bobo 0.65 thinking, kai 0.8 thinking, baby 0.95 happy | teddy flowerGrow
+narrator: The friends followed the footprints. And under the big tree, they found someone.
+poko (surprised): It's Baby Bear!
+narrator: There was Baby Bear, sitting on the grass, hugging a little teddy with button eyes and a red bow tie.
+lulu (surprised): Mr. Buttons!
+baby (happy): Teddy! My teddy!
+kai: Hey! That's Lulu's teddy!
+tiki: Baby Bear took him! Should we call the Teddy Police?
+lulu: Wait, Tiki. Baby Bear is very little. I don't think she meant to do anything wrong.
+
+== park | lulu 0.4 happy, baby 0.6 happy, poko 0.2 happy, tiki 0.5 happy y=0.6, bobo 0.75 happy, kai 0.9 happy | teddy flowerGrow
+narrator: Lulu sat down next to Baby Bear. Very gently.
+lulu: Hi, Baby Bear. Do you like my teddy?
+baby (happy): Soft teddy! Teddy all alone. On the bench.
+lulu: Oh. You saw him all alone. And you wanted to look after him?
+baby (happy): Yes! Teddy sad. Baby hug teddy.
+lulu (happy): That was very kind of you. You kept him safe for me.
+poko: Baby Bear wasn't taking him. She was taking care of him!
+tiki: Oh. Okay. Cancel the Teddy Police.
+
+== park | lulu 0.4 happy, baby 0.6 sad, poko 0.2 happy, tiki 0.5 happy y=0.6, bobo 0.75 happy, kai 0.9 happy | teddy
+lulu: Baby Bear, Mr. Buttons is my special teddy. Can I have him back, please?
+baby (sad): Okay. Bye bye, teddy.
+narrator: Baby Bear gave the teddy back. But her lip started to wobble.
+bobo (thinking): Uh oh. I know that wobble. That's the wobble before the big cry.
+lulu (thinking): Hmm. Baby Bear, do you have a teddy of your own?
+baby (sad): No teddy.
+lulu (happy): Then I have an idea. Would you like to come to Show and Tell with us? You can help me hold Mr. Buttons.
+baby (happy) {sparkle}: Yes! Yes! Baby help!
+
+== street | lulu 0.4 happy, baby 0.55 happy, poko 0.2 happy, tiki 0.3 happy y=0.62, kai 0.75 happy, bobo 0.9 happy | houseNumber
+narrator: The friends walked to school together. Lulu held Mr. Buttons tight in one paw. And Baby Bear's paw in the other.
+lulu: Thank you for helping me, everyone. I was so scared I lost him forever.
+poko: You did great, Lulu. You took a big breath and you thought back, step by step.
+kai: Park, then beach, then back to the park! Detective work!
+tiki: And Bobo found the clue!
+bobo (happy): My nose did all the work. My nose deserves a cracker.
+lulu: And next time, I'm not putting Mr. Buttons down on a bench. He stays with me, or in my bag.
+poko: Good idea. Special things need special care.
+
+== classroom | teacher 0.85 happy, lulu 0.55 happy, baby 0.4 happy, poko 0.15 happy, bobo 0.28 happy | teddy
+narrator: At school, it was time for Show and Tell.
+teacher: Lulu, what did you bring today?
+lulu (happy): This is Mr. Buttons! My grandma made him. And today, he went on a big adventure.
+teacher: An adventure? Tell us!
+lulu: He got lost! But my friends helped me find him. We stayed calm, and we thought back, step by step.
+teacher: That is a very smart way to find lost things.
+lulu (happy): And Baby Bear found him first. She kept him safe and gave him a big hug.
+baby (happy): Big hug!
+narrator: Everybody clapped. Baby Bear clapped the loudest. And then she clapped for herself.
+
+== classroom | teacher 0.85 happy, lulu 0.55 happy, baby 0.4 happy, poko 0.15 happy, bobo 0.28 happy | teddy
+teacher: Bobo, what did you bring for Show and Tell?
+bobo (surprised): Oh. Um. I forgot. I was too busy being a detective.
+bobo (thinking): Wait! I have something!
+narrator: Bobo reached into his pocket. And pulled out a very sandy cracker.
+bobo (happy): This is a cracker. It's been to the beach. It's been on an adventure too.
+teacher: That is very, um, interesting, Bobo.
+poko: Bobo, you're not going to eat that, are you?
+bobo: Maybe after school. It's a very brave cracker.
+
+== sunset | lulu 0.4 happy, baby 0.6 happy, poko 0.2 happy, tiki 0.3 happy y=0.6, kai 0.75 happy, bobo 0.9 happy, grandma 0.05 happy | teddy
+narrator: That evening, Grandma came to visit. She had a little bag with her.
+grandma: Lulu told me all about Baby Bear. So I made something special.
+narrator: Grandma opened the bag. Inside was a tiny new teddy, with button eyes and a little blue bow tie.
+baby (surprised) {sparkle}: Teddy! Baby teddy!
+grandma: This one is just for you, Baby Bear.
+baby (happy): Thank you! Thank you!
+lulu (happy): Now Mr. Buttons has a little brother!
+tiki: What will you call him, Baby Bear?
+baby (happy): Mister Crackers!
+bobo (happy): That's the best name I've ever heard.
+narrator: So remember, friends. If you lose something, don't panic. Take a big breath, think back step by step, and ask your friends to help.
+narrator: And always take good care of the things that are special to you.
+tiki {tweet}: Bye, friends! See you next time!

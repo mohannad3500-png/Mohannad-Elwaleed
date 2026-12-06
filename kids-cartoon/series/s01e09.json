@@ -1,0 +1,1113 @@
+{
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One morning, Bobo came running down the street, waving a piece of paper."
+    },
+    {
+     "who": "bobo",
+     "text": "Poko! Tiki! Look! Look at this!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "poko",
+     "text": "What is it, Bobo?"
+    },
+    {
+     "who": "bobo",
+     "text": "The Honey Hill Bake-Off! Tomorrow! The best cake wins a golden spoon!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "A golden spoon! Ooh, shiny!"
+    },
+    {
+     "who": "bobo",
+     "text": "I've been waiting for this my whole life. I'm going to bake the biggest, tallest, most delicious honey cake in the whole world.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Do you know how to bake a cake, Bobo?"
+    },
+    {
+     "who": "bobo",
+     "text": "How hard can it be? I've eaten about a million cakes. I'm basically an expert."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Bobo went to see Grandma Bear. Grandma Bear made the best honey cake in Honey Hill."
+    },
+    {
+     "who": "grandma",
+     "text": "Hello, Bobo! What brings you here?"
+    },
+    {
+     "who": "bobo",
+     "text": "Grandma Bear, I'm entering the Bake-Off! Can I borrow your honey cake recipe?"
+    },
+    {
+     "who": "grandma",
+     "text": "Of course, dear. Here it is. But remember, a good cake takes time. You have to follow every step.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Every step? How many steps are there?"
+    },
+    {
+     "who": "grandma",
+     "text": "Ten steps. And the cake has to bake in the oven for one whole hour."
+    },
+    {
+     "who": "bobo",
+     "text": "One whole hour? That's forever! That's like a hundred snack times!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "Good things take time, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. Maybe I can make it faster.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back at home, Bobo put on his apron and his chef hat."
+    },
+    {
+     "who": "bobo",
+     "text": "Chef Bobo is ready to bake!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Let's read the recipe. Step one. Wash your paws."
+    },
+    {
+     "who": "bobo",
+     "text": "Skip! My paws are fine. They're only a little bit sticky."
+    },
+    {
+     "who": "tiki",
+     "text": "Step two. Measure two cups of flour."
+    },
+    {
+     "who": "bobo",
+     "text": "Measure? I'll just pour. Pour, pour, pour!"
+    },
+    {
+     "who": "narrator",
+     "text": "Whoosh! A big white cloud of flour puffed up into the air."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo! You're all white! You look like a snowman!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "A snowman chef! Very fancy.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Step three. Crack two eggs into the bowl."
+    },
+    {
+     "who": "bobo",
+     "text": "Two eggs? Why not ten eggs? More eggs, more cake!"
+    },
+    {
+     "who": "narrator",
+     "text": "Crack! Crack! Crack! Eggs went everywhere. In the bowl. On the table. And one on Tiki's head."
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! I'm not a frying pan!",
+     "mood": "surprised",
+     "sfx": "boing"
+    },
+    {
+     "who": "bobo",
+     "text": "Sorry, Tiki! You look nice in yellow!"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, I think we should slow down and follow the recipe.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "No time! Step four, five, six, seven! Mix it all up! Honey! More honey! All the honey!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo poured in the whole jar of honey. Glug, glug, glug."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The cake went into the oven. Bobo sat down in front of it."
+    },
+    {
+     "who": "bobo",
+     "text": "Okay, cake. Bake fast. Hurry up."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, it has to bake for one hour."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo waited for one minute."
+    },
+    {
+     "who": "bobo",
+     "text": "Is it ready now?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "No, Bobo. It's only been one minute."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo waited for two more minutes."
+    },
+    {
+     "who": "bobo",
+     "text": "How about now? It smells ready. My tummy says it's ready.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Your tummy always says everything is ready."
+    },
+    {
+     "who": "bobo",
+     "text": "My tummy is very smart. I'm taking it out!"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cakeGone"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Bobo opened the oven and pulled out the cake."
+    },
+    {
+     "who": "bobo",
+     "text": "Ta-da! My amazing cake!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "narrator",
+     "text": "But the cake did not look amazing. It was flat. It was gooey. And it was sinking in the middle."
+    },
+    {
+     "who": "poko",
+     "text": "Uh oh.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "And then, with a sad little squelch, the cake went flop."
+    },
+    {
+     "who": "bobo",
+     "text": "Oh no! My cake! It's a pancake! A gooey, sticky pancake!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "To be fair, you do like pancakes."
+    },
+    {
+     "who": "bobo",
+     "text": "Not in a Bake-Off!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "sad",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cakeGone"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Bobo sat down on the floor, covered in flour, and egg, and honey."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm not a good baker. I'm just a good eater.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, that's not true. You just went too fast."
+    },
+    {
+     "who": "bobo",
+     "text": "But the Bake-Off is tomorrow. And now the kitchen is a mess. And I used all the honey.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "And one egg is still on my head."
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe I should just give up.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. Bobo, do you know who knows the most about cakes?",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Me?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "No, Bobo. Grandma Bear!"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cakeGone"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, there was a knock at the door. It was Grandma Bear."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh my! What happened in here? Did a honey storm come through?",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "I tried to bake a cake, Grandma. But I skipped steps. And I didn't wait. And now it's a pancake.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandma",
+     "text": "Oh, Bobo. Do you know, the very first cake I made was a pancake too.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Really? Even you?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "Even me. Everybody makes mistakes when they're learning. The trick is to try again, slowly this time."
+    },
+    {
+     "who": "bobo",
+     "text": "Will you help me, Grandma?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "I'd love to. Let's do it together. Step by step.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "kai",
+     "x": 0.05,
+     "mood": "happy",
+     "toX": 0.15,
+     "action": "walk"
+    },
+    {
+     "who": "lulu",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Soon, Kai and Lulu came to help too. Everybody cleaned up the kitchen together."
+    },
+    {
+     "who": "kai",
+     "text": "I'll sweep up the flour! Zoom zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "lulu",
+     "text": "I'll wipe the table. And Tiki, I'll get that egg off your head."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you, Lulu! I was starting to feel like an omelette.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Now. Bobo, what is step one?"
+    },
+    {
+     "who": "bobo",
+     "text": "Step one. Wash your paws.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "And this time, Bobo washed his paws. With soap. Scrub, scrub, scrub."
+    },
+    {
+     "who": "bobo",
+     "text": "Clean paws! For the first time in a week!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo!"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "kai",
+     "x": 0.05,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "grandma",
+     "text": "Step two. Measure two cups of flour. Slowly."
+    },
+    {
+     "who": "bobo",
+     "text": "One cup. Two cups. No more, no less."
+    },
+    {
+     "who": "grandma",
+     "text": "Perfect! Step three. Two eggs. Gently."
+    },
+    {
+     "who": "bobo",
+     "text": "Tap, tap, crack. Tap, tap, crack. Into the bowl, not onto Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you! My head is very grateful.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Now, step four. Just a little honey. Not the whole jar."
+    },
+    {
+     "who": "bobo",
+     "text": "But Grandma, more honey makes it sweeter.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "Too much honey makes it too heavy, and the cake can't rise. Just the right amount makes it perfect."
+    },
+    {
+     "who": "bobo",
+     "text": "Just the right amount. Got it."
+    },
+    {
+     "who": "narrator",
+     "text": "Kai stirred. Lulu poured. Poko held the bowl. And Bobo followed every single step."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "kai",
+     "x": 0.05,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The cake went into the oven. And now came the hardest part of all. Waiting."
+    },
+    {
+     "who": "bobo",
+     "text": "One whole hour. How do I wait for one whole hour?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "When I wait, I like to keep busy. Why don't you play a game together?"
+    },
+    {
+     "who": "kai",
+     "text": "Let's play I Spy!"
+    },
+    {
+     "who": "lulu",
+     "text": "Or we could make a sign for the Bake-Off!"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! A sign that says Bobo's Honey Cake!"
+    },
+    {
+     "who": "bobo",
+     "text": "With a big picture of a cake! And a picture of me! Eating the cake!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So the friends made a big sign with crayons. Then they played I Spy. Then they sang a song."
+    },
+    {
+     "who": "narrator",
+     "text": "And every time Bobo wanted to open the oven, he took a big breath, and waited."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "kai",
+     "x": 0.05,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.95,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "castleBig",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Ding! The timer rang. One whole hour was over."
+    },
+    {
+     "who": "grandma",
+     "text": "It's time! Bobo, open the oven. Carefully."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo put on his big oven mitts. He opened the door. And a delicious smell floated out into the kitchen."
+    },
+    {
+     "who": "bobo",
+     "text": "Whoa! Look at it! It's so tall! It's so fluffy! It's so golden!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "lulu",
+     "text": "It's beautiful!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "It's taller than my sandcastle!"
+    },
+    {
+     "who": "tiki",
+     "text": "It smells like a honey cloud!"
+    },
+    {
+     "who": "bobo",
+     "text": "We did it! We really did it!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "You did it, Bobo. Because you were patient, and you followed every step.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "castleBig",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, everybody in Honey Hill came to the Bake-Off. There were cakes and pies and cookies everywhere."
+    },
+    {
+     "who": "kai",
+     "text": "Look at all the cakes! There's a strawberry cake, and a carrot cake, and a cake shaped like a fish!"
+    },
+    {
+     "who": "bobo",
+     "text": "Oh no. They all look so good. What if mine isn't good enough?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, it doesn't matter if you win. You learned how to bake a real cake. That's already amazing."
+    },
+    {
+     "who": "lulu",
+     "text": "And it was so much fun making it together."
+    },
+    {
+     "who": "bobo",
+     "text": "You're right. Win or lose, I'm proud of my cake.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Then the judge tasted every single cake. One by one. And then she tasted Bobo's honey cake."
+    },
+    {
+     "who": "narrator",
+     "text": "She closed her eyes. And she smiled a very big smile."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "castleBig",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And the golden spoon for the best cake goes to Bobo, for his fluffy honey cake!"
+    },
+    {
+     "who": "bobo",
+     "text": "Me? I won? I really won?",
+     "mood": "surprised",
+     "sfx": "tada",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Hooray for Chef Bobo!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "kai",
+     "text": "You did it, Bobo!"
+    },
+    {
+     "who": "bobo",
+     "text": "But I couldn't have done it without you. Grandma, Poko, Tiki, Lulu, and Kai. We all made it together.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "And you were patient. I'm so proud of you, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Grandma, you should have the golden spoon. It's your recipe."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh, Bobo. You keep it. You earned it.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cakeBite"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, the friends sat on the hill and shared the winning cake."
+    },
+    {
+     "who": "lulu",
+     "text": "This is the best cake I've ever tasted."
+    },
+    {
+     "who": "kai",
+     "text": "Bobo, will you bake another one tomorrow?"
+    },
+    {
+     "who": "bobo",
+     "text": "Yes! But slowly. Step by step.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And no eggs on my head this time."
+    },
+    {
+     "who": "bobo",
+     "text": "No eggs on your head. I promise."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, what was the most important thing you learned?"
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. Good things take time. Follow every step. And ask for help when you need it.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Oh, and always save a slice for later.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. When you're making something special, take your time, follow the steps, and don't be afraid to ask for help."
+    },
+    {
+     "who": "narrator",
+     "text": "Good things are worth waiting for."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e09",
+ "title": "Bobo's Big Bake-Off",
+ "lesson": "Good things take time. Follow the steps, be patient, and ask for help when you need it.",
+ "cold": {
+  "scene": 5,
+  "from": 1,
+  "to": 5,
+  "teaser": "Can Bobo save his cake? Let's find out!"
+ }
+}

@@ -1,0 +1,1117 @@
+{
+ "scenes": [
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was a sunny morning in Honey Hill. And Lulu was getting ready for a very big day."
+    },
+    {
+     "who": "lulu",
+     "text": "Today is Show and Tell day at school! And I'm bringing my very best friend.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Who is it?"
+    },
+    {
+     "who": "lulu",
+     "text": "Mr. Buttons! My teddy bear! Grandma made him when I was a baby.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "He has button eyes! And a little red bow tie!"
+    },
+    {
+     "who": "lulu",
+     "text": "He's been with me every single night. He's very brave. He's never scared of the dark."
+    },
+    {
+     "who": "poko",
+     "text": "Mr. Buttons is the bravest teddy in Honey Hill.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Come on, Mr. Buttons. First we go to the park, then to the beach, and then to school!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At the park, Tiki and Bobo were waiting by the swings."
+    },
+    {
+     "who": "tiki",
+     "text": "Good morning! Ooh, who is that handsome fellow?",
+     "sfx": "tweet"
+    },
+    {
+     "who": "lulu",
+     "text": "This is Mr. Buttons! He's coming to Show and Tell.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Hello, Mr. Buttons. Do you like snacks? I have honey crackers."
+    },
+    {
+     "who": "lulu",
+     "text": "Teddies don't eat crackers, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "More for me then. Sorry, Mr. Buttons."
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu sat Mr. Buttons down on the bench, and the friends played on the swings. Higher and higher."
+    },
+    {
+     "who": "lulu",
+     "text": "Wheee! Look, Mr. Buttons! I'm flying!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "waves",
+    "pail"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then the friends ran down to the beach, where Kai was building a sandcastle."
+    },
+    {
+     "who": "kai",
+     "text": "Hey everyone! Want to help? It's going to be the tallest castle ever!"
+    },
+    {
+     "who": "lulu",
+     "text": "Mr. Buttons loves castles! Look, Mr. Buttons.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu turned around to show him. But her arms were empty."
+    },
+    {
+     "who": "lulu",
+     "text": "Mr. Buttons? Where is Mr. Buttons?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Oh no! He's gone!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "I had him! I know I had him! And now he's lost!",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Big tears rolled down Lulu's cheeks."
+    },
+    {
+     "who": "lulu",
+     "text": "What if the waves took him? What if he's floating out to sea all by himself?",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Don't cry, Lulu! We'll find him!"
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe a seagull took him. Seagulls take everything. One took my sandwich once."
+    },
+    {
+     "who": "kai",
+     "text": "Bobo, that's not helping."
+    },
+    {
+     "who": "bobo",
+     "text": "Sorry. Maybe it was a very nice seagull."
+    },
+    {
+     "who": "lulu",
+     "text": "School starts soon. And I don't have Mr. Buttons for Show and Tell.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Wait. Everybody, let's stay calm. When Mama loses her keys, she does something clever.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "What does she do?",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "She takes a big breath. And then she thinks back. Step by step. Where did I go? What did I do?"
+    },
+    {
+     "who": "kai",
+     "text": "Like being a detective!"
+    },
+    {
+     "who": "tiki",
+     "text": "Detective Tiki, reporting for duty!"
+    },
+    {
+     "who": "poko",
+     "text": "Lulu, let's take a big breath together. In. And out."
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu took a big breath in. And let it out, slowly."
+    },
+    {
+     "who": "lulu",
+     "text": "Okay. I feel a little bit better. Let me think.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Where did you go this morning?"
+    },
+    {
+     "who": "lulu",
+     "text": "First, I was in my bedroom. Then I walked to the park. Then we came to the beach.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "So Mr. Buttons could be at the park, on the road, or here at the beach."
+    },
+    {
+     "who": "tiki",
+     "text": "Let's search the beach first! Detectives, spread out!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends looked everywhere. Behind the rocks. Under the towels. Inside Kai's sandcastle."
+    },
+    {
+     "who": "bobo",
+     "text": "I found something!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "Mr. Buttons?",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "No. A cracker. I dropped it yesterday. It's a bit sandy. I'll save it for later."
+    },
+    {
+     "who": "kai",
+     "text": "Bobo!"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "He's not here.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Then let's think again. Lulu, when did you last hold Mr. Buttons?",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "I held him when we got to the park. And then.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu closed her eyes and thought very hard."
+    },
+    {
+     "who": "lulu",
+     "text": "And then I put him on the bench! So I could go on the swings!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "The bench! He's at the park!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "Come on! I'll race you there! Zoom!",
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "surprised",
+     "toX": 0.2,
+     "action": "walk"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends ran all the way back to the park. They ran to the bench."
+    },
+    {
+     "who": "lulu",
+     "text": "He's not on the bench!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The bench was empty. There was no teddy. Not even a button."
+    },
+    {
+     "who": "lulu",
+     "text": "Now he's really gone.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. Wait. Look on the ground. Little footprints. And a red thread.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "A clue! A real clue! Bobo, you're a great detective!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "I am? I mean, yes. I am. My nose is very good at clues.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "The footprints go this way! Towards the big tree!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "thinking"
+    },
+    {
+     "who": "baby",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy",
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends followed the footprints. And under the big tree, they found someone."
+    },
+    {
+     "who": "poko",
+     "text": "It's Baby Bear!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "There was Baby Bear, sitting on the grass, hugging a little teddy with button eyes and a red bow tie."
+    },
+    {
+     "who": "lulu",
+     "text": "Mr. Buttons!",
+     "mood": "surprised"
+    },
+    {
+     "who": "baby",
+     "text": "Teddy! My teddy!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Hey! That's Lulu's teddy!"
+    },
+    {
+     "who": "tiki",
+     "text": "Baby Bear took him! Should we call the Teddy Police?"
+    },
+    {
+     "who": "lulu",
+     "text": "Wait, Tiki. Baby Bear is very little. I don't think she meant to do anything wrong."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy",
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Lulu sat down next to Baby Bear. Very gently."
+    },
+    {
+     "who": "lulu",
+     "text": "Hi, Baby Bear. Do you like my teddy?"
+    },
+    {
+     "who": "baby",
+     "text": "Soft teddy! Teddy all alone. On the bench.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Oh. You saw him all alone. And you wanted to look after him?"
+    },
+    {
+     "who": "baby",
+     "text": "Yes! Teddy sad. Baby hug teddy.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "That was very kind of you. You kept him safe for me.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear wasn't taking him. She was taking care of him!"
+    },
+    {
+     "who": "tiki",
+     "text": "Oh. Okay. Cancel the Teddy Police."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Baby Bear, Mr. Buttons is my special teddy. Can I have him back, please?"
+    },
+    {
+     "who": "baby",
+     "text": "Okay. Bye bye, teddy.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Baby Bear gave the teddy back. But her lip started to wobble."
+    },
+    {
+     "who": "bobo",
+     "text": "Uh oh. I know that wobble. That's the wobble before the big cry.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "Hmm. Baby Bear, do you have a teddy of your own?",
+     "mood": "thinking"
+    },
+    {
+     "who": "baby",
+     "text": "No teddy.",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "Then I have an idea. Would you like to come to Show and Tell with us? You can help me hold Mr. Buttons.",
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "text": "Yes! Yes! Baby help!",
+     "mood": "happy",
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "kai",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends walked to school together. Lulu held Mr. Buttons tight in one paw. And Baby Bear's paw in the other."
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you for helping me, everyone. I was so scared I lost him forever."
+    },
+    {
+     "who": "poko",
+     "text": "You did great, Lulu. You took a big breath and you thought back, step by step."
+    },
+    {
+     "who": "kai",
+     "text": "Park, then beach, then back to the park! Detective work!"
+    },
+    {
+     "who": "tiki",
+     "text": "And Bobo found the clue!"
+    },
+    {
+     "who": "bobo",
+     "text": "My nose did all the work. My nose deserves a cracker.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "And next time, I'm not putting Mr. Buttons down on a bench. He stays with me, or in my bag."
+    },
+    {
+     "who": "poko",
+     "text": "Good idea. Special things need special care."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.28,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At school, it was time for Show and Tell."
+    },
+    {
+     "who": "teacher",
+     "text": "Lulu, what did you bring today?"
+    },
+    {
+     "who": "lulu",
+     "text": "This is Mr. Buttons! My grandma made him. And today, he went on a big adventure.",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "An adventure? Tell us!"
+    },
+    {
+     "who": "lulu",
+     "text": "He got lost! But my friends helped me find him. We stayed calm, and we thought back, step by step."
+    },
+    {
+     "who": "teacher",
+     "text": "That is a very smart way to find lost things."
+    },
+    {
+     "who": "lulu",
+     "text": "And Baby Bear found him first. She kept him safe and gave him a big hug.",
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "text": "Big hug!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody clapped. Baby Bear clapped the loudest. And then she clapped for herself."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.28,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Bobo, what did you bring for Show and Tell?"
+    },
+    {
+     "who": "bobo",
+     "text": "Oh. Um. I forgot. I was too busy being a detective.",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "Wait! I have something!",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo reached into his pocket. And pulled out a very sandy cracker."
+    },
+    {
+     "who": "bobo",
+     "text": "This is a cracker. It's been to the beach. It's been on an adventure too.",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "That is very, um, interesting, Bobo."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, you're not going to eat that, are you?"
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe after school. It's a very brave cracker."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "kai",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, Grandma came to visit. She had a little bag with her."
+    },
+    {
+     "who": "grandma",
+     "text": "Lulu told me all about Baby Bear. So I made something special."
+    },
+    {
+     "who": "narrator",
+     "text": "Grandma opened the bag. Inside was a tiny new teddy, with button eyes and a little blue bow tie."
+    },
+    {
+     "who": "baby",
+     "text": "Teddy! Baby teddy!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "grandma",
+     "text": "This one is just for you, Baby Bear."
+    },
+    {
+     "who": "baby",
+     "text": "Thank you! Thank you!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Now Mr. Buttons has a little brother!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "What will you call him, Baby Bear?"
+    },
+    {
+     "who": "baby",
+     "text": "Mister Crackers!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "That's the best name I've ever heard.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. If you lose something, don't panic. Take a big breath, think back step by step, and ask your friends to help."
+    },
+    {
+     "who": "narrator",
+     "text": "And always take good care of the things that are special to you."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e08",
+ "title": "Where Is Mr. Buttons?",
+ "lesson": "When something is lost, stay calm, think back step by step, and ask your friends for help.",
+ "cold": {
+  "scene": 2,
+  "from": 2,
+  "to": 5,
+  "teaser": "Where did Mr. Buttons go? Let's find out!"
+ }
+}

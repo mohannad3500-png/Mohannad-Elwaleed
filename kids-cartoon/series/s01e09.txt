@@ -1,0 +1,168 @@
+id: s01e09
+title: Bobo's Big Bake-Off
+lesson: Good things take time. Follow the steps, be patient, and ask for help when you need it.
+cold: 5 1-5 | Can Bobo save his cake? Let's find out!
+
+== street | bobo 0.5 happy, poko 0.25 happy, tiki 0.7 happy y=0.6 | houseNumber
+narrator: One morning, Bobo came running down the street, waving a piece of paper.
+bobo (surprised) {boing} [jump]: Poko! Tiki! Look! Look at this!
+poko: What is it, Bobo?
+bobo (happy): The Honey Hill Bake-Off! Tomorrow! The best cake wins a golden spoon!
+tiki: A golden spoon! Ooh, shiny!
+bobo (happy): I've been waiting for this my whole life. I'm going to bake the biggest, tallest, most delicious honey cake in the whole world.
+poko: Do you know how to bake a cake, Bobo?
+bobo: How hard can it be? I've eaten about a million cakes. I'm basically an expert.
+
+== kitchen | grandma 0.8 happy, bobo 0.45 happy, poko 0.2 happy | cookies
+narrator: Bobo went to see Grandma Bear. Grandma Bear made the best honey cake in Honey Hill.
+grandma: Hello, Bobo! What brings you here?
+bobo: Grandma Bear, I'm entering the Bake-Off! Can I borrow your honey cake recipe?
+grandma (happy): Of course, dear. Here it is. But remember, a good cake takes time. You have to follow every step.
+bobo: Every step? How many steps are there?
+grandma: Ten steps. And the cake has to bake in the oven for one whole hour.
+bobo (surprised): One whole hour? That's forever! That's like a hundred snack times!
+grandma: Good things take time, Bobo.
+bobo (thinking): Hmm. Maybe I can make it faster.
+
+== kitchen | bobo 0.5 happy, poko 0.25 happy, tiki 0.7 happy y=0.62 | breakfast
+narrator: Back at home, Bobo put on his apron and his chef hat.
+bobo (happy): Chef Bobo is ready to bake!
+poko: Let's read the recipe. Step one. Wash your paws.
+bobo: Skip! My paws are fine. They're only a little bit sticky.
+tiki: Step two. Measure two cups of flour.
+bobo: Measure? I'll just pour. Pour, pour, pour!
+narrator: Whoosh! A big white cloud of flour puffed up into the air.
+tiki (surprised): Bobo! You're all white! You look like a snowman!
+bobo (happy): A snowman chef! Very fancy.
+
+== kitchen | bobo 0.5 happy, poko 0.25 thinking, tiki 0.7 thinking y=0.62 | breakfast
+poko: Step three. Crack two eggs into the bowl.
+bobo: Two eggs? Why not ten eggs? More eggs, more cake!
+narrator: Crack! Crack! Crack! Eggs went everywhere. In the bowl. On the table. And one on Tiki's head.
+tiki (surprised) {boing}: Hey! I'm not a frying pan!
+bobo: Sorry, Tiki! You look nice in yellow!
+poko (thinking): Bobo, I think we should slow down and follow the recipe.
+bobo: No time! Step four, five, six, seven! Mix it all up! Honey! More honey! All the honey!
+narrator: Bobo poured in the whole jar of honey. Glug, glug, glug.
+
+== kitchen | bobo 0.5 happy, poko 0.25 thinking, tiki 0.7 thinking y=0.62 | cake
+narrator: The cake went into the oven. Bobo sat down in front of it.
+bobo: Okay, cake. Bake fast. Hurry up.
+poko: Bobo, it has to bake for one hour.
+narrator: Bobo waited for one minute.
+bobo (thinking): Is it ready now?
+poko: No, Bobo. It's only been one minute.
+narrator: Bobo waited for two more minutes.
+bobo (thinking): How about now? It smells ready. My tummy says it's ready.
+tiki: Your tummy always says everything is ready.
+bobo: My tummy is very smart. I'm taking it out!
+
+== kitchen | bobo 0.5 surprised, poko 0.25 surprised, tiki 0.7 surprised y=0.62 | cakeGone
+narrator: Bobo opened the oven and pulled out the cake.
+bobo (happy) {tada}: Ta-da! My amazing cake!
+narrator: But the cake did not look amazing. It was flat. It was gooey. And it was sinking in the middle.
+poko (surprised): Uh oh.
+narrator: And then, with a sad little squelch, the cake went flop.
+bobo (surprised): Oh no! My cake! It's a pancake! A gooey, sticky pancake!
+tiki: To be fair, you do like pancakes.
+bobo (sad): Not in a Bake-Off!
+
+== kitchen | bobo 0.5 sad, poko 0.25 sad, tiki 0.7 sad y=0.62 | cakeGone
+narrator: Bobo sat down on the floor, covered in flour, and egg, and honey.
+bobo (sad): I'm not a good baker. I'm just a good eater.
+poko: Bobo, that's not true. You just went too fast.
+bobo (sad): But the Bake-Off is tomorrow. And now the kitchen is a mess. And I used all the honey.
+tiki: And one egg is still on my head.
+bobo (sad): Maybe I should just give up.
+poko (thinking): Hmm. Bobo, do you know who knows the most about cakes?
+bobo (thinking): Me?
+poko: No, Bobo. Grandma Bear!
+
+== kitchen | grandma 0.8 happy 0.95 walk, bobo 0.45 sad, poko 0.2 thinking, tiki 0.65 thinking y=0.62 | cakeGone
+narrator: Just then, there was a knock at the door. It was Grandma Bear.
+grandma (surprised): Oh my! What happened in here? Did a honey storm come through?
+bobo (sad): I tried to bake a cake, Grandma. But I skipped steps. And I didn't wait. And now it's a pancake.
+grandma (happy): Oh, Bobo. Do you know, the very first cake I made was a pancake too.
+bobo (surprised): Really? Even you?
+grandma: Even me. Everybody makes mistakes when they're learning. The trick is to try again, slowly this time.
+bobo (thinking): Will you help me, Grandma?
+grandma (happy): I'd love to. Let's do it together. Step by step.
+
+== kitchen | grandma 0.8 happy, bobo 0.45 happy, poko 0.2 happy, tiki 0.65 happy y=0.62, kai 0.05 happy 0.15 walk, lulu 0.95 happy | breakfast
+narrator: Soon, Kai and Lulu came to help too. Everybody cleaned up the kitchen together.
+kai {whoosh}: I'll sweep up the flour! Zoom zoom!
+lulu: I'll wipe the table. And Tiki, I'll get that egg off your head.
+tiki (happy): Thank you, Lulu! I was starting to feel like an omelette.
+grandma: Now. Bobo, what is step one?
+bobo (thinking): Step one. Wash your paws.
+narrator: And this time, Bobo washed his paws. With soap. Scrub, scrub, scrub.
+bobo (happy): Clean paws! For the first time in a week!
+lulu: Bobo!
+
+== kitchen | grandma 0.8 happy, bobo 0.45 happy, poko 0.2 happy, tiki 0.65 happy y=0.62, kai 0.05 happy, lulu 0.95 happy | breakfast
+grandma: Step two. Measure two cups of flour. Slowly.
+bobo: One cup. Two cups. No more, no less.
+grandma: Perfect! Step three. Two eggs. Gently.
+bobo: Tap, tap, crack. Tap, tap, crack. Into the bowl, not onto Tiki.
+tiki (happy): Thank you! My head is very grateful.
+grandma: Now, step four. Just a little honey. Not the whole jar.
+bobo (thinking): But Grandma, more honey makes it sweeter.
+grandma: Too much honey makes it too heavy, and the cake can't rise. Just the right amount makes it perfect.
+bobo: Just the right amount. Got it.
+narrator: Kai stirred. Lulu poured. Poko held the bowl. And Bobo followed every single step.
+
+== kitchen | grandma 0.8 happy, bobo 0.45 thinking, poko 0.2 happy, tiki 0.65 happy y=0.62, kai 0.05 happy, lulu 0.95 happy | toys
+narrator: The cake went into the oven. And now came the hardest part of all. Waiting.
+bobo (thinking): One whole hour. How do I wait for one whole hour?
+grandma: When I wait, I like to keep busy. Why don't you play a game together?
+kai: Let's play I Spy!
+lulu: Or we could make a sign for the Bake-Off!
+poko: Yes! A sign that says Bobo's Honey Cake!
+bobo (happy): With a big picture of a cake! And a picture of me! Eating the cake!
+narrator: So the friends made a big sign with crayons. Then they played I Spy. Then they sang a song.
+narrator: And every time Bobo wanted to open the oven, he took a big breath, and waited.
+
+== kitchen | grandma 0.8 happy, bobo 0.45 surprised, poko 0.2 surprised, tiki 0.65 surprised y=0.62, kai 0.05 surprised, lulu 0.95 surprised | castleBig sparkles
+narrator: Ding! The timer rang. One whole hour was over.
+grandma: It's time! Bobo, open the oven. Carefully.
+narrator: Bobo put on his big oven mitts. He opened the door. And a delicious smell floated out into the kitchen.
+bobo (surprised) {sparkle}: Whoa! Look at it! It's so tall! It's so fluffy! It's so golden!
+lulu (surprised): It's beautiful!
+kai: It's taller than my sandcastle!
+tiki: It smells like a honey cloud!
+bobo (happy): We did it! We really did it!
+grandma (happy): You did it, Bobo. Because you were patient, and you followed every step.
+
+== park | bobo 0.5 happy, poko 0.2 happy, tiki 0.35 happy y=0.6, lulu 0.65 happy, kai 0.8 happy, grandma 0.95 happy | castleBig balloon
+narrator: The next day, everybody in Honey Hill came to the Bake-Off. There were cakes and pies and cookies everywhere.
+kai: Look at all the cakes! There's a strawberry cake, and a carrot cake, and a cake shaped like a fish!
+bobo (thinking): Oh no. They all look so good. What if mine isn't good enough?
+poko: Bobo, it doesn't matter if you win. You learned how to bake a real cake. That's already amazing.
+lulu: And it was so much fun making it together.
+bobo (happy): You're right. Win or lose, I'm proud of my cake.
+narrator: Then the judge tasted every single cake. One by one. And then she tasted Bobo's honey cake.
+narrator: She closed her eyes. And she smiled a very big smile.
+
+== park | bobo 0.5 surprised, poko 0.2 happy, tiki 0.35 happy y=0.6, lulu 0.65 happy, kai 0.8 happy, grandma 0.95 happy | castleBig sparkles
+narrator: And the golden spoon for the best cake goes to Bobo, for his fluffy honey cake!
+bobo (surprised) {tada} [jump]: Me? I won? I really won?
+tiki {tweet}: Hooray for Chef Bobo!
+kai: You did it, Bobo!
+bobo (happy): But I couldn't have done it without you. Grandma, Poko, Tiki, Lulu, and Kai. We all made it together.
+grandma (happy): And you were patient. I'm so proud of you, Bobo.
+bobo: Grandma, you should have the golden spoon. It's your recipe.
+grandma (happy): Oh, Bobo. You keep it. You earned it.
+
+== sunset | bobo 0.5 happy, poko 0.2 happy, tiki 0.35 happy y=0.6, lulu 0.65 happy, kai 0.8 happy, grandma 0.95 happy | cakeBite
+narrator: That evening, the friends sat on the hill and shared the winning cake.
+lulu: This is the best cake I've ever tasted.
+kai: Bobo, will you bake another one tomorrow?
+bobo (happy): Yes! But slowly. Step by step.
+tiki: And no eggs on my head this time.
+bobo: No eggs on your head. I promise.
+poko: Bobo, what was the most important thing you learned?
+bobo (thinking): Hmm. Good things take time. Follow every step. And ask for help when you need it.
+bobo (happy): Oh, and always save a slice for later.
+narrator: So remember, friends. When you're making something special, take your time, follow the steps, and don't be afraid to ask for help.
+narrator: Good things are worth waiting for.
+tiki {tweet}: Bye, friends! See you next time!

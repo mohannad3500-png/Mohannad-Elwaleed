@@ -1,0 +1,140 @@
+id: s01e10
+title: Kai and the Big Race
+lesson: Winning is fun, but being a good friend is even better. Good sports say well done, win or lose.
+cold: 6 0-5 | Will Kai win the big race? Let's find out!
+
+== park | kai 0.5 happy, poko 0.25 happy, tiki 0.75 happy y=0.6 | balloon
+narrator: In Honey Hill, everybody knew Kai. Kai was the fastest bear in town.
+kai {whoosh}: Zoom! Zoom! Nobody can catch me!
+poko: Kai, slow down! You've run around the park ten times!
+kai (happy): Eleven times! And I'm not even tired!
+tiki: Kai, you're so fast, you could race the wind!
+kai (happy): I did race the wind yesterday. I won.
+tiki (thinking): Is that true?
+kai: Well, the wind didn't say it lost.
+
+== park | kai 0.45 happy, poko 0.2 happy, tiki 0.6 happy y=0.6, lulu 0.8 happy, teacher 0.95 happy | balloon
+narrator: Just then, the teacher walked by with a big poster.
+teacher: Good morning, friends! On Saturday, we're having the Honey Hill Fun Run! A race all around the park!
+kai (surprised) {boing} [jump]: A race! A real race! I'm going to win! I always win!
+lulu: Can anybody run in it?
+teacher: Everybody can! And there's a prize for the winner. A shiny gold medal.
+kai (happy): A gold medal! That's going to look so good on me!
+poko: Good luck, Kai. Maybe we can all run together.
+kai: Sure! But I'm going to be at the front. Way, way at the front.
+
+== street | nina 0.6 happy, kai 0.3 happy, poko 0.15 happy | houseNumber
+narrator: The next day, Kai was practicing on the street. Zoom! Zoom! When somebody zoomed past him.
+kai (surprised): Whoa! Who was that?
+nina (happy): Oh, hi Kai! I'm practicing for the Fun Run too!
+kai (surprised): Nina? You're fast! Really fast!
+nina (happy): Thank you! At my old school, I ran every day.
+kai (thinking): Hmm. Faster than me?
+poko: Kai, it's great that Nina likes running too! Now you have a running buddy!
+kai (thinking): Yeah. A running buddy. Sure.
+
+== park | kai 0.4 thinking, poko 0.2 thinking, tiki 0.6 thinking y=0.6, bobo 0.8 happy | ball
+narrator: All week, Kai trained very hard. But he wasn't having fun anymore.
+kai (thinking): What if Nina wins? I'm the fastest bear in Honey Hill. Everybody says so.
+poko: Kai, you seem worried.
+kai: I'm not worried! I'm just thinking. About winning. And about not losing.
+bobo: I never worry about races. I just run until I see a snack. Then I stop.
+tiki: That's why you came last in the egg and spoon race, Bobo.
+bobo (happy): I ate the egg. It was a chocolate egg. Totally worth it.
+
+== park | kai 0.2 brave, nina 0.35 brave, poko 0.5 happy, lulu 0.65 happy, bobo 0.8 happy, tiki 0.9 happy y=0.55, teacher 0.05 happy | balloon
+narrator: Finally, it was Saturday. The day of the big Fun Run.
+teacher: Runners, line up at the starting line!
+kai (brave): This is it. I'm going to win.
+nina (happy): Good luck, Kai! Let's have fun!
+kai: Yeah. Good luck.
+teacher: On your marks. Get set. Go!
+narrator: And they were off!
+
+== park | kai 0.5 brave 0.8 walk, nina 0.3 brave 0.7 walk, tiki 0.55 happy y=0.45 | balloon
+narrator: Kai shot out in front like a rocket. Nina was right behind him.
+tiki {tweet}: Go Kai! Go Nina! Go everyone!
+narrator: They ran past the swings. Past the big tree. Past the duck pond.
+kai (thinking): Nina is getting closer. I have to go faster!
+narrator: Kai ran faster and faster. He was so busy looking back at Nina, that he didn't look where he was going.
+
+== park | kai 0.5 surprised, nina 0.3 surprised, tiki 0.55 surprised y=0.5 | flowerGrow
+narrator: And then. Kai's foot caught on a tree root.
+kai (surprised) {boing}: Whoa! Whoa! Whoooa!
+narrator: Kai tripped, and tumbled, and rolled into a big pile of leaves. Crunch!
+kai (sad): Ow! My knee!
+narrator: Nina could see the finish line. She could win the race. But then she heard Kai.
+nina (surprised): Kai! Are you okay?
+
+== park | kai 0.5 sad, nina 0.35 thinking, tiki 0.6 surprised y=0.5 | flowerGrow
+narrator: Nina stopped running. She turned around and ran back to Kai.
+nina: Kai, are you hurt?
+kai (sad): My knee is scraped. And now I'm going to lose. Go on, Nina. You can still win.
+nina (thinking): Hmm. No. I'm not leaving my friend behind.
+kai (surprised): What? But you could win the gold medal!
+nina (happy): A medal is nice. But a friend is better. Come on. Let's finish together.
+narrator: Nina helped Kai stand up. And slowly, step by step, they walked towards the finish line together.
+tiki: Everyone! Look!
+
+== park | kai 0.45 sad, nina 0.6 happy, bobo 0.8 happy 0.2 walk, poko 0.2 happy, tiki 0.35 happy y=0.55 | balloon
+narrator: But while Kai and Nina were walking, somebody else came puffing along behind them.
+bobo: Puff. Puff. I'm coming. Puff. I saw a picnic at the finish line. Puff.
+poko (surprised): It's Bobo! Bobo is catching up!
+narrator: Bobo ran. Bobo puffed. And Bobo crossed the finish line first!
+bobo (surprised) {tada}: I won? I won! Is the picnic for me?
+tiki: Bobo won the race! I can't believe it!
+bobo (happy): The secret is to think about sandwiches. Very fast sandwiches.
+
+== park | kai 0.3 sad, nina 0.45 happy, bobo 0.7 happy, poko 0.15 happy, lulu 0.85 happy, teacher 0.95 happy | balloon sparkles
+teacher: Congratulations, Bobo! You win the gold medal!
+narrator: Everybody clapped and cheered. Except Kai. Kai looked at the ground. His tummy felt funny.
+kai (sad): I didn't win. I always win.
+narrator: Kai wanted to stomp his feet. He wanted to say it wasn't fair. He wanted to go home.
+narrator: But then Kai looked at Nina.
+kai (thinking): Nina gave up winning, just to help me. And she isn't sad at all. She's clapping for Bobo.
+narrator: Kai took a big breath. And he walked over to Bobo.
+
+== park | kai 0.35 happy, nina 0.5 happy, bobo 0.7 happy, poko 0.15 happy, lulu 0.85 happy, teacher 0.95 happy | sparkles
+kai: Bobo. Well done. You ran a really good race.
+bobo (surprised): Thanks, Kai! I thought you'd be grumpy.
+kai: I was a little bit grumpy. But you won fair and square. Good job.
+bobo (happy): That's very nice of you, Kai.
+kai: And Nina. Thank you for coming back for me. You could have won. But you helped me instead.
+nina (happy): That's what friends do.
+kai (sad): I'm sorry I was grumpy with you all week. I was scared you'd be faster than me.
+nina (happy): That's okay, Kai. I like running with you. You make it fun.
+
+== park | kai 0.35 happy, nina 0.5 happy, bobo 0.7 happy, poko 0.15 happy, lulu 0.85 happy, teacher 0.95 happy | sparkles
+teacher: Everybody, I have one more surprise. There's a special prize today. For the kindest runner.
+lulu: The kindest runner? Who is it?
+teacher: It goes to Nina. Because she stopped to help a friend.
+nina (surprised) {sparkle}: Me? Thank you!
+narrator: Everybody cheered for Nina. And Kai cheered the loudest of all.
+kai (happy): Hooray for Nina! The kindest and the fastest!
+poko: Kai, you're being a really good sport.
+kai (happy): Being a good sport feels better than being grumpy. Much better.
+
+== clinic | doc 0.75 happy, kai 0.4 happy, nina 0.2 happy |
+narrator: After the race, Nina took Kai to see Doctor Bear about his knee.
+doc: Let's have a look. Just a little scrape. Let's clean it, and put on a bandage.
+kai (brave): Will it sting?
+doc: Just a tiny bit. You're a brave bear.
+kai (brave): Ow. Okay. That wasn't so bad.
+doc (happy): All done! You'll be running again in no time. But remember to look where you're going.
+kai (happy): I will, Doctor Bear. Next time, I'll look ahead, not behind.
+nina: And next time, we'll run together. As a team.
+
+== sunset | kai 0.4 happy, nina 0.55 happy, bobo 0.7 happy, poko 0.2 happy, lulu 0.85 happy, tiki 0.3 happy y=0.6 | picnic
+narrator: That evening, the friends had a picnic to celebrate. Bobo wore his gold medal.
+bobo (happy): I'm never taking it off. I'm going to wear it in the bath.
+lulu: Kai, are you sad you didn't win?
+kai (thinking): A little bit. But today I learned something more important than winning.
+poko: What did you learn?
+kai (happy): Winning is fun. But being a good friend is even better. And a good sport says well done, win or lose.
+nina (happy): And racing is more fun with friends.
+kai: Nina, want to race to the big tree tomorrow? Just for fun?
+nina (happy): Just for fun. You're on!
+bobo: Can I come? I'll bring sandwiches. For speed.
+narrator: So remember, friends. Sometimes you win, and sometimes you don't. But you can always be kind, and say well done.
+narrator: That makes you a winner every time.
+tiki {tweet}: Bye, friends! See you next time!
