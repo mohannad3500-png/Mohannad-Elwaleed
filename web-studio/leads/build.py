@@ -25,7 +25,7 @@ PREVIEWS = [l[0] for l in LEADS]  # every business gets a preview
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEMOS = os.path.join(HERE, '..', 'demos')
-SITE = 'https://muddy-star-5dc6.mhn-intl-route.workers.dev'
+SITE = 'https://mohannad-web-studio.mhn-intl-route.workers.dev'
 STUDIO_WA = '601162210600'
 
 
