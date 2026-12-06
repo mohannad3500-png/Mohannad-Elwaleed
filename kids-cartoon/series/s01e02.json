@@ -1,0 +1,1508 @@
+{
+ "scenes": [
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.1,
+     "mood": "happy",
+     "toX": 0.3,
+     "action": "walk"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was a hot, sunny day in Honey Hill. The perfect day for the beach!"
+    },
+    {
+     "who": "poko",
+     "text": "The beach! The beach! We're at the beach!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "tiki",
+     "text": "Look at the sparkly water! Look at the soft sand!"
+    },
+    {
+     "who": "bobo",
+     "text": "Look at my picnic basket! I packed eleven sandwiches."
+    },
+    {
+     "who": "poko",
+     "text": "Eleven? Bobo, there are only three of us."
+    },
+    {
+     "who": "bobo",
+     "text": "I know. I packed one each for you, and nine for me."
+    },
+    {
+     "who": "tiki",
+     "text": "That's very fair, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm a very fair bear.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.9,
+     "mood": "happy",
+     "toX": 0.75,
+     "action": "walk"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, Grandpa Bear came walking along the sand. He was holding a big shiny trophy."
+    },
+    {
+     "who": "grandpa",
+     "text": "Hello, little ones! Are you ready for the Great Sandcastle Contest?"
+    },
+    {
+     "who": "poko",
+     "text": "A sandcastle contest?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "Every summer, the friends of Honey Hill build sandcastles on the beach."
+    },
+    {
+     "who": "grandpa",
+     "text": "And the very best sandcastle wins this golden trophy!"
+    },
+    {
+     "who": "tiki",
+     "text": "Ooh! It's so shiny! I can see my beak in it!",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "bobo",
+     "text": "Is the trophy full of snacks?"
+    },
+    {
+     "who": "grandpa",
+     "text": "No, Bobo. It's full of glory."
+    },
+    {
+     "who": "bobo",
+     "text": "Glory. Is that a kind of cookie?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "You have until the sun touches the sea. Then I will choose the winner."
+    },
+    {
+     "who": "poko",
+     "text": "We're going to win that trophy!",
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "text": "Tweet-tastic! Let's do this!"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.05,
+     "mood": "happy",
+     "toX": 0.15,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "pail"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Lulu came skipping across the sand with a bucket and a spade."
+    },
+    {
+     "who": "lulu",
+     "text": "Hi everyone! Did you hear about the contest?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! Do you want to be on our team?"
+    },
+    {
+     "who": "lulu",
+     "text": "I'd love to! I already have a plan.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "I drew it in my notebook. Look. A castle with four towers, a bridge, and a moat."
+    },
+    {
+     "who": "bobo",
+     "text": "What's a moat?"
+    },
+    {
+     "who": "lulu",
+     "text": "It's a little river that goes all around the castle."
+    },
+    {
+     "who": "bobo",
+     "text": "Can we put sandwiches in the moat?"
+    },
+    {
+     "who": "lulu",
+     "text": "No, Bobo. Water goes in the moat."
+    },
+    {
+     "who": "bobo",
+     "text": "A sandwich moat would be better.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.95,
+     "mood": "happy",
+     "toX": 0.7,
+     "action": "walk"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Zoom zoom zoom! Did somebody say contest?",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "poko",
+     "text": "Hi Kai! Do you want to join our team?"
+    },
+    {
+     "who": "kai",
+     "text": "No thanks! I'm going to build my castle all by myself."
+    },
+    {
+     "who": "kai",
+     "text": "And I'm going to build it super fast. The fastest castle in the world!"
+    },
+    {
+     "who": "lulu",
+     "text": "Fast isn't always the best way to build, Kai."
+    },
+    {
+     "who": "kai",
+     "text": "Fast is always the best way to do everything! Bye! Zoom!"
+    },
+    {
+     "who": "tiki",
+     "text": "That bear is going to build a castle in two seconds."
+    },
+    {
+     "who": "bobo",
+     "text": "And I'm going to eat a sandwich in two seconds. Watch."
+    },
+    {
+     "who": "narrator",
+     "text": "Chomp. Gulp."
+    },
+    {
+     "who": "bobo",
+     "text": "One second. New record.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.42,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.05,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "castleSmall"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the team got to work. They dug, and they patted, and they piled up the sand."
+    },
+    {
+     "who": "lulu",
+     "text": "Okay, team. First we build the big square in the middle."
+    },
+    {
+     "who": "poko",
+     "text": "I'll carry the sand!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll pat it flat! Pat pat pat!"
+    },
+    {
+     "who": "tiki",
+     "text": "And I'll supervise! That means I watch, and say good job."
+    },
+    {
+     "who": "lulu",
+     "text": "Tiki, you can collect shells for decorations."
+    },
+    {
+     "who": "tiki",
+     "text": "Shells! I love shells! Off I go!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Soon, there was a little sandcastle on the beach."
+    },
+    {
+     "who": "poko",
+     "text": "Look! It's starting to look like a castle!"
+    },
+    {
+     "who": "lulu",
+     "text": "Now we need four tall towers.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.42,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.05,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "castleSmall"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Hmm. Lulu, I think the towers should be really, really tall. As tall as a tree!",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "But Poko, if they're too tall, they might fall down."
+    },
+    {
+     "who": "poko",
+     "text": "They won't fall. I'm good at building tall things."
+    },
+    {
+     "who": "bobo",
+     "text": "I think the castle should have a snack bar. Right here, at the front.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "A snack bar? That's not in my plan."
+    },
+    {
+     "who": "bobo",
+     "text": "Every castle needs a snack bar. Kings get hungry too."
+    },
+    {
+     "who": "tiki",
+     "text": "And I think it needs a bird house on top! For me!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "But that's not the plan! The plan says four towers, a bridge and a moat!",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "My idea is better!"
+    },
+    {
+     "who": "bobo",
+     "text": "No, my idea is better!"
+    },
+    {
+     "who": "tiki",
+     "text": "No, my idea is the best!"
+    },
+    {
+     "who": "narrator",
+     "text": "Oh dear. Everyone was talking. But nobody was listening."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.1,
+     "mood": "brave"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "brave",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleSmall"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Fine! I'll build my tall towers on this side!"
+    },
+    {
+     "who": "bobo",
+     "text": "Fine! I'll build my snack bar on that side!"
+    },
+    {
+     "who": "tiki",
+     "text": "Fine! I'll build my bird house on top!"
+    },
+    {
+     "who": "lulu",
+     "text": "But a castle needs everybody building together.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "But nobody heard Lulu. They were too busy building their own ideas."
+    },
+    {
+     "who": "narrator",
+     "text": "Poko piled up sand, higher and higher."
+    },
+    {
+     "who": "poko",
+     "text": "Higher! Higher! Look how tall my tower is!"
+    },
+    {
+     "who": "narrator",
+     "text": "Wobble. Wobble."
+    },
+    {
+     "who": "poko",
+     "text": "Uh oh.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Crash!"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.1,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "sad",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleFallen"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "My tower fell down! And it squashed the snack bar!",
+     "mood": "sad",
+     "sfx": "boing"
+    },
+    {
+     "who": "bobo",
+     "text": "My beautiful snack bar! It had a little sandy sandwich in it!",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "And my bird house! It's gone! Now where will I live?",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Oh, wait. I live in a tree. Never mind."
+    },
+    {
+     "who": "lulu",
+     "text": "Now our whole castle is just a big pile of sand.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "This is all my fault. I made the tower too tall.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "It's my fault too. I didn't listen to Lulu.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Me too. I was too busy thinking about my bird house.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends sat down on the sand. They felt very sad."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.75,
+     "mood": "sad",
+     "toX": 0.6,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "castle"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Down the beach, Kai was building as fast as he could."
+    },
+    {
+     "who": "kai",
+     "text": "Zoom! Scoop! Pat! Zoom! Scoop! Pat!"
+    },
+    {
+     "who": "kai",
+     "text": "Look at my castle! I built it in five minutes!"
+    },
+    {
+     "who": "poko",
+     "text": "Wow, Kai. That's fast."
+    },
+    {
+     "who": "kai",
+     "text": "Thanks! Being fast is the best!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "But Kai had built so fast that he forgot something important."
+    },
+    {
+     "who": "poko",
+     "text": "Kai, did you build it close to the water?",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Water? What water?"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "castleFallen",
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Swoosh! A big wave rolled up the beach."
+    },
+    {
+     "who": "kai",
+     "text": "Aaah! The water! My castle!",
+     "mood": "surprised",
+     "sfx": "whoosh",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "text": "When the wave went back out, Kai's castle was just a soggy pile of sand."
+    },
+    {
+     "who": "kai",
+     "text": "Oh no. Oh no, no, no.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "I built it so fast, I forgot to check where the waves come.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "I'm sorry, Kai. Our castle fell down too."
+    },
+    {
+     "who": "kai",
+     "text": "Really? What happened?"
+    },
+    {
+     "who": "poko",
+     "text": "Everyone wanted to do their own thing. And nobody listened to Lulu's plan.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "Hmm. So you need more builders. And I need a better plan.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Wait a minute. Kai, that gives me an idea!",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "brave"
+    },
+    {
+     "who": "kai",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.05,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.42,
+     "mood": "sad",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleFallen"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Everyone! Listen! I have an idea!",
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "text": "What is it, Poko?"
+    },
+    {
+     "who": "poko",
+     "text": "Our castle fell down because we didn't work together. And we didn't listen to each other."
+    },
+    {
+     "who": "poko",
+     "text": "So let's try again. This time, as a real team!"
+    },
+    {
+     "who": "kai",
+     "text": "Can I be on the team too?"
+    },
+    {
+     "who": "lulu",
+     "text": "Of course, Kai! The more friends, the better!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "But the sun is going down. There's not much time left."
+    },
+    {
+     "who": "kai",
+     "text": "Don't worry! I'm super fast, remember? I can carry lots of sand!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And this time, we listen to everybody's ideas."
+    },
+    {
+     "who": "poko",
+     "text": "And Lulu, you can be our leader. You had the best plan."
+    },
+    {
+     "who": "lulu",
+     "text": "Really? Thank you, Poko!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Okay, team! First, we build up here, far away from the waves.",
+     "mood": "brave"
+    },
+    {
+     "who": "kai",
+     "text": "Good thinking! The waves can't get us up here!"
+    },
+    {
+     "who": "lulu",
+     "text": "Poko, you're good at tall things. You can build one tall tower. Right in the middle."
+    },
+    {
+     "who": "poko",
+     "text": "One tall tower. Not too tall. Got it!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, you're good at patting. You make the walls strong."
+    },
+    {
+     "who": "bobo",
+     "text": "Pat pat pat! I'm the wall master!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Kai, you're the fastest. You carry the water for the moat."
+    },
+    {
+     "who": "kai",
+     "text": "Zoom! Water delivery coming right up!"
+    },
+    {
+     "who": "lulu",
+     "text": "And Tiki, you have the best eyes. You find the prettiest shells."
+    },
+    {
+     "who": "tiki",
+     "text": "Shell finder, reporting for duty!",
+     "mood": "happy",
+     "sfx": "tweet"
+    },
+    {
+     "who": "lulu",
+     "text": "And I'll make sure everything fits together. Ready, team?"
+    },
+    {
+     "who": "poko",
+     "text": "Ready!"
+    },
+    {
+     "who": "kai",
+     "text": "Ready!"
+    },
+    {
+     "who": "bobo",
+     "text": "Ready! And a little bit hungry."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleSmall"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the friends worked together. Everyone had a job, and everyone helped."
+    },
+    {
+     "who": "kai",
+     "text": "Water for the moat! Zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "bobo",
+     "text": "Pat pat pat! These walls are super strong!"
+    },
+    {
+     "who": "poko",
+     "text": "The tower is going up! Not too tall, not too short. Just right!"
+    },
+    {
+     "who": "tiki",
+     "text": "I found a pink shell! And a white shell! And a shell shaped like a sandwich!"
+    },
+    {
+     "who": "bobo",
+     "text": "A sandwich shell? Where?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Just kidding, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "That was a mean joke, Tiki. A funny one. But mean."
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, I've been thinking about your snack bar idea."
+    },
+    {
+     "who": "bobo",
+     "text": "You have?"
+    },
+    {
+     "who": "lulu",
+     "text": "What if we make a little picnic spot, next to the castle? For the castle guards.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "A guard picnic spot! That's the best idea ever!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "And Tiki, we can put a little bird lookout on the tower."
+    },
+    {
+     "who": "tiki",
+     "text": "A bird lookout! I can see everything from up there!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Now everybody's ideas fit together, like pieces of a puzzle."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castle"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The castle got bigger, and bigger, and better, and better."
+    },
+    {
+     "who": "poko",
+     "text": "Look at the bridge!"
+    },
+    {
+     "who": "kai",
+     "text": "Look at the moat! It's full of water!"
+    },
+    {
+     "who": "bobo",
+     "text": "Look at the walls! They're so strong, a bear could lean on them."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo leaned on the wall."
+    },
+    {
+     "who": "bobo",
+     "text": "Whoa! Okay. Maybe not a big bear. A little bear could lean on them.",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "text": "We just need the decorations. Tiki, the shells please!"
+    },
+    {
+     "who": "tiki",
+     "text": "Here they come! One, two, three, four, five shells!"
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleBig"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And when the last shell was in place, the friends stepped back to look."
+    },
+    {
+     "who": "poko",
+     "text": "Wow!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "Wow wow!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "Wow wow wow!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "It's the most beautiful castle I've ever seen!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "It has towers! And flags! And shells! And a bird lookout!",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "bobo",
+     "text": "And a picnic spot!"
+    },
+    {
+     "who": "poko",
+     "text": "And we built it together."
+    }
+   ]
+  },
+  {
+   "bg": "beach",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "surprised",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleBig",
+    "waves"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, the friends heard a sound. Swoosh!"
+    },
+    {
+     "who": "kai",
+     "text": "Oh no! A wave! A big one!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Is it coming for our castle?",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "Not again! Not our beautiful castle!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The wave rolled up, and up, and up the beach."
+    },
+    {
+     "who": "narrator",
+     "text": "And then it stopped. Just before the castle. And it rolled back to the sea."
+    },
+    {
+     "who": "lulu",
+     "text": "It's safe! Because we built it far away from the water!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Lulu, your plan saved the castle!"
+    },
+    {
+     "who": "lulu",
+     "text": "No, Kai. Our plan saved the castle. We all made it together."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.85,
+     "mood": "happy",
+     "toX": 0.7,
+     "action": "walk"
+    },
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleBig"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "As the sun touched the sea, Grandpa Bear walked along the beach to see all the castles."
+    },
+    {
+     "who": "grandpa",
+     "text": "My, my, my. What do we have here?"
+    },
+    {
+     "who": "poko",
+     "text": "It's our castle, Grandpa! Team Honey Hill built it!"
+    },
+    {
+     "who": "grandpa",
+     "text": "Look at this tower! Not too tall, not too short. Just right.",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "And look at these strong walls! And this moat, full of water!"
+    },
+    {
+     "who": "bobo",
+     "text": "And don't forget the guard picnic spot."
+    },
+    {
+     "who": "grandpa",
+     "text": "A picnic spot! What a clever idea!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And the bird lookout! That was my idea!"
+    },
+    {
+     "who": "grandpa",
+     "text": "You know, I've seen a lot of sandcastles. But this one is special."
+    },
+    {
+     "who": "lulu",
+     "text": "Why is it special, Grandpa?"
+    },
+    {
+     "who": "grandpa",
+     "text": "Because I can see a little bit of every one of you in it."
+    },
+    {
+     "who": "grandpa",
+     "text": "Poko's tower. Bobo's walls. Kai's moat. Tiki's shells. And Lulu's plan."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleBig"
+   ],
+   "lines": [
+    {
+     "who": "grandpa",
+     "text": "So the winner of the Great Sandcastle Contest is,"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody held their breath."
+    },
+    {
+     "who": "grandpa",
+     "text": "Team Honey Hill!",
+     "sfx": "tada"
+    },
+    {
+     "who": "poko",
+     "text": "We won! We won!",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "kai",
+     "text": "Woohoo! Zoom zoom zoom!",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Tweet-tastic! We're champions!",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "bobo",
+     "text": "Grandpa, does the trophy come with snacks?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "As a matter of fact, it does. I brought a big bag of honey cookies, for the winning team.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "This is the best contest in the history of contests!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.1,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.22,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.34,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.46,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "castleBig"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends sat by their castle, sharing cookies, and watching the sunset."
+    },
+    {
+     "who": "kai",
+     "text": "You know what? I learned something today."
+    },
+    {
+     "who": "poko",
+     "text": "What did you learn, Kai?"
+    },
+    {
+     "who": "kai",
+     "text": "Going fast is fun. But going together is better."
+    },
+    {
+     "who": "lulu",
+     "text": "And I learned that my plan was even better with everybody's ideas in it.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "And I learned to listen to my friends. Even when I think my idea is the best."
+    },
+    {
+     "who": "tiki",
+     "text": "And I learned that I don't need a bird house. I have the best friends in the whole world."
+    },
+    {
+     "who": "bobo",
+     "text": "And I learned that eleven sandwiches is not enough for a whole day at the beach."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo!"
+    },
+    {
+     "who": "bobo",
+     "text": "What? I learned something!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And so the friends laughed, and ate cookies, until the stars came out."
+    },
+    {
+     "who": "narrator",
+     "text": "Because when friends work together, and listen to each other, they can build something amazing."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e02",
+ "title": "The Great Sandcastle Contest",
+ "lesson": "When friends work together and listen to each other, they can build something amazing.",
+ "cold": {
+  "scene": 15,
+  "from": 0,
+  "to": 3,
+  "teaser": "Will the wave wash their castle away? Let's find out!"
+ }
+}

@@ -1,0 +1,240 @@
+id: s01e02
+title: The Great Sandcastle Contest
+lesson: When friends work together and listen to each other, they can build something amazing.
+cold: 15 0-3 | Will the wave wash their castle away? Let's find out!
+
+== beach | poko 0.1 happy 0.3 walk, tiki 0.45 happy y=0.62, bobo 0.6 happy |
+narrator: It was a hot, sunny day in Honey Hill. The perfect day for the beach!
+poko {tweet}: The beach! The beach! We're at the beach!
+tiki: Look at the sparkly water! Look at the soft sand!
+bobo: Look at my picnic basket! I packed eleven sandwiches.
+poko: Eleven? Bobo, there are only three of us.
+bobo: I know. I packed one each for you, and nine for me.
+tiki: That's very fair, Bobo.
+bobo (happy): I'm a very fair bear.
+
+== beach | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, grandpa 0.9 happy 0.75 walk |
+narrator: Just then, Grandpa Bear came walking along the sand. He was holding a big shiny trophy.
+grandpa: Hello, little ones! Are you ready for the Great Sandcastle Contest?
+poko (surprised): A sandcastle contest?
+grandpa: Every summer, the friends of Honey Hill build sandcastles on the beach.
+grandpa: And the very best sandcastle wins this golden trophy!
+tiki {sparkle}: Ooh! It's so shiny! I can see my beak in it!
+bobo: Is the trophy full of snacks?
+grandpa: No, Bobo. It's full of glory.
+bobo (thinking): Glory. Is that a kind of cookie?
+grandpa: You have until the sun touches the sea. Then I will choose the winner.
+poko (brave): We're going to win that trophy!
+tiki: Tweet-tastic! Let's do this!
+
+== beach | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.05 happy 0.15 walk | pail
+narrator: Lulu came skipping across the sand with a bucket and a spade.
+lulu: Hi everyone! Did you hear about the contest?
+poko: Yes! Do you want to be on our team?
+lulu (happy): I'd love to! I already have a plan.
+lulu: I drew it in my notebook. Look. A castle with four towers, a bridge, and a moat.
+bobo: What's a moat?
+lulu: It's a little river that goes all around the castle.
+bobo: Can we put sandwiches in the moat?
+lulu: No, Bobo. Water goes in the moat.
+bobo (sad): A sandwich moat would be better.
+
+== beach | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.1 happy, kai 0.95 happy 0.7 walk |
+kai {whoosh}: Zoom zoom zoom! Did somebody say contest?
+poko: Hi Kai! Do you want to join our team?
+kai: No thanks! I'm going to build my castle all by myself.
+kai: And I'm going to build it super fast. The fastest castle in the world!
+lulu: Fast isn't always the best way to build, Kai.
+kai: Fast is always the best way to do everything! Bye! Zoom!
+tiki: That bear is going to build a castle in two seconds.
+bobo: And I'm going to eat a sandwich in two seconds. Watch.
+narrator: Chomp. Gulp.
+bobo (happy): One second. New record.
+
+== beach | poko 0.15 happy, tiki 0.3 happy y=0.6, bobo 0.42 happy, lulu 0.05 thinking | castleSmall
+narrator: So the team got to work. They dug, and they patted, and they piled up the sand.
+lulu: Okay, team. First we build the big square in the middle.
+poko: I'll carry the sand!
+bobo: I'll pat it flat! Pat pat pat!
+tiki: And I'll supervise! That means I watch, and say good job.
+lulu: Tiki, you can collect shells for decorations.
+tiki (happy): Shells! I love shells! Off I go!
+narrator: Soon, there was a little sandcastle on the beach.
+poko: Look! It's starting to look like a castle!
+lulu (happy): Now we need four tall towers.
+
+== beach | poko 0.15 thinking, tiki 0.3 happy y=0.6, bobo 0.42 thinking, lulu 0.05 thinking | castleSmall
+poko (thinking): Hmm. Lulu, I think the towers should be really, really tall. As tall as a tree!
+lulu: But Poko, if they're too tall, they might fall down.
+poko: They won't fall. I'm good at building tall things.
+bobo (thinking): I think the castle should have a snack bar. Right here, at the front.
+lulu: A snack bar? That's not in my plan.
+bobo: Every castle needs a snack bar. Kings get hungry too.
+tiki (happy): And I think it needs a bird house on top! For me!
+lulu (sad): But that's not the plan! The plan says four towers, a bridge and a moat!
+poko: My idea is better!
+bobo: No, my idea is better!
+tiki: No, my idea is the best!
+narrator: Oh dear. Everyone was talking. But nobody was listening.
+
+== beach | poko 0.1 brave, bobo 0.45 brave, lulu 0.25 sad, tiki 0.35 brave y=0.6 | castleSmall
+poko: Fine! I'll build my tall towers on this side!
+bobo: Fine! I'll build my snack bar on that side!
+tiki: Fine! I'll build my bird house on top!
+lulu (sad): But a castle needs everybody building together.
+narrator: But nobody heard Lulu. They were too busy building their own ideas.
+narrator: Poko piled up sand, higher and higher.
+poko: Higher! Higher! Look how tall my tower is!
+narrator: Wobble. Wobble.
+poko (surprised): Uh oh.
+narrator: Crash!
+
+== beach | poko 0.1 sad, bobo 0.45 sad, lulu 0.25 sad, tiki 0.35 sad y=0.6 | castleFallen
+poko (sad) {boing}: My tower fell down! And it squashed the snack bar!
+bobo (sad): My beautiful snack bar! It had a little sandy sandwich in it!
+tiki (sad): And my bird house! It's gone! Now where will I live?
+tiki: Oh, wait. I live in a tree. Never mind.
+lulu (sad): Now our whole castle is just a big pile of sand.
+poko (sad): This is all my fault. I made the tower too tall.
+bobo (sad): It's my fault too. I didn't listen to Lulu.
+tiki (sad): Me too. I was too busy thinking about my bird house.
+narrator: The friends sat down on the sand. They felt very sad.
+
+== beach | kai 0.3 happy, poko 0.75 sad 0.6 walk | castle
+narrator: Down the beach, Kai was building as fast as he could.
+kai: Zoom! Scoop! Pat! Zoom! Scoop! Pat!
+kai: Look at my castle! I built it in five minutes!
+poko: Wow, Kai. That's fast.
+kai (happy): Thanks! Being fast is the best!
+narrator: But Kai had built so fast that he forgot something important.
+poko (thinking): Kai, did you build it close to the water?
+kai: Water? What water?
+
+== beach | kai 0.3 surprised, poko 0.55 surprised | castleFallen waves
+narrator: Swoosh! A big wave rolled up the beach.
+kai (surprised) {whoosh} [jump]: Aaah! The water! My castle!
+narrator: When the wave went back out, Kai's castle was just a soggy pile of sand.
+kai (sad): Oh no. Oh no, no, no.
+kai (sad): I built it so fast, I forgot to check where the waves come.
+poko: I'm sorry, Kai. Our castle fell down too.
+kai: Really? What happened?
+poko (sad): Everyone wanted to do their own thing. And nobody listened to Lulu's plan.
+kai (thinking): Hmm. So you need more builders. And I need a better plan.
+poko (thinking): Wait a minute. Kai, that gives me an idea!
+
+== beach | poko 0.2 brave, kai 0.35 happy, bobo 0.5 sad, lulu 0.05 sad, tiki 0.42 sad y=0.6 | castleFallen
+poko (brave): Everyone! Listen! I have an idea!
+lulu: What is it, Poko?
+poko: Our castle fell down because we didn't work together. And we didn't listen to each other.
+poko: So let's try again. This time, as a real team!
+kai: Can I be on the team too?
+lulu (happy): Of course, Kai! The more friends, the better!
+bobo: But the sun is going down. There's not much time left.
+kai (happy): Don't worry! I'm super fast, remember? I can carry lots of sand!
+tiki: And this time, we listen to everybody's ideas.
+poko: And Lulu, you can be our leader. You had the best plan.
+lulu (happy): Really? Thank you, Poko!
+
+== beach | lulu 0.1 brave, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 |
+lulu (brave): Okay, team! First, we build up here, far away from the waves.
+kai: Good thinking! The waves can't get us up here!
+lulu: Poko, you're good at tall things. You can build one tall tower. Right in the middle.
+poko (happy): One tall tower. Not too tall. Got it!
+lulu: Bobo, you're good at patting. You make the walls strong.
+bobo (happy): Pat pat pat! I'm the wall master!
+lulu: Kai, you're the fastest. You carry the water for the moat.
+kai: Zoom! Water delivery coming right up!
+lulu: And Tiki, you have the best eyes. You find the prettiest shells.
+tiki (happy) {tweet}: Shell finder, reporting for duty!
+lulu: And I'll make sure everything fits together. Ready, team?
+poko: Ready!
+kai: Ready!
+bobo: Ready! And a little bit hungry.
+
+== beach | lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castleSmall
+narrator: So the friends worked together. Everyone had a job, and everyone helped.
+kai {whoosh}: Water for the moat! Zoom!
+bobo: Pat pat pat! These walls are super strong!
+poko: The tower is going up! Not too tall, not too short. Just right!
+tiki: I found a pink shell! And a white shell! And a shell shaped like a sandwich!
+bobo (surprised): A sandwich shell? Where?
+tiki: Just kidding, Bobo.
+bobo: That was a mean joke, Tiki. A funny one. But mean.
+lulu: Bobo, I've been thinking about your snack bar idea.
+bobo: You have?
+lulu (happy): What if we make a little picnic spot, next to the castle? For the castle guards.
+bobo (happy): A guard picnic spot! That's the best idea ever!
+lulu: And Tiki, we can put a little bird lookout on the tower.
+tiki (happy): A bird lookout! I can see everything from up there!
+narrator: Now everybody's ideas fit together, like pieces of a puzzle.
+
+== beach | lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castle
+narrator: The castle got bigger, and bigger, and better, and better.
+poko: Look at the bridge!
+kai: Look at the moat! It's full of water!
+bobo: Look at the walls! They're so strong, a bear could lean on them.
+narrator: Bobo leaned on the wall.
+bobo (surprised) {boing} [jump]: Whoa! Okay. Maybe not a big bear. A little bear could lean on them.
+lulu: We just need the decorations. Tiki, the shells please!
+tiki: Here they come! One, two, three, four, five shells!
+
+== beach | lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castleBig
+narrator: And when the last shell was in place, the friends stepped back to look.
+poko (surprised): Wow!
+kai (surprised): Wow wow!
+bobo (surprised): Wow wow wow!
+lulu (happy): It's the most beautiful castle I've ever seen!
+tiki {sparkle}: It has towers! And flags! And shells! And a bird lookout!
+bobo: And a picnic spot!
+poko: And we built it together.
+
+== beach | lulu 0.1 surprised, poko 0.22 surprised, kai 0.34 surprised, bobo 0.46 surprised, tiki 0.3 surprised y=0.6 | castleBig waves
+narrator: Just then, the friends heard a sound. Swoosh!
+kai (surprised): Oh no! A wave! A big one!
+poko (surprised): Is it coming for our castle?
+bobo (surprised): Not again! Not our beautiful castle!
+narrator: The wave rolled up, and up, and up the beach.
+narrator: And then it stopped. Just before the castle. And it rolled back to the sea.
+lulu (happy): It's safe! Because we built it far away from the water!
+kai: Lulu, your plan saved the castle!
+lulu: No, Kai. Our plan saved the castle. We all made it together.
+
+== sunset | grandpa 0.85 happy 0.7 walk, lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castleBig
+narrator: As the sun touched the sea, Grandpa Bear walked along the beach to see all the castles.
+grandpa: My, my, my. What do we have here?
+poko: It's our castle, Grandpa! Team Honey Hill built it!
+grandpa (surprised): Look at this tower! Not too tall, not too short. Just right.
+grandpa: And look at these strong walls! And this moat, full of water!
+bobo: And don't forget the guard picnic spot.
+grandpa (happy): A picnic spot! What a clever idea!
+tiki: And the bird lookout! That was my idea!
+grandpa: You know, I've seen a lot of sandcastles. But this one is special.
+lulu: Why is it special, Grandpa?
+grandpa: Because I can see a little bit of every one of you in it.
+grandpa: Poko's tower. Bobo's walls. Kai's moat. Tiki's shells. And Lulu's plan.
+
+== sunset | grandpa 0.6 happy, lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castleBig
+grandpa: So the winner of the Great Sandcastle Contest is,
+narrator: Everybody held their breath.
+grandpa {tada}: Team Honey Hill!
+poko {boing} [jump]: We won! We won!
+kai [jump]: Woohoo! Zoom zoom zoom!
+tiki {sparkle}: Tweet-tastic! We're champions!
+bobo (surprised): Grandpa, does the trophy come with snacks?
+grandpa (happy): As a matter of fact, it does. I brought a big bag of honey cookies, for the winning team.
+bobo (happy): This is the best contest in the history of contests!
+
+== sunset | lulu 0.1 happy, poko 0.22 happy, kai 0.34 happy, bobo 0.46 happy, tiki 0.3 happy y=0.6 | castleBig
+narrator: The friends sat by their castle, sharing cookies, and watching the sunset.
+kai: You know what? I learned something today.
+poko: What did you learn, Kai?
+kai: Going fast is fun. But going together is better.
+lulu (happy): And I learned that my plan was even better with everybody's ideas in it.
+poko: And I learned to listen to my friends. Even when I think my idea is the best.
+tiki: And I learned that I don't need a bird house. I have the best friends in the whole world.
+bobo: And I learned that eleven sandwiches is not enough for a whole day at the beach.
+poko: Bobo!
+bobo (happy): What? I learned something!
+narrator: And so the friends laughed, and ate cookies, until the stars came out.
+narrator: Because when friends work together, and listen to each other, they can build something amazing.
+tiki {tweet}: Bye, friends! See you next time!

@@ -1,0 +1,206 @@
+id: s01e03
+title: Lulu and the Big School Show
+lesson: Feeling scared is okay. With friends beside you, you can be brave.
+cold: 12 1-4 | Will Lulu be brave enough to sing? Let's find out!
+
+== classroom | teacher 0.8 happy, poko 0.15 happy, lulu 0.3 happy, bobo 0.45 happy, tiki 0.6 happy y=0.62 |
+narrator: It was a busy morning at Honey Hill School. And the teacher had some exciting news.
+teacher: Good morning, class! I have a big surprise for you.
+poko: A surprise? What is it?
+bobo: Is it a snack? Please let it be a snack.
+teacher: It's not a snack, Bobo. On Friday, we are going to put on a school show!
+tiki {sparkle}: A show? With lights and music and clapping?
+teacher: Yes! All the families will come to watch. And everybody gets to do something special.
+poko (happy): I want to do a magic trick!
+bobo (happy): I want to do a dance! I have very good dance moves.
+tiki: And I will sing! Tiki, the singing superstar!
+teacher: Wonderful! And Lulu, what would you like to do?
+lulu (thinking): Um. I don't know yet.
+
+== classroom | teacher 0.8 happy, poko 0.15 happy, lulu 0.3 thinking, bobo 0.45 happy, tiki 0.6 happy y=0.62 |
+teacher: Lulu, I hear you have a lovely singing voice. Would you like to sing a song in the show?
+lulu (surprised): Me? Sing? In front of everybody?
+teacher: Only if you want to.
+poko: Lulu, you sing all the time at the park! You're the best singer I know!
+tiki: Second best. After me.
+lulu (thinking): Well, okay. I'll try.
+teacher (happy): Wonderful! Lulu will sing the very last song of the show. The big finale!
+lulu (surprised): The big finale?
+narrator: Lulu smiled. But inside, her tummy felt like it was full of butterflies.
+
+== park | poko 0.15 happy, lulu 0.3 thinking, bobo 0.45 happy, tiki 0.6 happy y=0.62 | flowerGrow
+narrator: After school, the friends went to the park to practice.
+poko: Okay! Watch my magic trick. I will make this flower disappear!
+poko: Abracadabra!
+narrator: Poko put the flower behind his back.
+poko (happy): Ta-da! It's gone!
+bobo: Poko, I can see it. It's right behind your back.
+poko (sad): Oh. I need more practice.
+bobo: My turn! Watch my dance! It's called the Wiggle Bear!
+narrator: Bobo wiggled his arms. He wiggled his legs. He wiggled his tummy.
+bobo (surprised) {boing} [jump]: Whoa! I wiggled too much!
+tiki: Ten out of ten for the wiggle. Two out of ten for the landing.
+
+== park | poko 0.15 happy, lulu 0.3 thinking, bobo 0.45 happy, tiki 0.6 happy y=0.62 | flowerGrow
+tiki: Now, the superstar will sing! Ahem. Ahem.
+tiki {tweet}: La la la la laaaa! Hic!
+poko: Tiki, are you okay?
+tiki (surprised): I'm fine! I just have a little hic! Hic! Hiccup!
+bobo: Hiccups! Quick, hold your breath!
+narrator: Tiki held his breath. His cheeks puffed up, bigger and bigger.
+tiki: Hic!
+bobo: Okay, that didn't work. Try standing on one foot!
+tiki: I'm a bird. I always stand on one foot. Hic!
+poko: Don't worry, Tiki. They'll go away soon.
+tiki (sad): They better go away before Friday! Hic!
+
+== park | poko 0.15 happy, lulu 0.3 sad, bobo 0.45 happy, tiki 0.6 surprised y=0.62 | flowerGrow
+poko: Lulu, it's your turn! Sing us your song!
+lulu (sad): Um. Maybe later.
+poko: Come on! You always sing at the park.
+lulu: But this is different. Now I keep thinking about all the people watching.
+bobo: But we're just your friends. We're not scary. Look at my face. Not scary at all.
+lulu: I know. Okay. I'll try.
+lulu: Twinkle, twinkle.
+narrator: But Lulu's voice came out very small. And very wobbly.
+lulu (sad): I can't. My voice won't come out.
+tiki: It's okay, Lulu. Hic! At least you don't have hiccups.
+
+== bedroom2 | lulu 0.4 sad, mama 0.65 happy |
+narrator: That night, Lulu couldn't sleep. She kept thinking about the show.
+mama: Lulu, sweetheart? You're still awake?
+lulu (sad): Mama, I don't want to sing in the show anymore.
+mama: Oh? Why not, my love?
+lulu (sad): Because everyone will be looking at me. What if I forget the words? What if my voice goes all wobbly?
+lulu: What if everybody laughs?
+mama: That sounds like a lot of worries. Do you know what those worries are called?
+lulu: What?
+mama: Butterflies. Everyone gets butterflies in their tummy sometimes. Even grown ups.
+lulu (surprised): Even you, Mama?
+mama: Even me. When I was little, I had to read a poem at school. My knees were shaking like jelly.
+lulu: What did you do?
+mama (happy): I took a big deep breath. I looked at my best friend in the front row. And I pretended I was just talking to her.
+lulu (thinking): A big deep breath. And look at a friend.
+mama: Being brave doesn't mean you're not scared. Being brave means you try, even when you're scared.
+
+== classroom | teacher 0.8 happy, poko 0.15 happy, lulu 0.3 thinking, bobo 0.45 happy, tiki 0.6 surprised y=0.62 | paperStars
+narrator: All week, the class got ready for the big show.
+narrator: They painted stars. They made costumes. And they practiced, every single day.
+teacher: Poko, how is your magic trick?
+poko (happy): Much better! Now I hide the flower in my hat!
+teacher: Bobo, how is your dance?
+bobo: The Wiggle Bear is ready! I only fall down sometimes now.
+teacher: Tiki, how is your song?
+tiki: It's going great! Hic! Except for the hic! Hiccups!
+teacher: Oh dear. And Lulu?
+lulu (thinking): I'm practicing my deep breaths.
+narrator: Lulu breathed in, nice and slow. And breathed out, nice and slow.
+lulu (happy): It helps a little bit.
+
+== classroom | poko 0.15 happy, lulu 0.3 thinking, bobo 0.45 happy, tiki 0.6 surprised y=0.62 | paperStars
+poko: Lulu, I've been thinking. What if we help you?
+lulu: Help me? How?
+poko: On the big night, we'll all sit right at the front. So when you look out, you'll see your friends.
+bobo: I'll make my not scary face. Like this.
+tiki: Bobo, that face is a little bit scary.
+bobo: What? This is my happy face!
+lulu (happy): Thank you, everyone. That really helps.
+tiki: And if your voice goes wobbly, I'll sing with you. Hic! Maybe.
+
+== street | poko 0.15 happy walk 0.25, lulu 0.35 thinking, bobo 0.5 happy, tiki 0.65 surprised y=0.62 | houseNumber
+narrator: On the way home, Tiki still had the hiccups.
+tiki: Hic! It's been three days! I'm going to hiccup in the show! Hic!
+bobo: I know a trick. My grandpa says, drink water upside down.
+tiki: I'm a bird. If I go upside down, I just fly upside down. Hic!
+poko: Maybe you should try a surprise. A big surprise scares hiccups away.
+lulu (thinking): A surprise? Hmm.
+narrator: Lulu tiptoed up behind Tiki very quietly.
+lulu (happy) [jump]: Boo!
+tiki (surprised) {boing} [jump]: Aaaah!
+narrator: Tiki flapped and flapped. And then, everyone waited.
+tiki (surprised): They're gone! My hiccups are gone! Lulu, you're a hiccup hero!
+lulu (happy): I didn't know I could be so loud!
+poko: See, Lulu? You do have a big voice inside you!
+
+== classroom | teacher 0.8 happy, poko 0.15 happy, lulu 0.3 sad, bobo 0.45 happy, tiki 0.6 happy y=0.62 | paperStars stars
+narrator: Finally, it was Friday. The night of the big show.
+narrator: The classroom was full of families. Mamas, papas, grandmas and grandpas.
+teacher: Welcome, everyone, to the Honey Hill School Show!
+narrator: Everybody clapped. Clap clap clap!
+poko (surprised): Wow. There are so many people.
+bobo: I see my grandpa! Hi Grandpa!
+lulu (sad): Poko, my tummy butterflies are back. And they brought their friends.
+poko: Remember what your mama said? Big deep breath.
+lulu: Big deep breath. Okay.
+
+== classroom | teacher 0.85 happy, poko 0.4 happy |  paperStars stars
+teacher: First, please welcome Poko the Magnificent, with his magic trick!
+poko (brave): Ladies and gentlemen! I will make this flower disappear!
+poko: Abracadabra!
+narrator: Poko put the flower into his hat. He waved his paw. And he showed everybody the hat. It was empty!
+poko (happy) {tada}: Ta-da!
+narrator: Everybody clapped and cheered. And then, a flower fell out of Poko's sleeve.
+poko (surprised): Oops. That's the bonus flower!
+narrator: The families laughed, and clapped even louder.
+
+== classroom | teacher 0.85 happy, bobo 0.4 happy, tiki 0.6 happy y=0.62 | paperStars stars
+teacher: Next, Bobo, with the Wiggle Bear dance!
+bobo (happy) [dance]: Wiggle, wiggle, wiggle! Wiggle to the left! Wiggle to the right!
+narrator: Bobo wiggled and jiggled, and this time, he didn't fall down even once.
+bobo (happy) {tada}: I didn't fall! I didn't fall! Oh, wait.
+narrator: Bump!
+bobo (happy): I fell. But I did it on purpose. That was the ending.
+teacher: And now, Tiki the singing superstar!
+tiki {tweet}: La la la la laaaa! Tweet tweet tweet! La la laaaa!
+narrator: No hiccups! Not even one! Tiki sang his song all the way to the end.
+tiki (happy) {sparkle}: Thank you! Thank you! I love you all!
+
+== classroom | teacher 0.85 happy, lulu 0.4 sad | paperStars stars
+teacher: And now, for our very last song. The big finale. Please welcome, Lulu!
+narrator: Lulu walked out onto the stage. The lights were bright. Everyone was looking at her.
+lulu (sad): Oh no. There are so many faces.
+narrator: Lulu opened her mouth to sing. But nothing came out.
+lulu (sad): I can't. I can't do it.
+
+== classroom | lulu 0.3 sad, poko 0.55 happy, bobo 0.7 happy, tiki 0.85 happy y=0.62 | paperStars stars
+narrator: Then, Lulu looked down at the very front row.
+narrator: And there were her friends. Poko, Bobo and Tiki, smiling at her.
+poko: You can do it, Lulu!
+bobo: Not scary face! Not scary face!
+tiki: Remember, Lulu! Big deep breath!
+narrator: Lulu took a big, deep breath in. And a slow breath out.
+narrator: She looked right at her friends. And she pretended she was singing at the park, just for them.
+lulu (brave): Twinkle, twinkle, little star. How I wonder what you are.
+
+== classroom | lulu 0.4 happy, teacher 0.8 happy | paperStars stars sparkles
+lulu (happy): Up above the world so high. Like a diamond in the sky.
+narrator: Lulu's voice wasn't small anymore. It wasn't wobbly anymore.
+narrator: It was big, and clear, and beautiful. It filled the whole room.
+lulu (happy): Twinkle, twinkle, little star. How I wonder what you are.
+narrator: When Lulu finished, the room was very quiet. And then.
+narrator: Everyone jumped up and clapped and cheered!
+teacher (happy) {tada}: Bravo, Lulu! Bravo!
+
+== classroom | lulu 0.3 happy, poko 0.5 happy, bobo 0.65 happy, tiki 0.8 happy y=0.62, mama 0.1 happy | paperStars stars
+poko {boing} [jump]: Lulu, you did it! You were amazing!
+bobo: That was the best song I ever heard. I almost cried. Actually, I did cry a little bit.
+tiki: You were even better than me. And that's very hard to do.
+lulu (happy): I was so scared. But when I saw you all, I felt brave.
+mama: Lulu! I'm so proud of you, my love.
+lulu (happy): Mama, my tummy butterflies were there the whole time. But I sang anyway!
+mama: That's what being brave means, sweetheart.
+
+== sunset | poko 0.2 happy, lulu 0.35 happy, bobo 0.5 happy, tiki 0.65 happy y=0.62 |
+narrator: After the show, the friends walked home under the pink evening sky.
+poko: What a night! My trick worked. Mostly.
+bobo: My dance worked. Mostly.
+tiki: And my hiccups went away. Thanks to the hiccup hero!
+lulu (happy): And I sang in front of everybody! I can't believe it!
+lulu: Do you know what? Maybe next year I'll sing two songs.
+poko: Two songs! Lulu, the superstar!
+tiki: Hey! I'm the superstar!
+lulu (happy): We can both be superstars, Tiki.
+tiki (happy): Deal! Superstar sisters! Well, superstar friends!
+narrator: And so the friends walked home, singing together all the way.
+narrator: Because everyone feels scared sometimes. But with friends beside you, you can be brave.
+tiki {tweet}: Bye, friends! See you next time!

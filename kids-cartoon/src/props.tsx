@@ -1450,5 +1450,42 @@ export const Prop: React.FC<{
       </svg>
     );
   }
+  if (kind === "castle" || kind === "castleBig" || kind === "castleFallen" || kind === "castleSmall") {
+    // A sandcastle on the beach: a little one, a grand one with flags and shells, or a heap after the wave.
+    const big = kind === "castleBig";
+    const small = kind === "castleSmall";
+    const fallen = kind === "castleFallen";
+    const sand = "#F2C879", dark = "#D9A84E";
+    const wave = Math.sin(frame / 8) * 6;
+    return (
+      <svg style={{ position: "absolute", left: 560, top: 1290 }} width={440} height={380} viewBox="0 0 440 380">
+        <ellipse cx={220} cy={352} rx={210} ry={24} fill={dark} opacity={0.5} />
+        {fallen ? (
+          <g>
+            <path d="M40 350 Q120 250 220 280 Q320 240 400 350 Z" fill={sand} />
+            <path d="M150 300 l20 -18 l14 20 Z M260 290 l18 -14 l10 18 Z" fill={dark} />
+            <circle cx={120} cy={330} r={9} fill="#FFFFFF" /><circle cx={320} cy={335} r={8} fill="#FFB4C8" />
+          </g>
+        ) : (
+          <g>
+            <rect x={small ? 160 : 90} y={small ? 270 : 220} width={small ? 120 : 260} height={small ? 80 : 130} fill={sand} stroke={dark} strokeWidth={5} />
+            {(small ? [160, 250] : big ? [70, 175, 280] : [90, 300]).map((x, i) => (
+              <g key={i}>
+                <rect x={x} y={small ? 220 : big ? (i === 1 ? 70 : 140) : 150} width={small ? 30 : 90} height={small ? 130 : big ? (i === 1 ? 280 : 210) : 200} fill={sand} stroke={dark} strokeWidth={5} />
+                {[0, 1, 2].map((k) => (
+                  <rect key={k} x={x + k * (small ? 10 : 30)} y={(small ? 205 : big ? (i === 1 ? 50 : 120) : 130)} width={small ? 8 : 22} height={22} fill={sand} stroke={dark} strokeWidth={4} />
+                ))}
+                {big && <g transform={`translate(${x + 45} ${i === 1 ? 50 : 120})`}><rect x={-3} y={-70} width={6} height={70} fill="#7A4E33" /><path d={`M3 -70 L60 ${-56 + wave} L3 -42 Z`} fill={["#FF5FA2", "#4D7CFE", "#FFD84D"][i]} /></g>}
+              </g>
+            ))}
+            <path d={small ? "M205 350 v-34 a15 15 0 0 1 30 0 v34 Z" : "M190 350 v-60 a30 30 0 0 1 60 0 v60 Z"} fill="#B5813A" />
+            {big && [[110, 300, "#FFFFFF"], [330, 300, "#FFB4C8"], [220, 190, "#FFFFFF"], [150, 250, "#FFB4C8"], [290, 250, "#FFFFFF"]].map(([x, y, c], i) => (
+              <path key={i} d={`M${x} ${y} l12 -14 l12 14 Z`} fill={c as string} />
+            ))}
+          </g>
+        )}
+      </svg>
+    );
+  }
   return null;
 };

@@ -1,0 +1,1254 @@
+{
+ "scenes": [
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was a busy morning at Honey Hill School. And the teacher had some exciting news."
+    },
+    {
+     "who": "teacher",
+     "text": "Good morning, class! I have a big surprise for you."
+    },
+    {
+     "who": "poko",
+     "text": "A surprise? What is it?"
+    },
+    {
+     "who": "bobo",
+     "text": "Is it a snack? Please let it be a snack."
+    },
+    {
+     "who": "teacher",
+     "text": "It's not a snack, Bobo. On Friday, we are going to put on a school show!"
+    },
+    {
+     "who": "tiki",
+     "text": "A show? With lights and music and clapping?",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "teacher",
+     "text": "Yes! All the families will come to watch. And everybody gets to do something special."
+    },
+    {
+     "who": "poko",
+     "text": "I want to do a magic trick!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "I want to do a dance! I have very good dance moves.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And I will sing! Tiki, the singing superstar!"
+    },
+    {
+     "who": "teacher",
+     "text": "Wonderful! And Lulu, what would you like to do?"
+    },
+    {
+     "who": "lulu",
+     "text": "Um. I don't know yet.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Lulu, I hear you have a lovely singing voice. Would you like to sing a song in the show?"
+    },
+    {
+     "who": "lulu",
+     "text": "Me? Sing? In front of everybody?",
+     "mood": "surprised"
+    },
+    {
+     "who": "teacher",
+     "text": "Only if you want to."
+    },
+    {
+     "who": "poko",
+     "text": "Lulu, you sing all the time at the park! You're the best singer I know!"
+    },
+    {
+     "who": "tiki",
+     "text": "Second best. After me."
+    },
+    {
+     "who": "lulu",
+     "text": "Well, okay. I'll try.",
+     "mood": "thinking"
+    },
+    {
+     "who": "teacher",
+     "text": "Wonderful! Lulu will sing the very last song of the show. The big finale!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "The big finale?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu smiled. But inside, her tummy felt like it was full of butterflies."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After school, the friends went to the park to practice."
+    },
+    {
+     "who": "poko",
+     "text": "Okay! Watch my magic trick. I will make this flower disappear!"
+    },
+    {
+     "who": "poko",
+     "text": "Abracadabra!"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko put the flower behind his back."
+    },
+    {
+     "who": "poko",
+     "text": "Ta-da! It's gone!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Poko, I can see it. It's right behind your back."
+    },
+    {
+     "who": "poko",
+     "text": "Oh. I need more practice.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "My turn! Watch my dance! It's called the Wiggle Bear!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo wiggled his arms. He wiggled his legs. He wiggled his tummy."
+    },
+    {
+     "who": "bobo",
+     "text": "Whoa! I wiggled too much!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Ten out of ten for the wiggle. Two out of ten for the landing."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Now, the superstar will sing! Ahem. Ahem."
+    },
+    {
+     "who": "tiki",
+     "text": "La la la la laaaa! Hic!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, are you okay?"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm fine! I just have a little hic! Hic! Hiccup!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "Hiccups! Quick, hold your breath!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki held his breath. His cheeks puffed up, bigger and bigger."
+    },
+    {
+     "who": "tiki",
+     "text": "Hic!"
+    },
+    {
+     "who": "bobo",
+     "text": "Okay, that didn't work. Try standing on one foot!"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm a bird. I always stand on one foot. Hic!"
+    },
+    {
+     "who": "poko",
+     "text": "Don't worry, Tiki. They'll go away soon."
+    },
+    {
+     "who": "tiki",
+     "text": "They better go away before Friday! Hic!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Lulu, it's your turn! Sing us your song!"
+    },
+    {
+     "who": "lulu",
+     "text": "Um. Maybe later.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Come on! You always sing at the park."
+    },
+    {
+     "who": "lulu",
+     "text": "But this is different. Now I keep thinking about all the people watching."
+    },
+    {
+     "who": "bobo",
+     "text": "But we're just your friends. We're not scary. Look at my face. Not scary at all."
+    },
+    {
+     "who": "lulu",
+     "text": "I know. Okay. I'll try."
+    },
+    {
+     "who": "lulu",
+     "text": "Twinkle, twinkle."
+    },
+    {
+     "who": "narrator",
+     "text": "But Lulu's voice came out very small. And very wobbly."
+    },
+    {
+     "who": "lulu",
+     "text": "I can't. My voice won't come out.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "It's okay, Lulu. Hic! At least you don't have hiccups."
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That night, Lulu couldn't sleep. She kept thinking about the show."
+    },
+    {
+     "who": "mama",
+     "text": "Lulu, sweetheart? You're still awake?"
+    },
+    {
+     "who": "lulu",
+     "text": "Mama, I don't want to sing in the show anymore.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Oh? Why not, my love?"
+    },
+    {
+     "who": "lulu",
+     "text": "Because everyone will be looking at me. What if I forget the words? What if my voice goes all wobbly?",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "What if everybody laughs?"
+    },
+    {
+     "who": "mama",
+     "text": "That sounds like a lot of worries. Do you know what those worries are called?"
+    },
+    {
+     "who": "lulu",
+     "text": "What?"
+    },
+    {
+     "who": "mama",
+     "text": "Butterflies. Everyone gets butterflies in their tummy sometimes. Even grown ups."
+    },
+    {
+     "who": "lulu",
+     "text": "Even you, Mama?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Even me. When I was little, I had to read a poem at school. My knees were shaking like jelly."
+    },
+    {
+     "who": "lulu",
+     "text": "What did you do?"
+    },
+    {
+     "who": "mama",
+     "text": "I took a big deep breath. I looked at my best friend in the front row. And I pretended I was just talking to her.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "A big deep breath. And look at a friend.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Being brave doesn't mean you're not scared. Being brave means you try, even when you're scared."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "All week, the class got ready for the big show."
+    },
+    {
+     "who": "narrator",
+     "text": "They painted stars. They made costumes. And they practiced, every single day."
+    },
+    {
+     "who": "teacher",
+     "text": "Poko, how is your magic trick?"
+    },
+    {
+     "who": "poko",
+     "text": "Much better! Now I hide the flower in my hat!",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "Bobo, how is your dance?"
+    },
+    {
+     "who": "bobo",
+     "text": "The Wiggle Bear is ready! I only fall down sometimes now."
+    },
+    {
+     "who": "teacher",
+     "text": "Tiki, how is your song?"
+    },
+    {
+     "who": "tiki",
+     "text": "It's going great! Hic! Except for the hic! Hiccups!"
+    },
+    {
+     "who": "teacher",
+     "text": "Oh dear. And Lulu?"
+    },
+    {
+     "who": "lulu",
+     "text": "I'm practicing my deep breaths.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu breathed in, nice and slow. And breathed out, nice and slow."
+    },
+    {
+     "who": "lulu",
+     "text": "It helps a little bit.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Lulu, I've been thinking. What if we help you?"
+    },
+    {
+     "who": "lulu",
+     "text": "Help me? How?"
+    },
+    {
+     "who": "poko",
+     "text": "On the big night, we'll all sit right at the front. So when you look out, you'll see your friends."
+    },
+    {
+     "who": "bobo",
+     "text": "I'll make my not scary face. Like this."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, that face is a little bit scary."
+    },
+    {
+     "who": "bobo",
+     "text": "What? This is my happy face!"
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you, everyone. That really helps.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And if your voice goes wobbly, I'll sing with you. Hic! Maybe."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy",
+     "action": "walk",
+     "toX": 0.25
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way home, Tiki still had the hiccups."
+    },
+    {
+     "who": "tiki",
+     "text": "Hic! It's been three days! I'm going to hiccup in the show! Hic!"
+    },
+    {
+     "who": "bobo",
+     "text": "I know a trick. My grandpa says, drink water upside down."
+    },
+    {
+     "who": "tiki",
+     "text": "I'm a bird. If I go upside down, I just fly upside down. Hic!"
+    },
+    {
+     "who": "poko",
+     "text": "Maybe you should try a surprise. A big surprise scares hiccups away."
+    },
+    {
+     "who": "lulu",
+     "text": "A surprise? Hmm.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu tiptoed up behind Tiki very quietly."
+    },
+    {
+     "who": "lulu",
+     "text": "Boo!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Aaaah!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flapped and flapped. And then, everyone waited."
+    },
+    {
+     "who": "tiki",
+     "text": "They're gone! My hiccups are gone! Lulu, you're a hiccup hero!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "I didn't know I could be so loud!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "See, Lulu? You do have a big voice inside you!"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Finally, it was Friday. The night of the big show."
+    },
+    {
+     "who": "narrator",
+     "text": "The classroom was full of families. Mamas, papas, grandmas and grandpas."
+    },
+    {
+     "who": "teacher",
+     "text": "Welcome, everyone, to the Honey Hill School Show!"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody clapped. Clap clap clap!"
+    },
+    {
+     "who": "poko",
+     "text": "Wow. There are so many people.",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "I see my grandpa! Hi Grandpa!"
+    },
+    {
+     "who": "lulu",
+     "text": "Poko, my tummy butterflies are back. And they brought their friends.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Remember what your mama said? Big deep breath."
+    },
+    {
+     "who": "lulu",
+     "text": "Big deep breath. Okay."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "First, please welcome Poko the Magnificent, with his magic trick!"
+    },
+    {
+     "who": "poko",
+     "text": "Ladies and gentlemen! I will make this flower disappear!",
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "text": "Abracadabra!"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko put the flower into his hat. He waved his paw. And he showed everybody the hat. It was empty!"
+    },
+    {
+     "who": "poko",
+     "text": "Ta-da!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody clapped and cheered. And then, a flower fell out of Poko's sleeve."
+    },
+    {
+     "who": "poko",
+     "text": "Oops. That's the bonus flower!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The families laughed, and clapped even louder."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Next, Bobo, with the Wiggle Bear dance!"
+    },
+    {
+     "who": "bobo",
+     "text": "Wiggle, wiggle, wiggle! Wiggle to the left! Wiggle to the right!",
+     "mood": "happy",
+     "action": "dance"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo wiggled and jiggled, and this time, he didn't fall down even once."
+    },
+    {
+     "who": "bobo",
+     "text": "I didn't fall! I didn't fall! Oh, wait.",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "narrator",
+     "text": "Bump!"
+    },
+    {
+     "who": "bobo",
+     "text": "I fell. But I did it on purpose. That was the ending.",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "And now, Tiki the singing superstar!"
+    },
+    {
+     "who": "tiki",
+     "text": "La la la la laaaa! Tweet tweet tweet! La la laaaa!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "narrator",
+     "text": "No hiccups! Not even one! Tiki sang his song all the way to the end."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you! Thank you! I love you all!",
+     "mood": "happy",
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "And now, for our very last song. The big finale. Please welcome, Lulu!"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu walked out onto the stage. The lights were bright. Everyone was looking at her."
+    },
+    {
+     "who": "lulu",
+     "text": "Oh no. There are so many faces.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu opened her mouth to sing. But nothing came out."
+    },
+    {
+     "who": "lulu",
+     "text": "I can't. I can't do it.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then, Lulu looked down at the very front row."
+    },
+    {
+     "who": "narrator",
+     "text": "And there were her friends. Poko, Bobo and Tiki, smiling at her."
+    },
+    {
+     "who": "poko",
+     "text": "You can do it, Lulu!"
+    },
+    {
+     "who": "bobo",
+     "text": "Not scary face! Not scary face!"
+    },
+    {
+     "who": "tiki",
+     "text": "Remember, Lulu! Big deep breath!"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu took a big, deep breath in. And a slow breath out."
+    },
+    {
+     "who": "narrator",
+     "text": "She looked right at her friends. And she pretended she was singing at the park, just for them."
+    },
+    {
+     "who": "lulu",
+     "text": "Twinkle, twinkle, little star. How I wonder what you are.",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Up above the world so high. Like a diamond in the sky.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu's voice wasn't small anymore. It wasn't wobbly anymore."
+    },
+    {
+     "who": "narrator",
+     "text": "It was big, and clear, and beautiful. It filled the whole room."
+    },
+    {
+     "who": "lulu",
+     "text": "Twinkle, twinkle, little star. How I wonder what you are.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "When Lulu finished, the room was very quiet. And then."
+    },
+    {
+     "who": "narrator",
+     "text": "Everyone jumped up and clapped and cheered!"
+    },
+    {
+     "who": "teacher",
+     "text": "Bravo, Lulu! Bravo!",
+     "mood": "happy",
+     "sfx": "tada"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.1,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "paperStars",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Lulu, you did it! You were amazing!",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "bobo",
+     "text": "That was the best song I ever heard. I almost cried. Actually, I did cry a little bit."
+    },
+    {
+     "who": "tiki",
+     "text": "You were even better than me. And that's very hard to do."
+    },
+    {
+     "who": "lulu",
+     "text": "I was so scared. But when I saw you all, I felt brave.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Lulu! I'm so proud of you, my love."
+    },
+    {
+     "who": "lulu",
+     "text": "Mama, my tummy butterflies were there the whole time. But I sang anyway!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "That's what being brave means, sweetheart."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After the show, the friends walked home under the pink evening sky."
+    },
+    {
+     "who": "poko",
+     "text": "What a night! My trick worked. Mostly."
+    },
+    {
+     "who": "bobo",
+     "text": "My dance worked. Mostly."
+    },
+    {
+     "who": "tiki",
+     "text": "And my hiccups went away. Thanks to the hiccup hero!"
+    },
+    {
+     "who": "lulu",
+     "text": "And I sang in front of everybody! I can't believe it!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Do you know what? Maybe next year I'll sing two songs."
+    },
+    {
+     "who": "poko",
+     "text": "Two songs! Lulu, the superstar!"
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! I'm the superstar!"
+    },
+    {
+     "who": "lulu",
+     "text": "We can both be superstars, Tiki.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Deal! Superstar sisters! Well, superstar friends!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And so the friends walked home, singing together all the way."
+    },
+    {
+     "who": "narrator",
+     "text": "Because everyone feels scared sometimes. But with friends beside you, you can be brave."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e03",
+ "title": "Lulu and the Big School Show",
+ "lesson": "Feeling scared is okay. With friends beside you, you can be brave.",
+ "cold": {
+  "scene": 12,
+  "from": 1,
+  "to": 4,
+  "teaser": "Will Lulu be brave enough to sing? Let's find out!"
+ }
+}
