@@ -1,0 +1,1216 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was Saturday morning in Honey Hill. And today was a very special day."
+    },
+    {
+     "who": "poko",
+     "text": "Today is the big Honey Hill picnic! The best day of the whole year!"
+    },
+    {
+     "who": "tiki",
+     "text": "There will be games! And races! And a giant kite!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "bobo",
+     "text": "And food! Mountains of food! Hills of food! Food as far as the eye can see!"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, did you bring the blanket?"
+    },
+    {
+     "who": "bobo",
+     "text": "I brought three blankets. One to sit on. And two to put snacks on."
+    },
+    {
+     "who": "tiki",
+     "text": "That's a lot of blankets for snacks."
+    },
+    {
+     "who": "bobo",
+     "text": "It's a lot of snacks for blankets.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But then, something happened. The sky started to turn grey."
+    },
+    {
+     "who": "tiki",
+     "text": "Um, Poko? Where did the sun go?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "It's hiding behind those big clouds.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe it's shy. Come out, sun! We have snacks!"
+    },
+    {
+     "who": "narrator",
+     "text": "Plip. A raindrop fell on Poko's nose."
+    },
+    {
+     "who": "poko",
+     "text": "Was that a raindrop?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Plip, plop. Plip, plop, plip."
+    },
+    {
+     "who": "tiki",
+     "text": "It's raining! It's really raining!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy",
+     "toX": 0.75,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "rain"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Everyone! Quick! Come inside before you get soaked!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends grabbed the blankets and the picnic basket and ran all the way to Poko's house."
+    },
+    {
+     "who": "bobo",
+     "text": "Save the snacks! Save the snacks!",
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "sad",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Inside, the friends looked out of the window. The rain was coming down harder and harder."
+    },
+    {
+     "who": "poko",
+     "text": "The picnic is ruined.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "No games. No races. No giant kite.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "No eating snacks on the grass. Now I have to eat snacks on the floor.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "I'm sorry, little ones. The picnic has to wait for a sunny day."
+    },
+    {
+     "who": "poko",
+     "text": "But we waited all week for today.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "I know. It's hard when plans change."
+    },
+    {
+     "who": "narrator",
+     "text": "Just then, there was a knock at the door. Knock, knock, knock."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "sad",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.95,
+     "mood": "sad",
+     "toX": 0.75,
+     "action": "walk"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "sad",
+     "toX": 0.9,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Hello! Can we come in? We're a little bit wet."
+    },
+    {
+     "who": "kai",
+     "text": "A lot wet. I'm as wet as a fish."
+    },
+    {
+     "who": "poko",
+     "text": "Lulu! Kai! Come in!"
+    },
+    {
+     "who": "kai",
+     "text": "I was going to win every race at the picnic today. Now there are no races.",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "And I made a special flower crown to wear. Now it's all soggy.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "The five friends sat on the floor, looking very glum."
+    },
+    {
+     "who": "tiki",
+     "text": "Well, this is the most boring day ever."
+    },
+    {
+     "who": "bobo",
+     "text": "The most boring day in the history of boring days."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "You know, when I was little, rainy days were some of my favorite days."
+    },
+    {
+     "who": "poko",
+     "text": "Really? Why?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Because on rainy days, we made up our own fun. Inside."
+    },
+    {
+     "who": "lulu",
+     "text": "Our own fun? Like what?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, I don't know. That's up to you. Use your imaginations!"
+    },
+    {
+     "who": "narrator",
+     "text": "And Mama winked, and went into the kitchen."
+    },
+    {
+     "who": "poko",
+     "text": "Our own fun. Hmm.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "I know! Let's build a fort!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "A fort? A real fort?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! A blanket fort! And we have lots of blankets!"
+    },
+    {
+     "who": "bobo",
+     "text": "My snack blankets! They finally have a job!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the friends got to work. They pulled cushions off the sofa. They dragged chairs across the room."
+    },
+    {
+     "who": "kai",
+     "text": "I'll get the chairs! Zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "lulu",
+     "text": "I'll hold this blanket up. Poko, can you hold the other side?"
+    },
+    {
+     "who": "poko",
+     "text": "Got it!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll sit inside and test it."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, you're supposed to help build it."
+    },
+    {
+     "who": "bobo",
+     "text": "I am helping. I'm testing if it's comfy. It is very comfy. Test complete."
+    },
+    {
+     "who": "narrator",
+     "text": "The friends put the blankets over the chairs, and the cushions on the floor."
+    },
+    {
+     "who": "lulu",
+     "text": "We need a door! And a window!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And a flag on top!"
+    },
+    {
+     "who": "tiki",
+     "text": "And a secret password!"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And soon, there was a magnificent blanket fort right in the middle of the room."
+    },
+    {
+     "who": "poko",
+     "text": "We did it! It's the best fort ever!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "What should we call it?"
+    },
+    {
+     "who": "kai",
+     "text": "Fort Zoom!"
+    },
+    {
+     "who": "bobo",
+     "text": "Fort Snack!"
+    },
+    {
+     "who": "tiki",
+     "text": "Fort Tiki the Magnificent!"
+    },
+    {
+     "who": "lulu",
+     "text": "What about Fort Friendship? Because we all built it together.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Fort Friendship! I love it!"
+    },
+    {
+     "who": "tiki",
+     "text": "Okay. But the secret password is Tiki the Magnificent."
+    },
+    {
+     "who": "lulu",
+     "text": "Fine. Password accepted."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Inside Fort Friendship, the friends told stories and played games."
+    },
+    {
+     "who": "kai",
+     "text": "Let's play I Spy! I spy, with my little eye, something that is blue."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko!"
+    },
+    {
+     "who": "kai",
+     "text": "Yes! How did you guess?"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko is the only blue thing in here. He's very blue."
+    },
+    {
+     "who": "poko",
+     "text": "My turn! I spy with my little eye, something that is hungry."
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo!"
+    },
+    {
+     "who": "bobo",
+     "text": "How did you know?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, your tummy is rumbling so loud, it sounds like thunder."
+    },
+    {
+     "who": "bobo",
+     "text": "That's not my tummy. That's real thunder."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "lightning",
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Boom! A big flash of lightning lit up the window. And a loud clap of thunder shook the house."
+    },
+    {
+     "who": "tiki",
+     "text": "Aaaah! What was that?",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "poko",
+     "text": "It's just thunder, Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "I don't like thunder. It's too loud. It makes my feathers stand up.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Poor Tiki was shaking from his beak to his tail."
+    },
+    {
+     "who": "lulu",
+     "text": "It's okay, Tiki. Thunder is just a big noise. It can't hurt you in here."
+    },
+    {
+     "who": "kai",
+     "text": "Want to know a trick? After the flash, count. One, two, three. The bigger the number, the farther away the storm is."
+    },
+    {
+     "who": "tiki",
+     "text": "Really?",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Flash! Everyone counted together."
+    },
+    {
+     "who": "poko",
+     "text": "One. Two. Three. Four. Five."
+    },
+    {
+     "who": "narrator",
+     "text": "Rumble."
+    },
+    {
+     "who": "kai",
+     "text": "Five! That's farther than before. The storm is going away!"
+    },
+    {
+     "who": "tiki",
+     "text": "That's a good trick, Kai. I feel a little bit better.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And if you're still scared, you can sit next to me. I'm very soft. Like a big pillow."
+    },
+    {
+     "who": "tiki",
+     "text": "Thanks, Bobo. You're the best pillow friend.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then, a delicious smell floated out of the kitchen."
+    },
+    {
+     "who": "bobo",
+     "text": "Wait. Do you smell that?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "It smells like, pancakes!"
+    },
+    {
+     "who": "mama",
+     "text": "Who wants to help me make rainy day pancakes?"
+    },
+    {
+     "who": "bobo",
+     "text": "Me! Me! Me! I've been waiting my whole life for this!",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "text": "Okay! Everybody gets a job. Lulu, you can stir the batter."
+    },
+    {
+     "who": "lulu",
+     "text": "Stir, stir, stir!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Poko, you can add the blueberries."
+    },
+    {
+     "who": "poko",
+     "text": "One blueberry. Two blueberries. Lots of blueberries!"
+    },
+    {
+     "who": "mama",
+     "text": "And Bobo, you can be the taste tester."
+    },
+    {
+     "who": "bobo",
+     "text": "This is the best job in the whole world.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.05,
+     "mood": "happy",
+     "toX": 0.15,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Can I flip a pancake? I'm really fast at flipping!"
+    },
+    {
+     "who": "mama",
+     "text": "Let's try it together. Ready? One, two, three, flip!"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai flipped the pancake. It went up, and up, and up."
+    },
+    {
+     "who": "kai",
+     "text": "Uh oh. Where did it go?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody looked up. The pancake was stuck on the ceiling!"
+    },
+    {
+     "who": "lulu",
+     "text": "It's on the ceiling!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "And then, plop! It fell down. Right on top of Bobo's head."
+    },
+    {
+     "who": "bobo",
+     "text": "Hey! Who put a hat on me?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, that's a pancake!"
+    },
+    {
+     "who": "bobo",
+     "text": "A pancake hat! This is the greatest day of my life!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed so hard, their tummies hurt."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends carried their pancakes back to Fort Friendship."
+    },
+    {
+     "who": "lulu",
+     "text": "This is the best indoor picnic ever!"
+    },
+    {
+     "who": "kai",
+     "text": "An indoor picnic! We still got to have our picnic after all!"
+    },
+    {
+     "who": "poko",
+     "text": "Just inside, instead of outside."
+    },
+    {
+     "who": "bobo",
+     "text": "And with pancakes, instead of sandwiches. Which is even better."
+    },
+    {
+     "who": "tiki",
+     "text": "And with a fort, instead of a tree."
+    },
+    {
+     "who": "lulu",
+     "text": "You know, this morning I thought today was ruined.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Me too. But we made our own fun."
+    },
+    {
+     "who": "kai",
+     "text": "Mama was right. Rainy days can be good days."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then, something changed. The room got brighter. And brighter."
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! Listen! The rain stopped!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Look out of the window!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends ran to the window. The grey clouds were going away. And the sun was peeking out."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy",
+     "action": "walk",
+     "toX": 0.25
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "rainbow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends ran outside. The grass was sparkly and wet. And up in the sky."
+    },
+    {
+     "who": "lulu",
+     "text": "A rainbow! A giant rainbow!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "kai",
+     "text": "Red, orange, yellow, green, blue, and purple!"
+    },
+    {
+     "who": "tiki",
+     "text": "It's like the sky is saying sorry for the rain."
+    },
+    {
+     "who": "poko",
+     "text": "It's so beautiful!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "You know what goes great with a rainbow?"
+    },
+    {
+     "who": "lulu",
+     "text": "Snacks?"
+    },
+    {
+     "who": "bobo",
+     "text": "You know me so well.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Now can we have races?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! And fly the kite! Let's go!"
+    },
+    {
+     "who": "tiki",
+     "text": "Last one to the big tree is a soggy pancake!"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends played until the sun went down. They had races. They flew the kite. And they splashed in all the puddles."
+    },
+    {
+     "who": "mama",
+     "text": "Did you have a good day, little ones?"
+    },
+    {
+     "who": "poko",
+     "text": "The best day ever, Mama! Even with the rain!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Especially with the rain. Because we built Fort Friendship."
+    },
+    {
+     "who": "kai",
+     "text": "And I learned the thunder counting trick works!"
+    },
+    {
+     "who": "tiki",
+     "text": "And I wasn't scared of the thunder anymore. Well, only a little bit."
+    },
+    {
+     "who": "bobo",
+     "text": "And I wore a pancake as a hat."
+    },
+    {
+     "who": "mama",
+     "text": "That sounds like a wonderful day.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And so the friends learned that when plans change, you can still find a way to have fun."
+    },
+    {
+     "who": "narrator",
+     "text": "Especially when you're with your friends."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e04",
+ "title": "The Rainy Day Surprise",
+ "lesson": "When plans change, we can still find a way to have fun together.",
+ "cold": {
+  "scene": 9,
+  "from": 0,
+  "to": 3,
+  "teaser": "Can the friends help Tiki in the big storm? Let's find out!"
+ }
+}

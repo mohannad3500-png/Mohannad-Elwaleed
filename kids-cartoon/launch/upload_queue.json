@@ -4807,7 +4807,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_habits_2a.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix_habits_2.png",
    "build": "python3 scripts/build_mix.py habits_2a",
-   "publishAt": "2026-12-14",
+   "publishAt": "2026-12-31",
    "publishTime": "17:00"
   },
   {
@@ -5018,6 +5018,19 @@
    "publishAt": "2026-12-11",
    "publishTime": "17:00",
    "build": "bash scripts/make_series.sh s01e03"
+  },
+  {
+   "label": "s01e04",
+   "postId": null,
+   "createDraft": true,
+   "done": false,
+   "musicSwapped": true,
+   "series": true,
+   "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/s01e04.mp4",
+   "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_s01e04.png",
+   "publishAt": "2026-12-14",
+   "publishTime": "17:00",
+   "build": "bash scripts/make_series.sh s01e04"
   }
  ]
 }

@@ -1,0 +1,185 @@
+id: s01e04
+title: The Rainy Day Surprise
+lesson: When plans change, we can still find a way to have fun together.
+cold: 9 0-3 | Can the friends help Tiki in the big storm? Let's find out!
+
+== park | poko 0.2 happy, tiki 0.4 happy y=0.62, bobo 0.6 happy | picnic
+narrator: It was Saturday morning in Honey Hill. And today was a very special day.
+poko: Today is the big Honey Hill picnic! The best day of the whole year!
+tiki {tweet}: There will be games! And races! And a giant kite!
+bobo: And food! Mountains of food! Hills of food! Food as far as the eye can see!
+poko: Bobo, did you bring the blanket?
+bobo: I brought three blankets. One to sit on. And two to put snacks on.
+tiki: That's a lot of blankets for snacks.
+bobo (happy): It's a lot of snacks for blankets.
+
+== park | poko 0.2 thinking, tiki 0.4 thinking y=0.62, bobo 0.6 thinking | clouds
+narrator: But then, something happened. The sky started to turn grey.
+tiki (thinking): Um, Poko? Where did the sun go?
+poko (thinking): It's hiding behind those big clouds.
+bobo: Maybe it's shy. Come out, sun! We have snacks!
+narrator: Plip. A raindrop fell on Poko's nose.
+poko (surprised): Was that a raindrop?
+narrator: Plip, plop. Plip, plop, plip.
+tiki (surprised): It's raining! It's really raining!
+
+== park | poko 0.2 surprised, tiki 0.4 surprised y=0.62, bobo 0.6 surprised, mama 0.85 happy 0.75 walk | rain
+mama: Everyone! Quick! Come inside before you get soaked!
+narrator: The friends grabbed the blankets and the picnic basket and ran all the way to Poko's house.
+bobo {whoosh}: Save the snacks! Save the snacks!
+
+== home | poko 0.2 sad, tiki 0.4 sad y=0.62, bobo 0.6 sad, mama 0.85 happy | windowRain
+narrator: Inside, the friends looked out of the window. The rain was coming down harder and harder.
+poko (sad): The picnic is ruined.
+tiki (sad): No games. No races. No giant kite.
+bobo (sad): No eating snacks on the grass. Now I have to eat snacks on the floor.
+mama: I'm sorry, little ones. The picnic has to wait for a sunny day.
+poko (sad): But we waited all week for today.
+mama: I know. It's hard when plans change.
+narrator: Just then, there was a knock at the door. Knock, knock, knock.
+
+== home | poko 0.25 sad, tiki 0.4 sad y=0.62, bobo 0.55 sad, lulu 0.95 sad 0.75 walk, kai 0.85 sad 0.9 walk | windowRain
+lulu: Hello! Can we come in? We're a little bit wet.
+kai: A lot wet. I'm as wet as a fish.
+poko: Lulu! Kai! Come in!
+kai (sad): I was going to win every race at the picnic today. Now there are no races.
+lulu (sad): And I made a special flower crown to wear. Now it's all soggy.
+narrator: The five friends sat on the floor, looking very glum.
+tiki: Well, this is the most boring day ever.
+bobo: The most boring day in the history of boring days.
+
+== home | poko 0.2 thinking, tiki 0.35 thinking y=0.62, bobo 0.5 sad, lulu 0.65 sad, kai 0.8 sad, mama 0.95 happy | windowRain
+mama: You know, when I was little, rainy days were some of my favorite days.
+poko (surprised): Really? Why?
+mama: Because on rainy days, we made up our own fun. Inside.
+lulu (thinking): Our own fun? Like what?
+mama: Oh, I don't know. That's up to you. Use your imaginations!
+narrator: And Mama winked, and went into the kitchen.
+poko (thinking): Our own fun. Hmm.
+poko (happy): I know! Let's build a fort!
+tiki: A fort? A real fort?
+poko: Yes! A blanket fort! And we have lots of blankets!
+bobo (happy): My snack blankets! They finally have a job!
+
+== home | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy | toys
+narrator: So the friends got to work. They pulled cushions off the sofa. They dragged chairs across the room.
+kai {whoosh}: I'll get the chairs! Zoom!
+lulu: I'll hold this blanket up. Poko, can you hold the other side?
+poko: Got it!
+bobo: I'll sit inside and test it.
+tiki: Bobo, you're supposed to help build it.
+bobo: I am helping. I'm testing if it's comfy. It is very comfy. Test complete.
+narrator: The friends put the blankets over the chairs, and the cushions on the floor.
+lulu (happy): We need a door! And a window!
+kai: And a flag on top!
+tiki: And a secret password!
+
+== home | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy | toys sparkles
+narrator: And soon, there was a magnificent blanket fort right in the middle of the room.
+poko (happy): We did it! It's the best fort ever!
+lulu: What should we call it?
+kai: Fort Zoom!
+bobo: Fort Snack!
+tiki: Fort Tiki the Magnificent!
+lulu (thinking): What about Fort Friendship? Because we all built it together.
+poko: Fort Friendship! I love it!
+tiki: Okay. But the secret password is Tiki the Magnificent.
+lulu: Fine. Password accepted.
+
+== home | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy | toys
+narrator: Inside Fort Friendship, the friends told stories and played games.
+kai: Let's play I Spy! I spy, with my little eye, something that is blue.
+tiki: Poko!
+kai: Yes! How did you guess?
+tiki: Poko is the only blue thing in here. He's very blue.
+poko: My turn! I spy with my little eye, something that is hungry.
+lulu: Bobo!
+bobo (surprised): How did you know?
+poko: Bobo, your tummy is rumbling so loud, it sounds like thunder.
+bobo: That's not my tummy. That's real thunder.
+
+== home | poko 0.2 surprised, tiki 0.35 surprised y=0.62, bobo 0.5 surprised, lulu 0.65 surprised, kai 0.8 surprised | lightning windowRain
+narrator: Boom! A big flash of lightning lit up the window. And a loud clap of thunder shook the house.
+tiki (surprised) {boing} [jump]: Aaaah! What was that?
+poko: It's just thunder, Tiki.
+tiki (sad): I don't like thunder. It's too loud. It makes my feathers stand up.
+narrator: Poor Tiki was shaking from his beak to his tail.
+lulu: It's okay, Tiki. Thunder is just a big noise. It can't hurt you in here.
+kai: Want to know a trick? After the flash, count. One, two, three. The bigger the number, the farther away the storm is.
+tiki (thinking): Really?
+narrator: Flash! Everyone counted together.
+poko: One. Two. Three. Four. Five.
+narrator: Rumble.
+kai: Five! That's farther than before. The storm is going away!
+tiki (happy): That's a good trick, Kai. I feel a little bit better.
+bobo: And if you're still scared, you can sit next to me. I'm very soft. Like a big pillow.
+tiki (happy): Thanks, Bobo. You're the best pillow friend.
+
+== kitchen | mama 0.75 happy, poko 0.2 happy, bobo 0.35 happy, lulu 0.5 happy | breakfast
+narrator: Then, a delicious smell floated out of the kitchen.
+bobo (surprised): Wait. Do you smell that?
+poko: It smells like, pancakes!
+mama: Who wants to help me make rainy day pancakes?
+bobo {boing} [jump]: Me! Me! Me! I've been waiting my whole life for this!
+mama: Okay! Everybody gets a job. Lulu, you can stir the batter.
+lulu (happy): Stir, stir, stir!
+mama: Poko, you can add the blueberries.
+poko: One blueberry. Two blueberries. Lots of blueberries!
+mama: And Bobo, you can be the taste tester.
+bobo (happy): This is the best job in the whole world.
+
+== kitchen | mama 0.75 happy, poko 0.2 happy, bobo 0.35 happy, lulu 0.5 happy, kai 0.05 happy 0.15 walk | breakfast
+kai: Can I flip a pancake? I'm really fast at flipping!
+mama: Let's try it together. Ready? One, two, three, flip!
+narrator: Kai flipped the pancake. It went up, and up, and up.
+kai (surprised): Uh oh. Where did it go?
+narrator: Everybody looked up. The pancake was stuck on the ceiling!
+lulu (surprised): It's on the ceiling!
+narrator: And then, plop! It fell down. Right on top of Bobo's head.
+bobo (surprised): Hey! Who put a hat on me?
+poko: Bobo, that's a pancake!
+bobo (happy): A pancake hat! This is the greatest day of my life!
+narrator: Everybody laughed so hard, their tummies hurt.
+
+== home | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy | breakfast
+narrator: The friends carried their pancakes back to Fort Friendship.
+lulu: This is the best indoor picnic ever!
+kai: An indoor picnic! We still got to have our picnic after all!
+poko: Just inside, instead of outside.
+bobo: And with pancakes, instead of sandwiches. Which is even better.
+tiki: And with a fort, instead of a tree.
+lulu (happy): You know, this morning I thought today was ruined.
+poko: Me too. But we made our own fun.
+kai: Mama was right. Rainy days can be good days.
+
+== home | poko 0.2 surprised, tiki 0.35 surprised y=0.62, bobo 0.5 surprised, lulu 0.65 surprised, kai 0.8 surprised | windowRain
+narrator: Then, something changed. The room got brighter. And brighter.
+tiki (surprised): Hey! Listen! The rain stopped!
+poko: Look out of the window!
+narrator: The friends ran to the window. The grey clouds were going away. And the sun was peeking out.
+
+== park | poko 0.2 happy walk 0.25, tiki 0.4 happy y=0.6, bobo 0.55 happy, lulu 0.7 happy, kai 0.85 happy | rainbow
+narrator: The friends ran outside. The grass was sparkly and wet. And up in the sky.
+lulu (surprised) {sparkle}: A rainbow! A giant rainbow!
+kai: Red, orange, yellow, green, blue, and purple!
+tiki: It's like the sky is saying sorry for the rain.
+poko (happy): It's so beautiful!
+bobo: You know what goes great with a rainbow?
+lulu: Snacks?
+bobo (happy): You know me so well.
+kai: Now can we have races?
+poko: Yes! And fly the kite! Let's go!
+tiki: Last one to the big tree is a soggy pancake!
+
+== sunset | poko 0.2 happy, tiki 0.4 happy y=0.6, bobo 0.55 happy, lulu 0.7 happy, kai 0.85 happy, mama 0.95 happy |
+narrator: The friends played until the sun went down. They had races. They flew the kite. And they splashed in all the puddles.
+mama: Did you have a good day, little ones?
+poko (happy): The best day ever, Mama! Even with the rain!
+lulu: Especially with the rain. Because we built Fort Friendship.
+kai: And I learned the thunder counting trick works!
+tiki: And I wasn't scared of the thunder anymore. Well, only a little bit.
+bobo: And I wore a pancake as a hat.
+mama (happy): That sounds like a wonderful day.
+narrator: And so the friends learned that when plans change, you can still find a way to have fun.
+narrator: Especially when you're with your friends.
+tiki {tweet}: Bye, friends! See you next time!
