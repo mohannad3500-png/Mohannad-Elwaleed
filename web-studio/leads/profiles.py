@@ -285,3 +285,16 @@ DENTAL = {
         'footer_note': {'en': 'demo. General information only; not a substitute for seeing a dentist.', 'ar': 'نموذج. معلومات عامة فقط، ولا تغني عن مراجعة طبيب الأسنان.', 'ms': 'demo. Maklumat am sahaja; bukan pengganti berjumpa doktor gigi.'},
     },
 }
+
+
+# Satay places: lead the menu with satay instead of the generic Malay dishes.
+SATAY_ITEMS = [
+    {"id": "satetulang", "c": "grill", "price": 15, "name": {"en": "Sate tulang (10 sticks)", "ar": "ساتيه العظم (١٠ أسياخ)", "ms": "Sate tulang (10 cucuk)"},
+     "desc": {"en": "Charcoal-grilled beef on the bone, with peanut sauce.", "ar": "لحم بقري على العظم مشوي على الفحم مع صلصة الفول السوداني.", "ms": "Daging bertulang dibakar atas arang, dengan kuah kacang."}, "tags": ["sig"]},
+    {"id": "sateayam", "c": "grill", "price": 9, "name": {"en": "Sate ayam (10 sticks)", "ar": "ساتيه الدجاج (١٠ أسياخ)", "ms": "Sate ayam (10 cucuk)"},
+     "desc": {"en": "Marinated chicken skewers, grilled over charcoal.", "ar": "أسياخ دجاج متبّلة مشوية على الفحم.", "ms": "Cucuk ayam perap, dibakar atas arang."}, "tags": ["hot"]},
+    {"id": "satedaging", "c": "grill", "price": 11, "name": {"en": "Sate daging (10 sticks)", "ar": "ساتيه اللحم (١٠ أسياخ)", "ms": "Sate daging (10 cucuk)"},
+     "desc": {"en": "Tender beef skewers with cucumber and onion.", "ar": "أسياخ لحم طرية مع الخيار والبصل.", "ms": "Cucuk daging lembut dengan timun dan bawang."}, "tags": []},
+    {"id": "nasiimpit", "c": "main", "price": 3, "name": {"en": "Nasi impit", "ar": "أرز مضغوط (نسي إمبيت)", "ms": "Nasi impit"},
+     "desc": {"en": "Pressed rice cubes, perfect with satay and peanut sauce.", "ar": "مكعبات أرز مضغوط، مثالية مع الساتيه والصلصة.", "ms": "Nasi himpit, sesuai dengan sate dan kuah kacang."}, "tags": []},
+]
