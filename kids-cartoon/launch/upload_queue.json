@@ -1,5 +1,5 @@
 {
- "about": "LONG VIDEOS ONLY (user request, Dec 6 2026). One long video every day at 17:00 Malaysia time, 3 uploads a day max (vidIQ free plan). Compilations = 14-story volumes under 15 minutes (channel not verified). New series episodes (11-12 min, 16:9, dialogue) go out Mon/Wed/Fri once ready, replacing that day's compilation (move the compilation to the end). Items with hold=true are old short-form items: skip them.",
+ "about": "LONG VIDEOS ONLY, TWO A DAY (user requests, Dec 6 2026). Slots: 10:00 and 17:00 Malaysia time. 10:00 = compilation_N (8-min 16:9 10-story compilations; compilation_1..20 already have vidIQ drafts: update publishAt, fix text 'every week'->'two new cartoons every day', publish; 21-30 need new drafts from new_drafts.json). 17:00 = themed 14-story mixes (build with the item's build command if the mp4 is missing), and new series episodes (11-12 min, 16:9, dialogue) on Mon/Wed/Fri once ready, replacing that day's mix (move the mix to the end). Max 3 uploads a day (vidIQ free plan, resets 08:00Z); each daily run uploads the next 3 items in date order so we stay ahead. Channel unverified: every video must be under 15 min. Items with hold=true are old short-form items: skip them.",
  "items": [
   {
    "label": "ep05",
@@ -40,7 +40,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep08.mp4",
    "musicSwapped": true,
    "publishTime": "17:25",
-   "title": "Poko Meets a STRANGER at the Park! 😟 | Safety Story for Kids",
+   "title": "Poko Meets a STRANGER at the Park! \ud83d\ude1f | Safety Story for Kids",
    "titleSet": true
   },
   {
@@ -52,7 +52,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep09.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Gets DIZZY on a Hot Day! 🥵 | Drink Water for Kids",
+   "title": "Poko Gets DIZZY on a Hot Day! \ud83e\udd75 | Drink Water for Kids",
    "titleSet": true
   },
   {
@@ -64,7 +64,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep10.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Feels SO ANGRY! 😠 | Calm Down Story for Kids",
+   "title": "Poko Feels SO ANGRY! \ud83d\ude20 | Calm Down Story for Kids",
    "titleSet": true
   },
   {
@@ -76,7 +76,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep11.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Runs Into the SEA Alone! 🌊 | Story for Kids",
+   "title": "Poko Runs Into the SEA Alone! \ud83c\udf0a | Story for Kids",
    "titleSet": true
   },
   {
@@ -88,7 +88,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep12.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Is SCARED of the Doctor! 😟 | Brave Check-Up Story for Kids",
+   "title": "Poko Is SCARED of the Doctor! \ud83d\ude1f | Brave Check-Up Story for Kids",
    "titleSet": true
   },
   {
@@ -114,7 +114,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep13.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Forgets His MAGIC WORDS! 😳 | Manners for Kids",
+   "title": "Poko Forgets His MAGIC WORDS! \ud83d\ude33 | Manners for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -138,7 +138,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep14.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Is SCARED of the DARK! 😨 | Bedtime Story for Kids",
+   "title": "Poko Is SCARED of the DARK! \ud83d\ude28 | Bedtime Story for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -151,7 +151,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep15.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko's Room Is SO MESSY! 😩 | Clean Up Story for Kids",
+   "title": "Poko's Room Is SO MESSY! \ud83d\ude29 | Clean Up Story for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -164,7 +164,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep16.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko HATES Vegetables! 🤢 | Healthy Food Story for Kids",
+   "title": "Poko HATES Vegetables! \ud83e\udd22 | Healthy Food Story for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -190,7 +190,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep17.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko BROKE Mama's Vase! 😱 | Honesty Story for Kids",
+   "title": "Poko BROKE Mama's Vase! \ud83d\ude31 | Honesty Story for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -203,7 +203,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep18.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko and the SCARY Thunderstorm! ⛈️ | Kids Cartoon",
+   "title": "Poko and the SCARY Thunderstorm! \u26c8\ufe0f | Kids Cartoon",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -216,7 +216,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep19.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko SCARES the Kitten! 🐱 | Meet a Kitten for Kids",
+   "title": "Poko SCARES the Kitten! \ud83d\udc31 | Meet a Kitten for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -240,7 +240,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep20.mp4",
    "musicSwapped": true,
    "publishTime": "17:00",
-   "title": "Poko Finds a LONELY Friend! 🥺 | Story for Kids",
+   "title": "Poko Finds a LONELY Friend! \ud83e\udd7a | Story for Kids",
    "titleSet": true,
    "cancelled": "Shorts stopped Dec 6; made private in vidIQ, combined into mix_stories_songs_1"
   },
@@ -253,7 +253,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep21.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Rides WITHOUT a Helmet! 🚲 | Bike Safety for Kids",
+   "title": "Poko Rides WITHOUT a Helmet! \ud83d\udeb2 | Bike Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -281,7 +281,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep22.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Drops TRASH in the Park! 😬 | Recycling Story for Kids",
+   "title": "Poko Drops TRASH in the Park! \ud83d\ude2c | Recycling Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -295,7 +295,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep23.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Won't WAIT His Turn! 😤 | Playground Story for Kids",
+   "title": "Poko Won't WAIT His Turn! \ud83d\ude24 | Playground Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -309,7 +309,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep24.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko WASTES Water! 💧 | Turn Off the Tap for Kids",
+   "title": "Poko WASTES Water! \ud83d\udca7 | Turn Off the Tap for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -323,7 +323,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep25.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's BUSY Morning! ☀️ | Get Ready for School",
+   "title": "Poko's BUSY Morning! \u2600\ufe0f | Get Ready for School",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -348,7 +348,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep26.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HELPS Mama at Home! 💪 | Family Story for Kids",
+   "title": "Poko HELPS Mama at Home! \ud83d\udcaa | Family Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -376,7 +376,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep27.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SNEEZES on Everyone! 🤧 | Healthy Habits for Kids",
+   "title": "Poko SNEEZES on Everyone! \ud83e\udd27 | Healthy Habits for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -390,7 +390,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep28.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko FALLS and Hurts His Knee! 😢 | First Aid for Kids",
+   "title": "Poko FALLS and Hurts His Knee! \ud83d\ude22 | First Aid for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -404,7 +404,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep29.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is SO TIRED! 😴 | Bedtime Story for Kids",
+   "title": "Poko Is SO TIRED! \ud83d\ude34 | Bedtime Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -418,7 +418,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep30.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Wants to GIVE UP! 😣 | Try Again Story for Kids",
+   "title": "Poko Wants to GIVE UP! \ud83d\ude23 | Try Again Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -432,7 +432,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep31.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's BIG New Year Wish! 🎆 | New Year Wish for Kids",
+   "title": "Poko's BIG New Year Wish! \ud83c\udf86 | New Year Wish for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -471,7 +471,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep32.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Finds MEDICINE That Looks Like Candy! 💊 | Safety Story for Kids",
+   "title": "Poko Finds MEDICINE That Looks Like Candy! \ud83d\udc8a | Safety Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -485,7 +485,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep33.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Reaches for the HOT Stove! 🔥 | Kitchen Safety for Kids",
+   "title": "Poko Reaches for the HOT Stove! \ud83d\udd25 | Kitchen Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -499,7 +499,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep34.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns His ADDRESS! 🏠 | Safety Story for Kids",
+   "title": "Poko Learns His ADDRESS! \ud83c\udfe0 | Safety Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -513,7 +513,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep35.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Hides His SAD Feelings! 😔 | Story for Kids",
+   "title": "Poko Hides His SAD Feelings! \ud83d\ude14 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -527,7 +527,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep36.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Won't BUCKLE UP! 🚗 | Car Seat Safety for Kids",
+   "title": "Poko Won't BUCKLE UP! \ud83d\ude97 | Car Seat Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -541,7 +541,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep37.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko RUNS With Scissors! ✂️ | Craft Time Story for Kids",
+   "title": "Poko RUNS With Scissors! \u2702\ufe0f | Craft Time Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -580,7 +580,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep38.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Bobo Feels DIFFERENT! 🥺 | Kindness Story for Kids",
+   "title": "Bobo Feels DIFFERENT! \ud83e\udd7a | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -594,7 +594,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep39.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Touches the PLUG! ⚡ | Electricity Safety for Kids",
+   "title": "Poko Touches the PLUG! \u26a1 | Electricity Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -608,7 +608,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep40.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko LOSES the Game! 😤 | Winning and Losing for Kids",
+   "title": "Poko LOSES the Game! \ud83d\ude24 | Winning and Losing for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -622,7 +622,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep41.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko TAKES Without Asking! 😳 | Manners for Kids",
+   "title": "Poko TAKES Without Asking! \ud83d\ude33 | Manners for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -636,7 +636,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep42.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FIRST Dentist Visit! 🦷 | Healthy Teeth for Kids",
+   "title": "Poko's FIRST Dentist Visit! \ud83e\uddb7 | Healthy Teeth for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -664,7 +664,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep43.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Keeps INTERRUPTING Mama! 🙉 | Don't Interrupt for Kids",
+   "title": "Poko Keeps INTERRUPTING Mama! \ud83d\ude49 | Don't Interrupt for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -689,7 +689,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep44.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Can't STOP Playing the Tablet! 📱 | Healthy Habits for Kids",
+   "title": "Poko Can't STOP Playing the Tablet! \ud83d\udcf1 | Healthy Habits for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -703,7 +703,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep45.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Says THANK YOU to the Helpers! 🙏 | Community Helpers for Kids",
+   "title": "Poko Says THANK YOU to the Helpers! \ud83d\ude4f | Community Helpers for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -717,7 +717,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep46.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko and the BIG Puddle! ☔ | Umbrella Story for Kids",
+   "title": "Poko and the BIG Puddle! \u2614 | Umbrella Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -731,7 +731,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep47.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko STANDS UP for His Friend! 💪 | Kindness Story for Kids",
+   "title": "Poko STANDS UP for His Friend! \ud83d\udcaa | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -759,7 +759,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep48.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FIRST Day of School! 🎒 | Brave Story for Kids",
+   "title": "Poko's FIRST Day of School! \ud83c\udf92 | Brave Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -773,7 +773,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep49.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko LOSES Mr. Fluffy! 🧸 | Responsibility for Kids",
+   "title": "Poko LOSES Mr. Fluffy! \ud83e\uddf8 | Responsibility for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -799,7 +799,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep50.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Grows a MAGIC Seed! 🌱 | Nature Story for Kids",
+   "title": "Poko Grows a MAGIC Seed! \ud83c\udf31 | Nature Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -813,7 +813,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep51.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Wants SWEETS for Snack! 🍭 | Fruit Story",
+   "title": "Poko Wants SWEETS for Snack! \ud83c\udf6d | Fruit Story",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -827,7 +827,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep52.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko FORGETS to Greet Grandma! 👵 | Respect for Elders for Kids",
+   "title": "Poko FORGETS to Greet Grandma! \ud83d\udc75 | Respect for Elders for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -855,7 +855,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep53.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko and the MOSQUITO! 🦟 | Stop the Bites",
+   "title": "Poko and the MOSQUITO! \ud83e\udd9f | Stop the Bites",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -869,7 +869,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep54.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HELPS a Neighbour! 🛍️ | Kindness Story for Kids",
+   "title": "Poko HELPS a Neighbour! \ud83d\udecd\ufe0f | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -883,7 +883,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep55.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Becomes a BIG BROTHER! 👶 | New Baby Story for Kids",
+   "title": "Poko Becomes a BIG BROTHER! \ud83d\udc76 | New Baby Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -909,7 +909,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep56.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko CLIMBS Too High! 🌳 | Playground Safety for Kids",
+   "title": "Poko CLIMBS Too High! \ud83c\udf33 | Playground Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -923,7 +923,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep57.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Has a WORRYING Secret! 🤫 | Safety Story for Kids",
+   "title": "Poko Has a WORRYING Secret! \ud83e\udd2b | Safety Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -951,7 +951,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep58.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's COLOUR Hunt! 🌈 | Red, Blue, Yellow, Green for Kids",
+   "title": "Poko's COLOUR Hunt! \ud83c\udf08 | Red, Blue, Yellow, Green for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -965,7 +965,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep59.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko COUNTS Apples! 🍎 | Counting Apples for Kids",
+   "title": "Poko COUNTS Apples! \ud83c\udf4e | Counting Apples for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -979,7 +979,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep60.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SHARES His Cookies! 🍪 | Cookie Story for Kids",
+   "title": "Poko SHARES His Cookies! \ud83c\udf6a | Cookie Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -993,7 +993,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep61.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Hears a KNOCK at the Door! 🚪 | Stranger Safety at Home for Kids",
+   "title": "Poko Hears a KNOCK at the Door! \ud83d\udeaa | Stranger Safety at Home for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1019,7 +1019,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep62.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko CAN'T Wait! ⏳ | Story for Kids",
+   "title": "Poko CAN'T Wait! \u23f3 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1047,7 +1047,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep63.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's SHAPE Hunt! 🔺 | Circle, Square, Triangle, Star for Kids",
+   "title": "Poko's SHAPE Hunt! \ud83d\udd3a | Circle, Square, Triangle, Star for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1061,7 +1061,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep64.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Bobo Says UNKIND Words! 😢 | Story for Kids",
+   "title": "Bobo Says UNKIND Words! \ud83d\ude22 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1075,7 +1075,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep65.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko RUNS in the Car Park! 🚙 | Safety Story for Kids",
+   "title": "Poko RUNS in the Car Park! \ud83d\ude99 | Safety Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1089,7 +1089,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep66.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Can't Do the PUZZLE! 😣 | Feelings Story for Kids",
+   "title": "Poko Can't Do the PUZZLE! \ud83d\ude23 | Feelings Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1103,7 +1103,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep67.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Isn't LISTENING! 🙉 | School Story for Kids",
+   "title": "Poko Isn't LISTENING! \ud83d\ude49 | School Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1129,7 +1129,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep68.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's Tooth Is WOBBLY! 🦷 | Losing a Baby Tooth Story for Kids",
+   "title": "Poko's Tooth Is WOBBLY! \ud83e\uddb7 | Losing a Baby Tooth Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1143,7 +1143,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep69.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Forgets to Say THANK YOU! 🍚 | Gratitude Story for Kids",
+   "title": "Poko Forgets to Say THANK YOU! \ud83c\udf5a | Gratitude Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1157,7 +1157,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep70.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns OPPOSITES! ↕️ | Up and Down, Big and Small for Kids",
+   "title": "Poko Learns OPPOSITES! \u2195\ufe0f | Up and Down, Big and Small for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1171,7 +1171,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep71.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Feels JEALOUS! 😒 | Story for Kids",
+   "title": "Poko Feels JEALOUS! \ud83d\ude12 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1185,7 +1185,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep72.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Wants to HIT! 😡 | Calm Down Story for Kids",
+   "title": "Poko Wants to HIT! \ud83d\ude21 | Calm Down Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1199,7 +1199,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep73.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Makes a MISTAKE! 🎨 | Growth Mindset Story for Kids",
+   "title": "Poko Makes a MISTAKE! \ud83c\udfa8 | Growth Mindset Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1225,7 +1225,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep74.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko MISSES Mama at School! 😭 | Goodbye Story for Kids",
+   "title": "Poko MISSES Mama at School! \ud83d\ude2d | Goodbye Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1239,7 +1239,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep75.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko INCLUDES Everyone! 🤗 | Friendship Story for Kids",
+   "title": "Poko INCLUDES Everyone! \ud83e\udd17 | Friendship Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1253,7 +1253,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep76.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Lulu Loses Her BALLOON! 🎈 | Kindness Story for Kids",
+   "title": "Lulu Loses Her BALLOON! \ud83c\udf88 | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1267,7 +1267,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep77.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Has a BAD Dream! 😱 | Bedtime Story for Kids",
+   "title": "Poko Has a BAD Dream! \ud83d\ude31 | Bedtime Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1281,7 +1281,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep78.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko NAMES His Feelings! 😊 | Happy, Sad, Angry, Scared for Kids",
+   "title": "Poko NAMES His Feelings! \ud83d\ude0a | Happy, Sad, Angry, Scared for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1295,7 +1295,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep79.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko BREAKS a Promise? 🤞 | Story About Trust for Kids",
+   "title": "Poko BREAKS a Promise? \ud83e\udd1e | Story About Trust for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1321,7 +1321,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep80.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Bobo BREAKS Poko's Crayon! 😠 | Story for Kids",
+   "title": "Bobo BREAKS Poko's Crayon! \ud83d\ude20 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1335,7 +1335,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep81.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko RUNS by the Pool! 🏊 | Water Safety for Kids",
+   "title": "Poko RUNS by the Pool! \ud83c\udfca | Water Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1349,7 +1349,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep82.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Almost DRINKS Cleaner! ⚠️ | Home Safety for Kids",
+   "title": "Poko Almost DRINKS Cleaner! \u26a0\ufe0f | Home Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1363,7 +1363,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep83.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Bobo Finds MATCHES! 🔥 | Fire Safety for Kids",
+   "title": "Bobo Finds MATCHES! \ud83d\udd25 | Fire Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1377,7 +1377,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep84.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Puts a TOY in His Mouth! 😮 | Choking Safety for Kids",
+   "title": "Poko Puts a TOY in His Mouth! \ud83d\ude2e | Choking Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1391,7 +1391,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep85.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko RUNS on the Escalator! 🛗 | at the Mall",
+   "title": "Poko RUNS on the Escalator! \ud83d\uded7 | at the Mall",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1417,7 +1417,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep86.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Walks in FRONT of the Swing! 😵 | Playground Story for Kids",
+   "title": "Poko Walks in FRONT of the Swing! \ud83d\ude35 | Playground Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1431,7 +1431,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep87.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Steps on the ROAD! 🚗 | Road Safety for Kids",
+   "title": "Poko Steps on the ROAD! \ud83d\ude97 | Road Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1445,7 +1445,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep88.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Kai Has a FOOD ALLERGY! 🥜 | Ask Before You Share Food for Kids",
+   "title": "Kai Has a FOOD ALLERGY! \ud83e\udd5c | Ask Before You Share Food for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1459,7 +1459,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep89.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Gets a STRANGER Message Online! 💻 | Internet Safety for Kids",
+   "title": "Poko Gets a STRANGER Message Online! \ud83d\udcbb | Internet Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1473,7 +1473,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep90.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko and the HAZY Day! 😷 | Stay Indoors When the Air Is Smoky for Kids",
+   "title": "Poko and the HAZY Day! \ud83d\ude37 | Stay Indoors When the Air Is Smoky for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1487,7 +1487,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep91.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Needs the POTTY! 🚽 | Toilet Training Story for Kids",
+   "title": "Poko Needs the POTTY! \ud83d\udebd | Toilet Training Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1513,7 +1513,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep92.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HATES Bath Time! 🛁 | Keep Clean Story for Kids",
+   "title": "Poko HATES Bath Time! \ud83d\udec1 | Keep Clean Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1527,7 +1527,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep93.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is SCARED of the Needle! 💉 | Brave Vaccine Story for Kids",
+   "title": "Poko Is SCARED of the Needle! \ud83d\udc89 | Brave Vaccine Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1541,7 +1541,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep94.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is SICK! 🤒 | Health Story for Kids",
+   "title": "Poko Is SICK! \ud83e\udd12 | Health Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1555,7 +1555,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep95.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FUN Exercise Time! 🤸 | Jump, Run and Stretch for Kids",
+   "title": "Poko's FUN Exercise Time! \ud83e\udd38 | Jump, Run and Stretch for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1569,7 +1569,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep96.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Forgets to DRINK Water! 💧 | Healthy Habits for Kids",
+   "title": "Poko Forgets to DRINK Water! \ud83d\udca7 | Healthy Habits for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1583,7 +1583,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep97.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Eats TOO FAST! 😮 | Eating Habits for Kids",
+   "title": "Poko Eats TOO FAST! \ud83d\ude2e | Eating Habits for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1597,7 +1597,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep98.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Gets DRESSED by Himself! 👕 | Independence Story for Kids",
+   "title": "Poko Gets DRESSED by Himself! \ud83d\udc55 | Independence Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1611,7 +1611,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep99.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's CALM Yoga! 🧘 | Breathing and Stretching",
+   "title": "Poko's CALM Yoga! \ud83e\uddd8 | Breathing and Stretching",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1625,7 +1625,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep100.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns BODY PARTS! 👀 | Head, Eyes, Ears, Nose for Kids",
+   "title": "Poko Learns BODY PARTS! \ud83d\udc40 | Head, Eyes, Ears, Nose for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1639,7 +1639,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep101.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FIVE SENSES! 👃 | See, Hear, Smell, Taste, Touch",
+   "title": "Poko's FIVE SENSES! \ud83d\udc43 | See, Hear, Smell, Taste, Touch",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1653,7 +1653,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep102.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns ANIMAL SOUNDS! 🐮 | Moo, Quack, Meow, Woof, Baa for Kids",
+   "title": "Poko Learns ANIMAL SOUNDS! \ud83d\udc2e | Moo, Quack, Meow, Woof, Baa for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1667,7 +1667,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep103.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns FRUIT Names! 🍌 | Apple, Banana, Orange, Grapes for Kids",
+   "title": "Poko Learns FRUIT Names! \ud83c\udf4c | Apple, Banana, Orange, Grapes for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1681,7 +1681,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep104.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns THINGS THAT GO! 🚌 | Car, Bus, Train, Plane, Boat for Kids",
+   "title": "Poko Learns THINGS THAT GO! \ud83d\ude8c | Car, Bus, Train, Plane, Boat for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1695,7 +1695,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep105.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns WEATHER Words! ☀️ | Sunny, Rainy, Windy, Cloudy",
+   "title": "Poko Learns WEATHER Words! \u2600\ufe0f | Sunny, Rainy, Windy, Cloudy",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1709,7 +1709,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep106.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns the DAYS of the Week! 📅 | Monday to Sunday",
+   "title": "Poko Learns the DAYS of the Week! \ud83d\udcc5 | Monday to Sunday",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1723,7 +1723,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep107.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Watches a BUTTERFLY Grow! 🦋 | Nature Story for Kids",
+   "title": "Poko Watches a BUTTERFLY Grow! \ud83e\udd8b | Nature Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1737,7 +1737,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep108.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's ROCKET Countdown! 🚀 | Rocket Blast Off for Kids",
+   "title": "Poko's ROCKET Countdown! \ud83d\ude80 | Rocket Blast Off for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1751,7 +1751,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep109.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns MORE Opposites! ↕️ | Hot and Cold, Wet and Dry, Fast and Slow for Kids",
+   "title": "Poko Learns MORE Opposites! \u2195\ufe0f | Hot and Cold, Wet and Dry, Fast and Slow for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1765,7 +1765,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep110.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Where Does RAIN Come From? 🌧️ | The Water Cycle for Kids",
+   "title": "Where Does RAIN Come From? \ud83c\udf27\ufe0f | The Water Cycle for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1779,7 +1779,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep111.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko FORGETS to Knock! 🚪 | Manners for Kids",
+   "title": "Poko FORGETS to Knock! \ud83d\udeaa | Manners for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1793,7 +1793,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep112.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is TOO LOUD! 📢 | Manners for Kids",
+   "title": "Poko Is TOO LOUD! \ud83d\udce2 | Manners for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1807,7 +1807,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep113.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SKIPS the Line! 🍦 | Patience and Manners Story for Kids",
+   "title": "Poko SKIPS the Line! \ud83c\udf66 | Patience and Manners Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1821,7 +1821,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep114.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's MESSY Table Manners! 🍚 | Mealtime Story",
+   "title": "Poko's MESSY Table Manners! \ud83c\udf5a | Mealtime Story",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1835,7 +1835,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep115.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is a GOOD Guest! 🏡 | Visiting a Friend's House for Kids",
+   "title": "Poko Is a GOOD Guest! \ud83c\udfe1 | Visiting a Friend's House for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1849,7 +1849,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep116.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HOLDS the Door! 🚪 | Kindness Story for Kids",
+   "title": "Poko HOLDS the Door! \ud83d\udeaa | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1863,7 +1863,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep117.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko WASTES His Food! 🍽️ | Take Only What You Can Eat for Kids",
+   "title": "Poko WASTES His Food! \ud83c\udf7d\ufe0f | Take Only What You Can Eat for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1877,7 +1877,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep118.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko WASTES Electricity! 💡 | Turn Off the Lights for Kids",
+   "title": "Poko WASTES Electricity! \ud83d\udca1 | Turn Off the Lights for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1891,7 +1891,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep119.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Takes Care of MIMI! 🐱 | and Mimi the Kitten for Kids",
+   "title": "Poko Takes Care of MIMI! \ud83d\udc31 | and Mimi the Kitten for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1905,7 +1905,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep120.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Visits the LIBRARY! 📚 | Book Manners for Kids",
+   "title": "Poko Visits the LIBRARY! \ud83d\udcda | Book Manners for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1919,7 +1919,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep121.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is SCARED of a Bee! 🐝 | Stay Calm Around Bees for Kids",
+   "title": "Poko Is SCARED of a Bee! \ud83d\udc1d | Stay Calm Around Bees for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1933,7 +1933,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep122.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SAVES a Turtle! 🐢 | Help the Ocean Animals for Kids",
+   "title": "Poko SAVES a Turtle! \ud83d\udc22 | Help the Ocean Animals for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1947,7 +1947,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep123.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Meets a TINY Bug! 🐞 | Nature Story for Kids",
+   "title": "Poko Meets a TINY Bug! \ud83d\udc1e | Nature Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1961,7 +1961,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep124.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's Kite Is in DANGER! 🪁 | Windy Day Story for Kids",
+   "title": "Poko's Kite Is in DANGER! \ud83e\ude81 | Windy Day Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1975,7 +1975,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep125.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko CAMPS in the Garden! ⛺ | Night Adventure for Kids",
+   "title": "Poko CAMPS in the Garden! \u26fa | Night Adventure for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -1989,7 +1989,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep126.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's SINK or FLOAT Test! 🦆 | Bath Time Science for Kids",
+   "title": "Poko's SINK or FLOAT Test! \ud83e\udd86 | Bath Time Science for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2003,7 +2003,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep127.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Meets OCEAN Friends! 🦀 | Fish, Crab and Turtle for Kids",
+   "title": "Poko Meets OCEAN Friends! \ud83e\udd80 | Fish, Crab and Turtle for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2017,7 +2017,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep128.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Picks ALL the Flowers! 🌸 | Nature Story for Kids",
+   "title": "Poko Picks ALL the Flowers! \ud83c\udf38 | Nature Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2031,7 +2031,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep129.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Looks at the NIGHT Sky! 🌙 | Moon and Stars",
+   "title": "Poko Looks at the NIGHT Sky! \ud83c\udf19 | Moon and Stars",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2045,7 +2045,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep130.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's RAINY Day Fun! ☔ | Indoor Games for Kids",
+   "title": "Poko's RAINY Day Fun! \u2614 | Indoor Games for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2059,7 +2059,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep131.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko IGNORES Grandpa! 👴 | Respect and Listening for Kids",
+   "title": "Poko IGNORES Grandpa! \ud83d\udc74 | Respect and Listening for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2073,7 +2073,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep132.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Gets a DISAPPOINTING Gift! 🎁 | Saying Thank You for Gifts for Kids",
+   "title": "Poko Gets a DISAPPOINTING Gift! \ud83c\udf81 | Saying Thank You for Gifts for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2087,7 +2087,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep133.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko MAKES a Gift! 💝 | Giving Story for Kids",
+   "title": "Poko MAKES a Gift! \ud83d\udc9d | Giving Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2101,7 +2101,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep134.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's Best Friend MOVES AWAY! 😢 | Saying Goodbye for Kids",
+   "title": "Poko's Best Friend MOVES AWAY! \ud83d\ude22 | Saying Goodbye for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2115,7 +2115,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep135.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's SCARY Haircut! ✂️ | Brave at the Barber for Kids",
+   "title": "Poko's SCARY Haircut! \u2702\ufe0f | Brave at the Barber for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2129,7 +2129,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep136.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FIRST Sleepover! 🌙 | Brave Night Away for Kids",
+   "title": "Poko's FIRST Sleepover! \ud83c\udf19 | Brave Night Away for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2143,7 +2143,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep137.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SAVES His Money! 🐷 | Story for Kids",
+   "title": "Poko SAVES His Money! \ud83d\udc37 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2157,7 +2157,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep138.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Plays With the BABY! 👶 | Big Brother Story for Kids",
+   "title": "Poko Plays With the BABY! \ud83d\udc76 | Big Brother Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2171,7 +2171,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep139.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FAMILY Dinner! 🍲 | Sharing Our Day for Kids",
+   "title": "Poko's FAMILY Dinner! \ud83c\udf72 | Sharing Our Day for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2185,7 +2185,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep140.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Says I LOVE YOU! ❤️ | Family Love Story for Kids",
+   "title": "Poko Says I LOVE YOU! \u2764\ufe0f | Family Love Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2199,7 +2199,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep141.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is SHY at Show and Tell! 😳 | Brave Speaking Story for Kids",
+   "title": "Poko Is SHY at Show and Tell! \ud83d\ude33 | Brave Speaking Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2213,7 +2213,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep142.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko SHOUTS in Class! ✋ | Classroom Manners for Kids",
+   "title": "Poko SHOUTS in Class! \u270b | Classroom Manners for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2227,7 +2227,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep143.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko FORGETS His Water Bottle! 🎒 | Getting Ready Story for Kids",
+   "title": "Poko FORGETS His Water Bottle! \ud83c\udf92 | Getting Ready Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2241,7 +2241,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep144.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns TEAMWORK! 🏰 | Working Together for Kids",
+   "title": "Poko Learns TEAMWORK! \ud83c\udff0 | Working Together for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2255,7 +2255,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep145.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko and Bobo FIGHT! 😭 | Friendship Story for Kids",
+   "title": "Poko and Bobo FIGHT! \ud83d\ude2d | Friendship Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2269,7 +2269,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep146.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Bobo's UNHEALTHY Lunch! 🍱 | Food for Energy for Kids",
+   "title": "Bobo's UNHEALTHY Lunch! \ud83c\udf71 | Food for Energy for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2283,7 +2283,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep147.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Doesn't FOLLOW Instructions! 📄 | Listening at School for Kids",
+   "title": "Poko Doesn't FOLLOW Instructions! \ud83d\udcc4 | Listening at School for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2297,7 +2297,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep148.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Bounces on the BUS! 🚌 | Sit Down and Buckle Up for Kids",
+   "title": "Poko Bounces on the BUS! \ud83d\ude8c | Sit Down and Buckle Up for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2311,7 +2311,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep149.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HELPS a Classmate! 🖍️ | Kindness at School for Kids",
+   "title": "Poko HELPS a Classmate! \ud83d\udd8d\ufe0f | Kindness at School for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2325,7 +2325,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep150.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko LOSES the Race! 🏃 | Try Your Best and Cheer for Friends for Kids",
+   "title": "Poko LOSES the Race! \ud83c\udfc3 | Try Your Best and Cheer for Friends for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2339,7 +2339,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep151.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's HEALTHY Plate! 🥦 | Fruit, Vegetables, Grains and Milk",
+   "title": "Poko's HEALTHY Plate! \ud83e\udd66 | Fruit, Vegetables, Grains and Milk",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2353,7 +2353,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep152.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko COUNTS the Ducks! 🦆 | Story for Kids",
+   "title": "Poko COUNTS the Ducks! \ud83e\udd86 | Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2367,7 +2367,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep153.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns MORE Colours! 🎨 | Purple, Orange, Pink, Brown, Black, White for Kids",
+   "title": "Poko Learns MORE Colours! \ud83c\udfa8 | Purple, Orange, Pink, Brown, Black, White for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2381,7 +2381,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep154.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's DAY and NIGHT! 🌞 | Times of Day for Kids",
+   "title": "Poko's DAY and NIGHT! \ud83c\udf1e | Times of Day for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2395,7 +2395,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep155.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Where Do ANIMALS Live? 🐟 | Animal Homes for Kids",
+   "title": "Where Do ANIMALS Live? \ud83d\udc1f | Animal Homes for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2409,7 +2409,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep156.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns UP and DOWN! ⬆️ | Up, Down, In, Out",
+   "title": "Poko Learns UP and DOWN! \u2b06\ufe0f | Up, Down, In, Out",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2423,7 +2423,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep157.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko DRESSES for the Weather! 🧥 | Sunny, Rainy and Cold Days for Kids",
+   "title": "Poko DRESSES for the Weather! \ud83e\udde5 | Sunny, Rainy and Cold Days for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2437,7 +2437,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep158.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Hears FUNNY Sounds! 🔔 | Listening Game for Kids",
+   "title": "Poko Hears FUNNY Sounds! \ud83d\udd14 | Listening Game for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2451,7 +2451,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep159.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's DREAM Job! 👩‍⚕️ | Jobs for Kids",
+   "title": "Poko's DREAM Job! \ud83d\udc69\u200d\u2695\ufe0f | Jobs for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2465,7 +2465,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep160.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko COUNTS His Toys! ⚽ | Numbers for Toddlers",
+   "title": "Poko COUNTS His Toys! \u26bd | Numbers for Toddlers",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2479,7 +2479,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep161.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Meets a STRAY Dog! 🐕 | Stay Calm and Walk Away",
+   "title": "Poko Meets a STRAY Dog! \ud83d\udc15 | Stay Calm and Walk Away",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2493,7 +2493,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep162.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Grabs a SHARP Knife! 🔪 | Sharp Things",
+   "title": "Poko Grabs a SHARP Knife! \ud83d\udd2a | Sharp Things",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2507,7 +2507,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep163.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Climbs by the WINDOW! 🪟 | Home Safety for Kids",
+   "title": "Poko Climbs by the WINDOW! \ud83e\ude9f | Home Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2521,7 +2521,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep164.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko and the HOT Drink! ☕ | Kitchen Safety for Kids",
+   "title": "Poko and the HOT Drink! \u2615 | Kitchen Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2535,7 +2535,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep165.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's SCARY Fire Drill! 🚨 | Fire Safety for Kids",
+   "title": "Poko's SCARY Fire Drill! \ud83d\udea8 | Fire Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2549,7 +2549,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep166.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's DANGEROUS Hiding Place! 🙈 | Safe Hiding Places for Kids",
+   "title": "Poko's DANGEROUS Hiding Place! \ud83d\ude48 | Safe Hiding Places for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2563,7 +2563,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep167.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns Mama's PHONE Number! 📞 | Safety Story for Kids",
+   "title": "Poko Learns Mama's PHONE Number! \ud83d\udcde | Safety Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2577,7 +2577,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep168.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Learns to SWIM! 🏊 | Brave at Swimming Lessons for Kids",
+   "title": "Poko Learns to SWIM! \ud83c\udfca | Brave at Swimming Lessons for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2591,7 +2591,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep169.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko PINCHES His Fingers! 🚪 | Mind Your Fingers",
+   "title": "Poko PINCHES His Fingers! \ud83d\udeaa | Mind Your Fingers",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2605,7 +2605,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep170.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's SAFETY Quiz! ❓ | Test Your Safety Rules for Kids",
+   "title": "Poko's SAFETY Quiz! \u2753 | Test Your Safety Rules for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2619,7 +2619,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep171.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko HELPS Grandpa! 👴 | Kindness Story for Kids",
+   "title": "Poko HELPS Grandpa! \ud83d\udc74 | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2633,7 +2633,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep172.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Says HELLO to Someone New! 👋 | Making Friends for Kids",
+   "title": "Poko Says HELLO to Someone New! \ud83d\udc4b | Making Friends for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2647,7 +2647,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep173.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Is NOT Fair! 🍪 | Sharing Equally Story for Kids",
+   "title": "Poko Is NOT Fair! \ud83c\udf6a | Sharing Equally Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2661,7 +2661,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep174.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Sees Kai Being LAUGHED At! 😢 | Kindness Story for Kids",
+   "title": "Poko Sees Kai Being LAUGHED At! \ud83d\ude22 | Kindness Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2675,7 +2675,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep175.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Writes THANK YOU Notes! ✉️ | Gratitude Story for Kids",
+   "title": "Poko Writes THANK YOU Notes! \u2709\ufe0f | Gratitude Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2689,7 +2689,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep176.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Gets a DANGEROUS Dare! 😰 | Brave Choices for Kids",
+   "title": "Poko Gets a DANGEROUS Dare! \ud83d\ude30 | Brave Choices for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2703,7 +2703,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep177.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko COOKS With Mama! 👩‍🍳 | Kitchen Helper Story for Kids",
+   "title": "Poko COOKS With Mama! \ud83d\udc69\u200d\ud83c\udf73 | Kitchen Helper Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2717,7 +2717,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep178.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Loses His PATIENCE! 😤 | Big Brother Story for Kids",
+   "title": "Poko Loses His PATIENCE! \ud83d\ude24 | Big Brother Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2731,7 +2731,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep179.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Lulu Says YUCK! 😝 | Celebrating Differences for Kids",
+   "title": "Lulu Says YUCK! \ud83d\ude1d | Celebrating Differences for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2745,7 +2745,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep180.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Starts a KINDNESS Chain! 💛 | One Kind Act Spreads for Kids",
+   "title": "Poko Starts a KINDNESS Chain! \ud83d\udc9b | One Kind Act Spreads for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2759,7 +2759,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep181.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's PICNIC in the Park! 🧺 | Share and Clean Up for Kids",
+   "title": "Poko's PICNIC in the Park! \ud83e\uddfa | Share and Clean Up for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2773,7 +2773,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep182.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's DAY at the Beach! 🏖️ | Sun and Sea Safety for Kids",
+   "title": "Poko's DAY at the Beach! \ud83c\udfd6\ufe0f | Sun and Sea Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2787,7 +2787,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep183.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko VISITS the Farm! 🐄 | Meet the Farm Animals for Kids",
+   "title": "Poko VISITS the Farm! \ud83d\udc04 | Meet the Farm Animals for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2801,7 +2801,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep184.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Stands Too Close to the TRAIN! 🚆 | Train Safety for Kids",
+   "title": "Poko Stands Too Close to the TRAIN! \ud83d\ude86 | Train Safety for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2815,7 +2815,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep185.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's FIRST Plane Ride! ✈️ | First Flight for Kids",
+   "title": "Poko's FIRST Plane Ride! \u2708\ufe0f | First Flight for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2829,7 +2829,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep186.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Gets LOST at the Supermarket! 😢 | Shopping Rules for Kids",
+   "title": "Poko Gets LOST at the Supermarket! \ud83d\ude22 | Shopping Rules for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2843,7 +2843,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep187.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Finds a FIREWORK! 🎆 | Festival Night",
+   "title": "Poko Finds a FIREWORK! \ud83c\udf86 | Festival Night",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2857,7 +2857,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep188.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko MAKES Mama a Card! 💌 | I Love You Mama for Kids",
+   "title": "Poko MAKES Mama a Card! \ud83d\udc8c | I Love You Mama for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2871,7 +2871,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep189.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's Sandcastle Is GONE! 😭 | Try Again Story for Kids",
+   "title": "Poko's Sandcastle Is GONE! \ud83d\ude2d | Try Again Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2885,7 +2885,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep190.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko LOSES His Teddy! 🧸 | Retrace Your Steps for Kids",
+   "title": "Poko LOSES His Teddy! \ud83e\uddf8 | Retrace Your Steps for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2899,7 +2899,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep191.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's GRATITUDE Jar! 🫙 | Being Thankful Every Day for Kids",
+   "title": "Poko's GRATITUDE Jar! \ud83e\uded9 | Being Thankful Every Day for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2913,7 +2913,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep192.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko DOES Chores! 🧹 | Helping at Home for Kids",
+   "title": "Poko DOES Chores! \ud83e\uddf9 | Helping at Home for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2927,7 +2927,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep193.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Look What Poko CAN Do! 🌟 | Growing Up Story for Kids",
+   "title": "Look What Poko CAN Do! \ud83c\udf1f | Growing Up Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2941,7 +2941,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep194.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Won't TRY New Food! 🤢 | Just One Bite Story for Kids",
+   "title": "Poko Won't TRY New Food! \ud83e\udd22 | Just One Bite Story for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2955,7 +2955,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep195.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko JUMPS in the Lift! 🛗 | Elevator Rules",
+   "title": "Poko JUMPS in the Lift! \ud83d\uded7 | Elevator Rules",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2969,7 +2969,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep196.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko LISTENS to His Body! 👂 | Tired, Hungry, Thirsty for Kids",
+   "title": "Poko LISTENS to His Body! \ud83d\udc42 | Tired, Hungry, Thirsty for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2983,7 +2983,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep197.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko Makes a TOY From a Box! 📦 | Reuse and Create for Kids",
+   "title": "Poko Makes a TOY From a Box! \ud83d\udce6 | Reuse and Create for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -2997,7 +2997,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep198.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's Plans Are RUINED! 🌧️ | Flexible Thinking for Kids",
+   "title": "Poko's Plans Are RUINED! \ud83c\udf27\ufe0f | Flexible Thinking for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -3011,7 +3011,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep199.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko PLANTS a Tree! 🌳 | Help Our Planet for Kids",
+   "title": "Poko PLANTS a Tree! \ud83c\udf33 | Help Our Planet for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -3025,7 +3025,7 @@
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/ep200.mp4",
    "musicSwapped": false,
    "publishTime": "17:00",
-   "title": "Poko's 200th Story PARTY! 🎉 | Celebrating 200 Stories for Kids",
+   "title": "Poko's 200th Story PARTY! \ud83c\udf89 | Celebrating 200 Stories for Kids",
    "titleSet": false,
    "hold": true,
    "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
@@ -4234,76 +4234,81 @@
    "label": "compilation_1",
    "postId": "11f9ca99-d2c0-4730-bd80-0426868ed4d4",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-06",
+   "publishAt": "2026-12-08",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_1.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Safety Stories for Kids | What To Do If You Get Lost & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_2",
    "postId": "420aa06c-8b5a-456a-9042-fc30f0743a13",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-11",
+   "publishAt": "2026-12-09",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_2.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb2.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "More Life Lessons for Kids | Water Safety at the Beach, Going to the Doctor & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_3",
    "postId": "2d28c54a-30d3-4f27-90bf-f90bcb6a144a",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-16",
+   "publishAt": "2026-12-10",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_3.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb3.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Good Habits for Kids | Wear Your Helmet!, Don't Litter! & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_4",
    "postId": "f4491fea-8aca-49d6-aad1-d48c003180f7",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-21",
+   "publishAt": "2026-12-11",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_4.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb4.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Safety Lessons for Kids | Happy New Year!, Medicine Is Not Candy & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_5",
    "postId": "ff40545c-5a62-46ac-84c0-5577355da86f",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-26",
+   "publishAt": "2026-12-12",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_5.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb5.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Kind Habits for Kids | Ask Before You Borrow, Visiting the Dentist & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "songs_compilation_1",
@@ -4320,16 +4325,17 @@
    "label": "compilation_6",
    "postId": "c33fd60b-9cc8-42a8-955a-6dfb246d0059",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2026-12-31",
+   "publishAt": "2026-12-13",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_6.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb6.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Learning Stories for Kids | Healthy Snacks for Kids, Greeting Grandma & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "season_1",
@@ -4346,16 +4352,17 @@
    "label": "compilation_7",
    "postId": "6505aa2c-a12c-437c-8663-643bc9d1efa4",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-05",
+   "publishAt": "2026-12-14",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_7.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb7.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Fun Lessons for Kids | Don't Open the Door!, Waiting Patiently & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "season_2",
@@ -4372,106 +4379,113 @@
    "label": "compilation_8",
    "postId": "f7a33a97-8047-44a7-b09d-825cb41cb918",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-10",
+   "publishAt": "2026-12-15",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_8.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb8.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Feelings Stories for Kids | Feeling Jealous, Hands Are Not for Hitting & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_9",
    "postId": "e5b01110-81fb-4c8b-b886-5b0a6abe7d40",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-15",
+   "publishAt": "2026-12-16",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_9.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb9.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Safety Rules for Kids | Walk, Don't Run by the Pool! & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_10",
    "postId": "b9305155-e8f3-4247-918a-c0ac9f8ca4d3",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-20",
+   "publishAt": "2026-12-17",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_10.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb10.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Healthy Body Stories for Kids | Potty Time!, Bath Time! & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_11",
    "postId": "3ea22cba-9509-401d-99c0-15037e69f874",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-25",
+   "publishAt": "2026-12-18",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_11.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb11.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Learning Stories for Kids | The Five Senses for Kids, Animal Sounds With Poko! & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_12",
    "postId": "f75bd7e0-21ed-4060-a6cb-a6a27f8b371f",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-01-30",
+   "publishAt": "2026-12-19",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_12.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb12.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Good Manners Stories for Kids | Knock Before You Enter & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_13",
    "postId": "97456802-0cba-4e95-8f17-0dde12d859b4",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-02-04",
+   "publishAt": "2026-12-20",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_13.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb13.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Nature Adventures for Kids | Bees Are Helpers, Beach Clean-Up & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_14",
    "postId": "53452b88-f101-4c04-9a1b-6b04f1db4f8d",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-02-09",
+   "publishAt": "2026-12-21",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_14.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb14.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Family Stories for Kids | Grandpa's Stories, Poko's Birthday Party & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "songs_compilation_2",
@@ -4490,221 +4504,227 @@
    "label": "compilation_15",
    "postId": "578fc4ae-7e5f-400a-8451-c5716017dc44",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-02-14",
+   "publishAt": "2026-12-22",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_15.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb15.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "School Stories for Kids | Show and Tell, Raise Your Hand! & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_16",
    "postId": "e732251a-78d0-44ce-9531-7530849d46ad",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-02-19",
+   "publishAt": "2026-12-23",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_16.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb16.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Fun Learning Stories for Kids | A Healthy Plate for Kids & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_17",
    "postId": "bb22bd0e-e40e-4ea2-86c0-294be07323ff",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-02-24",
+   "publishAt": "2026-12-24",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_17.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb17.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Stay Safe Stories for Kids | Stray Dog Safety for Kids & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_18",
    "postId": "3043dad2-97db-4eee-9e4f-10ec42c66d33",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-03-01",
+   "publishAt": "2026-12-25",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_18.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb18.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Kindness Stories for Kids | Helping Grandpa Carry the Shopping & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_19",
    "postId": "2fd05951-3a10-413e-91f0-03cb3aff9141",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-03-06",
+   "publishAt": "2026-12-26",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_19.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb19.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Fun Days Out for Kids | Picnic in the Park, A Day at the Beach & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_20",
    "postId": "ddf70b65-7396-475f-a622-b194c92f4fc6",
    "revision": "read with vidiq_social_post_draft_get",
-   "publishAt": "2027-03-11",
+   "publishAt": "2026-12-27",
    "done": false,
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_20.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb20.png",
    "musicSwapped": false,
-   "publishTime": "13:00",
+   "publishTime": "10:00",
    "title": "Best Poko & Tiki Stories for Kids | The Gratitude Jar, Chores Are for Everyone & More | Poko & Tiki",
    "titleSet": false,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "createDraft": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_21",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-03-16",
-   "publishTime": "13:00",
+   "publishAt": "2026-12-28",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_21.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb21.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_22",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-03-21",
-   "publishTime": "13:00",
+   "publishAt": "2026-12-29",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_22.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb22.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_23",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-03-26",
-   "publishTime": "13:00",
+   "publishAt": "2026-12-30",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_23.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb23.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_24",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-03-31",
-   "publishTime": "13:00",
+   "publishAt": "2026-12-31",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_24.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb24.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_25",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-05",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-01",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_25.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb25.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_26",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-10",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-02",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_26.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb26.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_27",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-15",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-03",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_27.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb27.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_28",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-20",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-04",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_28.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb28.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_29",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-25",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-05",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_29.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb29.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "compilation_30",
    "postId": null,
    "createDraft": true,
-   "publishAt": "2027-04-30",
-   "publishTime": "13:00",
+   "publishAt": "2027-01-06",
+   "publishTime": "10:00",
    "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/compilation_30.mp4",
    "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb30.png",
    "done": false,
    "musicSwapped": true,
-   "hold": true,
-   "holdReason": "short-form stopped by user on Dec 6 (long videos only)"
+   "hold": false,
+   "fixText": "replace 'every week' with 'two new cartoons every day'"
   },
   {
    "label": "mix_stories_songs_1",
