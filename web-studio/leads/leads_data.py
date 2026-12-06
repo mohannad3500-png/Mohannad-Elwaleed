@@ -305,7 +305,6 @@ LEADS += [
     ("Wheels and Brews", "Café", "Kota Damansara", "11 Jalan PJU 5/20A, 47810", "+60 12-966 7188", "none", "", ""),
     ("Mongtang Korean BBQ", "Restaurant", "Kota Damansara", "12 Jalan PJU 5/21, 47810", "+60 14-356 5737", "none", "", ""),
     # Kepong
-    ("Warong Pak Meed", "Malay restaurant", "Kepong", "Jalan Taman, Taman Kepong, 51000", "+60 12-309 6559", "none", "", ""),
     ("Gerai Cengkih", "Malay restaurant", "Kepong", "Jalan Taman, Taman Kepong, 53100", "+60 10-512 0266", "none", "", ""),
     ("Nasi Kandar Royale Mamak", "Mamak / Malay restaurant", "Kepong", "62 Jalan Kepong Garden, 52100", "+60 3-7845 0708", "none", "", ""),
     ("Chandran Corner Restaurant", "Mamak / Malay restaurant", "Kepong", "Jalan Kepong Garden, 52100", "+60 3-6277 7552", "none", "", ""),
