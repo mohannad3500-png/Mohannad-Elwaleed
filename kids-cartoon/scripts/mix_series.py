@@ -63,11 +63,21 @@ def main(eid):
         a[-o:] *= np.linspace(1, 0, min(o, len(a)))[-len(a[-o:]):]
         return a
 
-    # Theme song: loud and bright, then it settles down for the title.
-    intro = timing["intro"]
+    # Cold open under quiet music, then the short theme jingle loud and bright, then the title.
+    i0, i1 = timing["intro"]
     first = timing["scenes"][0]["start"]
-    put(music, fade(loop(1, intro + 0.5), 0.05, 1.5), 0, 0.9)
-    put(music, fade(loop(2, first - intro), 0.5, 0.8), intro, 0.35)
+    cold = timing.get("cold")
+    if cold:
+        put(music, fade(loop(7, i0 + 0.3), 0.3, 0.5), 0, 0.18)
+        for ln in cold["lines"]:
+            if ln.get("sfx") in SFX:
+                put(sfx, SFX[ln["sfx"]], ln["s"] - 0.05, 0.35)
+            if ln.get("action") == "jump" and ln.get("sfx") != "boing":
+                put(sfx, SFX["boing"], ln["s"], 0.2)
+        put(sfx, SFX["whoosh"], max(0, i0 - 0.2), 0.4)
+    put(music, fade(loop(1, i1 - i0 + 0.4), 0.05, 0.8), i0, 0.9)
+    put(sfx, SFX["sparkle"], i0 + 0.1, 0.3)
+    put(music, fade(loop(2, first - i1), 0.3, 0.8), i1, 0.35)
     # Under the story: each place has its own tune; the tune carries across scenes in the same place.
     groups = []
     for sc, tm in zip(script["scenes"], timing["scenes"]):

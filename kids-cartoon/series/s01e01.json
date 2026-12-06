@@ -1810,5 +1810,11 @@
  ],
  "id": "s01e01",
  "title": "The Case of the Missing Cake",
- "lesson": "Telling the truth, even when it feels hard, is always the right thing to do."
+ "lesson": "Telling the truth, even when it feels hard, is always the right thing to do.",
+ "cold": {
+  "scene": 9,
+  "from": 1,
+  "to": 4,
+  "teaser": "Who took Grandma's birthday cake? Let's find out!"
+ }
 }

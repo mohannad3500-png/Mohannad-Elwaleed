@@ -13,7 +13,8 @@ export type SeriesLine = { who: string; text: string; mood?: Mood; sfx?: string;
 export type SeriesScene = { bg: string; cast: CastMember[]; props?: (string | IconsProp)[]; lines: SeriesLine[] };
 export type SeriesScript = { id: string; title: string; lesson?: string; scenes: SeriesScene[] };
 type LineT = { who: string; s: number; e: number; words: Word[]; mood?: Mood; action?: CastMember["action"] };
-export type SeriesTiming = { duration: number; intro: number; title: { s: number; e: number }; scenes: { start: number; end: number; lines: LineT[] }[] };
+type ColdT = { scene: number; start: number; end: number; lines: LineT[]; teaser: LineT | null };
+export type SeriesTiming = { duration: number; intro: [number, number]; cold: ColdT | null; title: { s: number; e: number }; scenes: { start: number; end: number; lines: LineT[] }[] };
 
 const W = 1920, H = 1080, STAGE_W = 1080, GROUND = 1650;
 const WIDE_S = W / STAGE_W;
@@ -126,7 +127,7 @@ const WideStage: React.FC<{ bg: string; cast: CastMember[] }> = ({ bg, cast }) =
 const Intro: React.FC<{ frames: number }> = ({ frames }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const pop = spring({ frame: frame - 20, fps, config: { damping: 8, stiffness: 140 } });
+  const pop = spring({ frame: frame - 3, fps, config: { damping: 8, stiffness: 160 } });
   const beat = 1 + Math.abs(Math.sin((Math.PI * frame) / 15)) * 0.05;
   const out = interpolate(frame, [frames - 15, frames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const dancers: CastMember[] = [
@@ -153,6 +154,18 @@ const Intro: React.FC<{ frames: number }> = ({ frames }) => {
         </div>
       </div>
     </AbsoluteFill>
+  );
+};
+
+// The question that ends the cold open, big on screen so it reads even with the sound off.
+const Teaser: React.FC<{ text: string }> = ({ text }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const inP = spring({ frame, fps, config: { damping: 9, stiffness: 170 } });
+  return (
+    <div style={{ position: "absolute", top: 70, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${inP}) rotate(-2deg)` }}>
+      <div style={{ ...pill, background: "#FF3B5C", fontSize: 84, padding: "16px 56px 24px", maxWidth: 1700, lineHeight: 1.1 }}>{text}</div>
+    </div>
   );
 };
 
@@ -197,13 +210,26 @@ const EndCard: React.FC = () => {
 
 export const Series: React.FC<{ script: SeriesScript; timing: SeriesTiming }> = ({ script, timing }) => {
   useFont();
-  const introF = Math.round(timing.intro * FPS);
+  const introS = Math.round(timing.intro[0] * FPS);
+  const introF = Math.round(timing.intro[1] * FPS);
+  const cold = timing.cold;
+  const coldF = cold ? introS : 0;
+  const coldLines = cold ? (cold.teaser ? [...cold.lines, cold.teaser] : cold.lines) : [];
   const firstScene = Math.round(timing.scenes[0].start * FPS);
   const total = Math.ceil(timing.duration * FPS);
   const lastEnd = Math.round(timing.scenes[timing.scenes.length - 1].end * FPS);
   return (
     <AbsoluteFill style={{ backgroundColor: "#7CC8FF" }}>
-      <Sequence from={0} durationInFrames={introF}><Intro frames={introF} /></Sequence>
+      {cold ? (
+        <Sequence from={0} durationInFrames={coldF}>
+          <SceneView sc={{ ...script.scenes[cold.scene], lines: coldLines.map((l) => ({ who: l.who, text: "", action: l.action, sfx: (l as { sfx?: string }).sfx })) }}
+            t={{ start: 0, end: cold.end, lines: coldLines }} frames={coldF} k={0} />
+          {cold.teaser ? (
+            <Sequence from={Math.round(cold.teaser.s * FPS)}><Teaser text={cold.teaser.words.map((w) => w.w).join(" ").replace(/\?.*$/, "?")} /></Sequence>
+          ) : null}
+        </Sequence>
+      ) : null}
+      <Sequence from={introS} durationInFrames={introF - introS}><Intro frames={introF - introS} /></Sequence>
       <Sequence from={introF} durationInFrames={firstScene - introF}><TitleCard title={script.title} frames={firstScene - introF} /></Sequence>
       {script.scenes.map((sc, i) => {
         const t = timing.scenes[i];

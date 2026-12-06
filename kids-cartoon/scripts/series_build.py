@@ -5,6 +5,7 @@ Usage: python3 scripts/series_build.py series/s01e01.txt   -> series/s01e01.json
   id: s01e01
   title: The Case of the Missing Cake
   lesson: Telling the truth, even when it is hard.
+  cold: 9 1-4 | Who took the cake?   (cold open: scene 9, its lines 1 to 4, then a narrator teaser)
   == kitchen | poko 0.25 happy, tiki 0.45 happy walk 0.5 | cake
   narrator: It was a sunny morning.
   poko (surprised) {boing} [jump]: Whoa!
@@ -44,6 +45,10 @@ def main(path):
             scene = {"bg": parts[0], "cast": [cast_member(s) for s in parts[1].split(",") if s.strip()],
                      "props": parts[2].split() if len(parts) > 2 else [], "lines": []}
             ep["scenes"].append(scene)
+            continue
+        m = re.match(r"^cold:\s*(\d+)\s+(\d+)-(\d+)\s*(\|\s*(.+))?$", line)
+        if m and scene is None:
+            ep["cold"] = {"scene": int(m.group(1)), "from": int(m.group(2)), "to": int(m.group(3)), "teaser": m.group(5) or ""}
             continue
         m = re.match(r"^(id|title|lesson):\s*(.+)$", line)
         if m and scene is None:

@@ -15,7 +15,7 @@ import narrate as N  # Kokoro model + word timing helpers
 
 ROOT = N.ROOT
 SR = N.SR
-INTRO = 16.0          # theme song length (seconds)
+INTRO = 5.5           # theme jingle length (seconds), after the cold open
 GAP_LINE, GAP_SCENE = 0.32, 0.9
 
 # voice, Kokoro speed, pitch factor (>1 = higher and quicker, like a cartoon)
@@ -53,8 +53,45 @@ def say(who, text):
 
 def main(path):
     ep = json.loads(Path(path).read_text())
-    t = INTRO
-    audio = [np.zeros(int(INTRO * SR), np.float32)]
+    t, audio = 0.3, [np.zeros(int(0.3 * SR), np.float32)]
+    cold = None
+
+    def voice_line(who, text):
+        nonlocal t
+        words_t, ls = [], t
+        for sent in re.findall(r"[^.?!]+[.?!]+|[^.?!]+$", text):
+            words = sent.split()
+            if not words:
+                continue
+            a = say(who, " ".join(words))
+            for w, s, e in N.time_sentence(words, a):
+                words_t.append({"w": w, "s": round(t + s, 3), "e": round(t + e, 3)})
+            t += len(a) / SR
+            audio.append(a)
+            audio.append(np.zeros(int(0.18 * SR), np.float32)); t += 0.18
+        assert [x["w"] for x in words_t] == text.split(), text
+        return {"who": who, "s": round(ls, 3), "e": round(t, 3), "words": words_t}
+
+    def gap(d):
+        nonlocal t
+        audio.append(np.zeros(int(d * SR), np.float32)); t += d
+
+    # Cold open: the most exciting moment of the story plays first, so viewers are hooked straight away.
+    if "cold" in ep:
+        c = ep["cold"]
+        lines = []
+        for line in ep["scenes"][c["scene"]]["lines"][c["from"]: c["to"] + 1]:
+            rec = voice_line(line["who"], line["text"])
+            for k in ("mood", "sfx", "action"):
+                if k in line: rec[k] = line[k]
+            lines.append(rec); gap(GAP_LINE)
+        teaser = None
+        if c.get("teaser"):
+            gap(0.2); teaser = voice_line("narrator", c["teaser"])
+        gap(0.4)
+        cold = {"scene": c["scene"], "start": 0.0, "end": round(t, 3), "lines": lines, "teaser": teaser}
+    intro = [round(t, 3), round(t + INTRO, 3)]
+    gap(INTRO)
     # Title read by the narrator right after the theme.
     title_line = f"{ep['title']}!"
     a = say("narrator", title_line)
@@ -92,7 +129,7 @@ def main(path):
     out.mkdir(parents=True, exist_ok=True)
     sf.write(out / "voice.wav", np.concatenate(audio), SR)
     tdir = ROOT / "src/series"; tdir.mkdir(exist_ok=True)
-    (tdir / f"{ep['id']}.timing.json").write_text(json.dumps({"duration": round(t, 3), "intro": INTRO, "title": title, "scenes": scenes}))
+    (tdir / f"{ep['id']}.timing.json").write_text(json.dumps({"duration": round(t, 3), "intro": intro, "cold": cold, "title": title, "scenes": scenes}))
     nl = sum(len(s["lines"]) for s in ep["scenes"])
     print(f"{ep['id']}: {t:.1f}s ({t/60:.1f} min), {len(scenes)} scenes, {nl} lines")
 

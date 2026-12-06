@@ -1,6 +1,7 @@
 id: s01e01
 title: The Case of the Missing Cake
 lesson: Telling the truth, even when it feels hard, is always the right thing to do.
+cold: 9 1-4 | Who took Grandma's birthday cake? Let's find out!
 
 == kitchen | mama 0.22 happy, poko 0.45 happy, tiki 0.6 happy y=0.66 | cake
 narrator: It was a bright and sunny morning in Honey Hill.
