@@ -1,0 +1,1213 @@
+{
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was snack time at Poko's house. And Bobo's favorite snack was on the table."
+    },
+    {
+     "who": "bobo",
+     "text": "Honey cookies! Crunchy, munchy honey cookies!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Mama made a whole plate. But save some for everyone, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "I will. Probably. Maybe. We'll see."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, that's not a yes."
+    },
+    {
+     "who": "bobo",
+     "text": "It's a hungry yes."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo picked up the biggest cookie, and took a giant bite."
+    },
+    {
+     "who": "bobo",
+     "text": "Ow! Ow ow ow!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo! What's wrong?"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "My tooth! Something is wrong with my tooth!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Open your mouth. Let me see. Say ahh."
+    },
+    {
+     "who": "bobo",
+     "text": "Ahhhh."
+    },
+    {
+     "who": "tiki",
+     "text": "Whoa! Your tooth is moving! It's going wiggle, wiggle, wiggle!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "It's a wobbly tooth!"
+    },
+    {
+     "who": "bobo",
+     "text": "A wobbly tooth? Is that bad? Is my tooth broken? Will I never eat cookies again?",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "No, Bobo! A wobbly tooth is normal. It means a big new tooth is growing underneath."
+    },
+    {
+     "who": "bobo",
+     "text": "A new tooth? Under my old tooth? Like a secret tooth?",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "A secret grown up tooth! That's so cool!"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.65,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "What's all the excitement in here?"
+    },
+    {
+     "who": "poko",
+     "text": "Mama! Bobo has a wobbly tooth!"
+    },
+    {
+     "who": "mama",
+     "text": "A wobbly tooth! How exciting, Bobo! You're growing up.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "But it hurts when I bite cookies.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. I think we should take you to see Doctor Bear, the dentist. She'll take a look and make sure everything is okay."
+    },
+    {
+     "who": "bobo",
+     "text": "The dentist?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo's eyes went very wide. And his knees started to shake."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "I can't go to the dentist. No way. Not me.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Why not, Bobo?"
+    },
+    {
+     "who": "bobo",
+     "text": "Because the dentist is scary! There are big chairs and bright lights and pointy tools!",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Have you ever been to the dentist before?"
+    },
+    {
+     "who": "bobo",
+     "text": "Well, no. But my cousin told me all about it."
+    },
+    {
+     "who": "poko",
+     "text": "What did he say?"
+    },
+    {
+     "who": "bobo",
+     "text": "He said the dentist counts all your teeth. And if you have too many, she keeps some!"
+    },
+    {
+     "who": "tiki",
+     "text": "That's silly, Bobo. Nobody keeps your teeth."
+    },
+    {
+     "who": "bobo",
+     "text": "How do you know? You're a bird. You don't even have teeth!"
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! That's true. I don't have any teeth.",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "So I can never have a wobbly tooth? That's not fair!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends went to the park to find Lulu."
+    },
+    {
+     "who": "lulu",
+     "text": "Hi everyone! Why does Bobo look so worried?"
+    },
+    {
+     "who": "poko",
+     "text": "He has a wobbly tooth. And he has to go to the dentist tomorrow."
+    },
+    {
+     "who": "lulu",
+     "text": "Oh, I love the dentist!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "You love the dentist? Are you sure you're feeling okay?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Doctor Bear is so nice. She gave me a sticker! And she let me wear funny sunglasses."
+    },
+    {
+     "who": "bobo",
+     "text": "Funny sunglasses?",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "Yes! Because the light is very bright. So you get to look like a movie star."
+    },
+    {
+     "who": "tiki",
+     "text": "Ooh. Bobo the movie star!"
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. I would look very cool in sunglasses.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "And you know what else? I had a wobbly tooth last year. And when it came out, the Tooth Fairy came!"
+    },
+    {
+     "who": "bobo",
+     "text": "The Tooth Fairy? Who's that?",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "When your tooth comes out, you put it under your pillow at night."
+    },
+    {
+     "who": "lulu",
+     "text": "And while you're asleep, the Tooth Fairy flies in, and takes the tooth."
+    },
+    {
+     "who": "bobo",
+     "text": "She takes it? Why does she want my tooth?"
+    },
+    {
+     "who": "lulu",
+     "text": "Nobody knows. Maybe she builds a castle out of teeth.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "A tooth castle! That's a little bit spooky."
+    },
+    {
+     "who": "lulu",
+     "text": "And then she leaves you a little surprise. I got a shiny coin!"
+    },
+    {
+     "who": "bobo",
+     "text": "A surprise for a tooth? That's a pretty good deal.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "So the wobbly tooth isn't so bad after all!"
+    },
+    {
+     "who": "bobo",
+     "text": "The tooth part is good. The dentist part is still scary."
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That night, Bobo couldn't sleep. He kept wiggling his tooth with his tongue."
+    },
+    {
+     "who": "bobo",
+     "text": "Wiggle, wiggle. Tomorrow is the dentist. Oh dear.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Bobo? Still awake, little one?"
+    },
+    {
+     "who": "bobo",
+     "text": "Grandpa, I'm scared of the dentist.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Oh, I see. Do you know, when I was a cub, I was scared of the dentist too."
+    },
+    {
+     "who": "bobo",
+     "text": "You were? But you're so big and brave.",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "I was a little cub once, just like you. And I had a wobbly tooth, just like you."
+    },
+    {
+     "who": "grandpa",
+     "text": "Do you want to know what I did?"
+    },
+    {
+     "who": "bobo",
+     "text": "Yes please."
+    },
+    {
+     "who": "grandpa",
+     "text": "I brought my favorite teddy with me. And I held him tight the whole time. And do you know what?"
+    },
+    {
+     "who": "bobo",
+     "text": "What?"
+    },
+    {
+     "who": "grandpa",
+     "text": "It wasn't scary at all. The dentist was kind and gentle. And afterwards, my teeth felt sparkly clean.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe I could bring my teddy.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "That's a great idea. Now, close your eyes. Big day tomorrow."
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next morning, Bobo, Mama, Poko and Tiki went to see Doctor Bear."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo held his teddy very tight."
+    },
+    {
+     "who": "bobo",
+     "text": "Is it too late to go home?",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "You're going to be just fine, Bobo. We're right here with you."
+    },
+    {
+     "who": "poko",
+     "text": "We'll be here the whole time!"
+    },
+    {
+     "who": "tiki",
+     "text": "And if the dentist tries to keep any teeth, I'll peck her! Gently."
+    },
+    {
+     "who": "mama",
+     "text": "Nobody is pecking anybody, Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "Okay. I'll just look at her very seriously."
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.75,
+     "mood": "happy",
+     "toX": 0.6,
+     "action": "walk"
+    },
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "doc",
+     "text": "Good morning! You must be Bobo!"
+    },
+    {
+     "who": "bobo",
+     "text": "Hi. Yes. That's me.",
+     "mood": "sad"
+    },
+    {
+     "who": "doc",
+     "text": "And who is this handsome bear you've brought with you?"
+    },
+    {
+     "who": "bobo",
+     "text": "That's Mister Fluffy. He's my teddy. He's here to be brave with me."
+    },
+    {
+     "who": "doc",
+     "text": "Hello, Mister Fluffy! Would Mister Fluffy like to see his teeth checked first?",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Teddies have teeth?",
+     "mood": "surprised"
+    },
+    {
+     "who": "doc",
+     "text": "Let's look! Open wide, Mister Fluffy!"
+    },
+    {
+     "who": "narrator",
+     "text": "Doctor Bear held up a little mirror, and pretended to look inside the teddy's mouth."
+    },
+    {
+     "who": "doc",
+     "text": "One, two, three. Beautiful! Mister Fluffy has perfect teeth!"
+    },
+    {
+     "who": "bobo",
+     "text": "He does? Good job, Mister Fluffy!",
+     "mood": "happy"
+    },
+    {
+     "who": "doc",
+     "text": "Now, Bobo. Would you like to sit in my magic chair?"
+    },
+    {
+     "who": "bobo",
+     "text": "Magic chair?"
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.12,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "doc",
+     "text": "Watch this. I press this button, and the chair goes up! Whooo!"
+    },
+    {
+     "who": "bobo",
+     "text": "Whoa! I'm going up!",
+     "mood": "surprised"
+    },
+    {
+     "who": "doc",
+     "text": "And I press this button, and the chair goes down. Whooo!"
+    },
+    {
+     "who": "bobo",
+     "text": "Whee! This is like a ride at the fair!",
+     "mood": "happy",
+     "sfx": "boing"
+    },
+    {
+     "who": "doc",
+     "text": "And here are your special sunglasses."
+    },
+    {
+     "who": "bobo",
+     "text": "The movie star glasses! Lulu told me about these!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, you look so cool!"
+    },
+    {
+     "who": "poko",
+     "text": "Like a real movie star!"
+    },
+    {
+     "who": "bobo",
+     "text": "Hello, everyone. I'm Bobo, the famous movie star. No photos please.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "brushing"
+   ],
+   "lines": [
+    {
+     "who": "doc",
+     "text": "Now, I'm going to count your teeth. Can you open wide, like a big lion?"
+    },
+    {
+     "who": "bobo",
+     "text": "Like a lion? Roar!"
+    },
+    {
+     "who": "doc",
+     "text": "Perfect! One, two, three, four, five."
+    },
+    {
+     "who": "narrator",
+     "text": "Doctor Bear counted, very gently, all of Bobo's teeth."
+    },
+    {
+     "who": "doc",
+     "text": "Twenty teeth! And they're all yours. I'm not keeping any of them."
+    },
+    {
+     "who": "bobo",
+     "text": "Phew! My cousin was wrong!",
+     "mood": "happy"
+    },
+    {
+     "who": "doc",
+     "text": "And here's your wobbly tooth. It's very wobbly. I think it will come out all by itself, very soon."
+    },
+    {
+     "who": "bobo",
+     "text": "By itself? So you don't have to pull it?",
+     "mood": "thinking"
+    },
+    {
+     "who": "doc",
+     "text": "Nope! Your new tooth will push it out, nice and gently, when it's ready."
+    },
+    {
+     "who": "bobo",
+     "text": "That doesn't sound scary at all.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "brushing"
+   ],
+   "lines": [
+    {
+     "who": "doc",
+     "text": "Now, Bobo. Your new grown up teeth have to last you a very long time. So you need to take care of them."
+    },
+    {
+     "who": "bobo",
+     "text": "How do I take care of them?"
+    },
+    {
+     "who": "doc",
+     "text": "Brush them every morning, and every night before bed. Two minutes each time."
+    },
+    {
+     "who": "doc",
+     "text": "Brush the top, brush the bottom. Brush the front, and brush the back."
+    },
+    {
+     "who": "poko",
+     "text": "Like a song! Brush the top, brush the bottom!"
+    },
+    {
+     "who": "tiki",
+     "text": "Brush the front, and brush the back!"
+    },
+    {
+     "who": "doc",
+     "text": "Exactly! And try not to eat too many sweet things. Like cookies.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Not too many cookies?",
+     "mood": "surprised"
+    },
+    {
+     "who": "doc",
+     "text": "Cookies are okay sometimes. But apples, carrots and cheese are great for your teeth too."
+    },
+    {
+     "who": "bobo",
+     "text": "Apples, carrots and cheese. Okay. I can eat those. I can eat anything, really.",
+     "mood": "thinking"
+    },
+    {
+     "who": "doc",
+     "text": "And here is your sticker, for being so brave!"
+    },
+    {
+     "who": "bobo",
+     "text": "A shiny tooth sticker! For me!",
+     "mood": "happy",
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "happy",
+     "action": "walk",
+     "toX": 0.35
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way home, Bobo was very proud."
+    },
+    {
+     "who": "bobo",
+     "text": "I did it! I went to the dentist! And it wasn't scary at all!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I'm so proud of you, Bobo."
+    },
+    {
+     "who": "poko",
+     "text": "You were so brave!"
+    },
+    {
+     "who": "bobo",
+     "text": "Well, I was scared at the beginning. But Mister Fluffy helped. And the magic chair helped."
+    },
+    {
+     "who": "tiki",
+     "text": "And the movie star glasses!"
+    },
+    {
+     "who": "bobo",
+     "text": "Especially the movie star glasses. Can I keep wearing them?",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I'm afraid they belong to Doctor Bear."
+    },
+    {
+     "who": "bobo",
+     "text": "Aww."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "lulu",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "veggies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back at Poko's house, it was snack time again."
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo! How was the dentist?"
+    },
+    {
+     "who": "bobo",
+     "text": "It was amazing! I went up and down in a magic chair!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Mama made a special snack. Apples, carrots and cheese. Good for our teeth!"
+    },
+    {
+     "who": "bobo",
+     "text": "Crunchy apple! Here I go!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo took a big, crunchy bite of apple. Crunch!"
+    },
+    {
+     "who": "bobo",
+     "text": "Hey! Something's in my mouth!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo opened his paw. And there, sitting in the middle, was a tiny white tooth."
+    },
+    {
+     "who": "lulu",
+     "text": "Your tooth! It came out!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "My wobbly tooth came out! It didn't even hurt!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Hooray! Bobo's first lost tooth!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Look! You have a little gap now!"
+    },
+    {
+     "who": "bobo",
+     "text": "I can whistle through it! Listen! Fweeee!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "nightlight"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That night, Bobo brushed his teeth for two whole minutes."
+    },
+    {
+     "who": "bobo",
+     "text": "Brush the top, brush the bottom. Brush the front, and brush the back.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Then he put his tiny tooth in a little box, and put the box under his pillow."
+    },
+    {
+     "who": "bobo",
+     "text": "Goodnight, tooth. Thank you for being a good tooth. Say hello to the Tooth Fairy for me."
+    },
+    {
+     "who": "narrator",
+     "text": "And then, Bobo closed his eyes. And he fell fast asleep."
+    },
+    {
+     "who": "narrator",
+     "text": "Outside the window, a tiny sparkle twinkled in the night sky."
+    }
+   ]
+  },
+  {
+   "bg": "bedroom2",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In the morning, Bobo woke up, and looked under his pillow."
+    },
+    {
+     "who": "bobo",
+     "text": "The tooth is gone! And there's something here!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Under the pillow was a shiny golden coin. And a tiny note."
+    },
+    {
+     "who": "bobo",
+     "text": "It says, Dear Bobo. Thank you for your lovely clean tooth. Keep brushing every day. Love, the Tooth Fairy.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "She said my tooth was clean! That's because I brushed it!",
+     "mood": "happy",
+     "sfx": "sparkle"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "lulu",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy",
+     "toX": 0.75,
+     "action": "walk"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Zoom! Hi everyone! Bobo, I heard you went to the dentist! Were you scared?",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "bobo",
+     "text": "At first. But then I was brave. And I got a sticker, and a gap, and a golden coin!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Whoa! I want a wobbly tooth too!"
+    },
+    {
+     "who": "tiki",
+     "text": "Me too! But I'm a bird. So I have to have a wobbly beak instead."
+    },
+    {
+     "who": "lulu",
+     "text": "Birds don't get wobbly beaks, Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "Not fair!",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, what are you going to do with your golden coin?"
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. I was going to buy cookies. But now I think I'll buy something better.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "What's better than cookies, for you?"
+    },
+    {
+     "who": "bobo",
+     "text": "A new toothbrush! A green one! With a dinosaur on it!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And everyone laughed. Even Bobo."
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Brush your teeth every morning, and every night. And if you ever feel scared at the dentist, take a deep breath, and be brave like Bobo."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e05",
+ "title": "Bobo's Wobbly Tooth",
+ "lesson": "Being brave at the dentist, and looking after our teeth every day.",
+ "cold": {
+  "scene": 1,
+  "from": 0,
+  "to": 3,
+  "teaser": "What will Bobo do about his wobbly tooth? Let's find out!"
+ }
+}

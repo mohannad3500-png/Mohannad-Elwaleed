@@ -1,0 +1,181 @@
+id: s01e07
+title: Tiki's Super Kite
+lesson: Sharing with friends makes the fun even bigger.
+cold: 9 0-4 | Where is Tiki's kite going? Let's find out!
+
+== home | tiki 0.5 happy y=0.62, grandpa 0.75 happy, poko 0.25 happy |
+narrator: It was Tiki's birthday! And Grandpa Bear had a very special present for him.
+grandpa: Happy birthday, Tiki! This is for you.
+tiki (surprised) {sparkle}: A present! For me! What is it? What is it?
+poko: Open it, Tiki!
+narrator: Tiki tore off the paper with his beak. Rip, rip, rip!
+tiki (surprised): It's a kite! A rainbow kite! With a long, long tail!
+grandpa: It's the fastest kite in Honey Hill. It can fly higher than the clouds.
+tiki (happy): Higher than the clouds? That's even higher than I can fly!
+poko: Wow! Tiki, it's amazing!
+tiki: I'm going to call it the Super Kite! Thank you, Grandpa!
+
+== park | tiki 0.45 happy y=0.6, poko 0.25 happy | balloon
+narrator: Tiki and Poko ran to the park to fly the Super Kite.
+tiki: Watch this! Up, up, and away!
+narrator: The wind caught the kite. And it zoomed up into the sky. Higher, and higher, and higher.
+poko (surprised): Whoa! Look how high it goes!
+tiki {tweet}: Tweet-tastic! It's the best kite in the whole wide world!
+poko: Tiki, can I have a turn?
+tiki (thinking): Um. Maybe later, Poko. It's my birthday kite. I'm still flying it.
+poko: Okay.
+
+== park | tiki 0.45 happy y=0.6, poko 0.2 happy, lulu 0.65 happy, bobo 0.8 happy | balloon
+narrator: Soon, Lulu and Bobo came running over.
+lulu (surprised): Wow! What a beautiful kite!
+bobo: It's so colorful! It looks like a flying rainbow sandwich!
+tiki (happy): It's my Super Kite! I got it for my birthday!
+lulu: Can I try flying it? Just for a minute?
+tiki (thinking): Um. No. Sorry. It's new. You might break it.
+lulu (sad): Oh. Okay.
+bobo: Can I hold the string? I'll be very careful. I'll be as gentle as a butterfly.
+tiki: No, Bobo. Your paws are sticky from snacks. You'll make the string all gooey.
+bobo (sad): That's fair. My paws are always sticky.
+
+== park | tiki 0.45 happy y=0.6, poko 0.2 sad, lulu 0.65 sad, bobo 0.8 sad, kai 0.95 happy 0.85 walk | balloon
+kai {whoosh}: Zoom! Cool kite, Tiki! Can I run with it? I bet I can make it go super high!
+tiki: No! It's my kite! Nobody else can fly it!
+narrator: The friends looked at each other. They felt a little bit sad.
+kai (sad): Okay. Never mind.
+lulu (sad): Come on, everyone. Let's go and play on the swings.
+narrator: And so Poko, Lulu, Bobo and Kai walked away. And Tiki was left all alone with his kite.
+
+== park | tiki 0.45 happy y=0.6 | balloon
+tiki (happy): That's okay. I don't need them. I have the Super Kite!
+narrator: Tiki flew his kite. Up and down. Left and right.
+tiki: Look at me! Look at me flying my kite!
+narrator: But nobody was looking. Everybody was playing on the swings, laughing together.
+tiki (thinking): Hmm. Flying a kite is fun. But it's not as fun when nobody is watching.
+tiki (sad): And nobody is laughing with me.
+
+== park | poko 0.2 happy, lulu 0.35 happy, bobo 0.5 happy, kai 0.65 happy | slide
+narrator: Over at the playground, the friends were having a great time.
+kai: Watch me go down the slide! Zoom!
+bobo: My turn! Wheee!
+narrator: Bobo went down the slide so fast, he landed in the sand with a big flump.
+bobo (happy) {boing}: I'm okay! I meant to do that!
+lulu: Bobo, you made a bear shaped hole in the sand!
+poko: Let's all go down together! A slide train!
+narrator: And they all went down the slide together, one after another, laughing all the way.
+
+== park | tiki 0.6 sad y=0.6 | balloon
+narrator: Tiki watched them from far away.
+tiki (sad): They look like they're having so much fun.
+tiki (thinking): Maybe I should go and play with them. But then who will fly my kite?
+narrator: Tiki looked at his kite. And then he looked at his friends.
+tiki (sad): Maybe they don't want to play with me now. Because I didn't share.
+
+== park | tiki 0.5 thinking y=0.6, grandpa 0.8 happy 0.7 walk | balloon
+grandpa: Hello, birthday bird! How is the Super Kite?
+tiki (sad): It flies really high, Grandpa. But I'm not having fun.
+grandpa: Oh? Why not?
+tiki (sad): Because I'm flying it all by myself. My friends wanted a turn. But I said no. And now they're playing without me.
+grandpa: I see. Can I tell you a little secret, Tiki?
+tiki: What is it?
+grandpa (happy): Toys are fun. But toys are even more fun when you share them with friends.
+grandpa: When you share, you don't have less fun. You have more fun. Because everybody is having fun together.
+tiki (thinking): More fun, not less fun. Hmm.
+grandpa: Why don't you give it a try?
+
+== park | tiki 0.55 surprised y=0.6 | clouds
+narrator: But just then, a big gust of wind came whooshing across the park.
+tiki (surprised): Whoa! The wind is so strong!
+narrator: The kite pulled, and tugged, and yanked on the string.
+tiki (surprised): Stop! Come back, Super Kite!
+narrator: And then, Tiki let go!
+
+== park | tiki 0.55 surprised y=0.6 | clouds
+tiki (surprised) {whoosh}: Oh no! My kite! It's flying away!
+narrator: The Super Kite flew up, and away, over the trees. And then it got stuck. Right at the very top of the tallest tree in Honey Hill.
+tiki (sad): My kite! It's stuck at the top of the tree! It's too high for me to reach!
+tiki (sad): And the wind is too strong. I can't fly up there!
+
+== park | tiki 0.55 sad y=0.6, poko 0.2 surprised 0.25 walk, lulu 0.35 surprised, bobo 0.7 surprised, kai 0.85 surprised | clouds
+narrator: The friends heard Tiki and came running.
+poko: Tiki! What happened?
+tiki (sad): My kite blew away. It's stuck in the tallest tree. And I can't get it down.
+narrator: Tiki looked at his friends. He felt very sorry.
+tiki (sad): And I'm sorry. I'm sorry I didn't share my kite. I was being selfish.
+tiki: You probably don't want to help me now.
+poko: Of course we'll help you, Tiki!
+lulu: We're your friends! Friends help each other.
+bobo: Even when their friends have sticky paws. I mean, even when their friends make mistakes.
+tiki (happy): Really? Thank you!
+
+== park | poko 0.2 thinking, lulu 0.35 thinking, bobo 0.7 thinking, kai 0.85 thinking, tiki 0.55 thinking y=0.6 |
+kai: I can climb trees really fast! But this tree is so tall.
+lulu (thinking): What if we make a bear tower? We stand on each other's shoulders!
+bobo: I'll be at the bottom! I'm the biggest and the strongest!
+poko: I'll go in the middle!
+kai: And I'll go on top! I'm the best climber!
+tiki: And I'll fly up and tell you where to reach!
+lulu: And I'll hold everybody steady. Ready, team?
+
+== park | bobo 0.4 brave, poko 0.4 brave, kai 0.4 brave, lulu 0.2 brave, tiki 0.6 happy y=0.55 |
+narrator: So Bobo stood at the bottom. Poko climbed onto his shoulders. And Kai climbed on top of Poko.
+bobo (surprised): Oof! You two are heavier than you look!
+poko: Sorry, Bobo! Hold still!
+lulu: Steady, everyone! Steady!
+tiki: A little bit higher, Kai! To the left! No, your other left!
+kai: Almost there! Almost there!
+narrator: Kai stretched, and stretched, and stretched.
+kai (happy) {tada}: Got it! I got the kite!
+lulu (happy): Hooray!
+narrator: And then, the bear tower went wobble, wobble, wobble.
+bobo (surprised) {boing}: Uh oh!
+narrator: Flump! Everybody fell into a big soft pile of leaves.
+poko (happy): We're okay!
+kai: And the kite is okay too!
+
+== park | poko 0.2 happy, lulu 0.35 happy, bobo 0.7 happy, kai 0.85 happy, tiki 0.55 happy y=0.6 | sparkles
+kai: Here you go, Tiki. Your Super Kite.
+tiki (happy): Thank you, Kai! Thank you, everyone! You saved my kite!
+narrator: Tiki held his kite. Then he looked at his friends.
+tiki: Kai, do you want to fly it first?
+kai (surprised): Really? Me?
+tiki (happy): Yes! You got it down from the tree. You should have the first turn.
+kai (happy): Thanks, Tiki! I'll be super careful!
+
+== park | poko 0.2 happy, lulu 0.35 happy, bobo 0.7 happy, kai 0.85 happy, tiki 0.55 happy y=0.6 | balloon
+narrator: Kai ran across the grass, and the kite flew up, up, up into the sky.
+kai: Look! It's flying! Zoom zoom zoom!
+tiki: Great job, Kai! Now Lulu! It's your turn!
+lulu (happy): Oh thank you, Tiki! Look, I'm making it dance!
+tiki: Now Poko!
+poko (happy): Wow! I can feel the wind pulling! This is so fun!
+tiki: And now Bobo!
+bobo (surprised): Me too? Even with my sticky paws?
+tiki (happy): Even with your sticky paws, Bobo.
+bobo (happy): This is the best day ever! The kite string is only a little bit gooey!
+narrator: Everybody laughed. Even Tiki.
+
+== park | poko 0.2 happy, lulu 0.35 happy, bobo 0.7 happy, kai 0.85 happy, tiki 0.55 happy y=0.6, grandpa 0.05 happy | balloon
+grandpa: Well, well. It looks like the Super Kite is having a super day.
+tiki (happy): Grandpa! You were right! Sharing is more fun!
+tiki: When I flew the kite alone, it was fun. But now, everyone is flying it, and laughing, and cheering.
+tiki (happy): It's the most fun I've ever had!
+grandpa: That's the magic of sharing, Tiki.
+poko: Thank you for sharing, Tiki.
+lulu: Best birthday party ever!
+tiki (surprised): Party? Wait. I forgot! It's still my birthday!
+
+== sunset | poko 0.2 happy, lulu 0.35 happy, bobo 0.7 happy, kai 0.85 happy, tiki 0.55 happy y=0.6, mama 0.05 happy | cake
+narrator: That evening, there was a surprise birthday party for Tiki, with a cake and candles.
+mama: Happy birthday, dear Tiki!
+lulu: Happy birthday to you!
+tiki (happy) {sparkle}: A cake! For me! Thank you, everyone!
+bobo: Tiki, are you going to share the cake too?
+tiki (happy): Of course, Bobo! Sharing makes everything better. Even cake.
+bobo (happy): Especially cake!
+tiki: I'll cut a slice for everyone. And the biggest slice is for Bobo.
+bobo (surprised): For me? Why?
+tiki (happy): Because you held up the whole bear tower. You're the strongest friend in Honey Hill.
+bobo (happy): I'm going to cry. Happy tears. And cake tears.
+narrator: And so the friends shared cake, and stories, and laughter, until the stars came out.
+narrator: Because when we share with our friends, the fun gets even bigger.
+tiki {tweet}: Bye, friends! See you next time!

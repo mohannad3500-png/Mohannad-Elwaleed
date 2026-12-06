@@ -1,0 +1,206 @@
+id: s01e05
+title: Bobo's Wobbly Tooth
+lesson: Being brave at the dentist, and looking after our teeth every day.
+cold: 1 0-3 | What will Bobo do about his wobbly tooth? Let's find out!
+
+== kitchen | bobo 0.3 happy, poko 0.15 happy, tiki 0.45 happy y=0.62 | cookies
+narrator: It was snack time at Poko's house. And Bobo's favorite snack was on the table.
+bobo (happy): Honey cookies! Crunchy, munchy honey cookies!
+poko: Mama made a whole plate. But save some for everyone, Bobo.
+bobo: I will. Probably. Maybe. We'll see.
+tiki: Bobo, that's not a yes.
+bobo: It's a hungry yes.
+narrator: Bobo picked up the biggest cookie, and took a giant bite.
+bobo (surprised): Ow! Ow ow ow!
+poko: Bobo! What's wrong?
+
+== kitchen | bobo 0.3 surprised, poko 0.15 surprised, tiki 0.45 surprised y=0.62 | cookies
+bobo (surprised): My tooth! Something is wrong with my tooth!
+tiki: Open your mouth. Let me see. Say ahh.
+bobo: Ahhhh.
+tiki (surprised): Whoa! Your tooth is moving! It's going wiggle, wiggle, wiggle!
+poko: It's a wobbly tooth!
+bobo (sad): A wobbly tooth? Is that bad? Is my tooth broken? Will I never eat cookies again?
+poko: No, Bobo! A wobbly tooth is normal. It means a big new tooth is growing underneath.
+bobo (thinking): A new tooth? Under my old tooth? Like a secret tooth?
+tiki: A secret grown up tooth! That's so cool!
+
+== kitchen | bobo 0.3 thinking, poko 0.15 happy, tiki 0.45 happy y=0.62, mama 0.8 happy 0.65 walk | cookies
+mama: What's all the excitement in here?
+poko: Mama! Bobo has a wobbly tooth!
+mama (happy): A wobbly tooth! How exciting, Bobo! You're growing up.
+bobo (sad): But it hurts when I bite cookies.
+mama: Hmm. I think we should take you to see Doctor Bear, the dentist. She'll take a look and make sure everything is okay.
+bobo (surprised): The dentist?
+narrator: Bobo's eyes went very wide. And his knees started to shake.
+
+== home | bobo 0.3 sad, poko 0.15 thinking, tiki 0.45 thinking y=0.62 |
+bobo (sad): I can't go to the dentist. No way. Not me.
+poko: Why not, Bobo?
+bobo (sad): Because the dentist is scary! There are big chairs and bright lights and pointy tools!
+tiki: Have you ever been to the dentist before?
+bobo: Well, no. But my cousin told me all about it.
+poko: What did he say?
+bobo: He said the dentist counts all your teeth. And if you have too many, she keeps some!
+tiki: That's silly, Bobo. Nobody keeps your teeth.
+bobo: How do you know? You're a bird. You don't even have teeth!
+tiki (surprised): Hey! That's true. I don't have any teeth.
+tiki: So I can never have a wobbly tooth? That's not fair!
+
+== park | bobo 0.3 sad, poko 0.15 happy, tiki 0.45 happy y=0.62, lulu 0.7 happy | flowerGrow
+narrator: The friends went to the park to find Lulu.
+lulu: Hi everyone! Why does Bobo look so worried?
+poko: He has a wobbly tooth. And he has to go to the dentist tomorrow.
+lulu (happy): Oh, I love the dentist!
+bobo (surprised): You love the dentist? Are you sure you're feeling okay?
+lulu: Yes! Doctor Bear is so nice. She gave me a sticker! And she let me wear funny sunglasses.
+bobo (thinking): Funny sunglasses?
+lulu: Yes! Because the light is very bright. So you get to look like a movie star.
+tiki: Ooh. Bobo the movie star!
+bobo (thinking): Hmm. I would look very cool in sunglasses.
+lulu: And you know what else? I had a wobbly tooth last year. And when it came out, the Tooth Fairy came!
+bobo (surprised): The Tooth Fairy? Who's that?
+
+== park | bobo 0.3 thinking, poko 0.15 happy, tiki 0.45 happy y=0.62, lulu 0.7 happy | stars
+lulu: When your tooth comes out, you put it under your pillow at night.
+lulu: And while you're asleep, the Tooth Fairy flies in, and takes the tooth.
+bobo: She takes it? Why does she want my tooth?
+lulu (thinking): Nobody knows. Maybe she builds a castle out of teeth.
+tiki: A tooth castle! That's a little bit spooky.
+lulu: And then she leaves you a little surprise. I got a shiny coin!
+bobo (happy): A surprise for a tooth? That's a pretty good deal.
+poko: So the wobbly tooth isn't so bad after all!
+bobo: The tooth part is good. The dentist part is still scary.
+
+== bedroom2 | bobo 0.4 sad, grandpa 0.7 happy |
+narrator: That night, Bobo couldn't sleep. He kept wiggling his tooth with his tongue.
+bobo (sad): Wiggle, wiggle. Tomorrow is the dentist. Oh dear.
+grandpa: Bobo? Still awake, little one?
+bobo (sad): Grandpa, I'm scared of the dentist.
+grandpa: Oh, I see. Do you know, when I was a cub, I was scared of the dentist too.
+bobo (surprised): You were? But you're so big and brave.
+grandpa: I was a little cub once, just like you. And I had a wobbly tooth, just like you.
+grandpa: Do you want to know what I did?
+bobo: Yes please.
+grandpa: I brought my favorite teddy with me. And I held him tight the whole time. And do you know what?
+bobo: What?
+grandpa (happy): It wasn't scary at all. The dentist was kind and gentle. And afterwards, my teeth felt sparkly clean.
+bobo (thinking): Maybe I could bring my teddy.
+grandpa: That's a great idea. Now, close your eyes. Big day tomorrow.
+
+== clinic | bobo 0.3 sad, poko 0.15 happy, tiki 0.45 happy y=0.62, mama 0.6 happy | teddy
+narrator: The next morning, Bobo, Mama, Poko and Tiki went to see Doctor Bear.
+narrator: Bobo held his teddy very tight.
+bobo (sad): Is it too late to go home?
+mama: You're going to be just fine, Bobo. We're right here with you.
+poko: We'll be here the whole time!
+tiki: And if the dentist tries to keep any teeth, I'll peck her! Gently.
+mama: Nobody is pecking anybody, Tiki.
+tiki: Okay. I'll just look at her very seriously.
+
+== clinic | doc 0.75 happy 0.6 walk, bobo 0.3 sad, poko 0.15 happy, tiki 0.45 happy y=0.62 | teddy
+doc: Good morning! You must be Bobo!
+bobo (sad): Hi. Yes. That's me.
+doc: And who is this handsome bear you've brought with you?
+bobo: That's Mister Fluffy. He's my teddy. He's here to be brave with me.
+doc (happy): Hello, Mister Fluffy! Would Mister Fluffy like to see his teeth checked first?
+bobo (surprised): Teddies have teeth?
+doc: Let's look! Open wide, Mister Fluffy!
+narrator: Doctor Bear held up a little mirror, and pretended to look inside the teddy's mouth.
+doc: One, two, three. Beautiful! Mister Fluffy has perfect teeth!
+bobo (happy): He does? Good job, Mister Fluffy!
+doc: Now, Bobo. Would you like to sit in my magic chair?
+bobo: Magic chair?
+
+== clinic | doc 0.6 happy, bobo 0.35 thinking, poko 0.12 happy, tiki 0.85 happy y=0.62 | teddy
+doc: Watch this. I press this button, and the chair goes up! Whooo!
+bobo (surprised): Whoa! I'm going up!
+doc: And I press this button, and the chair goes down. Whooo!
+bobo (happy) {boing}: Whee! This is like a ride at the fair!
+doc: And here are your special sunglasses.
+bobo (happy): The movie star glasses! Lulu told me about these!
+tiki: Bobo, you look so cool!
+poko: Like a real movie star!
+bobo (happy): Hello, everyone. I'm Bobo, the famous movie star. No photos please.
+
+== clinic | doc 0.6 happy, bobo 0.35 thinking | brushing
+doc: Now, I'm going to count your teeth. Can you open wide, like a big lion?
+bobo: Like a lion? Roar!
+doc: Perfect! One, two, three, four, five.
+narrator: Doctor Bear counted, very gently, all of Bobo's teeth.
+doc: Twenty teeth! And they're all yours. I'm not keeping any of them.
+bobo (happy): Phew! My cousin was wrong!
+doc: And here's your wobbly tooth. It's very wobbly. I think it will come out all by itself, very soon.
+bobo (thinking): By itself? So you don't have to pull it?
+doc: Nope! Your new tooth will push it out, nice and gently, when it's ready.
+bobo (happy): That doesn't sound scary at all.
+
+== clinic | doc 0.6 happy, bobo 0.35 happy, poko 0.15 happy, tiki 0.45 happy y=0.62 | brushing
+doc: Now, Bobo. Your new grown up teeth have to last you a very long time. So you need to take care of them.
+bobo: How do I take care of them?
+doc: Brush them every morning, and every night before bed. Two minutes each time.
+doc: Brush the top, brush the bottom. Brush the front, and brush the back.
+poko: Like a song! Brush the top, brush the bottom!
+tiki: Brush the front, and brush the back!
+doc (happy): Exactly! And try not to eat too many sweet things. Like cookies.
+bobo (surprised): Not too many cookies?
+doc: Cookies are okay sometimes. But apples, carrots and cheese are great for your teeth too.
+bobo (thinking): Apples, carrots and cheese. Okay. I can eat those. I can eat anything, really.
+doc: And here is your sticker, for being so brave!
+bobo (happy) {sparkle}: A shiny tooth sticker! For me!
+
+== street | bobo 0.3 happy walk 0.35, poko 0.15 happy, tiki 0.5 happy y=0.62, mama 0.7 happy | houseNumber
+narrator: On the way home, Bobo was very proud.
+bobo (happy): I did it! I went to the dentist! And it wasn't scary at all!
+mama: I'm so proud of you, Bobo.
+poko: You were so brave!
+bobo: Well, I was scared at the beginning. But Mister Fluffy helped. And the magic chair helped.
+tiki: And the movie star glasses!
+bobo (happy): Especially the movie star glasses. Can I keep wearing them?
+mama: I'm afraid they belong to Doctor Bear.
+bobo: Aww.
+
+== kitchen | bobo 0.3 happy, poko 0.15 happy, tiki 0.45 happy y=0.62, lulu 0.6 happy | veggies
+narrator: Back at Poko's house, it was snack time again.
+lulu: Bobo! How was the dentist?
+bobo (happy): It was amazing! I went up and down in a magic chair!
+poko: Mama made a special snack. Apples, carrots and cheese. Good for our teeth!
+bobo: Crunchy apple! Here I go!
+narrator: Bobo took a big, crunchy bite of apple. Crunch!
+bobo (surprised): Hey! Something's in my mouth!
+narrator: Bobo opened his paw. And there, sitting in the middle, was a tiny white tooth.
+lulu (surprised): Your tooth! It came out!
+bobo (surprised) {boing} [jump]: My wobbly tooth came out! It didn't even hurt!
+tiki {tweet}: Hooray! Bobo's first lost tooth!
+poko: Look! You have a little gap now!
+bobo (happy): I can whistle through it! Listen! Fweeee!
+
+== bedroom2 | bobo 0.4 happy | nightlight
+narrator: That night, Bobo brushed his teeth for two whole minutes.
+bobo (happy): Brush the top, brush the bottom. Brush the front, and brush the back.
+narrator: Then he put his tiny tooth in a little box, and put the box under his pillow.
+bobo: Goodnight, tooth. Thank you for being a good tooth. Say hello to the Tooth Fairy for me.
+narrator: And then, Bobo closed his eyes. And he fell fast asleep.
+narrator: Outside the window, a tiny sparkle twinkled in the night sky.
+
+== bedroom2 | bobo 0.4 surprised | sparkles
+narrator: In the morning, Bobo woke up, and looked under his pillow.
+bobo (surprised): The tooth is gone! And there's something here!
+narrator: Under the pillow was a shiny golden coin. And a tiny note.
+bobo (thinking): It says, Dear Bobo. Thank you for your lovely clean tooth. Keep brushing every day. Love, the Tooth Fairy.
+bobo (happy) {sparkle}: She said my tooth was clean! That's because I brushed it!
+
+== park | bobo 0.3 happy, poko 0.15 happy, tiki 0.45 happy y=0.62, lulu 0.6 happy, kai 0.85 happy 0.75 walk |
+kai {whoosh}: Zoom! Hi everyone! Bobo, I heard you went to the dentist! Were you scared?
+bobo (happy): At first. But then I was brave. And I got a sticker, and a gap, and a golden coin!
+kai: Whoa! I want a wobbly tooth too!
+tiki: Me too! But I'm a bird. So I have to have a wobbly beak instead.
+lulu: Birds don't get wobbly beaks, Tiki.
+tiki (sad): Not fair!
+poko: Bobo, what are you going to do with your golden coin?
+bobo (thinking): Hmm. I was going to buy cookies. But now I think I'll buy something better.
+lulu: What's better than cookies, for you?
+bobo (happy): A new toothbrush! A green one! With a dinosaur on it!
+narrator: And everyone laughed. Even Bobo.
+narrator: So remember, friends. Brush your teeth every morning, and every night. And if you ever feel scared at the dentist, take a deep breath, and be brave like Bobo.
+tiki {tweet}: Bye, friends! See you next time!

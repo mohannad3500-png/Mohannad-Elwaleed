@@ -1,0 +1,196 @@
+id: s01e06
+title: The New Friend
+lesson: Everyone feels shy sometimes. A kind hello can make a new friend feel at home.
+cold: 4 0-4 | Will Nina find a friend? Let's find out!
+
+== street | poko 0.2 happy, tiki 0.4 happy y=0.62, bobo 0.6 happy | houseNumber
+narrator: One morning in Honey Hill, a big truck rumbled down the street.
+poko (surprised): Look! A moving truck! Someone is moving into the empty house!
+tiki: New neighbors! I wonder who they are!
+bobo (thinking): I hope they're a family of bakers. With lots of cakes.
+poko: Bobo, you always hope everyone is a baker.
+bobo: Because one day, I'll be right.
+narrator: The truck stopped in front of the little yellow house. And out stepped a mama bear. And a little purple bear cub.
+
+== street | poko 0.15 happy, tiki 0.3 happy y=0.62, bobo 0.45 happy, nina 0.85 sad | houseNumber
+tiki (surprised): A purple bear! I've never seen a purple bear before!
+poko: Hi there! Welcome to Honey Hill!
+narrator: But the little purple bear didn't say anything. She looked down at her feet. And then she ran inside the house.
+bobo (surprised): Oh. Did we scare her?
+poko (thinking): I don't think so. Maybe she's just shy.
+tiki: Shy? What's shy?
+poko: Shy is when you feel a bit nervous to talk to new people.
+tiki (thinking): I've never been shy in my whole life.
+bobo: That's true. Tiki never stops talking.
+tiki: Hey! That's not true! Well, okay, it's a little bit true.
+
+== classroom | teacher 0.85 happy, nina 0.7 sad, poko 0.15 happy, lulu 0.3 happy, bobo 0.45 happy |
+narrator: The next day at school, the teacher had an announcement.
+teacher: Good morning, class! I'd like you to meet somebody special. This is Nina. She just moved here from far away.
+narrator: Nina gave a tiny wave. Her cheeks went a little bit pink.
+teacher: Nina, would you like to tell us something about yourself?
+nina (sad): Um. Hello. I'm Nina.
+narrator: And then she stopped. Her voice was very small.
+teacher: That's okay, Nina. Thank you. Everyone, please make Nina feel welcome.
+lulu (happy): Hi Nina!
+bobo: Hi Nina! Do you like snacks?
+nina (thinking): Um. I guess so.
+bobo (happy): She likes snacks! We're going to be great friends!
+
+== park | poko 0.15 happy, lulu 0.3 happy, bobo 0.45 happy, kai 0.6 happy, tiki 0.38 happy y=0.6 | ball
+narrator: At playtime, everyone ran out to the park to play ball.
+kai: Catch, Poko!
+poko: Got it! Over to you, Lulu!
+lulu: Bobo, catch!
+bobo (surprised) {boing}: Whoa! Got it! Well, it got me. On the head. But I still got it!
+tiki: Great catch, Bobo! Mostly with your face!
+narrator: Everyone laughed and played. But Poko noticed something.
+
+== park | nina 0.8 sad, poko 0.3 thinking | flowerGrow
+narrator: All by herself, under the big tree, sat Nina.
+narrator: She was watching the others play. And she looked a little bit lonely.
+poko (thinking): Nina is sitting all alone.
+nina (sad): I wish I could play too. But I don't know anybody. And what if they don't like me?
+poko (thinking): Hmm. I remember what it feels like to be the new one. It feels a bit scary.
+
+== park | poko 0.2 thinking, lulu 0.35 happy, bobo 0.5 happy, kai 0.65 happy, tiki 0.42 happy y=0.6 | ball
+poko: Everyone, wait. Look at Nina. She's all by herself.
+lulu (sad): Oh no. She looks lonely.
+kai: Why doesn't she come and play?
+poko: I think she's shy. Maybe she's waiting for someone to ask her.
+bobo: Then let's ask her! I'll go! Hi Nina! Want to play? Want a snack? Want to see me catch a ball with my face?
+lulu: Wait, Bobo. If we all run over at once, it might be too much. We might scare her.
+tiki: Good thinking, Lulu. Shy friends need a gentle hello.
+poko: Let me try. I'll go slowly.
+
+== park | nina 0.75 sad, poko 0.45 happy | flowerGrow
+narrator: Poko walked over to the big tree, nice and slowly.
+poko: Hi Nina. Can I sit with you?
+nina (surprised): Oh. Um. Okay.
+narrator: Poko sat down next to Nina. They were quiet for a little while.
+poko: I like your scarf. Pink is a great color.
+nina (happy): Thank you. My grandma made it for me.
+poko: My grandma makes the best honey cake in the whole world. Does your grandma bake?
+nina (thinking): She does. But she lives far away now. In our old town.
+poko: Oh. Do you miss her?
+nina (sad): Yes. I miss my old house. And my old friends. Everything here is new. And I don't know anyone.
+poko: That sounds really hard.
+nina (sad): It is.
+poko (happy): Well, now you know one person. Me! I'm Poko.
+nina (happy): Hi, Poko.
+
+== park | nina 0.75 thinking, poko 0.45 happy, tiki 0.6 happy 0.6 fly y=0.6 | flowerGrow
+tiki {tweet}: Hello! Hello! Can I join?
+nina (surprised): A talking bird!
+tiki: I'm not just a talking bird. I'm Tiki! The most amazing bird in Honey Hill!
+poko: And the loudest.
+tiki: And the loudest! Thank you, Poko.
+nina (happy): Nice to meet you, Tiki.
+tiki: Nina, do you want to know a secret? When I first met Poko, I was so nervous, I flew into a tree.
+nina (surprised): Really?
+tiki: Really! Bonk! Right into the tree.
+nina (happy): That's funny!
+narrator: And for the very first time, Nina laughed.
+poko: Nina, would you like to come and meet everyone else? Only if you want to.
+nina (thinking): Um. Okay. I'll try.
+
+== park | nina 0.5 thinking, poko 0.35 happy, lulu 0.15 happy, bobo 0.65 happy, kai 0.8 happy, tiki 0.42 happy y=0.6 | ball
+poko: Everyone, this is Nina. Nina, this is Lulu, Bobo and Kai.
+lulu (happy): Hi Nina! I love your scarf!
+kai: Hi Nina! Do you like running? I'm the fastest bear in Honey Hill!
+bobo: And I'm the hungriest bear in Honey Hill.
+nina (happy): Hi everyone.
+lulu: Nina, would you like to play ball with us?
+nina (thinking): I'm not very good at catching.
+bobo: Me neither! I catch with my face! Want to see?
+nina (happy): Okay!
+narrator: Kai threw the ball. Bobo opened his arms. And the ball bounced right off his nose. Boing!
+bobo (surprised) {boing} [jump]: Got it! With my nose this time! That's new!
+narrator: Everybody laughed. Nina laughed the loudest of all.
+
+== park | nina 0.5 happy, poko 0.35 happy, lulu 0.15 happy, bobo 0.65 happy, kai 0.8 happy, tiki 0.42 happy y=0.6 | ball
+lulu: Your turn, Nina! Catch!
+narrator: Lulu threw the ball gently. Nina held out her paws. And she caught it!
+nina (surprised): I caught it! I really caught it!
+kai: Great catch, Nina!
+poko: You're a natural!
+nina (happy): Thank you! Can I throw it now?
+lulu: Of course!
+narrator: Nina threw the ball. It went up, and up, and up. Higher than anybody had ever thrown it before.
+kai (surprised): Whoa! Nina, you can throw really far!
+tiki: That ball almost went to the moon!
+nina (happy): At my old school, I was the best thrower. I forgot I could do that.
+bobo: Nina, will you be on my team next time? I need someone who can catch with their paws.
+
+== home | poko 0.2 happy, nina 0.4 happy, tiki 0.55 happy y=0.62, mama 0.8 happy | cookies
+narrator: After school, Poko invited Nina to his house.
+mama: Hello! You must be Nina. Welcome to Honey Hill!
+nina (happy): Thank you. It's nice to meet you.
+mama: Poko tells me you have a grandma who bakes. Would you like some honey cookies?
+nina (happy): Yes please!
+narrator: Nina took a bite of a honey cookie. Her eyes went wide.
+nina (surprised): These taste just like my grandma's cookies!
+poko: Really?
+nina (happy): Yes! They taste like home.
+mama: Then you can come and have cookies here, whenever you miss home.
+nina (happy): Thank you. That makes me feel a lot better.
+
+== home | poko 0.2 happy, nina 0.4 thinking, tiki 0.55 happy y=0.62, bobo 0.85 surprised 0.7 walk | cookies
+bobo (surprised): Did I hear the word cookies?
+poko: Bobo! How did you get here so fast?
+bobo: My nose brought me. It always knows. It smelled the cookies from three streets away.
+nina (happy): Your nose is like a superhero, Bobo.
+bobo (happy): Thank you! Finally, someone understands me.
+tiki: Nina, you're so much fun. I can't believe you were shy this morning.
+nina (thinking): I'm still a little bit shy. But it's easier now. Because I have friends.
+poko: You know, everyone feels shy sometimes. Even me.
+nina (surprised): Even you, Poko?
+poko: Sure! On my first day at school, I hid behind Mama the whole morning.
+tiki: And I flew into a tree, remember?
+bobo: And I was so nervous, I ate my lunch at breakfast time.
+nina: That's not because you were nervous, Bobo. That's just because you were hungry.
+bobo: That's true. Good point.
+
+== street | nina 0.35 happy, poko 0.15 happy, lulu 0.55 happy, tiki 0.25 happy y=0.62 | houseNumber
+narrator: The next morning, there was a knock on Nina's door. Knock, knock, knock.
+nina (surprised): Who could that be?
+narrator: Nina opened the door. And there were all her new friends.
+lulu (happy): Good morning, Nina! We came to walk to school with you!
+poko: We didn't want you to walk all by yourself.
+nina (happy): You came to get me? All of you?
+tiki: Of course! That's what friends do!
+
+== street | nina 0.35 happy, poko 0.15 happy, lulu 0.55 happy, tiki 0.25 happy y=0.62, bobo 0.7 happy, kai 0.85 happy | houseNumber
+bobo: And I brought you a welcome present!
+nina (surprised): A present? For me?
+bobo (happy): It's a cookie. Well, it was two cookies. But I got hungry on the way.
+nina (happy): Thank you, Bobo. Half a cookie is perfect.
+kai: And I made you a map of Honey Hill! So you never get lost!
+nina: Wow! The park, the school, the beach, and Poko's house!
+kai: And the fastest way to get everywhere. Zoom zoom!
+lulu: And I made you a flower crown. Welcome to Honey Hill, Nina.
+nina (happy): This is the best welcome ever.
+
+== classroom | teacher 0.85 happy, nina 0.6 happy, poko 0.15 happy, lulu 0.3 happy, bobo 0.45 happy |
+teacher: Good morning, class! Nina, you look very happy today.
+nina (happy): I am! I made lots of new friends. Poko, Tiki, Lulu, Bobo, and Kai.
+teacher: That's wonderful! How did you make so many friends so quickly?
+nina (thinking): Well, I was shy. And sad. And I was sitting all alone.
+nina (happy): But then Poko came and said hello. Just a kind hello. And that made everything better.
+teacher: A kind hello can be very powerful.
+poko (happy): And now Nina is our friend forever!
+
+== sunset | nina 0.4 happy, poko 0.2 happy, lulu 0.6 happy, bobo 0.75 happy, kai 0.9 happy, tiki 0.3 happy y=0.6 |
+narrator: That evening, the friends sat on the hill, watching the sun go down.
+nina: You know, I was worried that I wouldn't like it here.
+lulu: And now?
+nina (happy): Now I love it here. I still miss my grandma. But I have new friends, and new adventures.
+kai: Tomorrow I'll show you the beach! We can build a sandcastle!
+bobo: And I'll show you all the best snack spots.
+tiki: And I'll show you my favorite tree. The one I flew into.
+nina (happy): I can't wait!
+poko: Nina, I'm really glad you moved to Honey Hill.
+nina (happy): Me too, Poko. Me too.
+narrator: So remember, friends. If you see someone who looks lonely, or shy, or new, go and say a kind hello.
+narrator: You might just make a brand new friend.
+tiki {tweet}: Bye, friends! See you next time!

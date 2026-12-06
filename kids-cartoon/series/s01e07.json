@@ -1,0 +1,1140 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "grandpa",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was Tiki's birthday! And Grandpa Bear had a very special present for him."
+    },
+    {
+     "who": "grandpa",
+     "text": "Happy birthday, Tiki! This is for you."
+    },
+    {
+     "who": "tiki",
+     "text": "A present! For me! What is it? What is it?",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "poko",
+     "text": "Open it, Tiki!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki tore off the paper with his beak. Rip, rip, rip!"
+    },
+    {
+     "who": "tiki",
+     "text": "It's a kite! A rainbow kite! With a long, long tail!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "It's the fastest kite in Honey Hill. It can fly higher than the clouds."
+    },
+    {
+     "who": "tiki",
+     "text": "Higher than the clouds? That's even higher than I can fly!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Wow! Tiki, it's amazing!"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm going to call it the Super Kite! Thank you, Grandpa!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki and Poko ran to the park to fly the Super Kite."
+    },
+    {
+     "who": "tiki",
+     "text": "Watch this! Up, up, and away!"
+    },
+    {
+     "who": "narrator",
+     "text": "The wind caught the kite. And it zoomed up into the sky. Higher, and higher, and higher."
+    },
+    {
+     "who": "poko",
+     "text": "Whoa! Look how high it goes!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Tweet-tastic! It's the best kite in the whole wide world!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, can I have a turn?"
+    },
+    {
+     "who": "tiki",
+     "text": "Um. Maybe later, Poko. It's my birthday kite. I'm still flying it.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Okay."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Soon, Lulu and Bobo came running over."
+    },
+    {
+     "who": "lulu",
+     "text": "Wow! What a beautiful kite!",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "It's so colorful! It looks like a flying rainbow sandwich!"
+    },
+    {
+     "who": "tiki",
+     "text": "It's my Super Kite! I got it for my birthday!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Can I try flying it? Just for a minute?"
+    },
+    {
+     "who": "tiki",
+     "text": "Um. No. Sorry. It's new. You might break it.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "Oh. Okay.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Can I hold the string? I'll be very careful. I'll be as gentle as a butterfly."
+    },
+    {
+     "who": "tiki",
+     "text": "No, Bobo. Your paws are sticky from snacks. You'll make the string all gooey."
+    },
+    {
+     "who": "bobo",
+     "text": "That's fair. My paws are always sticky.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.95,
+     "mood": "happy",
+     "toX": 0.85,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Zoom! Cool kite, Tiki! Can I run with it? I bet I can make it go super high!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "tiki",
+     "text": "No! It's my kite! Nobody else can fly it!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends looked at each other. They felt a little bit sad."
+    },
+    {
+     "who": "kai",
+     "text": "Okay. Never mind.",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "Come on, everyone. Let's go and play on the swings.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "And so Poko, Lulu, Bobo and Kai walked away. And Tiki was left all alone with his kite."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "That's okay. I don't need them. I have the Super Kite!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flew his kite. Up and down. Left and right."
+    },
+    {
+     "who": "tiki",
+     "text": "Look at me! Look at me flying my kite!"
+    },
+    {
+     "who": "narrator",
+     "text": "But nobody was looking. Everybody was playing on the swings, laughing together."
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. Flying a kite is fun. But it's not as fun when nobody is watching.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "And nobody is laughing with me.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Over at the playground, the friends were having a great time."
+    },
+    {
+     "who": "kai",
+     "text": "Watch me go down the slide! Zoom!"
+    },
+    {
+     "who": "bobo",
+     "text": "My turn! Wheee!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo went down the slide so fast, he landed in the sand with a big flump."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm okay! I meant to do that!",
+     "mood": "happy",
+     "sfx": "boing"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, you made a bear shaped hole in the sand!"
+    },
+    {
+     "who": "poko",
+     "text": "Let's all go down together! A slide train!"
+    },
+    {
+     "who": "narrator",
+     "text": "And they all went down the slide together, one after another, laughing all the way."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "sad",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki watched them from far away."
+    },
+    {
+     "who": "tiki",
+     "text": "They look like they're having so much fun.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Maybe I should go and play with them. But then who will fly my kite?",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki looked at his kite. And then he looked at his friends."
+    },
+    {
+     "who": "tiki",
+     "text": "Maybe they don't want to play with me now. Because I didn't share.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.7,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "grandpa",
+     "text": "Hello, birthday bird! How is the Super Kite?"
+    },
+    {
+     "who": "tiki",
+     "text": "It flies really high, Grandpa. But I'm not having fun.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Oh? Why not?"
+    },
+    {
+     "who": "tiki",
+     "text": "Because I'm flying it all by myself. My friends wanted a turn. But I said no. And now they're playing without me.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "I see. Can I tell you a little secret, Tiki?"
+    },
+    {
+     "who": "tiki",
+     "text": "What is it?"
+    },
+    {
+     "who": "grandpa",
+     "text": "Toys are fun. But toys are even more fun when you share them with friends.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "When you share, you don't have less fun. You have more fun. Because everybody is having fun together."
+    },
+    {
+     "who": "tiki",
+     "text": "More fun, not less fun. Hmm.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "Why don't you give it a try?"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But just then, a big gust of wind came whooshing across the park."
+    },
+    {
+     "who": "tiki",
+     "text": "Whoa! The wind is so strong!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The kite pulled, and tugged, and yanked on the string."
+    },
+    {
+     "who": "tiki",
+     "text": "Stop! Come back, Super Kite!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "And then, Tiki let go!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Oh no! My kite! It's flying away!",
+     "mood": "surprised",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "The Super Kite flew up, and away, over the trees. And then it got stuck. Right at the very top of the tallest tree in Honey Hill."
+    },
+    {
+     "who": "tiki",
+     "text": "My kite! It's stuck at the top of the tree! It's too high for me to reach!",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "And the wind is too strong. I can't fly up there!",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "sad",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised",
+     "toX": 0.25,
+     "action": "walk"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends heard Tiki and came running."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki! What happened?"
+    },
+    {
+     "who": "tiki",
+     "text": "My kite blew away. It's stuck in the tallest tree. And I can't get it down.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki looked at his friends. He felt very sorry."
+    },
+    {
+     "who": "tiki",
+     "text": "And I'm sorry. I'm sorry I didn't share my kite. I was being selfish.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "You probably don't want to help me now."
+    },
+    {
+     "who": "poko",
+     "text": "Of course we'll help you, Tiki!"
+    },
+    {
+     "who": "lulu",
+     "text": "We're your friends! Friends help each other."
+    },
+    {
+     "who": "bobo",
+     "text": "Even when their friends have sticky paws. I mean, even when their friends make mistakes."
+    },
+    {
+     "who": "tiki",
+     "text": "Really? Thank you!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "I can climb trees really fast! But this tree is so tall."
+    },
+    {
+     "who": "lulu",
+     "text": "What if we make a bear tower? We stand on each other's shoulders!",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll be at the bottom! I'm the biggest and the strongest!"
+    },
+    {
+     "who": "poko",
+     "text": "I'll go in the middle!"
+    },
+    {
+     "who": "kai",
+     "text": "And I'll go on top! I'm the best climber!"
+    },
+    {
+     "who": "tiki",
+     "text": "And I'll fly up and tell you where to reach!"
+    },
+    {
+     "who": "lulu",
+     "text": "And I'll hold everybody steady. Ready, team?"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "kai",
+     "x": 0.4,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.2,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So Bobo stood at the bottom. Poko climbed onto his shoulders. And Kai climbed on top of Poko."
+    },
+    {
+     "who": "bobo",
+     "text": "Oof! You two are heavier than you look!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Sorry, Bobo! Hold still!"
+    },
+    {
+     "who": "lulu",
+     "text": "Steady, everyone! Steady!"
+    },
+    {
+     "who": "tiki",
+     "text": "A little bit higher, Kai! To the left! No, your other left!"
+    },
+    {
+     "who": "kai",
+     "text": "Almost there! Almost there!"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai stretched, and stretched, and stretched."
+    },
+    {
+     "who": "kai",
+     "text": "Got it! I got the kite!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "lulu",
+     "text": "Hooray!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And then, the bear tower went wobble, wobble, wobble."
+    },
+    {
+     "who": "bobo",
+     "text": "Uh oh!",
+     "mood": "surprised",
+     "sfx": "boing"
+    },
+    {
+     "who": "narrator",
+     "text": "Flump! Everybody fell into a big soft pile of leaves."
+    },
+    {
+     "who": "poko",
+     "text": "We're okay!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And the kite is okay too!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Here you go, Tiki. Your Super Kite."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you, Kai! Thank you, everyone! You saved my kite!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki held his kite. Then he looked at his friends."
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, do you want to fly it first?"
+    },
+    {
+     "who": "kai",
+     "text": "Really? Me?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Yes! You got it down from the tree. You should have the first turn.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Thanks, Tiki! I'll be super careful!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kai ran across the grass, and the kite flew up, up, up into the sky."
+    },
+    {
+     "who": "kai",
+     "text": "Look! It's flying! Zoom zoom zoom!"
+    },
+    {
+     "who": "tiki",
+     "text": "Great job, Kai! Now Lulu! It's your turn!"
+    },
+    {
+     "who": "lulu",
+     "text": "Oh thank you, Tiki! Look, I'm making it dance!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Now Poko!"
+    },
+    {
+     "who": "poko",
+     "text": "Wow! I can feel the wind pulling! This is so fun!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And now Bobo!"
+    },
+    {
+     "who": "bobo",
+     "text": "Me too? Even with my sticky paws?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Even with your sticky paws, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "This is the best day ever! The kite string is only a little bit gooey!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed. Even Tiki."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "grandpa",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "grandpa",
+     "text": "Well, well. It looks like the Super Kite is having a super day."
+    },
+    {
+     "who": "tiki",
+     "text": "Grandpa! You were right! Sharing is more fun!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "When I flew the kite alone, it was fun. But now, everyone is flying it, and laughing, and cheering."
+    },
+    {
+     "who": "tiki",
+     "text": "It's the most fun I've ever had!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "That's the magic of sharing, Tiki."
+    },
+    {
+     "who": "poko",
+     "text": "Thank you for sharing, Tiki."
+    },
+    {
+     "who": "lulu",
+     "text": "Best birthday party ever!"
+    },
+    {
+     "who": "tiki",
+     "text": "Party? Wait. I forgot! It's still my birthday!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "mama",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, there was a surprise birthday party for Tiki, with a cake and candles."
+    },
+    {
+     "who": "mama",
+     "text": "Happy birthday, dear Tiki!"
+    },
+    {
+     "who": "lulu",
+     "text": "Happy birthday to you!"
+    },
+    {
+     "who": "tiki",
+     "text": "A cake! For me! Thank you, everyone!",
+     "mood": "happy",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "bobo",
+     "text": "Tiki, are you going to share the cake too?"
+    },
+    {
+     "who": "tiki",
+     "text": "Of course, Bobo! Sharing makes everything better. Even cake.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Especially cake!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "I'll cut a slice for everyone. And the biggest slice is for Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "For me? Why?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Because you held up the whole bear tower. You're the strongest friend in Honey Hill.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "I'm going to cry. Happy tears. And cake tears.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And so the friends shared cake, and stories, and laughter, until the stars came out."
+    },
+    {
+     "who": "narrator",
+     "text": "Because when we share with our friends, the fun gets even bigger."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e07",
+ "title": "Tiki's Super Kite",
+ "lesson": "Sharing with friends makes the fun even bigger.",
+ "cold": {
+  "scene": 9,
+  "from": 0,
+  "to": 4,
+  "teaser": "Where is Tiki's kite going? Let's find out!"
+ }
+}

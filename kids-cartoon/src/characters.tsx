@@ -17,6 +17,7 @@ export const BEARS: Record<string, BearLook> = {
   grandpa: { fur: "#A68A64", belly: "#EDE0D4", size: 1.25, glasses: true, scarf: "#6D597A" },
   kai: { fur: "#2EC4B6", belly: "#CBF3F0", size: 0.95, scarf: "#FF9F1C" },
   teacher: { fur: "#F4A259", belly: "#FFE3C2", size: 1.25, glasses: true, flower: true },
+  nina: { fur: "#9B7BE8", belly: "#E6DCFF", size: 0.9, scarf: "#FF6B9A" },
 };
 
 const blinkScale = (frame: number, seed: number) => {

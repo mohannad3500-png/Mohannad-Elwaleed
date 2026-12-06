@@ -1,0 +1,1238 @@
+{
+ "scenes": [
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One morning in Honey Hill, a big truck rumbled down the street."
+    },
+    {
+     "who": "poko",
+     "text": "Look! A moving truck! Someone is moving into the empty house!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "New neighbors! I wonder who they are!"
+    },
+    {
+     "who": "bobo",
+     "text": "I hope they're a family of bakers. With lots of cakes.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, you always hope everyone is a baker."
+    },
+    {
+     "who": "bobo",
+     "text": "Because one day, I'll be right."
+    },
+    {
+     "who": "narrator",
+     "text": "The truck stopped in front of the little yellow house. And out stepped a mama bear. And a little purple bear cub."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.85,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "A purple bear! I've never seen a purple bear before!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Hi there! Welcome to Honey Hill!"
+    },
+    {
+     "who": "narrator",
+     "text": "But the little purple bear didn't say anything. She looked down at her feet. And then she ran inside the house."
+    },
+    {
+     "who": "bobo",
+     "text": "Oh. Did we scare her?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I don't think so. Maybe she's just shy.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Shy? What's shy?"
+    },
+    {
+     "who": "poko",
+     "text": "Shy is when you feel a bit nervous to talk to new people."
+    },
+    {
+     "who": "tiki",
+     "text": "I've never been shy in my whole life.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "That's true. Tiki never stops talking."
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! That's not true! Well, okay, it's a little bit true."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.7,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day at school, the teacher had an announcement."
+    },
+    {
+     "who": "teacher",
+     "text": "Good morning, class! I'd like you to meet somebody special. This is Nina. She just moved here from far away."
+    },
+    {
+     "who": "narrator",
+     "text": "Nina gave a tiny wave. Her cheeks went a little bit pink."
+    },
+    {
+     "who": "teacher",
+     "text": "Nina, would you like to tell us something about yourself?"
+    },
+    {
+     "who": "nina",
+     "text": "Um. Hello. I'm Nina.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "And then she stopped. Her voice was very small."
+    },
+    {
+     "who": "teacher",
+     "text": "That's okay, Nina. Thank you. Everyone, please make Nina feel welcome."
+    },
+    {
+     "who": "lulu",
+     "text": "Hi Nina!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Hi Nina! Do you like snacks?"
+    },
+    {
+     "who": "nina",
+     "text": "Um. I guess so.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "She likes snacks! We're going to be great friends!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.38,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At playtime, everyone ran out to the park to play ball."
+    },
+    {
+     "who": "kai",
+     "text": "Catch, Poko!"
+    },
+    {
+     "who": "poko",
+     "text": "Got it! Over to you, Lulu!"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, catch!"
+    },
+    {
+     "who": "bobo",
+     "text": "Whoa! Got it! Well, it got me. On the head. But I still got it!",
+     "mood": "surprised",
+     "sfx": "boing"
+    },
+    {
+     "who": "tiki",
+     "text": "Great catch, Bobo! Mostly with your face!"
+    },
+    {
+     "who": "narrator",
+     "text": "Everyone laughed and played. But Poko noticed something."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "All by herself, under the big tree, sat Nina."
+    },
+    {
+     "who": "narrator",
+     "text": "She was watching the others play. And she looked a little bit lonely."
+    },
+    {
+     "who": "poko",
+     "text": "Nina is sitting all alone.",
+     "mood": "thinking"
+    },
+    {
+     "who": "nina",
+     "text": "I wish I could play too. But I don't know anybody. And what if they don't like me?",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. I remember what it feels like to be the new one. It feels a bit scary.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.42,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Everyone, wait. Look at Nina. She's all by herself."
+    },
+    {
+     "who": "lulu",
+     "text": "Oh no. She looks lonely.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "Why doesn't she come and play?"
+    },
+    {
+     "who": "poko",
+     "text": "I think she's shy. Maybe she's waiting for someone to ask her."
+    },
+    {
+     "who": "bobo",
+     "text": "Then let's ask her! I'll go! Hi Nina! Want to play? Want a snack? Want to see me catch a ball with my face?"
+    },
+    {
+     "who": "lulu",
+     "text": "Wait, Bobo. If we all run over at once, it might be too much. We might scare her."
+    },
+    {
+     "who": "tiki",
+     "text": "Good thinking, Lulu. Shy friends need a gentle hello."
+    },
+    {
+     "who": "poko",
+     "text": "Let me try. I'll go slowly."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.75,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.45,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko walked over to the big tree, nice and slowly."
+    },
+    {
+     "who": "poko",
+     "text": "Hi Nina. Can I sit with you?"
+    },
+    {
+     "who": "nina",
+     "text": "Oh. Um. Okay.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko sat down next to Nina. They were quiet for a little while."
+    },
+    {
+     "who": "poko",
+     "text": "I like your scarf. Pink is a great color."
+    },
+    {
+     "who": "nina",
+     "text": "Thank you. My grandma made it for me.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "My grandma makes the best honey cake in the whole world. Does your grandma bake?"
+    },
+    {
+     "who": "nina",
+     "text": "She does. But she lives far away now. In our old town.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Oh. Do you miss her?"
+    },
+    {
+     "who": "nina",
+     "text": "Yes. I miss my old house. And my old friends. Everything here is new. And I don't know anyone.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "That sounds really hard."
+    },
+    {
+     "who": "nina",
+     "text": "It is.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Well, now you know one person. Me! I'm Poko.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Hi, Poko.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "happy",
+     "toX": 0.6,
+     "action": "fly",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Hello! Hello! Can I join?",
+     "sfx": "tweet"
+    },
+    {
+     "who": "nina",
+     "text": "A talking bird!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm not just a talking bird. I'm Tiki! The most amazing bird in Honey Hill!"
+    },
+    {
+     "who": "poko",
+     "text": "And the loudest."
+    },
+    {
+     "who": "tiki",
+     "text": "And the loudest! Thank you, Poko."
+    },
+    {
+     "who": "nina",
+     "text": "Nice to meet you, Tiki.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Nina, do you want to know a secret? When I first met Poko, I was so nervous, I flew into a tree."
+    },
+    {
+     "who": "nina",
+     "text": "Really?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Really! Bonk! Right into the tree."
+    },
+    {
+     "who": "nina",
+     "text": "That's funny!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And for the very first time, Nina laughed."
+    },
+    {
+     "who": "poko",
+     "text": "Nina, would you like to come and meet everyone else? Only if you want to."
+    },
+    {
+     "who": "nina",
+     "text": "Um. Okay. I'll try.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.5,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.42,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Everyone, this is Nina. Nina, this is Lulu, Bobo and Kai."
+    },
+    {
+     "who": "lulu",
+     "text": "Hi Nina! I love your scarf!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Hi Nina! Do you like running? I'm the fastest bear in Honey Hill!"
+    },
+    {
+     "who": "bobo",
+     "text": "And I'm the hungriest bear in Honey Hill."
+    },
+    {
+     "who": "nina",
+     "text": "Hi everyone.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Nina, would you like to play ball with us?"
+    },
+    {
+     "who": "nina",
+     "text": "I'm not very good at catching.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Me neither! I catch with my face! Want to see?"
+    },
+    {
+     "who": "nina",
+     "text": "Okay!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai threw the ball. Bobo opened his arms. And the ball bounced right off his nose. Boing!"
+    },
+    {
+     "who": "bobo",
+     "text": "Got it! With my nose this time! That's new!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed. Nina laughed the loudest of all."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.42,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Your turn, Nina! Catch!"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu threw the ball gently. Nina held out her paws. And she caught it!"
+    },
+    {
+     "who": "nina",
+     "text": "I caught it! I really caught it!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "Great catch, Nina!"
+    },
+    {
+     "who": "poko",
+     "text": "You're a natural!"
+    },
+    {
+     "who": "nina",
+     "text": "Thank you! Can I throw it now?",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Of course!"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina threw the ball. It went up, and up, and up. Higher than anybody had ever thrown it before."
+    },
+    {
+     "who": "kai",
+     "text": "Whoa! Nina, you can throw really far!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "That ball almost went to the moon!"
+    },
+    {
+     "who": "nina",
+     "text": "At my old school, I was the best thrower. I forgot I could do that.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Nina, will you be on my team next time? I need someone who can catch with their paws."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After school, Poko invited Nina to his house."
+    },
+    {
+     "who": "mama",
+     "text": "Hello! You must be Nina. Welcome to Honey Hill!"
+    },
+    {
+     "who": "nina",
+     "text": "Thank you. It's nice to meet you.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Poko tells me you have a grandma who bakes. Would you like some honey cookies?"
+    },
+    {
+     "who": "nina",
+     "text": "Yes please!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina took a bite of a honey cookie. Her eyes went wide."
+    },
+    {
+     "who": "nina",
+     "text": "These taste just like my grandma's cookies!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Really?"
+    },
+    {
+     "who": "nina",
+     "text": "Yes! They taste like home.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Then you can come and have cookies here, whenever you miss home."
+    },
+    {
+     "who": "nina",
+     "text": "Thank you. That makes me feel a lot better.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.85,
+     "mood": "surprised",
+     "toX": 0.7,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "Did I hear the word cookies?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo! How did you get here so fast?"
+    },
+    {
+     "who": "bobo",
+     "text": "My nose brought me. It always knows. It smelled the cookies from three streets away."
+    },
+    {
+     "who": "nina",
+     "text": "Your nose is like a superhero, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Thank you! Finally, someone understands me.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Nina, you're so much fun. I can't believe you were shy this morning."
+    },
+    {
+     "who": "nina",
+     "text": "I'm still a little bit shy. But it's easier now. Because I have friends.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "You know, everyone feels shy sometimes. Even me."
+    },
+    {
+     "who": "nina",
+     "text": "Even you, Poko?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Sure! On my first day at school, I hid behind Mama the whole morning."
+    },
+    {
+     "who": "tiki",
+     "text": "And I flew into a tree, remember?"
+    },
+    {
+     "who": "bobo",
+     "text": "And I was so nervous, I ate my lunch at breakfast time."
+    },
+    {
+     "who": "nina",
+     "text": "That's not because you were nervous, Bobo. That's just because you were hungry."
+    },
+    {
+     "who": "bobo",
+     "text": "That's true. Good point."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.25,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next morning, there was a knock on Nina's door. Knock, knock, knock."
+    },
+    {
+     "who": "nina",
+     "text": "Who could that be?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina opened the door. And there were all her new friends."
+    },
+    {
+     "who": "lulu",
+     "text": "Good morning, Nina! We came to walk to school with you!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We didn't want you to walk all by yourself."
+    },
+    {
+     "who": "nina",
+     "text": "You came to get me? All of you?",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Of course! That's what friends do!"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.25,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "And I brought you a welcome present!"
+    },
+    {
+     "who": "nina",
+     "text": "A present? For me?",
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "text": "It's a cookie. Well, it was two cookies. But I got hungry on the way.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Thank you, Bobo. Half a cookie is perfect.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And I made you a map of Honey Hill! So you never get lost!"
+    },
+    {
+     "who": "nina",
+     "text": "Wow! The park, the school, the beach, and Poko's house!"
+    },
+    {
+     "who": "kai",
+     "text": "And the fastest way to get everywhere. Zoom zoom!"
+    },
+    {
+     "who": "lulu",
+     "text": "And I made you a flower crown. Welcome to Honey Hill, Nina."
+    },
+    {
+     "who": "nina",
+     "text": "This is the best welcome ever.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.45,
+     "mood": "happy"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Good morning, class! Nina, you look very happy today."
+    },
+    {
+     "who": "nina",
+     "text": "I am! I made lots of new friends. Poko, Tiki, Lulu, Bobo, and Kai.",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "That's wonderful! How did you make so many friends so quickly?"
+    },
+    {
+     "who": "nina",
+     "text": "Well, I was shy. And sad. And I was sitting all alone.",
+     "mood": "thinking"
+    },
+    {
+     "who": "nina",
+     "text": "But then Poko came and said hello. Just a kind hello. And that made everything better.",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "A kind hello can be very powerful."
+    },
+    {
+     "who": "poko",
+     "text": "And now Nina is our friend forever!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, the friends sat on the hill, watching the sun go down."
+    },
+    {
+     "who": "nina",
+     "text": "You know, I was worried that I wouldn't like it here."
+    },
+    {
+     "who": "lulu",
+     "text": "And now?"
+    },
+    {
+     "who": "nina",
+     "text": "Now I love it here. I still miss my grandma. But I have new friends, and new adventures.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Tomorrow I'll show you the beach! We can build a sandcastle!"
+    },
+    {
+     "who": "bobo",
+     "text": "And I'll show you all the best snack spots."
+    },
+    {
+     "who": "tiki",
+     "text": "And I'll show you my favorite tree. The one I flew into."
+    },
+    {
+     "who": "nina",
+     "text": "I can't wait!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Nina, I'm really glad you moved to Honey Hill."
+    },
+    {
+     "who": "nina",
+     "text": "Me too, Poko. Me too.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. If you see someone who looks lonely, or shy, or new, go and say a kind hello."
+    },
+    {
+     "who": "narrator",
+     "text": "You might just make a brand new friend."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e06",
+ "title": "The New Friend",
+ "lesson": "Everyone feels shy sometimes. A kind hello can make a new friend feel at home.",
+ "cold": {
+  "scene": 4,
+  "from": 0,
+  "to": 4,
+  "teaser": "Will Nina find a friend? Let's find out!"
+ }
+}

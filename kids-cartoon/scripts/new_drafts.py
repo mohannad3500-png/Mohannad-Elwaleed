@@ -89,7 +89,7 @@ for sp in sorted((ROOT / "series").glob("s*e*.json")):
     num = int(se["id"].split("e")[1])
     cast = sorted({l["who"] for sc in se["scenes"] for l in sc["lines"]} - {"narrator"}, key=lambda c: (c not in ("poko", "tiki"), c != "poko", c))
     names = {"poko": "Poko", "tiki": "Tiki", "lulu": "Lulu", "bobo": "Bobo", "kai": "Kai", "mama": "Mama", "grandma": "Grandma",
-             "grandpa": "Grandpa", "mimi": "Mimi the kitten", "teacher": "the teacher", "doc": "Doctor Bear", "rosa": "Rosa", "baby": "Baby"}
+             "grandpa": "Grandpa", "nina": "Nina", "mimi": "Mimi the kitten", "teacher": "the teacher", "doc": "Doctor Bear", "rosa": "Rosa", "baby": "Baby"}
     who = ", ".join(names.get(c, c.title()) for c in cast)
     ch = [f"0:00 {se.get('cold', {}).get('teaser', 'Coming up').split('?')[0]}?" if se.get("cold") else "0:00 Intro",
           f"{int(tm['scenes'][0]['start'])//60}:{int(tm['scenes'][0]['start'])%60:02d} The story begins"]

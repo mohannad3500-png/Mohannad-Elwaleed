@@ -35,6 +35,7 @@ VOICES = {
     "baby": ("af_nova", 0.9, 1.35),
     "mimi": ("af_jessica", 0.9, 1.4),
     "stranger": ("am_onyx", 1.0, 0.95),
+    "nina": ("af_kore", 0.95, 1.17),
 }
 
 
