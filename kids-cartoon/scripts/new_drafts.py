@@ -86,7 +86,10 @@ for name, m in MIXES.items():
         continue
     t, ch = 0.0, []
     for eid in m["episodes"]:
-        head = HEADS.get(eid) or eps[eid].get("origTitle", eps[eid]["title"]).split(" | ")[0]
+        if eid.startswith("song"):
+            head = "Sing-along: " + json.loads((ROOT / f"episodes/{eid}.json").read_text())["title"]
+        else:
+            head = HEADS.get(eid) or eps[eid].get("origTitle", eps[eid]["title"]).split(" | ")[0]
         ch.append(f"{int(t)//60}:{int(t)%60:02d} {head}")
         t += dur(ROOT / "videos" / f"{eid}.mp4")
     mins = round(dur(f) / 60)
@@ -94,7 +97,7 @@ for name, m in MIXES.items():
                           "text": f"{mins} minutes of {m['name'].replace('Poko & Tiki ', '').lower()} with Poko the little blue bear and Tiki the bird: "
                                   f"{len(m['episodes'])} short stories in one video, perfect for the TV, car rides and quiet time. "
                                   "Every story teaches one simple lesson for children aged 2 to 7.\n\nStories in this video:\n" + "\n".join(ch) +
-                                  "\n\nSubscribe to Poko & Tiki for a new story every day!\n\n#kidsstories #cartoonforkids #storiesforkids #pokoandtiki",
+                                  "\n\nSubscribe to Poko & Tiki for two new cartoons every day!\n\n#kidsstories #cartoonforkids #storiesforkids #pokoandtiki",
                           "tags": ["kids stories", "stories for kids", "cartoon for kids", "kids cartoon compilation", f"{m['theme']} for kids",
                                    "bedtime stories for kids", "moral stories for kids", "preschool learning", "Poko and Tiki", "learning for kids"]}
 
