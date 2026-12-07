@@ -1,0 +1,1171 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "veggies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One spring morning, Grandpa Bear came to visit. He was carrying a little brown bag."
+    },
+    {
+     "who": "grandpa",
+     "text": "Good morning, Poko! Good morning, Tiki! I have something very special for you."
+    },
+    {
+     "who": "poko",
+     "text": "A present? What is it?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Grandpa opened the bag. Inside were lots and lots of tiny little things."
+    },
+    {
+     "who": "tiki",
+     "text": "Grandpa, those are just little brown dots.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "These are not just dots, Tiki. These are seeds. Magic seeds.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Magic seeds? What do they do?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "If you plant them, and water them, and take good care of them, they will grow into carrots, and tomatoes, and lettuce, and peas."
+    },
+    {
+     "who": "tiki",
+     "text": "That's not magic. That's just vegetables."
+    },
+    {
+     "who": "grandpa",
+     "text": "Growing a whole carrot from one tiny seed? That's the best magic there is.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Grandpa took Poko and Tiki to a sunny patch of ground at the edge of the park. Bobo was already there."
+    },
+    {
+     "who": "bobo",
+     "text": "Grandpa Bear said there would be food. I came as fast as I could."
+    },
+    {
+     "who": "grandpa",
+     "text": "Not yet, Bobo. First, we have to make a garden."
+    },
+    {
+     "who": "bobo",
+     "text": "How long does a garden take?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "Oh, a few weeks. Maybe a month or two."
+    },
+    {
+     "who": "bobo",
+     "text": "A month? I can't wait a month! I get hungry every hour!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, good things take time. Remember the cake?"
+    },
+    {
+     "who": "bobo",
+     "text": "I remember the cake. The cake was worth waiting for. Okay. I'll try to be patient."
+    },
+    {
+     "who": "grandpa",
+     "text": "Good. Then let's get digging!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.15,
+     "mood": "happy",
+     "toX": 0.25,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Lulu came along and joined in. Everybody had a job."
+    },
+    {
+     "who": "grandpa",
+     "text": "First, we dig little holes. Not too deep. Just as deep as your thumb."
+    },
+    {
+     "who": "poko",
+     "text": "Dig, dig, dig!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'm a great digger. Look! I dug a hole! And another hole! And another!"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, that hole is so deep, I think you're digging to the other side of the world!"
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe I'll find a sandwich down there.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "Now, drop one seed into each hole. Just one. Gently."
+    },
+    {
+     "who": "tiki",
+     "text": "One seed. Plop. Another seed. Plop. I'm very good at plopping."
+    },
+    {
+     "who": "grandpa",
+     "text": "Now cover them with soil, like a little blanket. And give them a drink of water."
+    },
+    {
+     "who": "lulu",
+     "text": "Good night, little seeds! Sleep tight!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.15,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "When they were finished, the friends stood back and looked at their garden. It was just a patch of brown dirt."
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. I don't see any vegetables.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "Not yet. Seeds need three things to grow. Sunshine, water, and time."
+    },
+    {
+     "who": "poko",
+     "text": "And love?"
+    },
+    {
+     "who": "grandpa",
+     "text": "Yes, Poko. And lots of love. Who will look after the garden every day?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Me!"
+    },
+    {
+     "who": "tiki",
+     "text": "Me!"
+    },
+    {
+     "who": "lulu",
+     "text": "Me too!"
+    },
+    {
+     "who": "bobo",
+     "text": "Me! I'll guard it. With my eyes. And my nose."
+    },
+    {
+     "who": "grandpa",
+     "text": "Wonderful. Remember, water every morning. And pull out the weeds. And be patient."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next morning, Bobo ran to the garden first thing."
+    },
+    {
+     "who": "bobo",
+     "text": "Is it ready? Are there carrots?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, it's only been one day."
+    },
+    {
+     "who": "bobo",
+     "text": "I know. But maybe they're fast seeds."
+    },
+    {
+     "who": "narrator",
+     "text": "The next day, still nothing. And the next day. And the day after that."
+    },
+    {
+     "who": "bobo",
+     "text": "Maybe the seeds are broken. Maybe they forgot how to grow.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Maybe they're shy. Come out, little seeds! We won't hurt you!"
+    },
+    {
+     "who": "narrator",
+     "text": "But the dirt stayed brown. And the friends kept watering it, every single morning."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then, on the seventh morning, Lulu shouted."
+    },
+    {
+     "who": "lulu",
+     "text": "Look! Look, everybody! Something is coming out of the ground!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "narrator",
+     "text": "There, poking out of the soil, were tiny little green shoots. Dozens of them. Like little green fingers waving hello."
+    },
+    {
+     "who": "poko",
+     "text": "They're growing! The seeds are growing!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Hello, little plants! Welcome to Honey Hill!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "I knew they weren't broken! I believed in them the whole time!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, yesterday you said they forgot how to grow."
+    },
+    {
+     "who": "bobo",
+     "text": "That was yesterday Bobo. Today Bobo always believed."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "rain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Day after day, the little plants grew taller. When it was sunny, the friends watered them. When it rained, the rain watered them."
+    },
+    {
+     "who": "lulu",
+     "text": "Look, the rain is giving them a drink! Free water!"
+    },
+    {
+     "who": "tiki",
+     "text": "Rain is like a big watering can in the sky!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends pulled out the weeds. They talked to the plants. Tiki even sang to them. Quietly."
+    },
+    {
+     "who": "tiki",
+     "text": "Grow, little carrots, grow, grow, grow. Down in the ground, nice and slow.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "I think they like your song, Tiki."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm reading them a story. Once upon a time, there was a carrot who grew very big and delicious. The end."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But one morning, when the friends came to the garden, something was wrong."
+    },
+    {
+     "who": "lulu",
+     "text": "Oh no! Look at the lettuce!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The lettuce leaves had big holes in them. Lots of big holes. Some leaves were almost completely gone."
+    },
+    {
+     "who": "poko",
+     "text": "Somebody has been eating our lettuce!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "A lettuce thief!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody turned around. And looked at Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "It wasn't me! I promise! I don't even like lettuce that much! I like cookies!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Sorry, Bobo. We know it wasn't you."
+    },
+    {
+     "who": "bobo",
+     "text": "Everybody always thinks it's me.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Then who could it be? Let's look for clues.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends looked very closely at the garden. And on the leaves, they found something shiny. Little silvery trails."
+    },
+    {
+     "who": "tiki",
+     "text": "What are these shiny lines?"
+    },
+    {
+     "who": "lulu",
+     "text": "They look like little roads. Made of glitter.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Let's follow them!"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends followed the shiny trails. Under a leaf. Around a stone. And there, munching on a lettuce leaf, was a snail. And another snail. And another snail."
+    },
+    {
+     "who": "bobo",
+     "text": "Snails! The lettuce thieves are snails!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.1,
+     "mood": "happy",
+     "toX": 0.2,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, Grandpa Bear came walking up the path."
+    },
+    {
+     "who": "grandpa",
+     "text": "Hello, gardeners! How is everything growing?"
+    },
+    {
+     "who": "poko",
+     "text": "Grandpa, snails are eating our lettuce! Should we chase them away? Forever?",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Ah, snails. They love lettuce as much as Bobo loves cookies.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "That's a lot of love."
+    },
+    {
+     "who": "grandpa",
+     "text": "Snails are part of nature too. They aren't bad. They're just hungry. But we can share the garden in a kind way."
+    },
+    {
+     "who": "lulu",
+     "text": "How?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "We can plant some extra lettuce, just for the snails, at the other side of the park. And put some little stones around our garden, so they go to their own lettuce instead."
+    },
+    {
+     "who": "poko",
+     "text": "A snail garden! So everybody gets lettuce!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.1,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the friends picked up the snails, very gently, one by one."
+    },
+    {
+     "who": "lulu",
+     "text": "Come on, little snail. We have a special lettuce just for you."
+    },
+    {
+     "who": "bobo",
+     "text": "This one is so slow. It's like carrying a tiny house that doesn't want to move."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, snails are always slow. That's their thing."
+    },
+    {
+     "who": "bobo",
+     "text": "I respect that. Slow and steady. Like me after lunch."
+    },
+    {
+     "who": "narrator",
+     "text": "They carried the snails to the new snail garden, with a big juicy lettuce in the middle. And the snails started munching right away."
+    },
+    {
+     "who": "poko",
+     "text": "Enjoy your lunch, snails!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "You see? When we share, everybody is happy. Even the snails.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.1,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "veggies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The weeks went by. The garden grew bigger and greener. Tall bushy carrot tops. Red tomatoes hanging like little balloons. Fat green pea pods."
+    },
+    {
+     "who": "lulu",
+     "text": "The tomatoes are red! They're ready!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "And look at the peas! They're so fat!"
+    },
+    {
+     "who": "bobo",
+     "text": "Is it time? Is it finally time? Can we eat them?",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "It's time, Bobo. It's harvest time!"
+    },
+    {
+     "who": "bobo",
+     "text": "Harvest time! The best two words in the world!",
+     "mood": "happy",
+     "sfx": "tada",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, you said that about snack time."
+    },
+    {
+     "who": "bobo",
+     "text": "Harvest time is like snack time, but bigger."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.1,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "veggies",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko grabbed the leafy top of a carrot. He pulled. And pulled. And pulled."
+    },
+    {
+     "who": "poko",
+     "text": "It's stuck! It's a really big one!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll help! Pull, everybody!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo grabbed Poko. Lulu grabbed Bobo. Tiki grabbed Lulu's bow. And everybody pulled."
+    },
+    {
+     "who": "narrator",
+     "text": "One, two, three, pull! And with a big pop, out came the biggest carrot anybody had ever seen. And everybody tumbled backwards into a pile."
+    },
+    {
+     "who": "poko",
+     "text": "Whoa! Look at it! It's as big as Tiki!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Hey! I'm much more handsome than a carrot!"
+    },
+    {
+     "who": "grandpa",
+     "text": "That's a prize-winning carrot, if I've ever seen one!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.15,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "veggies",
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends carried all the vegetables to Mama Bear's kitchen."
+    },
+    {
+     "who": "mama",
+     "text": "My goodness! Did you grow all of these yourselves?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Every single one! From tiny little seeds!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Then let's make something delicious. How about a big garden soup? And a salad?"
+    },
+    {
+     "who": "lulu",
+     "text": "I'll wash the tomatoes!"
+    },
+    {
+     "who": "tiki",
+     "text": "I'll count the peas! One, two, three, four, a hundred!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll taste everything to make sure it's safe."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo took a bite of a fresh carrot. Crunch. He chewed. And then his eyes went very wide."
+    },
+    {
+     "who": "bobo",
+     "text": "This is delicious! This is the best carrot I've ever eaten!",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Food you grow yourself always tastes the best.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "picnic",
+    "veggies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, everybody had a garden picnic, right next to the garden."
+    },
+    {
+     "who": "grandpa",
+     "text": "To the gardeners! For all their hard work and patience!"
+    },
+    {
+     "who": "poko",
+     "text": "And to Grandpa, for the magic seeds!"
+    },
+    {
+     "who": "lulu",
+     "text": "I didn't know I liked peas. But these peas are amazing."
+    },
+    {
+     "who": "bobo",
+     "text": "I didn't know I liked salad. But this salad is almost as good as cookies. Almost."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, that's the nicest thing you've ever said about a salad."
+    },
+    {
+     "who": "narrator",
+     "text": "Grandpa smiled and pulled out another little brown bag."
+    },
+    {
+     "who": "grandpa",
+     "text": "And now, who wants to plant some sunflowers?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Me! But Grandpa, how long do sunflowers take?",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "A little while. But you know how to be patient now."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "As the sun went down, the friends looked at their garden one more time."
+    },
+    {
+     "who": "lulu",
+     "text": "You know, I think the garden taught us something."
+    },
+    {
+     "who": "poko",
+     "text": "It taught us that tiny things can grow into big things. If you take care of them."
+    },
+    {
+     "who": "tiki",
+     "text": "It taught us to be patient. Even when nothing seems to be happening."
+    },
+    {
+     "who": "bobo",
+     "text": "And it taught me that snails are not thieves. Just very slow, hungry friends.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "And that vegetables taste the best when you grow them yourself.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Especially giant carrots.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Good things take time. With sunshine, water, patience and love, even the tiniest seed can grow into something wonderful."
+    },
+    {
+     "who": "narrator",
+     "text": "Why not ask a grown-up to help you plant a seed of your own?"
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e15",
+ "title": "Grandpa's Magic Garden",
+ "lesson": "Growing things takes time, care and patience. And food we grow ourselves tastes the best.",
+ "cold": {
+  "scene": 8,
+  "from": 0,
+  "to": 5,
+  "teaser": "Who is eating the garden? Let's find out!"
+ }
+}

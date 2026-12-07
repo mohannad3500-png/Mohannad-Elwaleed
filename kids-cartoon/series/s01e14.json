@@ -1,0 +1,1217 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One bright morning, the teacher pinned a big colorful poster on the tree in the park."
+    },
+    {
+     "who": "teacher",
+     "text": "Good morning, everyone! On Friday, we're having the Honey Hill Talent Show! On a real stage, with real lights!"
+    },
+    {
+     "who": "tiki",
+     "text": "A real stage? With real lights? And real clapping?",
+     "mood": "surprised",
+     "sfx": "tweet",
+     "action": "fly"
+    },
+    {
+     "who": "teacher",
+     "text": "Lots of real clapping. Anybody can join in. You can sing, or dance, or tell jokes, or do magic.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "This is it, Poko! This is my New Year's wish! I wished to sing on a real stage!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, you have the best voice in Honey Hill! You should definitely sing!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm going to sing the biggest, loudest, most amazing song that anybody has ever heard!"
+    },
+    {
+     "who": "teacher",
+     "text": "Wonderful, Tiki! I'll put your name at the very end. The grand finale!"
+    },
+    {
+     "who": "tiki",
+     "text": "The grand finale! Poko, did you hear that? I'm the grand finale!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That afternoon, Tiki started practicing. And practicing. And practicing."
+    },
+    {
+     "who": "tiki",
+     "text": "La la la la LAAAA! Tweet tweet TWEEEEET!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "He sang in the kitchen. He sang in the bath. He sang on top of the bookshelf."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, that's really loud."
+    },
+    {
+     "who": "tiki",
+     "text": "It has to be loud, Poko! The people at the back need to hear me! And the people at the back of the back!"
+    },
+    {
+     "who": "narrator",
+     "text": "He sang at breakfast. He sang at lunch. He even sang while he was eating his seeds."
+    },
+    {
+     "who": "mama",
+     "text": "Tiki, dear, maybe you should give your voice a little rest."
+    },
+    {
+     "who": "tiki",
+     "text": "Rest? No time to rest, Mama Bear! I'm the grand finale! La la LAAAAA!"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. Okay. But don't forget to drink some water.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, Tiki was still singing. Even louder than before."
+    },
+    {
+     "who": "tiki",
+     "text": "Tweet tweet TWEEEEEET! Good morning, Honey Hill!"
+    },
+    {
+     "who": "bobo",
+     "text": "Tiki, I can hear you from my house. And my house is very far away."
+    },
+    {
+     "who": "lulu",
+     "text": "I could hear you in my dream last night. You were singing to a sandwich."
+    },
+    {
+     "who": "bobo",
+     "text": "Was it a nice sandwich?",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "It was a very nice sandwich, Bobo."
+    },
+    {
+     "who": "tiki",
+     "text": "You see? Even in dreams, people love my singing!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "What song are you going to sing at the show?"
+    },
+    {
+     "who": "tiki",
+     "text": "I'm writing a brand new song. It's called, The Most Amazing Bird in Honey Hill. It's about me."
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed. Tiki took a big breath, and sang the highest note he had ever sung. LAAAAAAAAA!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "But at the very end of the note, something strange happened. Tiki's voice went squeak."
+    },
+    {
+     "who": "tiki",
+     "text": "La la. Squeak. Croak.",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki? Are you okay?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "My voice! It sounds funny! Croak.",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki tried to sing again. But all that came out was a tiny little whisper."
+    },
+    {
+     "who": "tiki",
+     "text": "Oh no. My voice. It's gone.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Gone? Where did it go? Should we look for it?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, a voice isn't something you can lose under the sofa."
+    },
+    {
+     "who": "bobo",
+     "text": "I lost my favorite spoon under the sofa once. You never know."
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "sad",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    }
+   ],
+   "props": [],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko took Tiki to see Doctor Bear."
+    },
+    {
+     "who": "doc",
+     "text": "Let me have a look. Open your beak and say ah."
+    },
+    {
+     "who": "tiki",
+     "text": "Aaah. Croak.",
+     "mood": "sad"
+    },
+    {
+     "who": "doc",
+     "text": "Hmm. I see. Your throat is very red and very tired. Have you been singing a lot?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "He's been singing all day and all night. Even in the bath."
+    },
+    {
+     "who": "doc",
+     "text": "Well, Tiki, your voice is like a muscle. If you use it too much, it gets tired. It needs a rest."
+    },
+    {
+     "who": "tiki",
+     "text": "How long a rest?",
+     "mood": "sad"
+    },
+    {
+     "who": "doc",
+     "text": "Three days. No singing. No shouting. Lots of water and warm honey drinks. And whisper only if you really have to."
+    },
+    {
+     "who": "tiki",
+     "text": "Three days? But the talent show is on Friday! That's in three days!",
+     "mood": "surprised"
+    },
+    {
+     "who": "doc",
+     "text": "If you rest, your voice might come back just in time. But only if you really, truly rest."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "sad",
+     "y": 0.62
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back at home, Tiki sat on the windowsill, looking very glum."
+    },
+    {
+     "who": "tiki",
+     "text": "This is the worst thing that has ever happened to me.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "It's only three days, Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "Three days without singing is like three years.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Here you go, Tiki. A warm honey drink for your throat."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you, Mama Bear.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki took a sip. It was warm and sweet. It made his throat feel a little bit better."
+    },
+    {
+     "who": "tiki",
+     "text": "Mama Bear, what if my voice doesn't come back? What if I can't sing in the show?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Then we'll find another way for you to shine. But first, let's give your voice the best chance. Rest, little one."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, the friends came to visit. Tiki was not allowed to talk. So he had a little chalkboard."
+    },
+    {
+     "who": "bobo",
+     "text": "Hi, Tiki! How are you feeling?"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki wrote on his chalkboard. Bored. Very bored. Super bored."
+    },
+    {
+     "who": "poko",
+     "text": "We brought you something to play with. A puzzle!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki looked at the puzzle. Then he wrote on his chalkboard again. Can I sing to the puzzle?"
+    },
+    {
+     "who": "poko",
+     "text": "No, Tiki. No singing."
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki wrote. Can I hum? Just a tiny hum?"
+    },
+    {
+     "who": "bobo",
+     "text": "Doctor Bear said no humming either. I heard him. My ears are very good. Almost as good as my nose."
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki sighed. A big, silent sigh."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy",
+     "toX": 0.75,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the second day, Tiki was so bored, he went to the park. And there was Kai, practicing for the talent show."
+    },
+    {
+     "who": "kai",
+     "text": "Watch this! A cartwheel! And another cartwheel! And a super fast spin!"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai spun so fast that he got dizzy. He wobbled left. He wobbled right. And he fell over into the flowers."
+    },
+    {
+     "who": "kai",
+     "text": "I'm okay! The flowers are okay too! Mostly!",
+     "mood": "happy",
+     "sfx": "boing"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki laughed. But his laugh was only a tiny croak. And then, without thinking, he opened his beak to sing a little cheer."
+    },
+    {
+     "who": "tiki",
+     "text": "La la. Croak.",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki! No singing!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Oops. Sorry. I forgot.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki rubbed his throat. It felt scratchy again. Very scratchy."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "sad",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "It's no use, Poko. My voice won't be ready. Tomorrow is the show. And I can't sing.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "Are you going to give up, Tiki?"
+    },
+    {
+     "who": "tiki",
+     "text": "What else can I do? A singer with no voice is just a bird.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. Tiki, what's the best thing about the talent show?",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Being on the stage. And the lights. And making everybody happy.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "You can still be on the stage. And you can still make everybody happy. Even without singing."
+    },
+    {
+     "who": "tiki",
+     "text": "How?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I have an idea. But we need everybody to help.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, all the friends met at Poko's house for a secret meeting."
+    },
+    {
+     "who": "poko",
+     "text": "Everybody. Tiki can't sing tomorrow. But he wrote an amazing song. So I think we should sing it for him."
+    },
+    {
+     "who": "lulu",
+     "text": "That's a great idea! We can be Tiki's choir!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "And Tiki can be the conductor! He can wave his wings and tell us when to sing loud and when to sing quiet!"
+    },
+    {
+     "who": "kai",
+     "text": "I can do cartwheels during the song!"
+    },
+    {
+     "who": "bobo",
+     "text": "And I can play the drums! On a pot. With a spoon. The spoon I found under the sofa."
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki looked at all his friends. His eyes were shining."
+    },
+    {
+     "who": "tiki",
+     "text": "You would do that? For me?",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Of course! That's what friends are for!"
+    },
+    {
+     "who": "poko",
+     "text": "Shh, Tiki! No talking! Write it on your chalkboard!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki giggled, and wrote on his chalkboard in big letters. Thank you. Best friends ever."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the friends practiced. Tiki pointed at the words. And everybody sang them."
+    },
+    {
+     "who": "lulu",
+     "text": "The most amazing bird in Honey Hill, he's yellow and he's small."
+    },
+    {
+     "who": "nina",
+     "text": "He flies up high, he sings so loud, the loudest bird of all."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo banged on his pot. Bong! Bong! Bong!"
+    },
+    {
+     "who": "bobo",
+     "text": "Am I doing it right?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki waved his wings. Slower, slower. Bobo slowed down."
+    },
+    {
+     "who": "kai",
+     "text": "Tiki is a really good conductor!"
+    },
+    {
+     "who": "poko",
+     "text": "And you're not even using your voice!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki smiled the biggest smile. And he didn't sing a single note. Not even a hum."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Friday night came. The park was full of families. There was a real stage, with real lights, just like the teacher promised."
+    },
+    {
+     "who": "teacher",
+     "text": "Welcome to the Honey Hill Talent Show! Our first act is Kai, the fastest bear in Honey Hill!"
+    },
+    {
+     "who": "kai",
+     "text": "Zoom! Cartwheel! Cartwheel! Spin! And I'm not even dizzy! Okay, I'm a little bit dizzy!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody clapped. Then Lulu danced a beautiful flower dance, twirling round and round."
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you! Thank you!",
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "text": "Next, Nina will do a magic trick!"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina threw a ball high into the sky. So high that it disappeared. And then it came down right into her hat."
+    },
+    {
+     "who": "nina",
+     "text": "Ta-da!",
+     "mood": "happy",
+     "sfx": "tada"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "teacher",
+     "x": 0.85,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.55
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then, it was time for the grand finale."
+    },
+    {
+     "who": "teacher",
+     "text": "And now, our last act. Tiki and friends, with a brand new song!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flew up onto the stage. His tummy was full of butterflies."
+    },
+    {
+     "who": "tiki",
+     "text": "What if they don't like it? What if they wanted me to sing?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, you can do it. Just wave your wings. We'll do the singing."
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki took a deep breath. He looked at his friends. And he raised his wings."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.5
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki waved his wings. And his friends began to sing."
+    },
+    {
+     "who": "lulu",
+     "text": "The most amazing bird in Honey Hill, he's yellow and he's small."
+    },
+    {
+     "who": "nina",
+     "text": "He flies up high, he sings so loud, the loudest bird of all."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo banged his pot. Bong! Bong! Kai did a cartwheel across the stage. Everybody in the crowd started clapping along."
+    },
+    {
+     "who": "poko",
+     "text": "But this week his voice got tired, so he's resting it today. So we will sing for Tiki, hip hip hooray!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "The whole park joined in. Hip hip hooray! Hip hip hooray!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki waved his wings faster and faster, and the song got louder and louder, until it ended with a big, happy, bong!"
+    },
+    {
+     "who": "bobo",
+     "text": "Bong!",
+     "mood": "happy",
+     "sfx": "tada"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.5
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The crowd cheered and cheered. It was the loudest cheering Honey Hill had ever heard."
+    },
+    {
+     "who": "teacher",
+     "text": "Bravo! Bravo! What a wonderful grand finale!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki looked out at all the happy faces. Real clapping. Lots of real clapping. Just like his wish."
+    },
+    {
+     "who": "tiki",
+     "text": "They love it!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "And then Tiki realized something. He had just spoken. And his voice wasn't croaky anymore."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! Listen! My voice! It's back!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Because you rested it! You did it, Tiki!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "It's a little bit quiet. But it's back!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.5
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "doc",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "doc",
+     "text": "Well done, Tiki. You listened and you rested. That's why your voice came back.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you, Doctor Bear. Can I sing now? Just one tiny song?"
+    },
+    {
+     "who": "doc",
+     "text": "One tiny, quiet song. And then more rest."
+    },
+    {
+     "who": "narrator",
+     "text": "So Tiki sang. Not loud. Not the loudest bird of all. Just soft and sweet."
+    },
+    {
+     "who": "tiki",
+     "text": "Thank you, friends, for singing for me. You're the best friends in the world.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And everybody agreed. It was the most beautiful song of the whole night."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After the show, the friends sat together under the stars."
+    },
+    {
+     "who": "lulu",
+     "text": "Tiki, were you sad you didn't sing your song yourself?"
+    },
+    {
+     "who": "tiki",
+     "text": "At first, I was. But then I saw everybody singing together. And it was better than singing alone.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "You were a great conductor."
+    },
+    {
+     "who": "bobo",
+     "text": "And I was a great drummer. My spoon is very proud."
+    },
+    {
+     "who": "tiki",
+     "text": "And I learned something. My voice is important. So I have to take care of it. Not too loud. Not too long. And lots of rest.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "And lots of warm honey drinks."
+    },
+    {
+     "who": "bobo",
+     "text": "Ooh. Can I have one too? My throat isn't tired. But my tummy is.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Your body works hard every day. Give it rest when it's tired. And when a friend can't do something, help them shine in a different way."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time! Quietly!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e14",
+ "title": "Tiki Loses His Voice",
+ "lesson": "Our bodies need rest and care. When a friend can't do something, we can help them shine in a different way.",
+ "cold": {
+  "scene": 7,
+  "from": 0,
+  "to": 5,
+  "teaser": "Will Tiki get his voice back in time? Let's find out!"
+ }
+}

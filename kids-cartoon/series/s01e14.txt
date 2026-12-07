@@ -1,0 +1,186 @@
+id: s01e14
+title: Tiki Loses His Voice
+lesson: Our bodies need rest and care. When a friend can't do something, we can help them shine in a different way.
+cold: 7 0-5 | Will Tiki get his voice back in time? Let's find out!
+
+== park | tiki 0.5 happy y=0.6, poko 0.25 happy, teacher 0.85 happy | balloon
+narrator: One bright morning, the teacher pinned a big colorful poster on the tree in the park.
+teacher: Good morning, everyone! On Friday, we're having the Honey Hill Talent Show! On a real stage, with real lights!
+tiki (surprised) {tweet} [fly]: A real stage? With real lights? And real clapping?
+teacher (happy): Lots of real clapping. Anybody can join in. You can sing, or dance, or tell jokes, or do magic.
+tiki (happy): This is it, Poko! This is my New Year's wish! I wished to sing on a real stage!
+poko (happy): Tiki, you have the best voice in Honey Hill! You should definitely sing!
+tiki: I'm going to sing the biggest, loudest, most amazing song that anybody has ever heard!
+teacher: Wonderful, Tiki! I'll put your name at the very end. The grand finale!
+tiki (surprised): The grand finale! Poko, did you hear that? I'm the grand finale!
+
+== home | tiki 0.5 happy y=0.62, poko 0.25 happy, mama 0.85 happy | toys
+narrator: That afternoon, Tiki started practicing. And practicing. And practicing.
+tiki (happy): La la la la LAAAA! Tweet tweet TWEEEEET!
+narrator: He sang in the kitchen. He sang in the bath. He sang on top of the bookshelf.
+poko: Tiki, that's really loud.
+tiki: It has to be loud, Poko! The people at the back need to hear me! And the people at the back of the back!
+narrator: He sang at breakfast. He sang at lunch. He even sang while he was eating his seeds.
+mama: Tiki, dear, maybe you should give your voice a little rest.
+tiki: Rest? No time to rest, Mama Bear! I'm the grand finale! La la LAAAAA!
+mama (thinking): Hmm. Okay. But don't forget to drink some water.
+
+== park | tiki 0.5 happy y=0.6, poko 0.2 happy, bobo 0.7 happy, lulu 0.85 happy | balloon
+narrator: The next day, Tiki was still singing. Even louder than before.
+tiki: Tweet tweet TWEEEEEET! Good morning, Honey Hill!
+bobo: Tiki, I can hear you from my house. And my house is very far away.
+lulu: I could hear you in my dream last night. You were singing to a sandwich.
+bobo (thinking): Was it a nice sandwich?
+lulu: It was a very nice sandwich, Bobo.
+tiki (happy): You see? Even in dreams, people love my singing!
+poko: What song are you going to sing at the show?
+tiki: I'm writing a brand new song. It's called, The Most Amazing Bird in Honey Hill. It's about me.
+narrator: Everybody laughed. Tiki took a big breath, and sang the highest note he had ever sung. LAAAAAAAAA!
+
+== park | tiki 0.5 surprised y=0.6, poko 0.2 surprised, bobo 0.7 surprised, lulu 0.85 surprised | balloon
+narrator: But at the very end of the note, something strange happened. Tiki's voice went squeak.
+tiki (surprised): La la. Squeak. Croak.
+poko (surprised): Tiki? Are you okay?
+tiki (surprised): My voice! It sounds funny! Croak.
+narrator: Tiki tried to sing again. But all that came out was a tiny little whisper.
+tiki (sad): Oh no. My voice. It's gone.
+bobo (surprised): Gone? Where did it go? Should we look for it?
+lulu: Bobo, a voice isn't something you can lose under the sofa.
+bobo: I lost my favorite spoon under the sofa once. You never know.
+
+== clinic | doc 0.75 happy, tiki 0.45 sad y=0.6, poko 0.2 thinking |
+narrator: Poko took Tiki to see Doctor Bear.
+doc: Let me have a look. Open your beak and say ah.
+tiki (sad): Aaah. Croak.
+doc (thinking): Hmm. I see. Your throat is very red and very tired. Have you been singing a lot?
+poko: He's been singing all day and all night. Even in the bath.
+doc: Well, Tiki, your voice is like a muscle. If you use it too much, it gets tired. It needs a rest.
+tiki (sad): How long a rest?
+doc: Three days. No singing. No shouting. Lots of water and warm honey drinks. And whisper only if you really have to.
+tiki (surprised): Three days? But the talent show is on Friday! That's in three days!
+doc: If you rest, your voice might come back just in time. But only if you really, truly rest.
+
+== home | tiki 0.5 sad y=0.62, poko 0.25 sad, mama 0.85 happy | windowRain
+narrator: Back at home, Tiki sat on the windowsill, looking very glum.
+tiki (sad): This is the worst thing that has ever happened to me.
+poko: It's only three days, Tiki.
+tiki (sad): Three days without singing is like three years.
+mama: Here you go, Tiki. A warm honey drink for your throat.
+tiki (sad): Thank you, Mama Bear.
+narrator: Tiki took a sip. It was warm and sweet. It made his throat feel a little bit better.
+tiki (thinking): Mama Bear, what if my voice doesn't come back? What if I can't sing in the show?
+mama: Then we'll find another way for you to shine. But first, let's give your voice the best chance. Rest, little one.
+
+== home | tiki 0.5 thinking y=0.62, poko 0.25 happy, bobo 0.75 happy | toys
+narrator: The next day, the friends came to visit. Tiki was not allowed to talk. So he had a little chalkboard.
+bobo: Hi, Tiki! How are you feeling?
+narrator: Tiki wrote on his chalkboard. Bored. Very bored. Super bored.
+poko: We brought you something to play with. A puzzle!
+narrator: Tiki looked at the puzzle. Then he wrote on his chalkboard again. Can I sing to the puzzle?
+poko: No, Tiki. No singing.
+narrator: Tiki wrote. Can I hum? Just a tiny hum?
+bobo: Doctor Bear said no humming either. I heard him. My ears are very good. Almost as good as my nose.
+narrator: Tiki sighed. A big, silent sigh.
+
+== park | tiki 0.55 surprised y=0.6, poko 0.25 happy, kai 0.85 happy 0.75 walk | flowerGrow
+narrator: On the second day, Tiki was so bored, he went to the park. And there was Kai, practicing for the talent show.
+kai: Watch this! A cartwheel! And another cartwheel! And a super fast spin!
+narrator: Kai spun so fast that he got dizzy. He wobbled left. He wobbled right. And he fell over into the flowers.
+kai (happy) {boing}: I'm okay! The flowers are okay too! Mostly!
+narrator: Tiki laughed. But his laugh was only a tiny croak. And then, without thinking, he opened his beak to sing a little cheer.
+tiki (surprised): La la. Croak.
+poko (surprised): Tiki! No singing!
+tiki (sad): Oops. Sorry. I forgot.
+narrator: Tiki rubbed his throat. It felt scratchy again. Very scratchy.
+
+== park | tiki 0.55 sad y=0.6, poko 0.25 thinking, kai 0.85 thinking | flowerGrow
+tiki (sad): It's no use, Poko. My voice won't be ready. Tomorrow is the show. And I can't sing.
+kai: Are you going to give up, Tiki?
+tiki (sad): What else can I do? A singer with no voice is just a bird.
+poko (thinking): Hmm. Tiki, what's the best thing about the talent show?
+tiki (thinking): Being on the stage. And the lights. And making everybody happy.
+poko: You can still be on the stage. And you can still make everybody happy. Even without singing.
+tiki (surprised): How?
+poko (happy): I have an idea. But we need everybody to help.
+
+== home | poko 0.2 happy, tiki 0.35 thinking y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy | toys
+narrator: That evening, all the friends met at Poko's house for a secret meeting.
+poko: Everybody. Tiki can't sing tomorrow. But he wrote an amazing song. So I think we should sing it for him.
+lulu (happy): That's a great idea! We can be Tiki's choir!
+nina: And Tiki can be the conductor! He can wave his wings and tell us when to sing loud and when to sing quiet!
+kai: I can do cartwheels during the song!
+bobo: And I can play the drums! On a pot. With a spoon. The spoon I found under the sofa.
+narrator: Tiki looked at all his friends. His eyes were shining.
+tiki (happy): You would do that? For me?
+lulu: Of course! That's what friends are for!
+poko: Shh, Tiki! No talking! Write it on your chalkboard!
+narrator: Tiki giggled, and wrote on his chalkboard in big letters. Thank you. Best friends ever.
+
+== home | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy | toys
+narrator: So the friends practiced. Tiki pointed at the words. And everybody sang them.
+lulu: The most amazing bird in Honey Hill, he's yellow and he's small.
+nina: He flies up high, he sings so loud, the loudest bird of all.
+narrator: Bobo banged on his pot. Bong! Bong! Bong!
+bobo (happy): Am I doing it right?
+narrator: Tiki waved his wings. Slower, slower. Bobo slowed down.
+kai: Tiki is a really good conductor!
+poko (happy): And you're not even using your voice!
+narrator: Tiki smiled the biggest smile. And he didn't sing a single note. Not even a hum.
+
+== park | teacher 0.85 happy, kai 0.5 happy, lulu 0.25 happy, nina 0.65 happy | stars sparkles
+narrator: Friday night came. The park was full of families. There was a real stage, with real lights, just like the teacher promised.
+teacher: Welcome to the Honey Hill Talent Show! Our first act is Kai, the fastest bear in Honey Hill!
+kai {whoosh}: Zoom! Cartwheel! Cartwheel! Spin! And I'm not even dizzy! Okay, I'm a little bit dizzy!
+narrator: Everybody clapped. Then Lulu danced a beautiful flower dance, twirling round and round.
+lulu (happy): Thank you! Thank you!
+teacher: Next, Nina will do a magic trick!
+narrator: Nina threw a ball high into the sky. So high that it disappeared. And then it came down right into her hat.
+nina (happy) {tada}: Ta-da!
+
+== park | teacher 0.85 happy, tiki 0.5 thinking y=0.55, poko 0.25 happy | stars
+narrator: And then, it was time for the grand finale.
+teacher: And now, our last act. Tiki and friends, with a brand new song!
+narrator: Tiki flew up onto the stage. His tummy was full of butterflies.
+tiki (thinking): What if they don't like it? What if they wanted me to sing?
+poko: Tiki, you can do it. Just wave your wings. We'll do the singing.
+narrator: Tiki took a deep breath. He looked at his friends. And he raised his wings.
+
+== park | tiki 0.5 happy y=0.5, poko 0.2 happy, bobo 0.35 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy | stars sparkles
+narrator: Tiki waved his wings. And his friends began to sing.
+lulu: The most amazing bird in Honey Hill, he's yellow and he's small.
+nina: He flies up high, he sings so loud, the loudest bird of all.
+narrator: Bobo banged his pot. Bong! Bong! Kai did a cartwheel across the stage. Everybody in the crowd started clapping along.
+poko (happy): But this week his voice got tired, so he's resting it today. So we will sing for Tiki, hip hip hooray!
+narrator: The whole park joined in. Hip hip hooray! Hip hip hooray!
+narrator: Tiki waved his wings faster and faster, and the song got louder and louder, until it ended with a big, happy, bong!
+bobo (happy) {tada}: Bong!
+
+== park | tiki 0.5 surprised y=0.5, poko 0.2 happy, bobo 0.35 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, teacher 0.05 happy | stars sparkles
+narrator: The crowd cheered and cheered. It was the loudest cheering Honey Hill had ever heard.
+teacher (happy): Bravo! Bravo! What a wonderful grand finale!
+narrator: Tiki looked out at all the happy faces. Real clapping. Lots of real clapping. Just like his wish.
+tiki (surprised): They love it!
+narrator: And then Tiki realized something. He had just spoken. And his voice wasn't croaky anymore.
+tiki (surprised): Poko! Listen! My voice! It's back!
+poko (happy): Because you rested it! You did it, Tiki!
+tiki (happy): It's a little bit quiet. But it's back!
+
+== park | tiki 0.5 happy y=0.5, poko 0.2 happy, bobo 0.35 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, doc 0.05 happy | stars
+doc (happy): Well done, Tiki. You listened and you rested. That's why your voice came back.
+tiki: Thank you, Doctor Bear. Can I sing now? Just one tiny song?
+doc: One tiny, quiet song. And then more rest.
+narrator: So Tiki sang. Not loud. Not the loudest bird of all. Just soft and sweet.
+tiki (happy): Thank you, friends, for singing for me. You're the best friends in the world.
+narrator: And everybody agreed. It was the most beautiful song of the whole night.
+
+== sunset | tiki 0.4 happy y=0.6, poko 0.2 happy, bobo 0.6 happy, lulu 0.75 happy, kai 0.9 happy | stars
+narrator: After the show, the friends sat together under the stars.
+lulu: Tiki, were you sad you didn't sing your song yourself?
+tiki (thinking): At first, I was. But then I saw everybody singing together. And it was better than singing alone.
+kai: You were a great conductor.
+bobo: And I was a great drummer. My spoon is very proud.
+tiki (happy): And I learned something. My voice is important. So I have to take care of it. Not too loud. Not too long. And lots of rest.
+poko: And lots of warm honey drinks.
+bobo (happy): Ooh. Can I have one too? My throat isn't tired. But my tummy is.
+narrator: So remember, friends. Your body works hard every day. Give it rest when it's tired. And when a friend can't do something, help them shine in a different way.
+tiki {tweet}: Bye, friends! See you next time! Quietly!

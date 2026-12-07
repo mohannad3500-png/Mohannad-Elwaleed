@@ -1,0 +1,1057 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One Saturday morning, Poko was building the tallest block tower in the world."
+    },
+    {
+     "who": "poko",
+     "text": "Mama! Look! It's taller than me! Do you want to play blocks with me today?",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I'd love to, Poko. But today, we have a special visitor. Baby Bear is coming to stay with us. All day."
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear? All day?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Her mama has to go to the big city. So I said we would look after her."
+    },
+    {
+     "who": "tiki",
+     "text": "A baby! Babies are so cute! With tiny paws and tiny noses!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Okay. But after she comes, can we still play blocks?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "We'll see, sweetheart."
+    },
+    {
+     "who": "poko",
+     "text": "We'll see. Hmm. We'll see usually means no.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.85,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "teddy",
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Knock, knock, knock. And in came Baby Bear, holding her little teddy, Mister Crackers."
+    },
+    {
+     "who": "baby",
+     "text": "Hi! Hi Poko! Hi birdy!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Hello, Baby Bear! And hello, Mister Crackers!"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, look at you! Come in, little one. Are you hungry? Do you want some milk?",
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "text": "Milk! Yes!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Mama picked Baby Bear up and carried her to the kitchen."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, do you want to see my tower now?"
+    },
+    {
+     "who": "mama",
+     "text": "In a minute, Poko. I just need to get Baby Bear's milk."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Mama gave Baby Bear her milk. Then she cut up some banana into tiny little pieces."
+    },
+    {
+     "who": "mama",
+     "text": "Here you go, Baby Bear. Yummy banana."
+    },
+    {
+     "who": "baby",
+     "text": "Nana! Yum!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Mama, I'm hungry too. Can I have some banana?"
+    },
+    {
+     "who": "mama",
+     "text": "Of course, Poko. You can get one from the bowl. You're a big bear. You can peel it yourself."
+    },
+    {
+     "who": "narrator",
+     "text": "Poko took a banana. He peeled it himself. He sat at the table and ate it. By himself."
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear gets her banana cut into tiny pieces. And I have to do it myself.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After breakfast, Baby Bear wanted to play."
+    },
+    {
+     "who": "baby",
+     "text": "Blocks! Baby play blocks!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Baby Bear crawled straight over to Poko's tall tower. And with one little push, the whole tower came crashing down. Crash!"
+    },
+    {
+     "who": "poko",
+     "text": "My tower! She knocked down my tower!",
+     "mood": "surprised"
+    },
+    {
+     "who": "baby",
+     "text": "Again! Again!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko, she's just a baby. She doesn't know. You can build it again."
+    },
+    {
+     "who": "poko",
+     "text": "But it took me all morning.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Mama didn't hear. She was busy wiping Baby Bear's sticky paws."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, are you okay?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "I'm fine.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "slide",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "In the afternoon, Mama took everybody to the park. Baby Bear wanted to go on the little slide."
+    },
+    {
+     "who": "baby",
+     "text": "Slide! Wheee!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Wheee! Good girl, Baby Bear! You're so clever!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko went down the big slide. The really big one. Backwards."
+    },
+    {
+     "who": "poko",
+     "text": "Mama! Look at me! I went down the big slide backwards!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "That's nice, Poko. Baby Bear, careful, hold on tight!"
+    },
+    {
+     "who": "narrator",
+     "text": "Mama didn't even turn around. Poko's smile slowly went away."
+    },
+    {
+     "who": "poko",
+     "text": "She didn't even look.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko went and sat by himself under the big tree. Tiki flew down beside him."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, you look sad."
+    },
+    {
+     "who": "poko",
+     "text": "Mama only cares about Baby Bear. She cuts up her banana. She watches her on the slide. She says she's so clever.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "And when I do something, Mama says in a minute. Or that's nice. Or she doesn't even look.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. So you feel left out?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Yes. Like Mama forgot about me. Like I'm invisible.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "That's a really hard feeling, Poko. I felt like that once, when my little cousins came to visit. Everybody said how cute they were. Nobody said how cute I was."
+    },
+    {
+     "who": "poko",
+     "text": "What did you do?"
+    },
+    {
+     "who": "tiki",
+     "text": "I sulked in a tree for a whole day. It didn't help. It just made me hungry."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy",
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back at home, it was nearly time for Baby Bear's nap."
+    },
+    {
+     "who": "mama",
+     "text": "Poko, can you be a big helper? Can you keep an eye on Baby Bear while I make her bed?"
+    },
+    {
+     "who": "poko",
+     "text": "Why do I always have to help? It's her day. Not mine.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Just for a few minutes, sweetheart."
+    },
+    {
+     "who": "narrator",
+     "text": "Mama went upstairs. Poko sat down on the sofa, with his arms crossed and a big frown on his face."
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear, Baby Bear, Baby Bear. Everything is about Baby Bear.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "He closed his eyes for just a moment. Just one moment."
+    },
+    {
+     "who": "narrator",
+     "text": "And when he opened them again, Baby Bear was not there."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Baby Bear? Where are you?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "She was not on the rug. She was not by the blocks. She was not behind the sofa."
+    },
+    {
+     "who": "tiki",
+     "text": "Oh no! Where did she go?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "The back door! It's open!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The back door was open, just a little bit. Just wide enough for a baby bear to crawl through."
+    },
+    {
+     "who": "poko",
+     "text": "She went outside! All by herself! Mama said to watch her, and I didn't!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Come on, Poko! We have to find her! Quick!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised",
+     "toX": 0.2,
+     "action": "walk"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko and Tiki ran out into the garden. And through the gate. And into the park."
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear! Baby Bear, where are you?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "I'll look from up high! I can see further from the sky!"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flew up above the trees. He looked left. He looked right."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! I see her! She's by the duck pond!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "The duck pond? But the water is deep there!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko ran faster than he had ever run before. Faster than Kai. Faster than the wind."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "brave"
+    },
+    {
+     "who": "baby",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "There was Baby Bear, sitting right at the edge of the duck pond, reaching her little paw out towards the ducks."
+    },
+    {
+     "who": "baby",
+     "text": "Duckies! Duckies!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear! Stop! Don't go any closer!",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko scooped Baby Bear up into his arms, just before she toppled forward towards the water. And he held her very tight."
+    },
+    {
+     "who": "poko",
+     "text": "Baby Bear, you scared me! You can't go to the pond by yourself! It's dangerous!",
+     "mood": "sad"
+    },
+    {
+     "who": "baby",
+     "text": "Sorry, Poko.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Baby Bear put her tiny arms around Poko's neck. And she hugged him. A big, tight, baby bear hug."
+    },
+    {
+     "who": "baby",
+     "text": "Poko. Poko safe.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Yes. You're safe now. I've got you.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.55
+    },
+    {
+     "who": "mama",
+     "x": 0.9,
+     "mood": "surprised",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, Mama came running across the park."
+    },
+    {
+     "who": "mama",
+     "text": "Poko! Baby Bear! Oh, thank goodness! When I came downstairs, you were both gone!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Mama, I'm sorry. I was supposed to watch her. But I was grumpy, and I closed my eyes, and she went out the back door.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko."
+    },
+    {
+     "who": "poko",
+     "text": "But I found her! She was by the duck pond. And I picked her up just in time."
+    },
+    {
+     "who": "mama",
+     "text": "You found her and you kept her safe. Thank you, Poko. That was very brave.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "And I'm sorry too. I didn't close the back door properly. That was my mistake."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, after Baby Bear was asleep, Mama sat down next to Poko on the sofa."
+    },
+    {
+     "who": "mama",
+     "text": "Poko, you said you were grumpy today. Can you tell me why?"
+    },
+    {
+     "who": "poko",
+     "text": "Because you were busy with Baby Bear all day. You cut up her banana. You watched her on the slide. You said she was clever.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "But you didn't look at my tower. Or watch me on the big slide. I felt like you forgot about me.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Mama was quiet for a moment. And then she pulled Poko into a big, warm hug."
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko. Thank you for telling me. I'm so sorry you felt that way."
+    },
+    {
+     "who": "mama",
+     "text": "Babies need a lot of help, because they're so little. But that doesn't mean I love you any less. Not even one tiny bit."
+    },
+    {
+     "who": "poko",
+     "text": "Really?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Really. My heart is very big. There's enough love for you, and for Baby Bear, and for Tiki, and for everyone. It never runs out.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy",
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Mama Bear, is there enough love in your heart for Bobo too? Because he eats a lot."
+    },
+    {
+     "who": "mama",
+     "text": "Even for Bobo, Tiki.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko laughed. And for the first time all day, he felt warm and happy inside."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, next time I feel left out, I'll tell you. Instead of being grumpy."
+    },
+    {
+     "who": "mama",
+     "text": "That's a great idea. And next time Baby Bear comes, you can be my special helper. The big brother helper."
+    },
+    {
+     "who": "poko",
+     "text": "A big brother helper?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Babies love big bears. Didn't you see how she hugged you at the pond? She thinks you're wonderful."
+    },
+    {
+     "who": "poko",
+     "text": "She did give me a really good hug.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "And now, I believe I owe somebody a game of blocks."
+    },
+    {
+     "who": "poko",
+     "text": "Now? Really?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Right now. Let's build the tallest tower in the world. Together.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So Poko and Mama built a tower. Block by block. Higher and higher. Tiki put the very last block on top."
+    },
+    {
+     "who": "tiki",
+     "text": "The tallest tower in Honey Hill!",
+     "sfx": "tada"
+    },
+    {
+     "who": "mama",
+     "text": "Wow, Poko! That's amazing! You're such a good builder!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Mama!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And Mama looked at it for a very long time. With a very big smile."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "x": 0.55,
+     "mood": "happy",
+     "toX": 0.9,
+     "action": "walk"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "A few days later, Baby Bear came to visit again."
+    },
+    {
+     "who": "baby",
+     "text": "Poko! Poko!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Baby Bear crawled straight to Poko and gave him a big hug."
+    },
+    {
+     "who": "poko",
+     "text": "Hi, Baby Bear! Do you want to build blocks with me?",
+     "mood": "happy"
+    },
+    {
+     "who": "baby",
+     "text": "Blocks!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Okay. I'll build a tower. And when it's really tall, you can knock it down. Ready?"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko built a tall tower. And Baby Bear knocked it down. Crash! And they both laughed and laughed."
+    },
+    {
+     "who": "baby",
+     "text": "Again! Again!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Okay! Again!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Look at my big helper.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "baby",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, Baby Bear fell asleep on Poko's shoulder, holding Mister Crackers."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, you're really good at being a big brother helper."
+    },
+    {
+     "who": "poko",
+     "text": "I think I like it. Babies are a lot of work. But they give really good hugs.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "And you know what, Poko? I love watching you be a helper. It makes my big heart even bigger."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, I love you.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I love you too, Poko. Always. No matter what.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Sometimes we feel left out, or jealous, or invisible. That's okay. Tell a grown-up how you feel."
+    },
+    {
+     "who": "narrator",
+     "text": "There is always enough love to go around."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e16",
+ "title": "Poko the Big Helper",
+ "lesson": "Feeling left out is normal. Talking about your feelings helps, and there is always enough love to go around.",
+ "cold": {
+  "scene": 9,
+  "from": 0,
+  "to": 5,
+  "teaser": "Where did Baby Bear go? Let's find out!"
+ }
+}

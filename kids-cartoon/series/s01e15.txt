@@ -1,0 +1,177 @@
+id: s01e15
+title: Grandpa's Magic Garden
+lesson: Growing things takes time, care and patience. And food we grow ourselves tastes the best.
+cold: 8 0-5 | Who is eating the garden? Let's find out!
+
+== home | grandpa 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62 | veggies
+narrator: One spring morning, Grandpa Bear came to visit. He was carrying a little brown bag.
+grandpa: Good morning, Poko! Good morning, Tiki! I have something very special for you.
+poko (happy): A present? What is it?
+narrator: Grandpa opened the bag. Inside were lots and lots of tiny little things.
+tiki (thinking): Grandpa, those are just little brown dots.
+grandpa (happy): These are not just dots, Tiki. These are seeds. Magic seeds.
+poko (surprised): Magic seeds? What do they do?
+grandpa: If you plant them, and water them, and take good care of them, they will grow into carrots, and tomatoes, and lettuce, and peas.
+tiki: That's not magic. That's just vegetables.
+grandpa (happy): Growing a whole carrot from one tiny seed? That's the best magic there is.
+
+== park | grandpa 0.8 happy, poko 0.3 happy, tiki 0.5 happy y=0.6, bobo 0.65 happy | flowerGrow
+narrator: Grandpa took Poko and Tiki to a sunny patch of ground at the edge of the park. Bobo was already there.
+bobo: Grandpa Bear said there would be food. I came as fast as I could.
+grandpa: Not yet, Bobo. First, we have to make a garden.
+bobo (thinking): How long does a garden take?
+grandpa: Oh, a few weeks. Maybe a month or two.
+bobo (surprised): A month? I can't wait a month! I get hungry every hour!
+poko: Bobo, good things take time. Remember the cake?
+bobo: I remember the cake. The cake was worth waiting for. Okay. I'll try to be patient.
+grandpa (happy): Good. Then let's get digging!
+
+== park | grandpa 0.8 happy, poko 0.3 happy, tiki 0.5 happy y=0.6, bobo 0.65 happy, lulu 0.15 happy 0.25 walk | flowerGrow
+narrator: Lulu came along and joined in. Everybody had a job.
+grandpa: First, we dig little holes. Not too deep. Just as deep as your thumb.
+poko: Dig, dig, dig!
+bobo: I'm a great digger. Look! I dug a hole! And another hole! And another!
+lulu: Bobo, that hole is so deep, I think you're digging to the other side of the world!
+bobo (happy): Maybe I'll find a sandwich down there.
+grandpa: Now, drop one seed into each hole. Just one. Gently.
+tiki: One seed. Plop. Another seed. Plop. I'm very good at plopping.
+grandpa: Now cover them with soil, like a little blanket. And give them a drink of water.
+lulu (happy): Good night, little seeds! Sleep tight!
+
+== park | grandpa 0.8 happy, poko 0.3 thinking, tiki 0.5 thinking y=0.6, bobo 0.65 thinking, lulu 0.15 happy | flowerGrow
+narrator: When they were finished, the friends stood back and looked at their garden. It was just a patch of brown dirt.
+bobo (thinking): Hmm. I don't see any vegetables.
+grandpa: Not yet. Seeds need three things to grow. Sunshine, water, and time.
+poko: And love?
+grandpa (happy): Yes, Poko. And lots of love. Who will look after the garden every day?
+poko: Me!
+tiki: Me!
+lulu: Me too!
+bobo: Me! I'll guard it. With my eyes. And my nose.
+grandpa: Wonderful. Remember, water every morning. And pull out the weeds. And be patient.
+
+== park | poko 0.3 thinking, tiki 0.5 thinking y=0.6, bobo 0.65 thinking | flowerGrow
+narrator: The next morning, Bobo ran to the garden first thing.
+bobo (thinking): Is it ready? Are there carrots?
+poko: Bobo, it's only been one day.
+bobo: I know. But maybe they're fast seeds.
+narrator: The next day, still nothing. And the next day. And the day after that.
+bobo (sad): Maybe the seeds are broken. Maybe they forgot how to grow.
+tiki: Maybe they're shy. Come out, little seeds! We won't hurt you!
+narrator: But the dirt stayed brown. And the friends kept watering it, every single morning.
+
+== park | poko 0.3 surprised, tiki 0.5 surprised y=0.6, bobo 0.65 surprised, lulu 0.85 surprised | flowerGrow sparkles
+narrator: And then, on the seventh morning, Lulu shouted.
+lulu (surprised) {sparkle}: Look! Look, everybody! Something is coming out of the ground!
+narrator: There, poking out of the soil, were tiny little green shoots. Dozens of them. Like little green fingers waving hello.
+poko (surprised): They're growing! The seeds are growing!
+tiki (happy): Hello, little plants! Welcome to Honey Hill!
+bobo (happy) [jump]: I knew they weren't broken! I believed in them the whole time!
+poko: Bobo, yesterday you said they forgot how to grow.
+bobo: That was yesterday Bobo. Today Bobo always believed.
+
+== park | poko 0.3 happy, tiki 0.5 happy y=0.6, bobo 0.65 happy, lulu 0.85 happy | flowerGrow rain
+narrator: Day after day, the little plants grew taller. When it was sunny, the friends watered them. When it rained, the rain watered them.
+lulu: Look, the rain is giving them a drink! Free water!
+tiki: Rain is like a big watering can in the sky!
+narrator: The friends pulled out the weeds. They talked to the plants. Tiki even sang to them. Quietly.
+tiki (happy): Grow, little carrots, grow, grow, grow. Down in the ground, nice and slow.
+poko: I think they like your song, Tiki.
+bobo: I'm reading them a story. Once upon a time, there was a carrot who grew very big and delicious. The end.
+
+== park | poko 0.3 surprised, tiki 0.5 surprised y=0.6, bobo 0.65 surprised, lulu 0.85 surprised | flowerGrow
+narrator: But one morning, when the friends came to the garden, something was wrong.
+lulu (surprised): Oh no! Look at the lettuce!
+narrator: The lettuce leaves had big holes in them. Lots of big holes. Some leaves were almost completely gone.
+poko (surprised): Somebody has been eating our lettuce!
+tiki (surprised): A lettuce thief!
+narrator: Everybody turned around. And looked at Bobo.
+bobo (surprised): It wasn't me! I promise! I don't even like lettuce that much! I like cookies!
+
+== park | poko 0.3 thinking, tiki 0.5 thinking y=0.6, bobo 0.65 sad, lulu 0.85 thinking | flowerGrow
+lulu: Sorry, Bobo. We know it wasn't you.
+bobo (sad): Everybody always thinks it's me.
+poko (thinking): Then who could it be? Let's look for clues.
+narrator: The friends looked very closely at the garden. And on the leaves, they found something shiny. Little silvery trails.
+tiki: What are these shiny lines?
+lulu (thinking): They look like little roads. Made of glitter.
+poko: Let's follow them!
+narrator: The friends followed the shiny trails. Under a leaf. Around a stone. And there, munching on a lettuce leaf, was a snail. And another snail. And another snail.
+bobo (surprised): Snails! The lettuce thieves are snails!
+
+== park | poko 0.3 thinking, tiki 0.5 thinking y=0.6, bobo 0.65 thinking, lulu 0.85 thinking, grandpa 0.1 happy 0.2 walk | flowerGrow
+narrator: Just then, Grandpa Bear came walking up the path.
+grandpa: Hello, gardeners! How is everything growing?
+poko (sad): Grandpa, snails are eating our lettuce! Should we chase them away? Forever?
+grandpa (happy): Ah, snails. They love lettuce as much as Bobo loves cookies.
+bobo: That's a lot of love.
+grandpa: Snails are part of nature too. They aren't bad. They're just hungry. But we can share the garden in a kind way.
+lulu (thinking): How?
+grandpa: We can plant some extra lettuce, just for the snails, at the other side of the park. And put some little stones around our garden, so they go to their own lettuce instead.
+poko (happy): A snail garden! So everybody gets lettuce!
+
+== park | poko 0.3 happy, tiki 0.5 happy y=0.6, bobo 0.65 happy, lulu 0.85 happy, grandpa 0.1 happy | flowerGrow
+narrator: So the friends picked up the snails, very gently, one by one.
+lulu: Come on, little snail. We have a special lettuce just for you.
+bobo: This one is so slow. It's like carrying a tiny house that doesn't want to move.
+tiki: Bobo, snails are always slow. That's their thing.
+bobo: I respect that. Slow and steady. Like me after lunch.
+narrator: They carried the snails to the new snail garden, with a big juicy lettuce in the middle. And the snails started munching right away.
+poko (happy): Enjoy your lunch, snails!
+grandpa (happy): You see? When we share, everybody is happy. Even the snails.
+
+== park | poko 0.3 happy, tiki 0.5 happy y=0.6, bobo 0.65 happy, lulu 0.85 happy, grandpa 0.1 happy | flowerGrow veggies
+narrator: The weeks went by. The garden grew bigger and greener. Tall bushy carrot tops. Red tomatoes hanging like little balloons. Fat green pea pods.
+lulu (surprised): The tomatoes are red! They're ready!
+poko: And look at the peas! They're so fat!
+bobo (happy): Is it time? Is it finally time? Can we eat them?
+grandpa: It's time, Bobo. It's harvest time!
+bobo (happy) {tada} [jump]: Harvest time! The best two words in the world!
+tiki: Bobo, you said that about snack time.
+bobo: Harvest time is like snack time, but bigger.
+
+== park | poko 0.3 surprised, tiki 0.5 surprised y=0.6, bobo 0.65 surprised, lulu 0.85 surprised, grandpa 0.1 happy | veggies sparkles
+narrator: Poko grabbed the leafy top of a carrot. He pulled. And pulled. And pulled.
+poko: It's stuck! It's a really big one!
+bobo: I'll help! Pull, everybody!
+narrator: Bobo grabbed Poko. Lulu grabbed Bobo. Tiki grabbed Lulu's bow. And everybody pulled.
+narrator: One, two, three, pull! And with a big pop, out came the biggest carrot anybody had ever seen. And everybody tumbled backwards into a pile.
+poko (surprised): Whoa! Look at it! It's as big as Tiki!
+tiki: Hey! I'm much more handsome than a carrot!
+grandpa (happy): That's a prize-winning carrot, if I've ever seen one!
+
+== kitchen | mama 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.65 happy, lulu 0.15 happy | veggies breakfast
+narrator: The friends carried all the vegetables to Mama Bear's kitchen.
+mama (surprised): My goodness! Did you grow all of these yourselves?
+poko (happy): Every single one! From tiny little seeds!
+mama: Then let's make something delicious. How about a big garden soup? And a salad?
+lulu: I'll wash the tomatoes!
+tiki: I'll count the peas! One, two, three, four, a hundred!
+bobo: I'll taste everything to make sure it's safe.
+narrator: Bobo took a bite of a fresh carrot. Crunch. He chewed. And then his eyes went very wide.
+bobo (surprised): This is delicious! This is the best carrot I've ever eaten!
+mama (happy): Food you grow yourself always tastes the best.
+
+== park | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, grandpa 0.8 happy, mama 0.95 happy | picnic veggies
+narrator: That evening, everybody had a garden picnic, right next to the garden.
+grandpa: To the gardeners! For all their hard work and patience!
+poko: And to Grandpa, for the magic seeds!
+lulu: I didn't know I liked peas. But these peas are amazing.
+bobo: I didn't know I liked salad. But this salad is almost as good as cookies. Almost.
+tiki: Bobo, that's the nicest thing you've ever said about a salad.
+narrator: Grandpa smiled and pulled out another little brown bag.
+grandpa (happy): And now, who wants to plant some sunflowers?
+poko (happy): Me! But Grandpa, how long do sunflowers take?
+grandpa: A little while. But you know how to be patient now.
+
+== sunset | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy | flowerGrow stars
+narrator: As the sun went down, the friends looked at their garden one more time.
+lulu: You know, I think the garden taught us something.
+poko: It taught us that tiny things can grow into big things. If you take care of them.
+tiki: It taught us to be patient. Even when nothing seems to be happening.
+bobo (thinking): And it taught me that snails are not thieves. Just very slow, hungry friends.
+poko (happy): And that vegetables taste the best when you grow them yourself.
+bobo (happy): Especially giant carrots.
+narrator: So remember, friends. Good things take time. With sunshine, water, patience and love, even the tiniest seed can grow into something wonderful.
+narrator: Why not ask a grown-up to help you plant a seed of your own?
+tiki {tweet}: Bye, friends! See you next time!
