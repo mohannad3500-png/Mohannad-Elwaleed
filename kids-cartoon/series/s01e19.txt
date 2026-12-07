@@ -1,0 +1,165 @@
+id: s01e19
+title: Lulu's Messy Masterpiece
+lesson: Mistakes are part of learning. Sometimes a mistake can become something even better.
+cold: 5 0-5 | Can Lulu fix her ruined painting? Let's find out!
+
+== classroom | teacher 0.8 happy, lulu 0.2 happy, poko 0.4 happy, nina 0.6 happy | paperStars
+narrator: One Monday morning, the teacher had an exciting announcement for the class.
+teacher (happy): Good morning, everyone! This Friday, we're having a Honey Hill Art Show! Everybody will paint a picture, and we'll hang them all up in the park for the whole town to see.
+lulu (surprised) {sparkle}: An art show? I love painting! It's my favorite thing in the whole world!
+poko (happy): Lulu is the best painter in our class!
+teacher: You can paint anything you like. Something that makes you happy.
+nina (thinking): Something that makes me happy. Hmm. Maybe the beach!
+lulu (happy): I know exactly what I'm going to paint. Honey Hill in springtime. With flowers, and trees, and a big yellow sun!
+
+== classroom | lulu 0.3 happy, poko 0.55 happy, tiki 0.8 happy y=0.55 | paperStars
+narrator: Lulu worked on her painting every single day. She painted green hills. She painted blue sky. She painted pink flowers, one petal at a time.
+lulu (happy): A little bit more yellow on the sun. And a little bit more pink on this flower.
+tiki: Lulu, it's beautiful! It looks just like Honey Hill!
+poko: Can you paint me in it?
+lulu (happy): I already did! Look. There you are, sitting under the big tree. And there's Tiki, flying in the sky.
+tiki (surprised) {tweet}: I'm in a painting! I'm famous!
+lulu (happy): It just needs one more day. Then it will be perfect.
+
+== classroom | lulu 0.3 happy, bobo 0.55 happy 0.9 walk, poko 0.75 happy | paperStars
+narrator: On Thursday, the day before the art show, Lulu was adding the very last flower.
+bobo (happy): Hi, Lulu! Hi, Poko! I finished my painting! It's a giant cookie!
+poko (happy): A giant cookie? That's so you, Bobo!
+bobo: Look, I'll show you. It's in my bag. Wait, let me just put down my juice.
+narrator: Bobo put his cup of purple berry juice on the table. Right next to Lulu's painting.
+lulu (thinking): Bobo, maybe don't put your juice there.
+bobo: Don't worry! It's perfectly safe!
+
+== classroom | lulu 0.3 surprised, bobo 0.55 surprised, poko 0.75 surprised | paperStars
+narrator: But as Bobo turned around to get his bag, his big elbow bumped the cup. And the cup wobbled. And it wobbled some more.
+poko (surprised): Bobo! The cup!
+narrator: Splosh! Purple juice spilled right across Lulu's painting. Over the hills. Over the sky. Over the big yellow sun.
+lulu (surprised): My painting! No! No, no, no!
+bobo (surprised): Oh no! Lulu, I'm so sorry! It was an accident!
+narrator: A big purple splodge spread across the paper. The flowers were gone. The sun was gone. Even Poko under the tree was gone.
+
+== classroom | lulu 0.3 sad, bobo 0.55 sad, poko 0.75 sad, teacher 0.95 thinking 0.95 walk | paperStars
+lulu (sad): It's ruined. My whole painting is ruined.
+narrator: Lulu's eyes filled with tears. She had worked on it every day for a whole week.
+bobo (sad): Lulu, I'm really, really sorry. I should have listened when you said not to put my juice there.
+teacher: Oh dear. What happened here?
+lulu (sad): My painting is ruined. And the art show is tomorrow. There's no time to paint a new one.
+teacher (thinking): Hmm. That is a big splodge.
+
+== classroom | lulu 0.3 sad, poko 0.55 thinking, tiki 0.8 thinking y=0.55 | paperStars
+narrator: That afternoon, Lulu sat alone at her table, looking at the purple splodge.
+lulu (sad): I'm not going to be in the art show. I don't have a painting anymore.
+poko (thinking): Lulu, maybe you could fix it?
+lulu (sad): You can't fix a splodge, Poko. It's a mess. It's just a big purple mess.
+tiki (thinking): Hmm. Lulu, what does the splodge look like to you?
+lulu (sad): It looks like a mess. That's what it looks like.
+tiki: Really? Because to me, it looks a little bit like a whale.
+
+== classroom | lulu 0.3 thinking, poko 0.55 thinking, tiki 0.8 happy y=0.55 | paperStars
+lulu (thinking): A whale?
+tiki: Yes! Look, here's the big round body. And here's the tail, going swish.
+poko (thinking): Hmm. Or it could be a big purple mountain. Look at the pointy top.
+lulu (thinking): Hmm. Turn it around. Now it looks like a dragon. With a long, curly tail.
+poko (happy): A purple dragon!
+tiki (happy): A friendly purple dragon! Who lives in Honey Hill!
+narrator: Lulu tilted her head. She looked at the splodge for a long, long time. And slowly, a little smile came onto her face.
+
+== home | lulu 0.3 thinking, grandma 0.75 happy | paperStars teddy
+narrator: But that evening, Lulu still wasn't sure. She went to see Grandma, who used to be an artist.
+lulu (thinking): Grandma, what do you do when you make a big mistake on a painting?
+grandma (happy): Oh, my dear. I've made hundreds of mistakes. Maybe thousands.
+lulu (surprised): Really? But your paintings are so beautiful.
+grandma: Do you know my painting of the cherry tree? The one in the hall?
+lulu: Yes. It's my favorite.
+grandma (happy): That started as a painting of a cat. But I spilled red paint all over it. So I turned the red into cherries. And now it's the best painting I ever made.
+lulu (surprised): The cherries were a mistake?
+grandma (happy): The best mistake I ever made. Mistakes aren't the end, Lulu. Sometimes they're a brand new beginning.
+
+== home | bobo 0.35 sad, mama 0.75 happy | paperStars
+narrator: At the same time, at Bobo's house, Bobo was feeling very bad.
+bobo (sad): Mama, I spilled my juice on Lulu's painting. And now she's sad. And it's my fault.
+mama: Oh, Bobo. Did you say sorry?
+bobo (sad): Yes. But sorry doesn't make the painting better.
+mama (thinking): Hmm. Sometimes, after we say sorry, we can also do something kind to help fix it.
+bobo (thinking): Something kind. Hmm. I know! I'll make Lulu a card!
+narrator: So Bobo got out his crayons and made a card. On the front he drew a big heart. And inside he wrote, Dear Lulu, I am sorry. You are the best painter. Love, Bobo.
+bobo (happy): And I'll give her my last cookie. That's how sorry I am.
+
+== home | lulu 0.3 thinking, poko 0.55 happy, tiki 0.8 happy y=0.62 | paperStars
+narrator: After seeing Grandma, Lulu went to Poko's house. She had an idea.
+lulu (thinking): Poko, let's play a game. I'll drip some paint on the paper, any shape at all. And then we have to turn it into something.
+poko (happy): Okay! Drip!
+narrator: Lulu dripped a blob of orange paint. It was a funny shape, round with bumpy edges.
+poko (thinking): Hmm. It looks like a lion's face! Add some ears and whiskers!
+narrator: Lulu painted ears and whiskers. And it really was a lion.
+tiki: My turn! Drip! Oh dear. That's a very long, wiggly drip.
+lulu (happy): That's a snake! No, wait. It's a river! With a little boat!
+poko (happy): Lulu, every drip can turn into something!
+lulu (happy): Even a big purple splodge. I think I'm ready to fix my painting now.
+
+== classroom | lulu 0.3 brave, poko 0.55 happy, tiki 0.8 happy y=0.55, bobo 0.95 sad | paperStars
+narrator: The next morning, Lulu came into the classroom early. She had her paints, and her brushes, and a big smile.
+lulu (brave): Poko, Tiki, I'm going to fix my painting! But I need some help.
+poko (happy): We'll help!
+bobo (sad): Can I help too? Even though I'm the one who spilled the juice?
+lulu (happy): Of course you can, Bobo. Everybody makes mistakes. And it was an accident.
+bobo (happy): Thank you, Lulu. I made you a card. And I brought you my last cookie. That's how sorry I am.
+lulu (happy): Thank you, Bobo. That's a really lovely card. Let's share the cookie.
+bobo (happy): And I promise I'll keep my juice far, far away. In a different room.
+lulu: Okay, everybody. We're going to turn this splodge into a dragon!
+
+== classroom | lulu 0.3 happy, poko 0.5 happy, bobo 0.7 happy, tiki 0.9 happy y=0.55 | paperStars sparkles
+narrator: Lulu painted two big eyes on the purple splodge. Then she painted a big friendly smile.
+lulu (happy): Every dragon needs wings!
+narrator: Poko painted some little green wings. Bobo painted spots, all along the dragon's back.
+bobo (happy): Spots! Like chocolate chips!
+tiki: And the dragon needs some friends!
+narrator: So Lulu painted Poko and Tiki, riding on the dragon's back. Flying high over Honey Hill. And she painted the yellow sun again, even bigger than before.
+lulu (happy): And a rainbow! Coming out of the dragon's mouth! Because it's a friendly dragon, so it breathes rainbows, not fire.
+
+== classroom | lulu 0.3 happy, poko 0.5 happy, bobo 0.7 happy, tiki 0.9 happy y=0.55, teacher 0.05 surprised | paperStars sparkles
+narrator: When they had finished, they all stepped back to look.
+teacher (surprised): Oh my! Lulu! What a wonderful painting!
+lulu (happy): It's called The Rainbow Dragon of Honey Hill.
+teacher: But where is the purple splodge?
+lulu (happy): It's right there. The splodge became the dragon.
+teacher (happy): That's amazing. You turned a mistake into a masterpiece.
+poko (happy): A messy masterpiece!
+
+== park | lulu 0.2 happy, poko 0.4 happy, bobo 0.6 happy, nina 0.8 happy, tiki 0.95 happy y=0.5 | balloon paperStars
+narrator: That afternoon, all the paintings were hung up in the park for the art show. There was Nina's beach. Kai's race track. And Bobo's giant cookie.
+nina: Bobo, your cookie looks so real, I want to eat it!
+bobo (happy): Me too. I've tried twice. It tastes like paper.
+narrator: But everybody gathered around one painting most of all. A big purple dragon, flying high, breathing rainbows over Honey Hill.
+nina (surprised): Lulu! Is that a dragon? I love it!
+lulu (happy): Thank you, Nina!
+
+== park | lulu 0.2 happy, poko 0.4 happy, grandma 0.6 happy, mama 0.8 happy, tiki 0.95 happy y=0.5 | balloon sparkles
+grandma (happy): Lulu, my dear. That is the most wonderful dragon I have ever seen.
+lulu (happy): Grandma! I did what you said. I turned my mistake into something new.
+grandma (happy): And look how many people love it.
+mama: Poko, look! There's you, riding on the dragon!
+poko (happy): And there's Tiki! He's riding on the dragon's head!
+tiki (happy) {tweet}: I'm a dragon rider! This is the best day of my life!
+narrator: And at the end of the art show, the teacher gave Lulu a special ribbon. It said, Most Creative Painting.
+
+== park | teacher 0.8 happy, lulu 0.2 happy, kai 0.4 happy, nina 0.6 happy | balloon paperStars
+teacher (happy): Everybody, thank you for coming to the Honey Hill Art Show! Every painting here was made with lots of love and lots of hard work.
+teacher: And today, I want to tell you a little secret. Lulu's painting was almost ruined. A cup of juice spilled all over it.
+kai (surprised): Really? But it's so good!
+teacher: She could have given up. But instead, she looked at the mistake in a new way. And she turned it into a dragon.
+nina (happy): That's like magic!
+lulu (happy): It's not magic. It's just not giving up. And a little help from my friends.
+teacher (happy): That's the most important lesson of all. Let's give everybody a big clap!
+narrator: And the whole of Honey Hill clapped and cheered. Clap, clap, clap!
+
+== sunset | lulu 0.25 happy, poko 0.45 happy, bobo 0.65 happy, tiki 0.85 happy y=0.6 | stars
+narrator: That evening, the friends sat on the hill, watching the sun go down.
+lulu: You know, when the juice spilled, I thought it was the worst thing ever.
+bobo (sad): Sorry again, Lulu.
+lulu (happy): No, Bobo. Thank you. If you hadn't spilled your juice, I would never have painted the Rainbow Dragon. And I like the dragon much better.
+bobo (happy): Really? Then maybe I should spill juice on everybody's paintings!
+poko (surprised): No, Bobo!
+lulu (happy): No more juice!
+narrator: So remember, friends. Everybody makes mistakes. Don't give up. Take a deep breath, look again, and sometimes a mistake can turn into something wonderful.
+tiki {tweet}: Bye, friends! See you next time!

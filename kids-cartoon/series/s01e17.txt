@@ -1,0 +1,176 @@
+id: s01e17
+title: Bobo's Wobbly Tooth
+lesson: Feeling scared of something new is normal. Asking questions and being brave together makes it easier.
+cold: 6 0-5 | Will Bobo be brave at the dentist? Let's find out!
+
+== kitchen | bobo 0.3 happy, poko 0.55 happy, tiki 0.75 happy y=0.62 | cookies
+narrator: One sunny morning, Bobo came round to Poko's house for breakfast. As usual, he went straight for the cookies.
+bobo (happy): Good morning, Poko! Good morning, Tiki! Good morning, cookies!
+poko: Good morning, Bobo! Mama made honey cookies.
+bobo (happy): My favorite! Well, all cookies are my favorite. But these are my extra favorite.
+narrator: Bobo took a big bite. Crunch! And then he stopped chewing.
+bobo (surprised): Ow! Ooh! Something is wrong with my tooth!
+tiki (surprised): What happened, Bobo?
+
+== kitchen | bobo 0.3 surprised, poko 0.55 thinking, tiki 0.75 thinking y=0.62, mama 0.9 happy 0.95 walk | cookies
+bobo (surprised): My tooth! It moves! Look! It goes wiggle, wiggle, wiggle!
+poko (surprised): Bobo! Your tooth is wobbly!
+tiki: Wobbly like a jelly! Wobbly like a leaf in the wind!
+mama: Let me see, Bobo. Open wide. Ah, yes. That's a wobbly tooth. That's your very first baby tooth getting ready to come out.
+bobo (surprised): Come out? My tooth is going to fall out of my mouth?
+mama (happy): Yes. That's what happens when you grow bigger. Your baby teeth come out, and new big grown-up teeth grow in their place.
+bobo (sad): But I like this tooth. It's my best cookie-chewing tooth.
+
+== park | bobo 0.3 sad, poko 0.5 thinking, tiki 0.7 thinking y=0.6, kai 0.9 happy 0.95 walk | slide
+narrator: Later, at the park, Bobo sat on the bench, wiggling his tooth with his tongue.
+kai {whoosh}: Hi, everybody! Why does Bobo look so worried?
+poko: Bobo has a wobbly tooth.
+kai (happy): Oh, I've had two wobbly teeth! Look! Here, and here!
+narrator: Kai smiled a big smile. And there were two little gaps where his teeth used to be.
+bobo (surprised): Kai! You have holes in your smile!
+kai (happy): They're not holes. They're windows! And now big teeth are growing in. Look, you can see them peeking out.
+bobo (thinking): Hmm. Did it hurt when they came out?
+kai: Not really. It just felt a bit funny. Like a wiggly, tickly feeling.
+
+== park | bobo 0.3 thinking, poko 0.5 happy, tiki 0.7 happy y=0.6, kai 0.9 happy | slide
+kai: And then Mama said I had to go to the dentist, to check that my new teeth were growing nice and straight.
+bobo (surprised): The dentist?
+kai: Yes. The tooth doctor.
+bobo (sad): I've never been to the dentist. What do they do? Do they pull your teeth out with a big pair of pliers?
+tiki (surprised): Pliers? Oh no!
+kai (thinking): Um. I don't think so. I can't really remember. I was busy looking at the fish tank.
+bobo (sad): Oh dear. Oh dear, oh dear.
+
+== home | bobo 0.3 sad, mama 0.6 happy, poko 0.8 happy, tiki 0.95 happy y=0.62 | toys
+narrator: That afternoon, Mama Bear had some news.
+mama: Bobo, I spoke to your mama. Tomorrow morning, you have an appointment with Doctor Doc. He's a dentist too, and he'll check your wobbly tooth.
+bobo (surprised): Tomorrow? So soon?
+mama: He's very kind. And he'll make sure your new tooth grows in nice and strong.
+bobo (sad): But what if it hurts? What if he has pliers? What if he says I've eaten too many cookies?
+poko (thinking): Bobo, do you want me to come with you?
+bobo (sad): Would you? Really?
+poko (happy): Of course. That's what best friends do.
+tiki {tweet}: And me too! I'll sing you a brave song in the waiting room!
+
+== bedroom | bobo 0.4 sad, poko 0.65 thinking | nightlight teddy
+narrator: That night, Bobo stayed for a sleepover at Poko's house. But he couldn't sleep.
+bobo (sad): Poko. Are you awake?
+poko: I'm awake.
+bobo (sad): I keep thinking about tomorrow. My tummy feels like it's full of jumping frogs.
+poko (thinking): When I'm scared, Mama says to take a big breath. In through my nose, like smelling a flower. And out through my mouth, like blowing out a candle.
+bobo: Like smelling a cookie?
+poko (happy): Okay. Like smelling a cookie.
+narrator: So Bobo breathed in, slowly. And breathed out, slowly. And the jumping frogs in his tummy got a little bit quieter.
+
+== clinic | doc 0.75 happy, bobo 0.3 surprised, poko 0.5 brave, tiki 0.15 happy y=0.6 | teddy
+narrator: The next morning, Bobo, Poko and Tiki arrived at the clinic.
+bobo (surprised): Poko, look at that big chair! It goes up and down! And there's a bright light on top!
+doc (happy): Hello, Bobo! I'm Doctor Doc. I hear you have a very special wobbly tooth.
+bobo (sad): Yes. And I'm a bit scared. Okay, I'm a lot scared.
+doc: Thank you for telling me. Lots of children feel scared the first time they visit. Shall I show you everything first, before we start?
+bobo (thinking): Everything? Even the pliers?
+doc (happy): I don't have any pliers, Bobo. Let me show you what I do have.
+
+== clinic | doc 0.75 happy, bobo 0.3 thinking, poko 0.5 happy, tiki 0.15 happy y=0.6 | teddy sparkles
+doc: This is my little mirror. It helps me see the backs of your teeth. Like a tiny periscope.
+bobo (surprised): A periscope! Like a submarine!
+doc: And this is my counting stick. I count all your teeth with it. One, two, three. It doesn't hurt at all. It just tickles.
+tiki: Can you count my teeth, Doctor Doc?
+doc (happy): Tiki, birds don't have teeth.
+tiki (surprised): I don't? Oh. I never noticed.
+narrator: Everybody laughed. Even Bobo. And the jumping frogs in his tummy got even quieter.
+doc: And this big chair is a magic chair. Would you like to sit in it? It goes up, like an elevator.
+
+== clinic | doc 0.75 happy, bobo 0.35 brave, poko 0.55 happy, tiki 0.15 happy y=0.6 | sparkles
+narrator: Bobo climbed into the big chair. Whirr! It went up. Whirr! It went back a little.
+bobo (surprised): Whoa! I'm flying!
+doc: Now, open wide, like a big hungry lion. Roar!
+bobo (brave): Roar!
+doc: Let's count. One, two, three, four. Lovely teeth, Bobo. Very clean. You must brush them every day.
+bobo (happy): Morning and night! Except when I forget. Which is only sometimes.
+doc (thinking): And here is the wobbly tooth. Hmm. Very wobbly. Do you know what, Bobo? I think it's ready to come out by itself very soon. Maybe even today.
+
+== clinic | doc 0.75 happy, bobo 0.35 thinking, poko 0.55 happy, tiki 0.15 happy y=0.6 | sparkles
+bobo (surprised): Today? By itself?
+doc: That's right. You don't need me to take it out. Just keep wiggling it gently with your tongue. And eat something crunchy, like an apple.
+bobo (happy): Or a cookie?
+doc (happy): An apple is better for your teeth, Bobo. But one cookie won't hurt.
+doc: You were very brave today. And brave patients get a sticker.
+narrator: Doctor Doc gave Bobo a shiny gold sticker. It said Brave Bear.
+bobo (happy) {sparkle}: A Brave Bear sticker! Poko, look! I'm a brave bear!
+poko (happy): You are, Bobo! You were so brave!
+
+== street | bobo 0.3 happy, poko 0.5 happy, tiki 0.7 happy y=0.62 | houseNumber
+narrator: On the way home, Bobo couldn't stop smiling.
+bobo (happy): Poko, that wasn't scary at all! There were no pliers. Just a periscope and a counting stick and a flying chair.
+poko: Sometimes things are scarier when we only imagine them.
+tiki: When I first learned to fly, I imagined I would crash into a tree. And then I did crash into a tree. But only a small one.
+bobo (happy): Doctor Doc said to eat something crunchy. Let's go and find an apple!
+poko: Grandpa has a big apple tree!
+
+== park | grandpa 0.8 happy, bobo 0.3 happy, poko 0.5 happy, tiki 0.65 happy y=0.6 | flowerGrow
+grandpa (happy): Hello, my little friends! What brings you here?
+poko: Grandpa, Bobo has a wobbly tooth. And the dentist said he should eat something crunchy.
+grandpa (happy): Then you've come to the right place. Here's the biggest, reddest, crunchiest apple on my whole tree.
+bobo (happy): Thank you, Grandpa! Here goes!
+narrator: Bobo took a great big bite. Crunch!
+bobo (surprised): Oh! Oh! Something fell out!
+narrator: Bobo opened his paw. And there, sitting right in the middle, was a tiny white tooth.
+
+== park | grandpa 0.8 happy, bobo 0.3 surprised, poko 0.5 surprised, tiki 0.65 surprised y=0.6 | flowerGrow sparkles
+poko (surprised): Bobo! Your tooth came out!
+bobo (surprised): It didn't even hurt! It just went pop! Like a cork!
+tiki {tada} [fly]: Hooray for Bobo's tooth!
+narrator: Bobo smiled. And right in the middle of his smile, there was a little gap.
+bobo (happy): Look, Poko! I have a window too! Just like Kai!
+grandpa (happy): Do you know what you do with your first tooth, Bobo? You put it under your pillow tonight. And in the morning, there might be a little surprise.
+bobo (surprised): A surprise? What kind of surprise?
+grandpa: Wait and see.
+
+== kitchen | mama 0.75 happy, bobo 0.3 happy, poko 0.5 happy, tiki 0.15 happy y=0.62 | veggies
+narrator: That evening, Bobo stayed for dinner at Poko's house. Mama made vegetable soup.
+mama: How is your new window, Bobo?
+bobo (happy): It's great! When I whistle, it goes wheee! Listen. Wheeee!
+narrator: Bobo whistled through the gap in his teeth. It sounded like a little kettle.
+tiki (surprised): Bobo! You whistle better than me! And I'm a bird!
+poko (happy): Can I try? Wheee. Oh. Mine just goes pfff.
+mama (happy): That's because you still have all your baby teeth, Poko. Your wobbly tooth will come one day too.
+poko (thinking): Will I be scared?
+bobo (happy): Maybe a little. But I'll come with you to see Doctor Doc. And I'll hold your paw. That's what best friends do.
+
+== home | bobo 0.35 happy, poko 0.6 happy, tiki 0.85 happy y=0.6 | brushing
+narrator: After dinner, it was time to brush teeth before bed.
+bobo (happy): Doctor Doc said, brush every morning and every night. Up and down. Round and round.
+poko: And don't forget the back teeth! That's where the sneaky crumbs hide.
+tiki: Sneaky crumbs, we see you! Brush, brush, brush!
+narrator: Bobo brushed very carefully around his new gap. Gently, gently.
+bobo (thinking): Brush gently near the window. Because the new tooth is growing in there. Hello, new tooth! Grow big and strong!
+poko (happy): Two minutes! Done! Let's see your smile.
+narrator: Bobo smiled the biggest smile in the world. Clean, shiny, and with one little window right in the middle.
+
+== bedroom | bobo 0.4 happy, poko 0.65 happy, tiki 0.85 happy y=0.6 | nightlight stars
+narrator: That night, Bobo put his tiny tooth in a little box. And he put the little box under his pillow.
+bobo: Goodnight, little tooth. Thank you for chewing so many cookies for me.
+poko (happy): Goodnight, Bobo. Goodnight, Tiki.
+tiki: Goodnight! I'm going to stay awake and see what the surprise is!
+narrator: Tiki stayed awake for one minute. Then two minutes. And then he was fast asleep, snoring little bird snores.
+tiki: Tweet. Zzzz. Tweet. Zzzz.
+
+== bedroom | bobo 0.4 surprised, poko 0.65 happy, tiki 0.85 happy y=0.6 | sparkles
+narrator: In the morning, Bobo lifted his pillow. The little box was still there. But inside, there was no tooth.
+bobo (surprised): My tooth is gone! But look! There's a shiny coin! And a tiny note!
+poko: What does it say?
+bobo (happy): It says, To Bobo. Thank you for being so brave. Keep brushing your teeth. Love, the Tooth Fairy.
+tiki (surprised): The Tooth Fairy came? And I missed it! I was snoring!
+bobo (happy): I'm going to buy something very special with my coin.
+poko: Cookies?
+bobo (happy): Ha! No. A new toothbrush. A big blue one. Because I'm going to look after my new tooth very well.
+
+== sunset | bobo 0.3 happy, poko 0.5 happy, tiki 0.7 happy y=0.6, kai 0.9 happy | stars
+narrator: That evening, the friends sat together on the hill.
+kai: Bobo, I heard you were super brave at the dentist!
+bobo (happy): I was scared at first. My tummy was full of jumping frogs. But Poko came with me. And Doctor Doc showed me everything. And then it wasn't scary at all.
+poko: And you took big breaths. Like smelling a cookie.
+bobo (happy): Like smelling a cookie. That's my favorite kind of breathing.
+narrator: So remember, friends. It's okay to feel scared of something new. Ask questions, take a big breath, and bring a friend. You might find it's not so scary after all.
+tiki {tweet}: Bye, friends! See you next time!

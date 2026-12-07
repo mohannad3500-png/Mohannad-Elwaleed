@@ -1,0 +1,1110 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.75,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko loved his little kitten, Mimi. She was soft and fluffy, and she purred like a tiny motor."
+    },
+    {
+     "who": "poko",
+     "text": "Good morning, Mimi! Did you sleep well?",
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow!"
+    },
+    {
+     "who": "tiki",
+     "text": "She says yes. And she says she's hungry. Kittens are always hungry. Like Bobo."
+    },
+    {
+     "who": "mama",
+     "text": "Poko, you're getting bigger now. How would you like a very important job?"
+    },
+    {
+     "who": "poko",
+     "text": "An important job? What is it?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "From today, you can be in charge of looking after Mimi. Feeding her, giving her water, and playing with her.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! I'll be the best kitten looker-after in the whole world!",
+     "mood": "happy",
+     "sfx": "boing",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "First, Mimi needs her breakfast. One scoop of kitten food in her bowl."
+    },
+    {
+     "who": "poko",
+     "text": "One scoop. Here you go, Mimi."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow!"
+    },
+    {
+     "who": "mama",
+     "text": "And fresh water. Every morning, we pour out the old water and give her fresh, clean water."
+    },
+    {
+     "who": "poko",
+     "text": "Fresh water for Mimi. Done!"
+    },
+    {
+     "who": "mama",
+     "text": "And she needs to play every day. Kittens love to chase things and pounce."
+    },
+    {
+     "who": "tiki",
+     "text": "Like this! Pounce! Oh. I fell over."
+    },
+    {
+     "who": "mama",
+     "text": "And one more thing, Poko. Mimi must stay inside when it's stormy. She's still small, and storms can be scary for kittens.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.9,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko was very good at his new job. For the first day. And the second day. But on the third day, his friends came to play."
+    },
+    {
+     "who": "kai",
+     "text": "Poko! Come and play football! We need one more player!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "poko",
+     "text": "But I haven't fed Mimi yet.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "It'll only take a minute. Just one quick game."
+    },
+    {
+     "who": "poko",
+     "text": "Okay. Just one quick game. Then I'll go back.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "But one quick game turned into two games. And two games turned into three. And Poko forgot all about Mimi."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mimi",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back at home, Mimi sat next to her empty bowl. She waited. And waited."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow?"
+    },
+    {
+     "who": "tiki",
+     "text": "Poor Mimi. Your bowl is empty. And your water is old.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow."
+    },
+    {
+     "who": "narrator",
+     "text": "Mimi looked out of the window. Then she squeezed through the little gap in the door, to go and look for Poko."
+    },
+    {
+     "who": "tiki",
+     "text": "Mimi! Wait! Come back! You're not allowed outside!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.9,
+     "mood": "surprised",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At the park, the sky was getting darker. Big grey clouds rolled in."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! Poko! Mimi is gone! She went out the door to look for you!",
+     "mood": "surprised",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "What? Mimi's outside?",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "And look at the sky! A storm is coming!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Oh no. I forgot to feed her. I was having so much fun, I forgot all about my job.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Don't worry, Poko. We'll help you find her."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "surprised"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "surprised",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "rain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends ran out into the street. Drip, drip, drop. The rain began to fall."
+    },
+    {
+     "who": "poko",
+     "text": "Mimi! Mimi, where are you?",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "I'll check the garden at the end of the street! Zoom!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll look under the bushes! I'm good at looking under things. I find cookies there all the time."
+    },
+    {
+     "who": "tiki",
+     "text": "I'll look from the sky! But the rain makes my feathers soggy!"
+    },
+    {
+     "who": "narrator",
+     "text": "They looked under the bushes. They looked behind the bins. They looked in the flower pots. But there was no Mimi."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "sad",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "rain",
+    "lightning"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then, flash! Lightning lit up the sky. And boom! Thunder rumbled all around."
+    },
+    {
+     "who": "bobo",
+     "text": "Ooh! That was loud!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Mimi must be so scared. She's only little. And it's all my fault.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "It's not all your fault, Poko. You just forgot."
+    },
+    {
+     "who": "poko",
+     "text": "But Mama trusted me. She said it was my job. And I chose to play football instead.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, being sad won't find Mimi. Let's think. Where do kittens go when they're scared?",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "thinking",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "rain"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Hmm. When I'm scared, I go somewhere small and cosy. Like under my blanket.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "When I'm scared, I go somewhere that smells of food."
+    },
+    {
+     "who": "kai",
+     "text": "When I'm scared, I run super fast. But I don't think kittens do that."
+    },
+    {
+     "who": "poko",
+     "text": "Somewhere small. Somewhere cosy. Somewhere dry.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, listen! Can you hear that?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody stopped. And very quietly, under the sound of the rain, they heard a tiny little sound. Meow."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "surprised",
+     "y": 0.55
+    },
+    {
+     "who": "mimi",
+     "x": 0.8,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "rain",
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The sound was coming from a little wooden box, under the steps of Grandma's house."
+    },
+    {
+     "who": "poko",
+     "text": "Mimi! There you are!",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "Mimi was curled up in the corner of the box. Her fur was wet, and she was shivering."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow."
+    },
+    {
+     "who": "poko",
+     "text": "Oh, Mimi. I'm so sorry. You were hungry and I forgot you. And then you got lost in the rain.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko reached into the box very slowly and gently. And he picked Mimi up and held her close, under his coat."
+    },
+    {
+     "who": "poko",
+     "text": "It's okay. I've got you now. You're safe."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "surprised",
+     "toX": 0.95,
+     "action": "walk"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "windowRain"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko ran home through the rain, holding Mimi tight. Mama was waiting at the door."
+    },
+    {
+     "who": "mama",
+     "text": "Poko! You're soaking! And Mimi! What happened?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Mama, I went to play football. And I forgot to feed Mimi. And she went outside to look for me. And then the storm came.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko. Is she alright?"
+    },
+    {
+     "who": "poko",
+     "text": "She's cold and wet. And it's all because of me.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Let's get you both warm first. Then we can talk."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "sad"
+    },
+    {
+     "who": "mimi",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "windowRain",
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Mama wrapped Mimi in a soft warm towel. She rubbed her fur until it was fluffy again. And Poko gave her a big bowl of food and fresh water."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow! Meow!"
+    },
+    {
+     "who": "tiki",
+     "text": "She says thank you. And she says the food is delicious."
+    },
+    {
+     "who": "narrator",
+     "text": "Mimi ate every single bite. Then she curled up in Poko's lap and started to purr. Purr, purr, purr."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, I'm sorry. I wasn't a very good kitten looker-after today.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Poko, you made a mistake. But then you went out in the storm to find her. And you didn't give up. That's what really caring for someone looks like."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "thinking"
+    },
+    {
+     "who": "mimi",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.85,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "windowRain",
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "But how can I make sure I don't forget again?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. What do you think would help?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Maybe I could feed Mimi first. Before I go out to play. Food first, then football.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "That's a very good plan.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And I can help you remember! Every morning I'll sing a song. Feed the kitty, feed the kitty, tweet tweet tweet!"
+    },
+    {
+     "who": "poko",
+     "text": "And I could make a chart! With a picture of a food bowl, and a water bowl, and a ball for playing. And I'll put a sticker on it every day.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Now that is a very smart idea.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "clinic",
+   "cast": [
+    {
+     "who": "doc",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next morning, Mama and Poko took Mimi to see Doctor Doc, just to make sure she was alright."
+    },
+    {
+     "who": "doc",
+     "text": "Hello, Poko! Hello, little Mimi! I hear you had a big adventure in the storm.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "She got very wet and cold. Is she going to be okay?",
+     "mood": "sad"
+    },
+    {
+     "who": "doc",
+     "text": "Let's have a look. Ears, clean. Eyes, bright. Nose, cold and wet. That's a good thing for a kitten."
+    },
+    {
+     "who": "doc",
+     "text": "And listen to that purr! Purr, purr, purr. That's the sound of a happy, healthy kitten."
+    },
+    {
+     "who": "poko",
+     "text": "She's okay? Really?",
+     "mood": "happy"
+    },
+    {
+     "who": "doc",
+     "text": "She's perfectly fine. You got her warm and dry, and you gave her food and water. You did exactly the right thing.",
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow!"
+    },
+    {
+     "who": "doc",
+     "text": "Kittens need four things every day, Poko. Food, water, a warm place to sleep, and lots of love."
+    },
+    {
+     "who": "poko",
+     "text": "Food, water, warm bed, love. I'll remember!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.9,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way home, Kai and Bobo were waiting by the gate."
+    },
+    {
+     "who": "kai",
+     "text": "Poko, we're sorry. We kept saying one more game. We made you forget about Mimi.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "We didn't mean to. We just like playing with you a lot.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "It's okay. It was my job to remember, not yours. But thank you for helping me find her in the storm."
+    },
+    {
+     "who": "kai",
+     "text": "Next time, we'll ask if you've fed Mimi before we start playing!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And if you haven't, we'll help! I'm very good with food. Mostly eating it. But I can also put it in bowls.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "paperStars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So Poko made a chart. He drew a food bowl, a water bowl, and a little ball. He coloured them all in. And he stuck it on the fridge."
+    },
+    {
+     "who": "poko",
+     "text": "Mimi's Chart! Done!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "The next morning, Tiki woke Poko up with his song."
+    },
+    {
+     "who": "tiki",
+     "text": "Feed the kitty, feed the kitty, tweet tweet tweet!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Food! Check! Water! Check! Play time!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko threw a little ball of string. Mimi chased it, and pounced on it, and rolled over and over."
+    },
+    {
+     "who": "mimi",
+     "text": "Meow!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.9,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Later that day, Kai and Bobo came to the door."
+    },
+    {
+     "who": "kai",
+     "text": "Poko! Football! Are you coming?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! I already fed Mimi, and gave her water, and played with her. So now I can play!"
+    },
+    {
+     "who": "bobo",
+     "text": "Wow, Poko. You're like a real grown-up pet looker-after.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "I made a chart. With stickers.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Can I see? I love stickers."
+    },
+    {
+     "who": "narrator",
+     "text": "And so they played football in the park, all afternoon. And Poko didn't have to worry about anything at all."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys",
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Every day, Poko did his jobs. And every day, he found a new way to play with Mimi."
+    },
+    {
+     "who": "poko",
+     "text": "Mimi, today we're playing hide and seek! I'll count to ten. One, two, three.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Mimi hid inside a cardboard box. But her tail was sticking out."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! I can see a tail! A fluffy tail!"
+    },
+    {
+     "who": "poko",
+     "text": "Found you, Mimi!",
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow!"
+    },
+    {
+     "who": "narrator",
+     "text": "Then they played chase the string. Then they played roll the ball. And then Mimi climbed into Poko's lap and fell asleep, purring like a tiny motor."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, I think looking after Mimi is the best job in the whole world.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "It's the second best. The best job is being your bird."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.7,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "mama",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "rainbow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, there was a beautiful rainbow over Honey Hill. Poko and Mimi sat on the hill to watch it."
+    },
+    {
+     "who": "mama",
+     "text": "Poko, I've been looking at your chart. You have seven stickers in a row."
+    },
+    {
+     "who": "poko",
+     "text": "Seven days! I didn't forget even once!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I'm so proud of you. You're taking such good care of Mimi.",
+     "mood": "happy"
+    },
+    {
+     "who": "mimi",
+     "text": "Meow."
+    },
+    {
+     "who": "tiki",
+     "text": "She says she's proud of you too. And she says can she have a snack."
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Pets need us every day. Food, water, love and play. Looking after someone is a big job. But we can do it, a little bit every day."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e18",
+ "title": "Mimi and the Big Storm",
+ "lesson": "Pets need our care every day. Looking after someone else is a big job, and we can do it with love.",
+ "cold": {
+  "scene": 8,
+  "from": 0,
+  "to": 5,
+  "teaser": "Can Poko find Mimi before the storm? Let's find out!"
+ }
+}

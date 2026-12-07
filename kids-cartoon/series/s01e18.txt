@@ -1,0 +1,165 @@
+id: s01e18
+title: Mimi and the Big Storm
+lesson: Pets need our care every day. Looking after someone else is a big job, and we can do it with love.
+cold: 8 0-5 | Can Poko find Mimi before the storm? Let's find out!
+
+== home | poko 0.3 happy, mimi 0.55 happy, tiki 0.75 happy y=0.62, mama 0.9 happy | toys
+narrator: Poko loved his little kitten, Mimi. She was soft and fluffy, and she purred like a tiny motor.
+poko (happy): Good morning, Mimi! Did you sleep well?
+mimi: Meow!
+tiki: She says yes. And she says she's hungry. Kittens are always hungry. Like Bobo.
+mama: Poko, you're getting bigger now. How would you like a very important job?
+poko (surprised): An important job? What is it?
+mama (happy): From today, you can be in charge of looking after Mimi. Feeding her, giving her water, and playing with her.
+poko (happy) {boing} [jump]: Yes! I'll be the best kitten looker-after in the whole world!
+
+== kitchen | poko 0.3 happy, mimi 0.5 happy, tiki 0.7 happy y=0.62, mama 0.9 happy | breakfast
+mama: First, Mimi needs her breakfast. One scoop of kitten food in her bowl.
+poko: One scoop. Here you go, Mimi.
+mimi: Meow!
+mama: And fresh water. Every morning, we pour out the old water and give her fresh, clean water.
+poko: Fresh water for Mimi. Done!
+mama: And she needs to play every day. Kittens love to chase things and pounce.
+tiki: Like this! Pounce! Oh. I fell over.
+mama (happy): And one more thing, Poko. Mimi must stay inside when it's stormy. She's still small, and storms can be scary for kittens.
+
+== park | poko 0.25 happy, kai 0.5 happy, bobo 0.7 happy, tiki 0.9 happy y=0.55 | ball
+narrator: Poko was very good at his new job. For the first day. And the second day. But on the third day, his friends came to play.
+kai {whoosh}: Poko! Come and play football! We need one more player!
+poko (thinking): But I haven't fed Mimi yet.
+bobo: It'll only take a minute. Just one quick game.
+poko (happy): Okay. Just one quick game. Then I'll go back.
+narrator: But one quick game turned into two games. And two games turned into three. And Poko forgot all about Mimi.
+
+== home | mimi 0.4 sad, tiki 0.7 thinking y=0.62 | toys
+narrator: Back at home, Mimi sat next to her empty bowl. She waited. And waited.
+mimi: Meow?
+tiki (thinking): Poor Mimi. Your bowl is empty. And your water is old.
+mimi: Meow.
+narrator: Mimi looked out of the window. Then she squeezed through the little gap in the door, to go and look for Poko.
+tiki (surprised): Mimi! Wait! Come back! You're not allowed outside!
+
+== park | poko 0.25 happy, kai 0.5 happy, bobo 0.7 happy, tiki 0.9 surprised y=0.5 | clouds
+narrator: At the park, the sky was getting darker. Big grey clouds rolled in.
+tiki (surprised) {tweet}: Poko! Poko! Mimi is gone! She went out the door to look for you!
+poko (surprised): What? Mimi's outside?
+kai (surprised): And look at the sky! A storm is coming!
+poko (sad): Oh no. I forgot to feed her. I was having so much fun, I forgot all about my job.
+bobo: Don't worry, Poko. We'll help you find her.
+
+== street | poko 0.25 surprised, kai 0.45 surprised, bobo 0.65 surprised, tiki 0.85 surprised y=0.55 | rain
+narrator: The friends ran out into the street. Drip, drip, drop. The rain began to fall.
+poko (surprised): Mimi! Mimi, where are you?
+kai: I'll check the garden at the end of the street! Zoom!
+bobo: I'll look under the bushes! I'm good at looking under things. I find cookies there all the time.
+tiki: I'll look from the sky! But the rain makes my feathers soggy!
+narrator: They looked under the bushes. They looked behind the bins. They looked in the flower pots. But there was no Mimi.
+
+== street | poko 0.25 sad, kai 0.45 sad, bobo 0.65 sad, tiki 0.85 sad y=0.55 | rain lightning
+narrator: Then, flash! Lightning lit up the sky. And boom! Thunder rumbled all around.
+bobo (surprised): Ooh! That was loud!
+poko (sad): Mimi must be so scared. She's only little. And it's all my fault.
+kai: It's not all your fault, Poko. You just forgot.
+poko (sad): But Mama trusted me. She said it was my job. And I chose to play football instead.
+tiki (thinking): Poko, being sad won't find Mimi. Let's think. Where do kittens go when they're scared?
+
+== street | poko 0.25 thinking, kai 0.45 thinking, bobo 0.65 thinking, tiki 0.85 thinking y=0.55 | rain
+poko (thinking): Hmm. When I'm scared, I go somewhere small and cosy. Like under my blanket.
+bobo: When I'm scared, I go somewhere that smells of food.
+kai: When I'm scared, I run super fast. But I don't think kittens do that.
+poko (thinking): Somewhere small. Somewhere cosy. Somewhere dry.
+tiki (surprised): Poko, listen! Can you hear that?
+narrator: Everybody stopped. And very quietly, under the sound of the rain, they heard a tiny little sound. Meow.
+
+== street | poko 0.3 brave, tiki 0.55 surprised y=0.55, mimi 0.8 sad | rain houseNumber
+narrator: The sound was coming from a little wooden box, under the steps of Grandma's house.
+poko (brave): Mimi! There you are!
+narrator: Mimi was curled up in the corner of the box. Her fur was wet, and she was shivering.
+mimi: Meow.
+poko (sad): Oh, Mimi. I'm so sorry. You were hungry and I forgot you. And then you got lost in the rain.
+narrator: Poko reached into the box very slowly and gently. And he picked Mimi up and held her close, under his coat.
+poko: It's okay. I've got you now. You're safe.
+
+== home | poko 0.3 sad, mimi 0.5 sad, mama 0.75 surprised 0.95 walk, tiki 0.15 happy y=0.62 | windowRain
+narrator: Poko ran home through the rain, holding Mimi tight. Mama was waiting at the door.
+mama (surprised): Poko! You're soaking! And Mimi! What happened?
+poko (sad): Mama, I went to play football. And I forgot to feed Mimi. And she went outside to look for me. And then the storm came.
+mama: Oh, Poko. Is she alright?
+poko (sad): She's cold and wet. And it's all because of me.
+mama: Let's get you both warm first. Then we can talk.
+
+== home | mama 0.6 happy, poko 0.35 sad, mimi 0.2 happy, tiki 0.85 happy y=0.62 | windowRain teddy
+narrator: Mama wrapped Mimi in a soft warm towel. She rubbed her fur until it was fluffy again. And Poko gave her a big bowl of food and fresh water.
+mimi: Meow! Meow!
+tiki: She says thank you. And she says the food is delicious.
+narrator: Mimi ate every single bite. Then she curled up in Poko's lap and started to purr. Purr, purr, purr.
+poko (sad): Mama, I'm sorry. I wasn't a very good kitten looker-after today.
+mama: Poko, you made a mistake. But then you went out in the storm to find her. And you didn't give up. That's what really caring for someone looks like.
+
+== home | mama 0.6 happy, poko 0.35 thinking, mimi 0.2 happy, tiki 0.85 happy y=0.62 | windowRain teddy
+poko (thinking): But how can I make sure I don't forget again?
+mama (thinking): Hmm. What do you think would help?
+poko (thinking): Maybe I could feed Mimi first. Before I go out to play. Food first, then football.
+mama (happy): That's a very good plan.
+tiki: And I can help you remember! Every morning I'll sing a song. Feed the kitty, feed the kitty, tweet tweet tweet!
+poko (happy): And I could make a chart! With a picture of a food bowl, and a water bowl, and a ball for playing. And I'll put a sticker on it every day.
+mama (happy): Now that is a very smart idea.
+
+== clinic | doc 0.75 happy, poko 0.3 thinking, mimi 0.5 happy, mama 0.9 happy | teddy
+narrator: The next morning, Mama and Poko took Mimi to see Doctor Doc, just to make sure she was alright.
+doc (happy): Hello, Poko! Hello, little Mimi! I hear you had a big adventure in the storm.
+poko (sad): She got very wet and cold. Is she going to be okay?
+doc: Let's have a look. Ears, clean. Eyes, bright. Nose, cold and wet. That's a good thing for a kitten.
+doc: And listen to that purr! Purr, purr, purr. That's the sound of a happy, healthy kitten.
+poko (happy): She's okay? Really?
+doc (happy): She's perfectly fine. You got her warm and dry, and you gave her food and water. You did exactly the right thing.
+mimi: Meow!
+doc: Kittens need four things every day, Poko. Food, water, a warm place to sleep, and lots of love.
+poko (happy): Food, water, warm bed, love. I'll remember!
+
+== street | kai 0.3 sad, bobo 0.5 sad, poko 0.7 happy, tiki 0.9 happy y=0.55 | houseNumber
+narrator: On the way home, Kai and Bobo were waiting by the gate.
+kai (sad): Poko, we're sorry. We kept saying one more game. We made you forget about Mimi.
+bobo (sad): We didn't mean to. We just like playing with you a lot.
+poko: It's okay. It was my job to remember, not yours. But thank you for helping me find her in the storm.
+kai (happy): Next time, we'll ask if you've fed Mimi before we start playing!
+bobo (happy): And if you haven't, we'll help! I'm very good with food. Mostly eating it. But I can also put it in bowls.
+
+== kitchen | poko 0.3 happy, mimi 0.5 happy, tiki 0.7 happy y=0.62 | paperStars
+narrator: So Poko made a chart. He drew a food bowl, a water bowl, and a little ball. He coloured them all in. And he stuck it on the fridge.
+poko (happy): Mimi's Chart! Done!
+narrator: The next morning, Tiki woke Poko up with his song.
+tiki {tweet}: Feed the kitty, feed the kitty, tweet tweet tweet!
+poko (happy): Food! Check! Water! Check! Play time!
+narrator: Poko threw a little ball of string. Mimi chased it, and pounced on it, and rolled over and over.
+mimi: Meow!
+
+== park | poko 0.25 happy, kai 0.5 happy, bobo 0.7 happy, tiki 0.9 happy y=0.55 | ball
+narrator: Later that day, Kai and Bobo came to the door.
+kai: Poko! Football! Are you coming?
+poko: Yes! I already fed Mimi, and gave her water, and played with her. So now I can play!
+bobo (happy): Wow, Poko. You're like a real grown-up pet looker-after.
+poko (happy): I made a chart. With stickers.
+kai: Can I see? I love stickers.
+narrator: And so they played football in the park, all afternoon. And Poko didn't have to worry about anything at all.
+
+== home | poko 0.3 happy, mimi 0.5 happy, tiki 0.7 happy y=0.62 | toys teddy
+narrator: Every day, Poko did his jobs. And every day, he found a new way to play with Mimi.
+poko (happy): Mimi, today we're playing hide and seek! I'll count to ten. One, two, three.
+narrator: Mimi hid inside a cardboard box. But her tail was sticking out.
+tiki: Poko! I can see a tail! A fluffy tail!
+poko (happy): Found you, Mimi!
+mimi: Meow!
+narrator: Then they played chase the string. Then they played roll the ball. And then Mimi climbed into Poko's lap and fell asleep, purring like a tiny motor.
+poko (happy): Tiki, I think looking after Mimi is the best job in the whole world.
+tiki: It's the second best. The best job is being your bird.
+
+== sunset | poko 0.3 happy, mimi 0.5 happy, tiki 0.7 happy y=0.6, mama 0.9 happy | stars rainbow
+narrator: That evening, there was a beautiful rainbow over Honey Hill. Poko and Mimi sat on the hill to watch it.
+mama: Poko, I've been looking at your chart. You have seven stickers in a row.
+poko (happy): Seven days! I didn't forget even once!
+mama (happy): I'm so proud of you. You're taking such good care of Mimi.
+mimi: Meow.
+tiki: She says she's proud of you too. And she says can she have a snack.
+narrator: So remember, friends. Pets need us every day. Food, water, love and play. Looking after someone is a big job. But we can do it, a little bit every day.
+tiki {tweet}: Bye, friends! See you next time!
