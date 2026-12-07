@@ -1,0 +1,1130 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was the last day of the year in Honey Hill. And everybody was very excited."
+    },
+    {
+     "who": "poko",
+     "text": "Mama! Tonight is New Year's Eve! The biggest party of the whole year!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "That's right! And this year, the party is at the park. With music, and food, and a big countdown at midnight."
+    },
+    {
+     "who": "tiki",
+     "text": "Ten! Nine! Eight! I've been practicing my countdown all week!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "poko",
+     "text": "Mama, can we stay up until midnight this year? Please?"
+    },
+    {
+     "who": "mama",
+     "text": "Yes. This year, you're big enough.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Hooray! Midnight! That's the latest I've ever stayed up!",
+     "mood": "surprised",
+     "sfx": "boing",
+     "action": "jump"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "teacher",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At the park, the teacher was getting everything ready for the party."
+    },
+    {
+     "who": "teacher",
+     "text": "Hello, Poko! Hello, Tiki! Are you coming to the party tonight?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes! We can't wait!"
+    },
+    {
+     "who": "teacher",
+     "text": "Well, I'm a little bit worried. There's so much to do. The decorations, the food, the music, the lights.",
+     "mood": "sad"
+    },
+    {
+     "who": "teacher",
+     "text": "And there's only me to do it all.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "All by yourself? That's too much for one person!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. Maybe we can help!",
+     "mood": "thinking"
+    },
+    {
+     "who": "teacher",
+     "text": "That would be wonderful. But you're only little."
+    },
+    {
+     "who": "poko",
+     "text": "Little bears can do big things!",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko and Tiki ran to find their friends."
+    },
+    {
+     "who": "poko",
+     "text": "Everyone! The teacher needs help getting the party ready! Will you help?"
+    },
+    {
+     "who": "lulu",
+     "text": "Of course! I love parties!"
+    },
+    {
+     "who": "kai",
+     "text": "I'll help! I can run errands super fast!"
+    },
+    {
+     "who": "nina",
+     "text": "I'll help too! At my old town, I helped with parties all the time.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Is there food at this party?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "Then I'm definitely helping. I'll be in charge of the food. Very in charge.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "teacher",
+     "text": "Look at all these helpers! Thank you, everyone!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "What should we do first?"
+    },
+    {
+     "who": "teacher",
+     "text": "We need decorations, food, music, and the big lights for the countdown."
+    },
+    {
+     "who": "lulu",
+     "text": "Hmm. Maybe everybody can do the thing they're best at!",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Great idea, Lulu! What are you best at?"
+    },
+    {
+     "who": "lulu",
+     "text": "I'm good at making things pretty. I'll make the decorations!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I'm the fastest! I'll carry everything that needs carrying!"
+    },
+    {
+     "who": "nina",
+     "text": "I'm a good thrower. I can throw the streamers up into the trees!"
+    },
+    {
+     "who": "bobo",
+     "text": "I'm the best at food. Tasting it, mostly."
+    },
+    {
+     "who": "tiki",
+     "text": "And I'm the best singer in Honey Hill. I'll do the music!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "balloon",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So everybody got to work. Lulu made paper flowers and paper stars."
+    },
+    {
+     "who": "lulu",
+     "text": "Red stars, yellow stars, blue stars. This one's for you, Poko.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina threw the streamers high up into the trees. Whoosh! Whoosh!"
+    },
+    {
+     "who": "nina",
+     "text": "Up they go!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "poko",
+     "text": "Wow, Nina! They're right at the very top!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "It looks like the trees are wearing party hats!"
+    },
+    {
+     "who": "narrator",
+     "text": "And Tiki sang a little song while everybody worked. La la la, it's a party, la la la."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "bobo",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cookies",
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Meanwhile, Bobo and Kai went to help Mama Bear with the food."
+    },
+    {
+     "who": "mama",
+     "text": "Bobo, can you count the cookies? We need one hundred."
+    },
+    {
+     "who": "bobo",
+     "text": "One. Two. Three. Hmm. This one looks a bit broken. I'd better eat it."
+    },
+    {
+     "who": "mama",
+     "text": "Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "Four. Five. This one has too many chocolate chips. I'd better eat it too."
+    },
+    {
+     "who": "kai",
+     "text": "Bobo! At this rate, there won't be any cookies left!"
+    },
+    {
+     "who": "bobo",
+     "text": "Sorry. Counting cookies is very hard for me. It's like asking a fish to count water.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "How about you carry the plates instead, Bobo? And Kai, you can count.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "One hundred cookies! Counted! Zoom!",
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By sunset, the park looked amazing. There were flowers and stars and streamers everywhere."
+    },
+    {
+     "who": "teacher",
+     "text": "Oh my! It's beautiful! I could never have done this by myself!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Now we just need the big lights for the countdown!"
+    },
+    {
+     "who": "teacher",
+     "text": "They're in a box by the big tree. Kai, can you bring them?"
+    },
+    {
+     "who": "kai",
+     "text": "On my way! Zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "But just then, the sky went dark. And a cold wind started to blow."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Oh no! The wind!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Whoosh! The wind blew harder and harder. The paper stars flew off the trees. The streamers got all tangled up."
+    },
+    {
+     "who": "tiki",
+     "text": "The decorations! They're blowing away!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "All our hard work!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "And then, the wind stopped. Just as quickly as it came."
+    },
+    {
+     "who": "poko",
+     "text": "Look at the park. It's a mess.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "sad",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "sad"
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Everybody! The box of lights! It's broken! The wind knocked it over!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai opened the box. The lights were all tangled up in a big knot. And some of the bulbs were broken."
+    },
+    {
+     "who": "teacher",
+     "text": "Oh no. Without the lights, there's no countdown. And the party starts in one hour.",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "The decorations are ruined. And the lights are broken.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "And I'm so sad, I'm not even hungry. That has never happened before.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Maybe we should just cancel the party.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "sad",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "clouds"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Wait. Everybody. We did it once. We can do it again.",
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "text": "But there's only one hour left.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "This morning, the teacher had to do everything by herself. But now there are seven of us."
+    },
+    {
+     "who": "poko",
+     "text": "If everybody does their part, we can fix it. Together.",
+     "mood": "brave"
+    },
+    {
+     "who": "nina",
+     "text": "Poko's right. We worked so well together before.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "And I'm fast. I can pick up the stars before they blow away."
+    },
+    {
+     "who": "lulu",
+     "text": "And I can fix the paper flowers.",
+     "mood": "brave"
+    },
+    {
+     "who": "bobo",
+     "text": "And I can untangle the lights. My paws are big, but they're very gentle. Mostly.",
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "text": "Then let's do it! Team Honey Hill, go!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "brave",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "brave"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "brave"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "brave"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the friends got to work, faster than ever. Kai zoomed around the park, picking up every single star."
+    },
+    {
+     "who": "kai",
+     "text": "Got one! Got another one! Zoom zoom zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu fixed the flowers, petal by petal. Nina threw the streamers back up into the trees."
+    },
+    {
+     "who": "nina",
+     "text": "Higher! And higher!"
+    },
+    {
+     "who": "narrator",
+     "text": "And Bobo sat down with the tangled lights. He pulled, gently. He twisted, gently."
+    },
+    {
+     "who": "bobo",
+     "text": "Under. Over. Through the loop. Hmm. This is like untangling spaghetti. I'm very good at spaghetti.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, you're doing great!"
+    },
+    {
+     "who": "narrator",
+     "text": "And slowly, slowly, the big knot came undone."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "Done! The lights are untangled!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "poko",
+     "text": "But some of the bulbs are still broken. There won't be enough lights.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Just then, Mama Bear arrived with a big basket."
+    },
+    {
+     "who": "mama",
+     "text": "I heard about the wind. So I brought something to help.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Inside the basket were lots of little candle lanterns. Yellow, and orange, and warm."
+    },
+    {
+     "who": "tiki",
+     "text": "Lanterns! We can put them around the park!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Mama! Now we'll have even more lights than before!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "sparkles",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And when the guests arrived, the park was more beautiful than ever. Stars in the trees. Flowers on the tables. And little lanterns glowing everywhere."
+    },
+    {
+     "who": "teacher",
+     "text": "I can't believe it. You fixed everything. In just one hour!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "We did it together!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Everybody did their part."
+    },
+    {
+     "who": "kai",
+     "text": "I picked up forty-seven stars! I counted!"
+    },
+    {
+     "who": "bobo",
+     "text": "And now, I am very hungry again. Excuse me. I have some cookies to protect.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "There was music. There was dancing. Tiki sang his party song, and everybody joined in."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.05,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then, it was almost midnight. Everybody gathered around the big tree."
+    },
+    {
+     "who": "tiki",
+     "text": "It's time! It's time for the countdown! Everybody, ready?",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Ten! Nine! Eight! Seven! Six! Five! Four! Three! Two! One!"
+    },
+    {
+     "who": "tiki",
+     "text": "Happy New Year!",
+     "sfx": "tweet",
+     "action": "fly"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo flicked the switch, and all the lights came on at once, sparkling like a thousand stars."
+    },
+    {
+     "who": "lulu",
+     "text": "It's so beautiful!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "poko",
+     "text": "Happy New Year, everyone!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Happy New Year, my little helpers.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "nightlight"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Later, the friends sat together on the hill, looking up at the stars."
+    },
+    {
+     "who": "nina",
+     "text": "What's your wish for the new year?"
+    },
+    {
+     "who": "kai",
+     "text": "I wish to be even faster!"
+    },
+    {
+     "who": "lulu",
+     "text": "I wish to make lots of pretty things."
+    },
+    {
+     "who": "bobo",
+     "text": "I wish for a cookie that never ends."
+    },
+    {
+     "who": "tiki",
+     "text": "I wish to sing on a real stage! With real clapping!"
+    },
+    {
+     "who": "nina",
+     "text": "I wish to have lots more adventures with my new friends.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "And I wish that we always help each other. Just like tonight.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Everybody is good at something. When we all help in our own way, together we can do big things."
+    },
+    {
+     "who": "narrator",
+     "text": "Happy New Year, friends!"
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e12",
+ "title": "The New Year Party",
+ "lesson": "Everyone can help in their own way. When we all work together, big things become possible.",
+ "cold": {
+  "scene": 8,
+  "from": 0,
+  "to": 5,
+  "teaser": "Can the friends save the New Year party? Let's find out!"
+ }
+}

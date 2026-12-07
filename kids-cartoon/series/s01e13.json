@@ -1,0 +1,937 @@
+{
+ "scenes": [
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One afternoon, a delicious smell filled Poko's house. Mama was baking."
+    },
+    {
+     "who": "mama",
+     "text": "These honey cookies are for Grandma's birthday tomorrow. Twelve special cookies."
+    },
+    {
+     "who": "poko",
+     "text": "They smell so good, Mama!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "They look so good too!"
+    },
+    {
+     "who": "mama",
+     "text": "They need to cool down on the table. So please don't touch them. Not even one. They're for Grandma."
+    },
+    {
+     "who": "poko",
+     "text": "We won't touch them, Mama. We promise."
+    },
+    {
+     "who": "mama",
+     "text": "Thank you. I'm going to the shop. I'll be back soon."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko and Tiki looked at the cookies. The cookies looked back at them."
+    },
+    {
+     "who": "tiki",
+     "text": "They smell so honey-ish."
+    },
+    {
+     "who": "poko",
+     "text": "Twelve cookies. That's a lot of cookies.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Grandma probably won't eat twelve. Nobody can eat twelve cookies. Except Bobo."
+    },
+    {
+     "who": "poko",
+     "text": "Maybe if I had just one. A very small one. Nobody would notice.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, we promised."
+    },
+    {
+     "who": "poko",
+     "text": "I know. Just a tiny bite. A crumb. A crumb is not a cookie."
+    },
+    {
+     "who": "narrator",
+     "text": "And so Poko picked up one cookie. And took a tiny bite. And then a bigger bite. And then the whole cookie was gone."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Oh no. I ate the whole cookie.",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! Now there are only eleven!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Maybe Mama won't count them.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Mama always counts things. She counts my seeds every morning."
+    },
+    {
+     "who": "narrator",
+     "text": "Just then, the front door opened."
+    },
+    {
+     "who": "mama",
+     "text": "I'm home!"
+    },
+    {
+     "who": "poko",
+     "text": "Quick! Act normal!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko quickly brushed the crumbs off his chin and smiled a very big smile."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Hello, you two. Let me check the cookies. One, two, three, four, five, six, seven, eight, nine, ten, eleven."
+    },
+    {
+     "who": "mama",
+     "text": "Eleven? There were twelve cookies. Where is the last one?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Um. Maybe it was always eleven?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "No, I made twelve. I'm sure. Poko, did you eat a cookie?"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko's tummy felt funny. His ears felt hot. He didn't want Mama to be cross."
+    },
+    {
+     "who": "poko",
+     "text": "No, Mama. It wasn't me."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko!",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. Then who could it be?",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy",
+     "toX": 0.8,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And at that very moment, the back door swung open."
+    },
+    {
+     "who": "bobo",
+     "text": "Hello! Hello! I smelled something wonderful from three gardens away!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Bobo. Did you come in here and eat one of my cookies?",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Me? No! I just got here! I've been at the park all day!",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "But Bobo, you do love cookies. More than anyone in Honey Hill."
+    },
+    {
+     "who": "bobo",
+     "text": "That's true. Everybody knows I love cookies. But I didn't eat this one. I promise.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko looked at Bobo. Bobo looked so sad. And it was all because of Poko's fib."
+    },
+    {
+     "who": "poko",
+     "text": "Oh no. Now Mama thinks Bobo did it.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Well, somebody ate it. And I'm a little disappointed that nobody will tell me the truth."
+    },
+    {
+     "who": "bobo",
+     "text": "I'm sorry, Mama Bear. But it really wasn't me.",
+     "mood": "sad"
+    },
+    {
+     "who": "mama",
+     "text": "Let's talk about it later. I need to get ready for Grandma's party."
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo walked slowly out of the kitchen. His head was down. His shoulders were droopy."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko. Bobo is sad. And it's not fair. He didn't do anything.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "I know, Tiki. I feel terrible.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko and Tiki went outside to the park. Poko sat under the big tree. He felt very heavy inside."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, I told a fib. I said it wasn't me. But it was me.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "I know. I was there. I saw the crumbs on your chin."
+    },
+    {
+     "who": "poko",
+     "text": "I was scared Mama would be cross. So I fibbed. And now my tummy feels all twisty.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "That's what fibs do. They make your tummy twisty. Like a pretzel."
+    },
+    {
+     "who": "poko",
+     "text": "And now Bobo is in trouble. For something I did.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. What do you think you should do?",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.7,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "grandpa",
+     "text": "Hello there, Poko. You look like you're carrying a big heavy rock."
+    },
+    {
+     "who": "poko",
+     "text": "Grandpa, have you ever told a fib?",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Hmm. Once, when I was little, I broke my mama's favorite cup. And I said the cat did it."
+    },
+    {
+     "who": "poko",
+     "text": "Really? What happened?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "I felt awful. For days. The fib got heavier and heavier. Until I couldn't carry it anymore."
+    },
+    {
+     "who": "grandpa",
+     "text": "So I told my mama the truth. And do you know what? She wasn't cross. She was proud of me for being honest."
+    },
+    {
+     "who": "poko",
+     "text": "She was proud of you? Even though you broke the cup?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "A broken cup can be fixed. And a fib can be fixed too. With the truth, and a sorry.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Grandpa. I know what I have to do.",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "First, Poko went to find Bobo. Bobo was sitting on his front step, looking very glum."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo. I need to tell you something."
+    },
+    {
+     "who": "bobo",
+     "text": "Hi, Poko. Mama Bear thinks I'm a cookie thief.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, it wasn't you. It was me. I ate the cookie. And then I fibbed about it.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "You ate it? And then I got blamed?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I'm really sorry, Bobo. It wasn't fair to you. I was scared, and I made a bad choice.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo was quiet for a moment."
+    },
+    {
+     "who": "bobo",
+     "text": "Was it a good cookie?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "It was a really good cookie."
+    },
+    {
+     "who": "bobo",
+     "text": "Then I understand. I forgive you, Poko. But you have to tell Mama Bear.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "I'm going to tell her right now. Will you come with me?",
+     "mood": "brave"
+    },
+    {
+     "who": "bobo",
+     "text": "Of course. That's what friends do."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko walked into the kitchen. His legs were wobbly. But he stood up tall."
+    },
+    {
+     "who": "poko",
+     "text": "Mama. I have to tell you the truth. I ate the cookie. It was me. Not Bobo.",
+     "mood": "brave"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko.",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I'm sorry I ate it after I promised. And I'm sorry I fibbed. I was scared you'd be cross.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "And I'm sorry Bobo got blamed. That was the worst part.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Mama knelt down and looked at Poko."
+    },
+    {
+     "who": "mama",
+     "text": "Poko, thank you for telling me the truth. That was a very brave thing to do."
+    },
+    {
+     "who": "poko",
+     "text": "You're not cross?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "I'm a little sad that you broke your promise. But I'm very proud that you told the truth. Telling the truth is not always easy."
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Bobo, I'm sorry I thought it was you. That wasn't fair."
+    },
+    {
+     "who": "bobo",
+     "text": "That's okay, Mama Bear. Lots of people think I eat all the cookies. Usually they're right.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed. Even Poko. And the twisty feeling in his tummy went away."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, my tummy doesn't feel twisty anymore. It feels light. Like a balloon.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "That's what the truth feels like."
+    },
+    {
+     "who": "poko",
+     "text": "But Mama, now there are only eleven cookies for Grandma.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Hmm. That is a problem. How do you think we could fix it?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "We could bake another one! Together! I'll help!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And I'll help! I'm a great helper. And a great taster.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cookies",
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So Poko, Bobo and Tiki helped Mama make a brand new batch of honey cookies."
+    },
+    {
+     "who": "mama",
+     "text": "Stir the honey, Poko. Gently."
+    },
+    {
+     "who": "poko",
+     "text": "Stir, stir, stir!"
+    },
+    {
+     "who": "bobo",
+     "text": "Can I lick the spoon?"
+    },
+    {
+     "who": "mama",
+     "text": "After the cookies are in the oven, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And when the new cookies came out, Poko made one extra special cookie. He drew a little heart on it with honey."
+    },
+    {
+     "who": "poko",
+     "text": "This one is for Grandma. And it says I'm sorry, and I love you.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "That's beautiful, Poko.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Now there are twelve cookies again. Well, thirteen. Bobo ate one of the new ones."
+    },
+    {
+     "who": "bobo",
+     "text": "I was testing it. For quality."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day was Grandma's birthday party."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh! Honey cookies! My favorite!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Grandma, this special one is from me. I made it. Because I have to tell you something."
+    },
+    {
+     "who": "grandma",
+     "text": "What is it, dear?"
+    },
+    {
+     "who": "poko",
+     "text": "Yesterday, I ate one of your cookies and fibbed about it. But then I told the truth. And I made you a new one."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh, Poko. Telling the truth is the best birthday present of all.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "And this heart cookie is the most beautiful cookie I have ever seen."
+    },
+    {
+     "who": "poko",
+     "text": "Happy birthday, Grandma!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.65,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, Poko, Tiki and Bobo sat on the hill."
+    },
+    {
+     "who": "poko",
+     "text": "Bobo, thank you for forgiving me. You're a really good friend."
+    },
+    {
+     "who": "bobo",
+     "text": "You're a good friend too, Poko. You told the truth, even though it was scary.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "I think today you learned something important."
+    },
+    {
+     "who": "poko",
+     "text": "I learned that fibs make your tummy twisty. And the truth makes it feel light.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "And that a sorry can fix a mistake.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And I learned that I'm not always the cookie thief. Only most of the time."
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Telling the truth can feel scary. But it always makes things better. And when you make a mistake, a sorry can fix it."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e13",
+ "title": "Who Ate the Cookies?",
+ "lesson": "Telling the truth can feel scary, but it always makes things better. Saying sorry fixes mistakes.",
+ "cold": {
+  "scene": 4,
+  "from": 0,
+  "to": 5,
+  "teaser": "Who really ate the cookies? Let's find out!"
+ }
+}

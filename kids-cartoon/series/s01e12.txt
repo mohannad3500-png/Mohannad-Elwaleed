@@ -1,0 +1,152 @@
+id: s01e12
+title: The New Year Party
+lesson: Everyone can help in their own way. When we all work together, big things become possible.
+cold: 8 0-5 | Can the friends save the New Year party? Let's find out!
+
+== home | poko 0.25 happy, tiki 0.45 happy y=0.62, mama 0.8 happy | stars
+narrator: It was the last day of the year in Honey Hill. And everybody was very excited.
+poko (happy): Mama! Tonight is New Year's Eve! The biggest party of the whole year!
+mama: That's right! And this year, the party is at the park. With music, and food, and a big countdown at midnight.
+tiki {tweet}: Ten! Nine! Eight! I've been practicing my countdown all week!
+poko: Mama, can we stay up until midnight this year? Please?
+mama (happy): Yes. This year, you're big enough.
+poko (surprised) {boing} [jump]: Hooray! Midnight! That's the latest I've ever stayed up!
+
+== park | poko 0.2 happy, tiki 0.4 happy y=0.6, teacher 0.8 happy | balloon
+narrator: At the park, the teacher was getting everything ready for the party.
+teacher: Hello, Poko! Hello, Tiki! Are you coming to the party tonight?
+poko: Yes! We can't wait!
+teacher (sad): Well, I'm a little bit worried. There's so much to do. The decorations, the food, the music, the lights.
+teacher (sad): And there's only me to do it all.
+tiki (surprised): All by yourself? That's too much for one person!
+poko (thinking): Hmm. Maybe we can help!
+teacher: That would be wonderful. But you're only little.
+poko (brave): Little bears can do big things!
+
+== street | poko 0.2 happy, tiki 0.35 happy y=0.62, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy | houseNumber
+narrator: Poko and Tiki ran to find their friends.
+poko: Everyone! The teacher needs help getting the party ready! Will you help?
+lulu: Of course! I love parties!
+kai: I'll help! I can run errands super fast!
+nina (happy): I'll help too! At my old town, I helped with parties all the time.
+bobo: Is there food at this party?
+poko: Yes, Bobo.
+bobo (happy): Then I'm definitely helping. I'll be in charge of the food. Very in charge.
+
+== park | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, teacher 0.05 happy | balloon
+teacher (happy): Look at all these helpers! Thank you, everyone!
+poko: What should we do first?
+teacher: We need decorations, food, music, and the big lights for the countdown.
+lulu (thinking): Hmm. Maybe everybody can do the thing they're best at!
+poko: Great idea, Lulu! What are you best at?
+lulu (happy): I'm good at making things pretty. I'll make the decorations!
+kai: I'm the fastest! I'll carry everything that needs carrying!
+nina: I'm a good thrower. I can throw the streamers up into the trees!
+bobo: I'm the best at food. Tasting it, mostly.
+tiki: And I'm the best singer in Honey Hill. I'll do the music!
+
+== park | lulu 0.35 happy, nina 0.6 happy, poko 0.2 happy, tiki 0.8 happy y=0.55 | balloon sparkles
+narrator: So everybody got to work. Lulu made paper flowers and paper stars.
+lulu (happy): Red stars, yellow stars, blue stars. This one's for you, Poko.
+narrator: Nina threw the streamers high up into the trees. Whoosh! Whoosh!
+nina (happy) {whoosh}: Up they go!
+poko (surprised): Wow, Nina! They're right at the very top!
+tiki: It looks like the trees are wearing party hats!
+narrator: And Tiki sang a little song while everybody worked. La la la, it's a party, la la la.
+
+== kitchen | bobo 0.4 happy, kai 0.6 happy, mama 0.8 happy | cookies cake
+narrator: Meanwhile, Bobo and Kai went to help Mama Bear with the food.
+mama: Bobo, can you count the cookies? We need one hundred.
+bobo: One. Two. Three. Hmm. This one looks a bit broken. I'd better eat it.
+mama: Bobo.
+bobo: Four. Five. This one has too many chocolate chips. I'd better eat it too.
+kai: Bobo! At this rate, there won't be any cookies left!
+bobo (sad): Sorry. Counting cookies is very hard for me. It's like asking a fish to count water.
+mama (happy): How about you carry the plates instead, Bobo? And Kai, you can count.
+kai {whoosh}: One hundred cookies! Counted! Zoom!
+
+== park | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, teacher 0.05 happy | balloon sparkles
+narrator: By sunset, the park looked amazing. There were flowers and stars and streamers everywhere.
+teacher (happy): Oh my! It's beautiful! I could never have done this by myself!
+poko: Now we just need the big lights for the countdown!
+teacher: They're in a box by the big tree. Kai, can you bring them?
+kai {whoosh}: On my way! Zoom!
+narrator: But just then, the sky went dark. And a cold wind started to blow.
+
+== park | poko 0.2 surprised, tiki 0.35 surprised y=0.6, bobo 0.5 surprised, lulu 0.65 surprised, kai 0.8 surprised, nina 0.95 surprised | clouds
+lulu (surprised): Oh no! The wind!
+narrator: Whoosh! The wind blew harder and harder. The paper stars flew off the trees. The streamers got all tangled up.
+tiki (surprised): The decorations! They're blowing away!
+nina (surprised): All our hard work!
+narrator: And then, the wind stopped. Just as quickly as it came.
+poko (sad): Look at the park. It's a mess.
+
+== park | poko 0.2 sad, tiki 0.35 sad y=0.6, bobo 0.5 sad, lulu 0.65 sad, kai 0.8 surprised, nina 0.95 sad, teacher 0.05 sad | clouds
+kai (surprised): Everybody! The box of lights! It's broken! The wind knocked it over!
+narrator: Kai opened the box. The lights were all tangled up in a big knot. And some of the bulbs were broken.
+teacher (sad): Oh no. Without the lights, there's no countdown. And the party starts in one hour.
+lulu (sad): The decorations are ruined. And the lights are broken.
+bobo (sad): And I'm so sad, I'm not even hungry. That has never happened before.
+tiki (sad): Maybe we should just cancel the party.
+
+== park | poko 0.2 thinking, tiki 0.35 sad y=0.6, bobo 0.5 sad, lulu 0.65 sad, kai 0.8 sad, nina 0.95 sad | clouds
+poko (thinking): Wait. Everybody. We did it once. We can do it again.
+lulu (sad): But there's only one hour left.
+poko: This morning, the teacher had to do everything by herself. But now there are seven of us.
+poko (brave): If everybody does their part, we can fix it. Together.
+nina (thinking): Poko's right. We worked so well together before.
+kai: And I'm fast. I can pick up the stars before they blow away.
+lulu (brave): And I can fix the paper flowers.
+bobo (brave): And I can untangle the lights. My paws are big, but they're very gentle. Mostly.
+tiki (happy): Then let's do it! Team Honey Hill, go!
+
+== park | poko 0.2 brave, tiki 0.35 brave y=0.6, bobo 0.5 brave, lulu 0.65 brave, kai 0.8 brave, nina 0.95 brave | toys
+narrator: So the friends got to work, faster than ever. Kai zoomed around the park, picking up every single star.
+kai {whoosh}: Got one! Got another one! Zoom zoom zoom!
+narrator: Lulu fixed the flowers, petal by petal. Nina threw the streamers back up into the trees.
+nina: Higher! And higher!
+narrator: And Bobo sat down with the tangled lights. He pulled, gently. He twisted, gently.
+bobo (thinking): Under. Over. Through the loop. Hmm. This is like untangling spaghetti. I'm very good at spaghetti.
+poko: Bobo, you're doing great!
+narrator: And slowly, slowly, the big knot came undone.
+
+== park | poko 0.2 thinking, tiki 0.35 thinking y=0.6, bobo 0.5 happy, mama 0.8 happy 0.95 walk | toys
+bobo (happy) {tada}: Done! The lights are untangled!
+poko (thinking): But some of the bulbs are still broken. There won't be enough lights.
+narrator: Just then, Mama Bear arrived with a big basket.
+mama (happy): I heard about the wind. So I brought something to help.
+narrator: Inside the basket were lots of little candle lanterns. Yellow, and orange, and warm.
+tiki (surprised): Lanterns! We can put them around the park!
+poko (happy): Thank you, Mama! Now we'll have even more lights than before!
+
+== park | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, teacher 0.05 happy | stars sparkles balloon
+narrator: And when the guests arrived, the park was more beautiful than ever. Stars in the trees. Flowers on the tables. And little lanterns glowing everywhere.
+teacher (happy): I can't believe it. You fixed everything. In just one hour!
+lulu (happy): We did it together!
+nina: Everybody did their part.
+kai: I picked up forty-seven stars! I counted!
+bobo (happy): And now, I am very hungry again. Excuse me. I have some cookies to protect.
+narrator: There was music. There was dancing. Tiki sang his party song, and everybody joined in.
+
+== park | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy, mama 0.05 happy | stars sparkles
+narrator: And then, it was almost midnight. Everybody gathered around the big tree.
+tiki (happy): It's time! It's time for the countdown! Everybody, ready?
+narrator: Ten! Nine! Eight! Seven! Six! Five! Four! Three! Two! One!
+tiki {tweet} [fly]: Happy New Year!
+narrator: Bobo flicked the switch, and all the lights came on at once, sparkling like a thousand stars.
+lulu (surprised) {sparkle}: It's so beautiful!
+poko (happy): Happy New Year, everyone!
+mama (happy): Happy New Year, my little helpers.
+
+== sunset | poko 0.2 happy, tiki 0.35 happy y=0.6, bobo 0.5 happy, lulu 0.65 happy, kai 0.8 happy, nina 0.95 happy | stars nightlight
+narrator: Later, the friends sat together on the hill, looking up at the stars.
+nina: What's your wish for the new year?
+kai: I wish to be even faster!
+lulu: I wish to make lots of pretty things.
+bobo: I wish for a cookie that never ends.
+tiki: I wish to sing on a real stage! With real clapping!
+nina (happy): I wish to have lots more adventures with my new friends.
+poko (happy): And I wish that we always help each other. Just like tonight.
+narrator: So remember, friends. Everybody is good at something. When we all help in our own way, together we can do big things.
+narrator: Happy New Year, friends!
+tiki {tweet}: Bye, friends! See you next time!

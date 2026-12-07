@@ -1,0 +1,150 @@
+id: s01e13
+title: Who Ate the Cookies?
+lesson: Telling the truth can feel scary, but it always makes things better. Saying sorry fixes mistakes.
+cold: 4 0-5 | Who really ate the cookies? Let's find out!
+
+== kitchen | mama 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62 | cookies
+narrator: One afternoon, a delicious smell filled Poko's house. Mama was baking.
+mama: These honey cookies are for Grandma's birthday tomorrow. Twelve special cookies.
+poko (happy): They smell so good, Mama!
+tiki: They look so good too!
+mama: They need to cool down on the table. So please don't touch them. Not even one. They're for Grandma.
+poko: We won't touch them, Mama. We promise.
+mama: Thank you. I'm going to the shop. I'll be back soon.
+
+== kitchen | poko 0.3 thinking, tiki 0.5 thinking y=0.62 | cookies
+narrator: Poko and Tiki looked at the cookies. The cookies looked back at them.
+tiki: They smell so honey-ish.
+poko (thinking): Twelve cookies. That's a lot of cookies.
+tiki: Grandma probably won't eat twelve. Nobody can eat twelve cookies. Except Bobo.
+poko (thinking): Maybe if I had just one. A very small one. Nobody would notice.
+tiki: Poko, we promised.
+poko: I know. Just a tiny bite. A crumb. A crumb is not a cookie.
+narrator: And so Poko picked up one cookie. And took a tiny bite. And then a bigger bite. And then the whole cookie was gone.
+
+== kitchen | poko 0.3 surprised, tiki 0.5 surprised y=0.62, mama 0.8 happy 0.95 walk | cookies
+poko (surprised): Oh no. I ate the whole cookie.
+tiki (surprised): Poko! Now there are only eleven!
+poko (thinking): Maybe Mama won't count them.
+tiki: Mama always counts things. She counts my seeds every morning.
+narrator: Just then, the front door opened.
+mama: I'm home!
+poko (surprised): Quick! Act normal!
+narrator: Poko quickly brushed the crumbs off his chin and smiled a very big smile.
+
+== kitchen | mama 0.75 thinking, poko 0.3 happy, tiki 0.5 thinking y=0.62 | cookies
+mama: Hello, you two. Let me check the cookies. One, two, three, four, five, six, seven, eight, nine, ten, eleven.
+mama (thinking): Eleven? There were twelve cookies. Where is the last one?
+poko (thinking): Um. Maybe it was always eleven?
+mama: No, I made twelve. I'm sure. Poko, did you eat a cookie?
+narrator: Poko's tummy felt funny. His ears felt hot. He didn't want Mama to be cross.
+poko: No, Mama. It wasn't me.
+tiki (surprised): Poko!
+mama (thinking): Hmm. Then who could it be?
+
+== kitchen | mama 0.75 thinking, poko 0.3 thinking, tiki 0.5 surprised y=0.62, bobo 0.9 happy 0.8 walk | cookies
+narrator: And at that very moment, the back door swung open.
+bobo (happy): Hello! Hello! I smelled something wonderful from three gardens away!
+mama (thinking): Bobo. Did you come in here and eat one of my cookies?
+bobo (surprised): Me? No! I just got here! I've been at the park all day!
+mama: But Bobo, you do love cookies. More than anyone in Honey Hill.
+bobo (sad): That's true. Everybody knows I love cookies. But I didn't eat this one. I promise.
+narrator: Poko looked at Bobo. Bobo looked so sad. And it was all because of Poko's fib.
+poko (sad): Oh no. Now Mama thinks Bobo did it.
+
+== kitchen | mama 0.75 thinking, poko 0.3 sad, tiki 0.5 thinking y=0.62, bobo 0.9 sad | cookies
+mama: Well, somebody ate it. And I'm a little disappointed that nobody will tell me the truth.
+bobo (sad): I'm sorry, Mama Bear. But it really wasn't me.
+mama: Let's talk about it later. I need to get ready for Grandma's party.
+narrator: Bobo walked slowly out of the kitchen. His head was down. His shoulders were droopy.
+tiki (thinking): Poko. Bobo is sad. And it's not fair. He didn't do anything.
+poko (sad): I know, Tiki. I feel terrible.
+
+== park | poko 0.3 sad, tiki 0.5 thinking y=0.6 | flowerGrow
+narrator: Poko and Tiki went outside to the park. Poko sat under the big tree. He felt very heavy inside.
+poko (sad): Tiki, I told a fib. I said it wasn't me. But it was me.
+tiki: I know. I was there. I saw the crumbs on your chin.
+poko (sad): I was scared Mama would be cross. So I fibbed. And now my tummy feels all twisty.
+tiki: That's what fibs do. They make your tummy twisty. Like a pretzel.
+poko (sad): And now Bobo is in trouble. For something I did.
+tiki (thinking): Hmm. What do you think you should do?
+
+== park | poko 0.3 thinking, tiki 0.5 happy y=0.6, grandpa 0.8 happy 0.7 walk | flowerGrow
+grandpa: Hello there, Poko. You look like you're carrying a big heavy rock.
+poko (sad): Grandpa, have you ever told a fib?
+grandpa: Hmm. Once, when I was little, I broke my mama's favorite cup. And I said the cat did it.
+poko (surprised): Really? What happened?
+grandpa: I felt awful. For days. The fib got heavier and heavier. Until I couldn't carry it anymore.
+grandpa: So I told my mama the truth. And do you know what? She wasn't cross. She was proud of me for being honest.
+poko (thinking): She was proud of you? Even though you broke the cup?
+grandpa (happy): A broken cup can be fixed. And a fib can be fixed too. With the truth, and a sorry.
+poko (brave): Thank you, Grandpa. I know what I have to do.
+
+== street | poko 0.3 brave, tiki 0.5 happy y=0.62, bobo 0.75 sad | houseNumber
+narrator: First, Poko went to find Bobo. Bobo was sitting on his front step, looking very glum.
+poko: Bobo. I need to tell you something.
+bobo (sad): Hi, Poko. Mama Bear thinks I'm a cookie thief.
+poko (sad): Bobo, it wasn't you. It was me. I ate the cookie. And then I fibbed about it.
+bobo (surprised): You ate it? And then I got blamed?
+poko (sad): I'm really sorry, Bobo. It wasn't fair to you. I was scared, and I made a bad choice.
+narrator: Bobo was quiet for a moment.
+bobo (thinking): Was it a good cookie?
+poko: It was a really good cookie.
+bobo (happy): Then I understand. I forgive you, Poko. But you have to tell Mama Bear.
+poko (brave): I'm going to tell her right now. Will you come with me?
+bobo: Of course. That's what friends do.
+
+== kitchen | mama 0.75 happy, poko 0.3 brave, tiki 0.5 thinking y=0.62, bobo 0.9 thinking | cookies
+narrator: Poko walked into the kitchen. His legs were wobbly. But he stood up tall.
+poko (brave): Mama. I have to tell you the truth. I ate the cookie. It was me. Not Bobo.
+mama (surprised): Oh, Poko.
+poko (sad): I'm sorry I ate it after I promised. And I'm sorry I fibbed. I was scared you'd be cross.
+poko (sad): And I'm sorry Bobo got blamed. That was the worst part.
+narrator: Mama knelt down and looked at Poko.
+mama: Poko, thank you for telling me the truth. That was a very brave thing to do.
+poko (surprised): You're not cross?
+mama: I'm a little sad that you broke your promise. But I'm very proud that you told the truth. Telling the truth is not always easy.
+
+== kitchen | mama 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.9 happy | cookies
+mama: Bobo, I'm sorry I thought it was you. That wasn't fair.
+bobo (happy): That's okay, Mama Bear. Lots of people think I eat all the cookies. Usually they're right.
+narrator: Everybody laughed. Even Poko. And the twisty feeling in his tummy went away.
+poko (happy): Mama, my tummy doesn't feel twisty anymore. It feels light. Like a balloon.
+mama: That's what the truth feels like.
+poko (thinking): But Mama, now there are only eleven cookies for Grandma.
+mama (thinking): Hmm. That is a problem. How do you think we could fix it?
+poko (happy): We could bake another one! Together! I'll help!
+bobo (happy): And I'll help! I'm a great helper. And a great taster.
+
+== kitchen | mama 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.9 happy | cookies breakfast
+narrator: So Poko, Bobo and Tiki helped Mama make a brand new batch of honey cookies.
+mama: Stir the honey, Poko. Gently.
+poko: Stir, stir, stir!
+bobo: Can I lick the spoon?
+mama (happy): After the cookies are in the oven, Bobo.
+narrator: And when the new cookies came out, Poko made one extra special cookie. He drew a little heart on it with honey.
+poko (happy): This one is for Grandma. And it says I'm sorry, and I love you.
+mama (happy): That's beautiful, Poko.
+tiki: Now there are twelve cookies again. Well, thirteen. Bobo ate one of the new ones.
+bobo: I was testing it. For quality.
+
+== home | grandma 0.8 happy, mama 0.95 happy, poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.65 happy | cake
+narrator: The next day was Grandma's birthday party.
+grandma (happy): Oh! Honey cookies! My favorite!
+poko: Grandma, this special one is from me. I made it. Because I have to tell you something.
+grandma: What is it, dear?
+poko: Yesterday, I ate one of your cookies and fibbed about it. But then I told the truth. And I made you a new one.
+grandma (happy): Oh, Poko. Telling the truth is the best birthday present of all.
+grandma: And this heart cookie is the most beautiful cookie I have ever seen.
+poko (happy): Happy birthday, Grandma!
+
+== sunset | poko 0.25 happy, tiki 0.45 happy y=0.6, bobo 0.65 happy | stars
+narrator: That evening, Poko, Tiki and Bobo sat on the hill.
+poko: Bobo, thank you for forgiving me. You're a really good friend.
+bobo (happy): You're a good friend too, Poko. You told the truth, even though it was scary.
+tiki: I think today you learned something important.
+poko (thinking): I learned that fibs make your tummy twisty. And the truth makes it feel light.
+poko (happy): And that a sorry can fix a mistake.
+bobo: And I learned that I'm not always the cookie thief. Only most of the time.
+narrator: So remember, friends. Telling the truth can feel scary. But it always makes things better. And when you make a mistake, a sorry can fix it.
+tiki {tweet}: Bye, friends! See you next time!

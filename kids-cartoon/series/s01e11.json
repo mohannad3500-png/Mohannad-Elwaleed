@@ -1,0 +1,1013 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One afternoon, Poko came running into the house with a big smile on his face."
+    },
+    {
+     "who": "poko",
+     "text": "Mama! Mama! Can we have a camp-out tonight? In the backyard? With a tent?",
+     "mood": "happy",
+     "sfx": "boing",
+     "action": "jump"
+    },
+    {
+     "who": "mama",
+     "text": "A camp-out? That sounds like fun! Who would you invite?"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki! And Bobo! And Lulu and Kai!"
+    },
+    {
+     "who": "tiki",
+     "text": "A camp-out! We can tell stories! And look at the stars! And eat marshmallows!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "mama",
+     "text": "Okay. A backyard camp-out it is. But you'll have to sleep outside, all night long.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "All night long? Outside? In the dark?",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "That's what camping is, sweetheart."
+    },
+    {
+     "who": "poko",
+     "text": "Oh. Okay. Sure. No problem."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, all the friends came over with their sleeping bags."
+    },
+    {
+     "who": "bobo",
+     "text": "I brought my sleeping bag, my pillow, my teddy, and seven bags of snacks."
+    },
+    {
+     "who": "lulu",
+     "text": "Seven bags, Bobo?"
+    },
+    {
+     "who": "bobo",
+     "text": "One for every hour of the night. Camping is hungry work."
+    },
+    {
+     "who": "kai",
+     "text": "I'll put up the tent! Zoom! I'm the fastest tent builder in Honey Hill!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai pulled the tent out of the bag. He shook it. He stretched it. And somehow, he got completely wrapped up inside it."
+    },
+    {
+     "who": "kai",
+     "text": "Help! The tent ate me!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, you're supposed to go inside the tent, not wear it!"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody laughed. And together, they put up the tent the right way."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The sun went down. The sky turned orange, then pink, then dark blue."
+    },
+    {
+     "who": "lulu",
+     "text": "Look! The first star!",
+     "mood": "surprised",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "kai",
+     "text": "And there's another one! And another one!"
+    },
+    {
+     "who": "tiki",
+     "text": "The sky is full of sparkles!"
+    },
+    {
+     "who": "bobo",
+     "text": "That group of stars looks like a cookie. And that one looks like a sandwich."
+    },
+    {
+     "who": "lulu",
+     "text": "Bobo, everything looks like food to you."
+    },
+    {
+     "who": "bobo",
+     "text": "That's because the universe is very delicious.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "But Poko was very quiet. He was looking at the dark trees at the end of the garden."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Poko, are you okay? You're not saying anything."
+    },
+    {
+     "who": "poko",
+     "text": "I'm okay. It's just. It's very dark out here, isn't it?",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "That's because it's night time, silly."
+    },
+    {
+     "who": "poko",
+     "text": "At home, I have my nightlight. But out here, there's no nightlight. Just the dark.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Are you scared, Poko?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Maybe a little bit. But don't tell the others. They'll think I'm a baby.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Your secret is safe with me. Tiki's beak is sealed."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Let's tell stories! I'll go first! Once upon a time, there was a super fast bear. The end!"
+    },
+    {
+     "who": "lulu",
+     "text": "Kai, that's too short!"
+    },
+    {
+     "who": "kai",
+     "text": "It was a very fast story."
+    },
+    {
+     "who": "bobo",
+     "text": "My turn. Once upon a time, there was a bear who found a cave full of honey. He ate it all. And then he had a nap. The end."
+    },
+    {
+     "who": "tiki",
+     "text": "That's not a story, Bobo. That's just your Saturday."
+    },
+    {
+     "who": "bobo",
+     "text": "It's a true story. The best kind.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody giggled. Then they crawled into the tent and snuggled into their sleeping bags."
+    },
+    {
+     "who": "lulu",
+     "text": "Good night, everyone!"
+    },
+    {
+     "who": "poko",
+     "text": "Good night."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was very quiet. Very, very quiet. And very, very dark."
+    },
+    {
+     "who": "narrator",
+     "text": "And then. Hoo. Hoo."
+    },
+    {
+     "who": "poko",
+     "text": "What was that?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Rustle. Rustle. Crunch."
+    },
+    {
+     "who": "kai",
+     "text": "Did you hear that? Something is moving in the bushes!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "What if it's a monster?",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "bobo",
+     "text": "A monster? Does it like snacks? I'll give it all my snacks! Take them, monster!",
+     "mood": "surprised",
+     "action": "jump"
+    },
+    {
+     "who": "tiki",
+     "text": "Everybody stay calm! Stay calm! I'm calm! I'm totally calm!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki was not calm. His feathers were standing straight up."
+    },
+    {
+     "who": "kai",
+     "text": "I don't like this. I want to go inside.",
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "text": "Me too. I'm scared.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko looked at his friends. They were all scared too. Not just him."
+    },
+    {
+     "who": "poko",
+     "text": "Everybody is scared. Even Kai. Even Lulu.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Everybody. Can I tell you something?"
+    },
+    {
+     "who": "lulu",
+     "text": "What is it, Poko?"
+    },
+    {
+     "who": "poko",
+     "text": "I was scared too. Before the noise. I was scared of the dark the whole time."
+    },
+    {
+     "who": "kai",
+     "text": "You were? But you didn't say anything.",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I thought you would laugh at me."
+    },
+    {
+     "who": "lulu",
+     "text": "We would never laugh at you, Poko. Everybody gets scared sometimes."
+    },
+    {
+     "who": "kai",
+     "text": "I'm scared right now. Really scared."
+    },
+    {
+     "who": "bobo",
+     "text": "I've been scared since the sun went down. That's why I ate four bags of snacks already."
+    },
+    {
+     "who": "tiki",
+     "text": "And I was so scared, I was pretending to be a statue."
+    },
+    {
+     "who": "poko",
+     "text": "So we're all scared. Together.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "That actually makes me feel a little bit better.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "brave",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "brave"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "brave"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Mama says when you're scared of something, it helps to look at it. Instead of imagining it.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "You mean go and look at the monster?"
+    },
+    {
+     "who": "poko",
+     "text": "Not alone. All together. And we can bring the torch.",
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "text": "Okay. All together.",
+     "mood": "brave"
+    },
+    {
+     "who": "bobo",
+     "text": "I'll go at the back. To guard the snacks.",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko switched on the torch. And slowly, slowly, holding paws, the friends tiptoed towards the bushes."
+    },
+    {
+     "who": "narrator",
+     "text": "Rustle. Rustle. Crunch."
+    },
+    {
+     "who": "poko",
+     "text": "Hello? Who's there?",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "surprised",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko shone the torch into the bushes. And out popped a tiny little hedgehog!"
+    },
+    {
+     "who": "lulu",
+     "text": "It's a hedgehog! A baby hedgehog!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "That's the monster? It's so small!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "It's the cutest monster I've ever seen!"
+    },
+    {
+     "who": "narrator",
+     "text": "The little hedgehog sniffed the air. And then it waddled straight over to Bobo's snack bag."
+    },
+    {
+     "who": "bobo",
+     "text": "Hey! Those are my crackers!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "I think the hedgehog is hungry, Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. Well. I suppose I can share one. Just one. Okay, two.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "The hedgehog munched the crackers happily. Crunch, crunch, crunch."
+    },
+    {
+     "who": "lulu",
+     "text": "So that was the crunching noise!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then. Hoo. Hoo."
+    },
+    {
+     "who": "kai",
+     "text": "And what about the hooting noise?",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko shone the torch up into the tree. There, on a branch, sat a big round owl, blinking its big round eyes."
+    },
+    {
+     "who": "tiki",
+     "text": "An owl! Hello, Mister Owl!"
+    },
+    {
+     "who": "poko",
+     "text": "The owls come out at night. It's their daytime.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "So the night isn't scary. It's just full of animals who are awake when we're asleep."
+    },
+    {
+     "who": "kai",
+     "text": "The dark is a whole different world!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "A world with hedgehogs who like crackers. I like this world.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends went back to the tent. But this time, they didn't feel scared."
+    },
+    {
+     "who": "lulu",
+     "text": "Poko, thank you for telling us you were scared. It helped all of us."
+    },
+    {
+     "who": "poko",
+     "text": "Thank you for not laughing at me."
+    },
+    {
+     "who": "kai",
+     "text": "You were really brave. You went first with the torch."
+    },
+    {
+     "who": "poko",
+     "text": "I was still scared. But I was brave and scared at the same time.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Brave and scared at the same time. I like that."
+    },
+    {
+     "who": "bobo",
+     "text": "Can we leave the torch on? Just a little bit? Like a nightlight?"
+    },
+    {
+     "who": "poko",
+     "text": "Good idea, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So they put the torch in the middle of the tent, and it glowed like a little moon."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars",
+    "nightlight"
+   ],
+   "lines": [
+    {
+     "who": "lulu",
+     "text": "Let's all say one thing we love about the night."
+    },
+    {
+     "who": "kai",
+     "text": "I love the stars. There are millions of them."
+    },
+    {
+     "who": "tiki",
+     "text": "I love the owl. He's like me, but bigger and wiser."
+    },
+    {
+     "who": "bobo",
+     "text": "I love the hedgehog. He's my new snack buddy."
+    },
+    {
+     "who": "lulu",
+     "text": "I love the quiet. It's so peaceful."
+    },
+    {
+     "who": "poko",
+     "text": "And I love being here with my friends. When you're with friends, the dark isn't so dark.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And one by one, the friends fell fast asleep. Even Poko."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next morning, Mama made pancakes for everyone."
+    },
+    {
+     "who": "mama",
+     "text": "Good morning, campers! How was your night?"
+    },
+    {
+     "who": "poko",
+     "text": "Mama, it was amazing! We heard a monster, and it was a hedgehog! And there was an owl!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Wow! And were you scared?"
+    },
+    {
+     "who": "poko",
+     "text": "Yes. We were all scared. But we talked about it. And then we were brave together."
+    },
+    {
+     "who": "mama",
+     "text": "That's exactly the right thing to do, Poko. I'm so proud of you.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Mama Bear, the hedgehog ate some of my crackers. Can I have extra pancakes to make up for it?"
+    },
+    {
+     "who": "mama",
+     "text": "Of course, Bobo.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Everyone feels scared sometimes. When you do, tell someone you trust. Being scared together is much less scary."
+    },
+    {
+     "who": "narrator",
+     "text": "And you can be brave and scared at the same time."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e11",
+ "title": "The Backyard Camp-Out",
+ "lesson": "Being scared of the dark is okay. Talking about it, and staying close to friends, helps us feel brave.",
+ "cold": {
+  "scene": 6,
+  "from": 0,
+  "to": 5,
+  "teaser": "What is making that noise in the dark? Let's find out!"
+ }
+}
