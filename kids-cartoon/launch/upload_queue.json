@@ -4728,15 +4728,16 @@
     },
     {
       "label": "mix_stories_songs_1",
-      "postId": null,
-      "createDraft": true,
+      "postId": "1465fc8b-3d74-4131-bd92-eac9157edb3b",
+      "createDraft": false,
       "done": false,
       "musicSwapped": true,
       "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/mix_stories_songs_1.mp4",
       "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_mix_stories_songs_1.png",
       "build": "python3 scripts/build_mix.py stories_songs_1",
       "publishAt": "2026-12-07",
-      "publishTime": "17:00"
+      "publishTime": "17:00",
+      "imageId": "26c73678-3d48-42ea-9860-81feec98aacc"
     },
     {
       "label": "mix_feelings_1a",
