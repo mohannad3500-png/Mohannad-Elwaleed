@@ -47,6 +47,9 @@ import s01e15Timing from "./s01e15.timing.json";
 import s01e16 from "../../series/s01e16.json";
 import s01e16Timing from "./s01e16.timing.json";
 
+import s01e17 from "../../series/s01e17.json";
+import s01e17Timing from "./s01e17.timing.json";
+
 // Add each new series episode here after running scripts/voice_series.py for it.
 export const SERIES: { script: SeriesScript; timing: SeriesTiming }[] = [
   { script: s01e01 as unknown as SeriesScript, timing: s01e01Timing as unknown as SeriesTiming },
@@ -65,4 +68,5 @@ export const SERIES: { script: SeriesScript; timing: SeriesTiming }[] = [
   { script: s01e14 as unknown as SeriesScript, timing: s01e14Timing as unknown as SeriesTiming },
   { script: s01e15 as unknown as SeriesScript, timing: s01e15Timing as unknown as SeriesTiming },
   { script: s01e16 as unknown as SeriesScript, timing: s01e16Timing as unknown as SeriesTiming },
+  { script: s01e17 as unknown as SeriesScript, timing: s01e17Timing as unknown as SeriesTiming },
 ];
