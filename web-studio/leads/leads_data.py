@@ -341,4 +341,64 @@ LEADS += [
     ("Klinik Pergigian Ooi Dan Rakan-Rakan", "Dentist", "Klang Bukit Tinggi", "25-1 Lorong Batu Nilam 3A, 41200", "+60 18-293 2397", "none", "", ""),
     ("Klinik Pergigian Fernandez And Lim", "Dentist", "Klang Sri Andalas", "Jalan Seri Sarawak 20A, 41200", "+60 3-3324 1715", "none", "", ""),
     ("Weansa Vertigo and Balance Centre", "Specialist clinic", "Klang Sri Andalas", "Jalan Seri Sarawak 19, 41200", "+60 11-6222 0898", "none", "", ""),
+    # Referral: the Richiamo CBD 3 team passed us to the SetiaWalk owner.
+    ("Richiamo Coffee SetiaWalk", "Cafe", "Puchong", "SetiaWalk, Persiaran Wawasan, Pusat Bandar Puchong, 47160", "+60 12-519 7198", "weak", "Brand website + Grab only, no own ordering page (referral from Richiamo CBD 3)", ""),
+]
+
+
+
+# Everyone who has actually replied, from the chats shown so far (updated 7 Dec 2026).
+# stage: hot = asked price / interested, warm = replied but not sold yet, cold = went quiet, lost = said no.
+# msg uses {link} for the business's preview address.
+PIPELINE = {
+    "BSS Sate Tulang": dict(stage="hot", said='Asked "Brp kos" (how much). Got the new link and RM 499 / 899.',
+        means="Price-sensitive small shop. Interested enough to ask. Needs one simple number.",
+        next="Follow up 11 am the day after the price, if no reply. Offer the full site for RM 499 in return for a Google review and permission to show it.",
+        lang="ms",
+        msg="Salam bang, nak follow up sikit. Untuk BSS saya boleh siapkan laman web penuh (menu sate, order terus ke WhatsApp abang, lokasi Google Maps) dengan harga RM 499 sahaja, sekali bayar. Abang bayar lepas tengok siap dan setuju. Saya cuma minta satu review Google kalau abang puas hati. Boleh saya mula?"),
+    "Kheng Dental Clinic Bukit Tinggi": dict(stage="hot", said="Replied: clinic renamed from Today's Smile, but the old website still shows the old name.",
+        means="Real pain: patients searching the new name find the old brand. Clinics pay more and care about looking professional.",
+        next="Send the preview with the new name. Offer the Clinic package (RM 999), or Starter RM 499 if they hesitate.",
+        lang="en",
+        msg="Hi, congratulations on the new name! Right now your old website still says Today's Smile, so patients searching for Kheng Dental may get confused. I made a preview with the new name: {link}\nI can add your dentists, treatments and WhatsApp booking. You only pay after you approve the finished site. Would you like me to go ahead?"),
+    "Diwane Hadramout": dict(stage="warm", said='Said "نعم" and got the link. Then a vague follow-up got "بايش ما وضحت اي شي" (you didn\'t explain anything).',
+        means="Interested but confused. The owner needs a plain explanation: what it is, what it costs, what happens next.",
+        next="Send the clear explanation below. If no reply in 2 days, send a 30-second voice note saying the same, or visit (Putrajaya Presint 1).",
+        lang="ar",
+        msg="أهلاً أخوي، أعتذر إذا كلامي ما كان واضح. باختصار: أنا أصمم مواقع للمطاعم.\nسويت لكم موقع تجريبي باسم ديوان حضرموت: فيه المنيو والأسعار، والزبون يطلب منه والطلب يوصلكم على الواتساب مباشرة، وفيه موقعكم على خرائط جوجل.\nشوفه هنا: {link}\nإذا عجبك أكمله بأطباقكم وصوركم الحقيقية. السعر 499 رنجت مرة وحدة، وما تدفع إلا بعد ما تشوف الموقع جاهز ويعجبك."),
+    "Restaurant Bab Al-Mandab": dict(stage="warm", said='Got the link, sent a 5-second voice note. "يا غالي ما رجعت لي" got "ايش" (what?).',
+        means="Didn't connect the follow-up to the first message. Every message must say who you are and what you sent.",
+        next="Send the context message with the new link. Offer a 2-minute call or a visit in Cyberjaya.",
+        lang="ar",
+        msg="السلام عليكم، معك مهند. أرسلت لكم قبل أيام موقع تجريبي لمطعم باب المندب: منيو، وطلبات توصلكم على الواتساب.\nهذا الرابط: {link}\nالسعر 499 رنجت مرة وحدة، وتدفع بعد ما يعجبك. تحب أشرح لك بمكالمة دقيقتين أو أمر عليكم في سايبرجايا؟"),
+    "Saray Aljasmine Restaurant": dict(stage="warm", said='Greeted warmly: "اهلا بيك اخ مهند".',
+        means="Friendly, open to talk. Their old Google site (business.site) is dead, which is a strong reason.",
+        next="Send the new link with the dead-site reason and the price. Ask one yes/no question.",
+        lang="ar",
+        msg="الله يحييك أخوي. موقعكم القديم على جوجل (business.site) توقف، فالزبون اللي يدور عليكم يلاقي رابط ما يشتغل. سويت لكم موقع جديد تجريبي: {link}\nفيه المنيو والطلب على الواتساب. السعر 499 رنجت مرة وحدة، وتدفع بعد ما يعجبك. أكمله لكم؟"),
+    "Shawrmat": dict(stage="cold", said="Asked the price, got the old prices (RM 990 / 2490 / 1490), asked for a call, then went quiet. The WhatsApp profile shows @ADAM.Penang.",
+        means="The old prices scared them off, and the number may not be the KL shop's owner.",
+        next="One last message with the new price. If no reply, stop.",
+        lang="ar",
+        msg="مرحبا، حبيت أبلغك إننا نزلنا الأسعار: موقع كامل لشاورمات بـ 499 رنجت فقط مرة وحدة، وتدفع بعد ما يعجبك. هذا الرقم لمطعم شاورمات في جالان بودو؟ إذا يهمك رد بكلمة نعم وأرسل لك الموقع التجريبي."),
+    "Richiamo Coffee SetiaWalk": dict(stage="warm", said="Referral: Richiamo CBD 3 (closed) gave us this owner's number.",
+        means="A referral opens doors, so mention it first. They have a brand site and Grab, so sell their own ordering page with no commission.",
+        next="Send the referral message. Make a preview only if they say yes.",
+        lang="en",
+        msg="Hi, this is Mohannad. The team at Richiamo CBD 3 gave me your number. I build websites for cafés in KL. For SetiaWalk I can make a page where customers see the menu and order straight to your WhatsApp, with no Grab commission. Can I show you a free preview?"),
+    "Akalat Bghdad Restaurant": dict(stage="cold", said='"شكرا حبيبي" (thanks, dear): polite, no interest.',
+        means="A polite no. Pushing will annoy them.",
+        next="Leave it. If you walk past in Pudu, say hello in person with the preview on your phone.",
+        lang="ar", msg=""),
+    "Klinik Naurah": dict(stage="cold", said="Only an auto-reply.",
+        means="Nobody read it. Clinic WhatsApps are often run by the front desk.",
+        next="Call during clinic hours and ask for the doctor or manager, or send one short message in Malay.",
+        lang="ms",
+        msg="Salam, saya Mohannad. Saya buat laman web untuk klinik: waktu buka, panel, dan tempahan terus melalui WhatsApp. Boleh saya hantar contoh untuk Klinik Naurah kepada doktor atau pengurus?"),
+}
+
+# Said no, or closed. Never contact again.
+LOST = [
+    ("Richiamo Coffee CBD 3", "Closed down. Referred us to the SetiaWalk branch."),
+    ("Warong Pak Meed", '"Tkpe tak perlu ye" (no need).'),
 ]

@@ -7,7 +7,22 @@ import os
 import urllib.parse
 
 from build import PREVIEWS, SITE, arabic_first, digits, is_mobile, score, slug, template_for
-from leads_data import LEADS
+from leads_data import LEADS, NEXT10, PIPELINE, TOP10
+
+
+def pipe(name):
+    if name not in PIPELINE:
+        return None
+    p = dict(PIPELINE[name])
+    p['msg'] = p['msg'].replace('{link}', SITE + '/preview/' + slug(name) + '/')
+    return p
+
+
+def pst(name):
+    """Starting status in the playbook, from the chats so far. The phone's own saved status wins."""
+    if name in PIPELINE:
+        return 'replied' if PIPELINE[name]['stage'] in ('hot', 'warm') else 'messaged'
+    return 'messaged' if name in TOP10 + NEXT10 else ''
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -52,7 +67,9 @@ def main():
             'maps': 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(name + ' ' + address),
             'presence': presence, 'dead': 'business.site' in link,
             'lang': 'ar' if arabic_first(kind) else ('ms' if t == 'clinic' or 'malay' in kind.lower() else 'en'),
-            'prio': 'A' if sc >= 8 else ('B' if sc >= 4 else 'C'),
+            'prio': 'A' if sc >= 9 else ('B' if sc >= 5 else 'C'),
+            'pst': pst(name),
+            'pipe': pipe(name),
         })
     tpl = open(os.path.join(HERE, 'playbook_template.html'), encoding='utf-8').read()
     data = json.dumps(rows, ensure_ascii=False).replace('</', '<\\/')

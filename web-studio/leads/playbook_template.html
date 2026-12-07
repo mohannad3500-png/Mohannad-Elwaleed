@@ -74,6 +74,7 @@ select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);backgrou
 .stages small{display:block;font-weight:600;opacity:.75;font-size:.72rem}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:10px}
+.card.pipe{border:2px solid var(--warn);margin-bottom:14px}
 .card .when{color:var(--muted);font-size:.85rem}
 .msg{white-space:pre-wrap;background:var(--bg);border-radius:12px;padding:12px 14px;font-size:.95rem;overflow-wrap:anywhere}
 .msg[dir="rtl"]{font-family:var(--font-ar);line-height:1.8}
@@ -124,7 +125,8 @@ select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);backgrou
     <aside class="side" aria-label="Businesses">
       <input id="q" type="search" placeholder="Search name or area" aria-label="Search businesses">
       <div class="filters" id="filters" role="group" aria-label="Filter">
-        <button type="button" data-f="preview" aria-pressed="true">Has preview</button>
+        <button type="button" data-f="talking" aria-pressed="true">Replied to you</button>
+        <button type="button" data-f="preview" aria-pressed="false">Has preview</button>
         <button type="button" data-f="all" aria-pressed="false">All</button>
         <button type="button" data-f="restaurant" aria-pressed="false">Restaurants</button>
         <button type="button" data-f="cafe" aria-pressed="false">Cafés</button>
@@ -280,9 +282,10 @@ var LIMITS = [10, 15, 20, 25, 30, 40, 50];
 function dailyLimit(){ return store._limit || 20; }
 
 /* ---------- state ---------- */
-var state = {filter:"preview", q:"", id:null, lang:null, stage:"first"};
+var state = {filter:"talking", q:"", id:null, lang:null, stage:"first"};
 var store = {};
 try { store = JSON.parse(localStorage.getItem("pb-status") || "{}"); } catch (e) { store = {}; }
+LEADS.forEach(function (L) { if (L.pst && (!store[L.id] || store[L.id] === "new")) store[L.id] = L.pst; });
 function saveStore(){ try { localStorage.setItem("pb-status", JSON.stringify(store)); } catch (e) {} }
 
 function fill(tpl, L, lang){
@@ -301,6 +304,7 @@ function visible(){
   var q = state.q.toLowerCase();
   return LEADS.filter(function (L) {
     if (state.filter === "preview" && !L.preview) return false;
+    if (state.filter === "talking" && !L.pipe) return false;
     if (["restaurant","cafe","clinic"].indexOf(state.filter) > -1 && L.t !== state.filter) return false;
     return !q || (L.name + " " + L.area + " " + (L.ar || "")).toLowerCase().indexOf(q) > -1;
   });
@@ -442,6 +446,14 @@ function render(){
     b.addEventListener("click", function () { state.stage = s.k; render(); }); tabs.appendChild(b);
   });
   main.appendChild(tabs);
+
+  if (L.pipe) {
+    var pl = L.pipe.lang || lang;
+    var where = card("Next message for " + L.name + " (" + L.pipe.stage.toUpperCase() + ")", "What they said: " + L.pipe.said,
+      L.pipe.msg || "No message: " + L.pipe.next, L, pl, L.pipe.means + " Next: " + L.pipe.next, L.pipe.msg ? {} : {noSend:true});
+    where.classList.add("pipe");
+    main.insertBefore(where, tabs);
+  }
 
   var st = state.stage;
   if (st === "first") {

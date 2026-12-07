@@ -17,7 +17,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 import json
 
-from leads_data import LEADS, NEXT10, TOP10
+from leads_data import LEADS, LOST, NEXT10, PIPELINE, TOP10
 from profiles import SATAY_ITEMS, DENTAL, CAFE_LOCAL, GENERIC_GROUP, GENERIC_REVIEWS, PALETTE, RESTAURANT, palette_css, thai_or_malay_by_name
 
 FIRST20 = TOP10 + NEXT10          # contacted first; ranked higher
@@ -235,15 +235,110 @@ def message(lead, preview_url):
 
 
 # ---------- spreadsheet ----------
+YEMENI = ('hadram', 'yemen', 'mandi', 'saba', 'mandab', 'diwan', 'mukalla', 'aden')
+
+
 def score(lead):
+    """Ranking built from who actually replied (Dec 2026):
+    Arab and Yemeni/Hadrami restaurants answered most; a dentist with a real problem answered;
+    tiny warungs said no; businesses with a dead or outdated site have a reason to buy."""
     name, kind, area, address, phone, presence, link, ar_name = lead
+    k, n = kind.lower(), name.lower()
     s = 0
-    s += 3 if is_arab(kind) else 0          # Arabic is your edge
-    s += 2 if is_mobile(phone) else 0        # reachable on WhatsApp directly
-    s += 2 if 'business.site' in link else 0  # their old site is dead
+    s += 4 if is_arab(kind) else 0                       # most replies came from here
+    s += 2 if any(w in n for w in YEMENI) else 0         # Hadrami / Yemeni owners replied warmest
+    s += 2 if is_mobile(phone) else 0                    # reachable on WhatsApp directly
+    s += 3 if 'business.site' in link else 0             # their Google site is dead: clear reason
+    s += 3 if presence == 'weak' and 'business.site' not in link else 0  # outdated site (Kheng Dental type)
+    s += 2 if 'dent' in k else (1 if template_for(kind) == 'clinic' else 0)  # clinics pay more
     s += 1 if presence == 'none' else 0
-    s += 5 if name in FIRST20 else 0
+    s -= 3 if any(w in n for w in ('warung', 'warong', 'gerai', 'kedai')) else 0  # small stalls said no
+    s += 6 if name in PIPELINE and PIPELINE[name]['stage'] in ('hot', 'warm') else 0
     return s
+
+
+def angle(lead):
+    """The one reason this business should care, to open the conversation with."""
+    name, kind, area, address, phone, presence, link, ar_name = lead
+    t = template_for(kind)
+    if 'business.site' in link:
+        return 'Their Google site (business.site) was shut down: customers searching find a dead link.'
+    if presence == 'weak' and link:
+        return 'Weak web presence (' + link + '): a real site is a clear step up.'
+    if 'dent' in kind.lower():
+        return 'Patients find them on Google but cannot see treatments or book. WhatsApp booking + treatment list.'
+    if t == 'clinic':
+        return 'Opening hours, panel/insurance list and WhatsApp booking in one page. Front desk gets fewer calls.'
+    if is_arab(kind):
+        return 'Arabic + English menu, orders straight to their WhatsApp, no Grab commission.'
+    if t == 'cafe':
+        return 'Menu and photos in one link for Instagram bio; orders straight to WhatsApp.'
+    return 'Menu with prices and WhatsApp orders, no delivery-app commission.'
+
+
+def lead_status(name):
+    if name in PIPELINE:
+        return {'hot': 'Replied', 'warm': 'Replied', 'cold': 'Messaged', 'lost': 'Not interested'}[PIPELINE[name]['stage']]
+    if name in FIRST20:
+        return 'Messaged'
+    return 'Not contacted'
+
+
+STAGE_ORDER = {'hot': 0, 'warm': 1, 'cold': 2, 'lost': 3}
+STAGE_FILL = {'hot': 'FFD6D6', 'warm': 'FFF1C9', 'cold': 'E4E7EE', 'lost': 'EEEEEE'}
+
+
+def write_pipeline(ws, previews):
+    """First sheet: everyone who has replied, what they said, and the exact next message."""
+    ws.title = 'Pipeline'
+    by_name = {l[0]: l for l in LEADS}
+    head = ['Stage', 'Business', 'Phone', 'WhatsApp', 'What they said', 'What it means', 'Next step',
+            'Message to send (copy)', 'Preview site', 'Done?']
+    ws.append(head)
+    items = sorted(PIPELINE.items(), key=lambda kv: STAGE_ORDER[kv[1]['stage']])
+    for name, p in items:
+        lead = by_name[name]
+        pv = previews.get(name, '')
+        msg = p['msg'].replace('{link}', pv)
+        ws.append([p['stage'].upper(), name, lead[4], 'https://wa.me/' + digits(lead[4]), p['said'], p['means'],
+                   p['next'], msg, pv, ''])
+        r = ws.max_row
+        for c in ws[r]:
+            c.alignment = Alignment(wrap_text=True, vertical='top')
+            c.fill = PatternFill('solid', fgColor=STAGE_FILL[p['stage']])
+        for col, label in ((4, 'Open WhatsApp'), (9, 'Open preview')):
+            c = ws.cell(row=r, column=col)
+            if str(c.value).startswith('http'):
+                c.hyperlink = c.value
+                c.font = Font(color='1F4FD6', underline='single')
+                c.value = label
+    for name, why in LOST:
+        ws.append(['LOST', name, '', '', why, 'Do not contact again.', '', '', '', ''])
+        for c in ws[ws.max_row]:
+            c.alignment = Alignment(wrap_text=True, vertical='top')
+            c.fill = PatternFill('solid', fgColor=STAGE_FILL['lost'])
+    ws.append([])
+    notes = [
+        'What the replies taught us (7 Dec 2026)',
+        '1. Arab and Hadrami/Yemeni restaurants reply most. Write to them in Arabic. They are now at the top of the Leads sheet.',
+        '2. Vague follow-ups ("you didn\'t get back to me") confuse owners. Every follow-up says who you are, what you sent, the price, and one yes/no question.',
+        '3. The old prices (RM 990+) killed a warm lead. Always say "RM 499 one time, pay after you see it".',
+        '4. Small warungs say no. They are ranked lower now.',
+        '5. A real problem sells: a dead Google site, or a site with the old name. Lead with it (Angle column on the Leads sheet).',
+        '6. Voice notes and visits beat text with warm leads. After two texts, send a 30-second voice note or walk in.',
+        '7. Ask everyone, even a no, for a referral. Richiamo CBD 3 closed but gave us SetiaWalk.',
+        'Goal this week: close ONE site, even at RM 499 with a review in return. The first customer\'s site and review sell the next ten.',
+    ]
+    for i, t in enumerate(notes):
+        ws.append([t])
+        if i == 0:
+            ws.cell(row=ws.max_row, column=1).font = Font(bold=True, size=13)
+    for idx, w in enumerate([8, 28, 17, 14, 40, 40, 40, 70, 13, 8], start=1):
+        ws.column_dimensions[ws.cell(row=1, column=idx).column_letter].width = w
+    for c in ws[1]:
+        c.font = Font(bold=True, color='FFFFFF')
+        c.fill = PatternFill('solid', fgColor='121428')
+    ws.freeze_panes = 'C2'
 
 
 def main():
@@ -255,22 +350,24 @@ def main():
     assert not missing, missing
 
     wb = Workbook()
-    ws = wb.active
-    ws.title = 'Leads'
+    write_pipeline(wb.active, previews)
+    ws = wb.create_sheet('Leads')
     head = ['Priority', 'Business', 'Type', 'Area', 'Address', 'Phone', 'WhatsApp', 'Website now',
-            'Preview site', 'Google Maps', 'Opening message', 'Status', 'Date contacted', 'Next step', 'Notes']
+            'Preview site', 'Google Maps', 'Opening message', 'Status', 'Date contacted', 'Next step', 'Angle (why they should care)']
     ws.append(head)
     # WhatsApp numbers only (mobile, 601...). Landlines stay in leads_data.py for calls or walk-ins later.
-    rows = sorted([l for l in LEADS if is_mobile(l[4])], key=lambda l: -score(l))
+    rows = sorted([l for l in LEADS if is_mobile(l[4]) and l[0] not in PIPELINE], key=lambda l: -score(l))
     for i, lead in enumerate(rows, start=2):
         name, kind, area, address, phone, presence, link, ar_name = lead
         wa = 'https://wa.me/' + digits(phone) if is_mobile(phone) else 'Landline: call or visit'
         maps = 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote_plus(name + ' ' + address)
         pv = previews.get(name, '')
         now = 'None' if presence == 'none' else link
-        prio = 'A' if score(lead) >= 8 else ('B' if score(lead) >= 4 else 'C')
+        prio = 'A' if score(lead) >= 9 else ('B' if score(lead) >= 5 else 'C')
+        st = lead_status(name)
+        nxt = 'One follow-up with the RM 499 price, then stop' if st == 'Messaged' else ''
         ws.append([prio, name, kind, area, address, phone, wa, now, pv, maps, message(lead, pv),
-                   'Not contacted', '', '', ''])
+                   st, '', nxt, angle(lead)])
         for col in (7, 9, 10):
             c = ws.cell(row=i, column=col)
             if str(c.value).startswith('http'):
@@ -281,7 +378,7 @@ def main():
     dv = DataValidation(type='list', formula1='"Not contacted,Messaged,Replied,Meeting booked,Mock-up sent,Won,Not interested"', allow_blank=True)
     ws.add_data_validation(dv)
     dv.add(f'L2:L{len(rows) + 1}')
-    widths = [8, 32, 18, 16, 40, 17, 15, 30, 14, 14, 70, 15, 14, 18, 24]
+    widths = [8, 32, 18, 16, 40, 17, 15, 30, 14, 14, 70, 15, 14, 24, 50]
     for idx, w in enumerate(widths, start=1):
         ws.column_dimensions[ws.cell(row=1, column=idx).column_letter].width = w
     for c in ws[1]:
@@ -294,7 +391,8 @@ def main():
     guide = [
         ['How to work this list'],
         [''],
-        ['1. Start with priority A (top of the Leads sheet). These are mostly Arab restaurants plus the 20 that already have a preview site.'],
+        ['0. Start every day on the Pipeline sheet: the people who already replied. Send their next message before any new chat.'],
+        ['1. Then priority A on the Leads sheet: Arab and Hadrami restaurants, dead Google sites, outdated sites and dentists. Open with the Angle column.'],
         ['2. Before messaging, tap "Check on Maps": confirm the business is open and still has no website. Listings can be out of date.'],
         ['3. Rows with an "Open preview" link have a personal preview site ready: send that link.'],
         ['4. Copy the opening message, change anything that does not fit, and send it from your own WhatsApp. One message each, never in bulk.'],
