@@ -1,0 +1,172 @@
+id: s01e23
+title: Grandma's Missing Glasses
+lesson: Helping others feels wonderful. Being patient and kind with grandparents makes them feel loved.
+cold: 8 0-5 | Where did Grandma's glasses go? Let's find out!
+
+== home | grandma 0.75 thinking, poko 0.3 happy, tiki 0.5 happy y=0.62 | teddy
+narrator: One Sunday morning, Poko and Tiki went to visit Grandma. They loved visiting Grandma. She always had stories, and hugs, and honey biscuits.
+poko (happy): Good morning, Grandma!
+grandma (happy): Good morning, my little honey bear! And good morning, Tiki!
+tiki {tweet}: Good morning, Grandma! Do you have any honey biscuits today?
+grandma (happy): Of course I do. And I have a new storybook to read to you. It's all about a brave little mouse.
+poko (happy): Yay! Can you read it now? Please?
+grandma: Let me just find my reading glasses. I can't read without them. The words go all blurry, like they're swimming.
+narrator: Grandma looked on the table. She looked on the shelf. She looked on the chair.
+grandma (thinking): Hmm. That's funny. Where did I put them?
+
+== home | grandma 0.75 thinking, poko 0.3 thinking, tiki 0.5 thinking y=0.62 | teddy
+grandma (thinking): I had them this morning, when I read the newspaper. And now they've disappeared.
+poko (thinking): Don't worry, Grandma. We'll help you find them!
+tiki (brave): We're very good at finding things! We found Mister Buttons when he was lost! And we found Mimi in the storm!
+grandma (happy): Oh, thank you, my dears. I'd be lost without my glasses. Literally lost. I can't even see the door.
+poko: What do your glasses look like, Grandma?
+grandma: They're round, with gold edges. And they live in a little red case.
+tiki (brave): Round. Gold. Red case. Got it! Detective Tiki is on the case!
+poko (happy): And Detective Poko!
+
+== kitchen | grandma 0.8 thinking, poko 0.3 thinking, tiki 0.5 thinking y=0.62 | cookies
+narrator: First, the detectives searched the kitchen.
+poko: Grandma, did you make breakfast this morning?
+grandma: Yes. I made toast and honey, and a cup of tea.
+tiki (thinking): Then maybe the glasses are by the toaster!
+narrator: They looked by the toaster. They looked in the bread bin. Poko even looked in the fridge.
+poko (surprised): Grandma, there's a sock in the fridge!
+grandma (surprised): A sock? Oh! So that's where it went! I've been looking for that sock all week!
+tiki: One mystery solved! But still no glasses.
+
+== bedroom | grandma 0.75 thinking, poko 0.3 thinking, tiki 0.5 thinking y=0.55 | teddy nightlight
+narrator: Next, they searched Grandma's bedroom.
+poko: Maybe they're under the bed!
+narrator: Poko crawled under the bed. It was dusty down there. Very dusty.
+poko (surprised): Achoo! I found a slipper! And a button! And a very old biscuit!
+grandma (happy): Oh, my blue button! I've missed that button.
+tiki: Is the biscuit still good? Bobo would want to know.
+grandma (happy): I don't think even Bobo would eat that biscuit, Tiki.
+poko (sad): But no glasses.
+
+== home | grandma 0.75 sad, poko 0.3 thinking, tiki 0.5 thinking y=0.62 | teddy
+narrator: Grandma sat down in her big armchair. She looked a little bit sad.
+grandma (sad): Oh dear. I'm always losing things these days. My glasses, my keys, my socks. When I was young, I never forgot anything.
+poko (thinking): Grandma, I lose things too. I lost my red crayon yesterday. And my shoe last week.
+tiki: And I lose my seeds all the time. Mostly because I eat them.
+grandma (happy): You're very kind, both of you. But I feel a bit silly.
+poko: You're not silly, Grandma. Everybody loses things. Even grown-ups. Even Mama. She lost her keys and they were in her hand.
+grandma (happy): Ha ha! That's true. Thank you, Poko.
+
+== park | poko 0.25 thinking, tiki 0.45 thinking y=0.6, grandpa 0.8 happy 0.95 walk | flowerGrow
+narrator: Poko and Tiki went out to the garden to think. Just then, Grandpa came walking up the path with his gardening basket.
+grandpa (happy): Hello, you two! Why the serious faces?
+poko (thinking): Grandpa, Grandma lost her glasses. We've looked everywhere. The kitchen, the bedroom, under the bed.
+grandpa (thinking): Hmm. Did you ask her what she did this morning? Step by step? Sometimes, if you follow your footsteps backwards, you find what you lost.
+tiki (surprised): Follow the footsteps backwards! That's a real detective trick!
+poko (happy): Thank you, Grandpa!
+grandpa: And be patient with her, Poko. Remembering things can be harder when you get older. A little patience is the kindest gift you can give.
+
+== home | grandma 0.75 thinking, poko 0.3 brave, tiki 0.5 brave y=0.62 | teddy
+poko (brave): Grandma, let's follow your footsteps backwards! What was the very first thing you did this morning?
+grandma (thinking): Hmm. Let me think. First, I woke up. Then I put on my dressing gown.
+tiki: Then what?
+grandma (thinking): Then I made my toast and tea. And I read the newspaper, with my glasses on.
+poko: And after the newspaper?
+grandma (thinking): After the newspaper. Hmm. Oh! I went out to water the flowers in the garden.
+poko (surprised): The garden! We haven't looked in the garden!
+
+== park | grandma 0.75 thinking, poko 0.3 thinking, tiki 0.5 thinking y=0.6 | flowerGrow
+narrator: So the three of them went out to the garden. There were roses, and tulips, and a big round watering can.
+poko: Let's look carefully. In the flowers, under the leaves, by the watering can.
+narrator: They looked in the roses. Ouch! Prickly! They looked in the tulips. They looked under the watering can.
+tiki (thinking): Nothing. Hmm. Grandma, what did you do after watering the flowers?
+grandma (thinking): I sat on the bench, and I listened to the birds singing.
+tiki (happy): Birds singing! Good choice!
+poko: Let's look at the bench!
+
+== park | grandma 0.75 thinking, poko 0.3 surprised, tiki 0.5 surprised y=0.6 | flowerGrow
+narrator: They looked on the bench. They looked under the bench. They looked behind the bench.
+poko (sad): Not here either.
+narrator: Then, Tiki heard a sound. Coming from the tall tree right next to the bench. Caw, caw.
+tiki (surprised): Poko, look! Up in the tree! There's a magpie! And it's got something shiny in its nest!
+poko (surprised): Something round! With gold edges!
+grandma (surprised): My glasses! The magpie took my glasses!
+tiki: Magpies love shiny things. My cousin told me. They collect them, like treasure.
+
+== park | grandma 0.75 surprised, poko 0.3 thinking, tiki 0.5 brave y=0.55 | flowerGrow
+poko (thinking): But how do we get them back? The nest is so high up!
+grandma (thinking): I'm much too old to climb trees. And you're too little, Poko.
+tiki (brave): But I'm not too little! I can fly! Leave it to me!
+poko (thinking): Be careful, Tiki. Magpies are bigger than you.
+tiki (brave): I'll be polite. Grandma says you catch more birds with honey than with grumpiness.
+grandma (happy): That's not quite how the saying goes, Tiki. But it's close enough.
+narrator: Tiki flapped his little wings and flew up, up, up to the top of the tree.
+
+== park | tiki 0.5 brave y=0.3, poko 0.25 thinking, grandma 0.8 thinking | flowerGrow
+tiki (brave): Excuse me, Mister Magpie. Good morning. Lovely nest you have.
+narrator: The magpie looked at Tiki. Caw.
+tiki: Those shiny round things in your nest belong to Grandma. She needs them to read stories. Without them, the words go blurry.
+narrator: The magpie looked at the glasses. Then he looked at Tiki. Caw, caw.
+tiki (thinking): Hmm. He says he likes them because they're shiny. He doesn't want to give them back.
+poko (thinking): Tiki! Ask him if he would swap! Maybe he would like something else shiny instead!
+tiki (happy): Good idea, Poko! Mister Magpie, would you swap?
+
+== home | poko 0.3 thinking, grandma 0.7 happy | teddy sparkles
+narrator: Poko ran back into the house to find something shiny.
+poko (thinking): Something shiny, something shiny. Grandma, do you have anything shiny that you don't need?
+grandma (thinking): Hmm. Let me see. Oh! What about this? A shiny silver bottle top. And this little piece of tin foil. And a sparkly button from my old coat.
+poko (happy): Perfect! Magpie treasure!
+grandma (happy): Off you go, Detective Poko.
+
+== park | tiki 0.5 happy y=0.3, poko 0.25 happy, grandma 0.8 thinking | flowerGrow sparkles
+narrator: Poko held up the shiny treasures. Tiki carried them up to the nest, one by one.
+tiki: Look, Mister Magpie! A silver bottle top! A sparkly button! And shiny foil! Three shiny things, for one pair of glasses. That's a very good swap.
+narrator: The magpie looked at the treasures. He tilted his head. He looked at them very carefully. And then, caw! He pushed the glasses towards Tiki.
+tiki (happy) {tada}: He said yes! It's a deal!
+narrator: Tiki carefully carried the glasses down from the tree, holding them tight in his little feet.
+poko (happy): Tiki, you did it!
+
+== park | grandma 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.6 | flowerGrow sparkles
+tiki (happy): Here you go, Grandma! Your glasses! A little bit magpie-ish, but they're fine!
+narrator: Grandma put on her glasses. She blinked. And she smiled the biggest smile.
+grandma (happy): Oh! I can see! I can see the flowers, and the tree, and my two wonderful detectives!
+poko (happy): Case closed!
+grandma (happy): Thank you so much, both of you. You were so patient with me. You didn't get cross, even when I couldn't remember.
+poko: Grandma, you're always patient with me. When I can't tie my shoes, or when I spill my juice.
+grandma (happy): Well, that's what family is for. We help each other.
+
+== home | grandma 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62 | teddy cookies
+narrator: Back inside, Grandma made a plate of honey biscuits. And then she had a clever idea.
+grandma (happy): From now on, I'll have a special place for my glasses. A little bowl, right here by my chair. Every time I take them off, they go in the bowl.
+poko (happy): A glasses home! So they never get lost!
+tiki: And never get stolen by magpies!
+grandma (happy): Exactly. Now, who wants to hear the story about the brave little mouse?
+poko (happy): Me!
+tiki {tweet}: Me! Me!
+
+== home | grandma 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62 | teddy sparkles
+narrator: Poko snuggled up on one side of Grandma. Tiki sat on her shoulder. And Grandma read the story.
+grandma: Once upon a time, there was a little mouse who was very small, but very, very brave.
+tiki: Like me!
+grandma (happy): Just like you, Tiki. And one day, the little mouse had to climb the tallest tree in the forest.
+poko (surprised): Just like Tiki flew up the magpie tree!
+grandma (happy): Exactly. Some stories are in books. And some stories happen in our very own gardens.
+
+== street | poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.75 happy 0.95 walk | houseNumber
+narrator: On the way home, Poko and Tiki met Bobo.
+bobo (happy): Hi, Poko! Hi, Tiki! What did you do today?
+poko (happy): We solved a mystery! Grandma lost her glasses, and a magpie took them, and Tiki did a swap!
+bobo (surprised): A magpie? A real one? Wow! Did you get any biscuits?
+tiki: Lots of honey biscuits.
+bobo (happy): Then I'm coming with you next time. I'm a very good detective. Especially for biscuits.
+poko: We also found a very old biscuit under Grandma's bed.
+bobo (thinking): How old?
+poko: Very old.
+bobo (thinking): Hmm. Maybe I'll pass on that one.
+
+== sunset | poko 0.25 happy, tiki 0.45 happy y=0.6, grandpa 0.7 happy, grandma 0.9 happy | stars
+narrator: That evening, Grandma and Grandpa came to Poko's house for dinner.
+grandpa (happy): I heard you two solved the mystery of the missing glasses.
+poko (happy): We followed Grandma's footsteps backwards. Just like you said, Grandpa.
+grandma (happy): And they were so patient with me. That made me feel very loved.
+poko: I love you, Grandma.
+grandma (happy): I love you too, my little honey bear. And you, Tiki.
+tiki (happy): And I love honey biscuits. And Grandma. In that order. No, wait! Grandma first!
+narrator: So remember, friends. Everybody forgets things sometimes. Be patient and kind with your grandparents. Helping them makes them feel so loved. And it makes you feel good too.
+tiki {tweet}: Bye, friends! See you next time!

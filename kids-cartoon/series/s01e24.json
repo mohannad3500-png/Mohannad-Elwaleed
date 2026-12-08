@@ -1,0 +1,1229 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.75,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kai was the fastest bear in Honey Hill. He ran fast. He ate fast. He even talked fast."
+    },
+    {
+     "who": "kai",
+     "text": "Good morning, Poko! Good morning, Tiki! Let's go, let's go, let's go! The park is open! The slide is waiting!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "poko",
+     "text": "Good morning, Kai! You're very fast today.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I'm always fast! Fast is the best! Fast, fast, fast!"
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, do you ever do anything slowly?"
+    },
+    {
+     "who": "kai",
+     "text": "Hmm. Slowly? What's that? Oh! I know! Sleeping. I sleep slowly. Everything else is fast!",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "But there was one thing Kai was not good at. Not good at all. And that was waiting."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At the park, there was a line of friends waiting for the big slide. Lulu was first. Nina was second. Poko was third."
+    },
+    {
+     "who": "kai",
+     "text": "Slide! Slide! Me first!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "And Kai zoomed straight past everybody and climbed right up the ladder."
+    },
+    {
+     "who": "lulu",
+     "text": "Kai! I was first!",
+     "mood": "surprised"
+    },
+    {
+     "who": "kai",
+     "text": "Wheeee! Sorry, Lulu! I was too fast to stop!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Kai, there's a line. We're all waiting for our turn.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "But waiting is so boring! And so slow! I don't like waiting!"
+    },
+    {
+     "who": "poko",
+     "text": "Nobody likes waiting, Kai. But that's how everybody gets a turn.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.75,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Later, Bobo brought his big red ball to the park."
+    },
+    {
+     "who": "bobo",
+     "text": "Who wants to play catch? We can take turns throwing!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Me! Me! Throw it to me!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo threw the ball to Kai. Kai caught it. And then Kai kept it. He bounced it, and kicked it, and ran around with it."
+    },
+    {
+     "who": "kai",
+     "text": "Look at me! Bounce, bounce! Kick! Zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "bobo",
+     "text": "Kai, it's my turn now. It's my ball.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "Just one more minute! Bounce, bounce!"
+    },
+    {
+     "who": "poko",
+     "text": "Kai, it's been lots of minutes.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.95,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "slide",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then the friends went to the swings. There were only two swings, and five friends."
+    },
+    {
+     "who": "lulu",
+     "text": "Okay, let's take turns. Ten pushes each, then swap."
+    },
+    {
+     "who": "kai",
+     "text": "Me first!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai jumped on a swing before anybody else could move."
+    },
+    {
+     "who": "kai",
+     "text": "Higher! Higher! One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Kai, that's more than ten.",
+     "mood": "sad"
+    },
+    {
+     "who": "kai",
+     "text": "I lost count! I'll start again! One, two, three."
+    },
+    {
+     "who": "nina",
+     "text": "Kai, that's not fair.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.95,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "slide",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends looked at each other. And slowly, one by one, they walked away."
+    },
+    {
+     "who": "lulu",
+     "text": "Let's go and play somewhere else.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Yes. Somewhere with turns.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai stopped swinging. He looked around. And everybody was gone."
+    },
+    {
+     "who": "kai",
+     "text": "Hey! Where's everybody going? Come back! We're playing!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "But nobody came back. And the park suddenly felt very, very quiet."
+    },
+    {
+     "who": "kai",
+     "text": "Oh. Now I have both swings. And nobody to play with.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.6,
+     "mood": "thinking",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "slide",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki flew down and landed on the swing next to Kai."
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, you look sad.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Everybody left. They don't want to play with me.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. Do you know why?",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Because I'm too fast?",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Not because you're fast. Because you didn't wait for your turn. On the slide, with the ball, and on the swings."
+    },
+    {
+     "who": "kai",
+     "text": "But waiting is so hard, Tiki. When I want something, my legs just go! Zoom! I can't stop them!",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. That's a real feeling. Maybe we need a plan.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandpa",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way to Poko's house, Kai walked past Grandpa's garden. Grandpa was kneeling by his vegetable patch."
+    },
+    {
+     "who": "grandpa",
+     "text": "Hello, Kai! You're walking very slowly today. That's not like you.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I'm sad, Grandpa. I didn't wait my turn, and now my friends don't want to play with me.",
+     "mood": "sad"
+    },
+    {
+     "who": "grandpa",
+     "text": "Ah. Waiting. Waiting is very hard. Do you know what's very good at waiting?",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "A snail?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "A seed. Look here. Last month I planted these tiny carrot seeds. And every day, I water them. And every day, I wait.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Every day? For a whole month? I would go crazy!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "If I pulled them up early, they would be tiny. No bigger than my little finger. But if I wait, look."
+    },
+    {
+     "who": "narrator",
+     "text": "Grandpa pulled up a big, bright orange carrot. It was as long as Kai's arm."
+    },
+    {
+     "who": "kai",
+     "text": "Whoa! That's a giant carrot!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "Good things come to those who wait, Kai. Carrots, cookies, and turns on the swing.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And friends! Friends come to those who wait their turn!"
+    },
+    {
+     "who": "kai",
+     "text": "Hmm. So waiting is like growing a carrot. If you wait, it's better.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "That's exactly it. Here. Take this carrot to Poko's house. And give it to Mama Bear for soup.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Kai went to Poko's house to say sorry. Mama Bear was there."
+    },
+    {
+     "who": "kai",
+     "text": "Poko, I'm sorry. I didn't wait my turn today. And now everybody is cross with me.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you for saying sorry, Kai."
+    },
+    {
+     "who": "mama",
+     "text": "Kai, waiting is hard for lots of people. Even grown-ups. But there are some tricks that can help.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Tricks? Like magic tricks?",
+     "mood": "surprised"
+    },
+    {
+     "who": "mama",
+     "text": "A bit like magic. Do you want to learn them?",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Yes! Teach me! Quickly! I mean, slowly! I mean, teach me!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "mama",
+     "text": "Trick number one. When you're waiting, you can count. But slowly. Like a sleepy snail. One. Two. Three."
+    },
+    {
+     "who": "kai",
+     "text": "One. Two. Three. Hmm. That's very slow.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Trick number two. You can sing a song while you wait. A song goes by much faster than waiting."
+    },
+    {
+     "who": "tiki",
+     "text": "I can help with that one! I know a hundred songs!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "mama",
+     "text": "And trick number three. Watch your friends having their turn, and cheer for them. When you're busy cheering, the waiting goes faster."
+    },
+    {
+     "who": "poko",
+     "text": "Like when I watch Nina throw the ball. She throws it so far!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Counting. Singing. Cheering. Hmm. I can try.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "And remember, Kai. When you wait your turn, everybody gets to play. And everybody wants to play with you.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, Kai went back to the park. He wanted to try the tricks. And to say sorry to everybody."
+    },
+    {
+     "who": "kai",
+     "text": "Poko, I'm a bit nervous. What if they're still cross?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Just say sorry. And show them you can wait."
+    },
+    {
+     "who": "tiki",
+     "text": "And if your legs start to zoom, sing a song! I'll sing with you!"
+    },
+    {
+     "who": "kai",
+     "text": "Okay. Here I go. Slowly.",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai walked to the slide. Very slowly. So slowly that a snail overtook him."
+    },
+    {
+     "who": "tiki",
+     "text": "Kai, not that slowly."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "thinking"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "kai",
+     "text": "Lulu, Nina, Bobo. I'm sorry I didn't wait my turn yesterday. I pushed in on the slide. And I kept the ball. And I took too many turns on the swing. That wasn't fair.",
+     "mood": "brave"
+    },
+    {
+     "who": "lulu",
+     "text": "Thank you, Kai.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "You did keep my ball for a very long time."
+    },
+    {
+     "who": "kai",
+     "text": "I know. I'm sorry, Bobo. Today, I'm going to practise waiting. Can I play with you?",
+     "mood": "sad"
+    },
+    {
+     "who": "nina",
+     "text": "Of course you can. We missed you yesterday. The park isn't as fun without you.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Really?",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "Really. Come on. Let's go on the slide. Line up!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "slide"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Everybody lined up for the slide. Lulu was first. Nina was second. Bobo was third. And Kai was fourth."
+    },
+    {
+     "who": "kai",
+     "text": "Fourth. That's a lot of waiting. My legs want to zoom.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Trick number one! Count like a snail!"
+    },
+    {
+     "who": "kai",
+     "text": "One. Two. Three. Four. Five.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu went down the slide. Wheee!"
+    },
+    {
+     "who": "kai",
+     "text": "Go, Lulu! Great sliding!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina went down the slide. Wheee!"
+    },
+    {
+     "who": "kai",
+     "text": "Go, Nina! Woo-hoo!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo went down the slide. Wheeeee! Bump. He landed on his bottom."
+    },
+    {
+     "who": "kai",
+     "text": "Go, Bobo! Great landing! Very bouncy!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "slide",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "And then, it was Kai's turn."
+    },
+    {
+     "who": "lulu",
+     "text": "Your turn, Kai!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Already? That was so quick!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "Because you were cheering for everybody!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai climbed up the ladder, and whoosh, down the slide he went. And it felt even better than yesterday."
+    },
+    {
+     "who": "kai",
+     "text": "Wheeeee! That was the best slide ever!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "bobo",
+     "text": "Kai, you waited your whole turn! And you cheered for me!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Cheering is fun! Waiting is still a bit hard. But cheering is fun!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "ball"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Next, they played catch with Bobo's ball."
+    },
+    {
+     "who": "bobo",
+     "text": "Kai, catch!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Kai caught the ball. He wanted to bounce it, and kick it, and run with it. His legs started to wiggle."
+    },
+    {
+     "who": "kai",
+     "text": "Must not zoom. Must not zoom. Trick number two. Sing a song!",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Throw the ball, throw the ball, throw it to my friend!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And Kai threw the ball to Poko."
+    },
+    {
+     "who": "poko",
+     "text": "Great throw, Kai!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "You passed it! You didn't keep it!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And it felt good! Because now Poko is happy, and you're happy, and I'm happy!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "slide",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then they went to the swings. Two swings, five friends."
+    },
+    {
+     "who": "lulu",
+     "text": "Ten pushes each, then swap. Who wants to count?"
+    },
+    {
+     "who": "kai",
+     "text": "Me! I'll count! Slowly! One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten! Swap!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Kai, you're a great counter!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And it's fair! Everybody gets ten!"
+    },
+    {
+     "who": "narrator",
+     "text": "When it was Kai's turn, he swung high, high, high. Exactly ten pushes. Then he jumped off, and gave the swing to Poko."
+    },
+    {
+     "who": "kai",
+     "text": "Your turn, Poko!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Kai!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That afternoon, Kai came back to Poko's house."
+    },
+    {
+     "who": "kai",
+     "text": "Mama Bear! The tricks worked! I counted like a snail, and I sang songs, and I cheered for my friends!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Kai! I'm so proud of you.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And everybody played with me all day! And nobody walked away!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Kai was the best counter on the swings."
+    },
+    {
+     "who": "mama",
+     "text": "You see, Kai? When you take turns, everybody wants to play with you.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Waiting is still hard. My legs still want to zoom. But it's worth it. Because playing with friends is better than playing alone.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then Mama put a plate of warm cookies on the table."
+    },
+    {
+     "who": "mama",
+     "text": "Fresh cookies! But they're very hot. You have to wait five minutes for them to cool down.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Five minutes? That's the longest wait of the whole day!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Trick number three? Cheering?"
+    },
+    {
+     "who": "kai",
+     "text": "Hmm. You can't cheer for a cookie.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Sure you can! Go, cookies! Cool down! You can do it!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Go, cookies! Cool, cool, cool!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And everybody cheered for the cookies until they were cool enough to eat. And they tasted even better, because they had waited."
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "kai",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.95,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, the friends sat together on the hill."
+    },
+    {
+     "who": "lulu",
+     "text": "Kai, you did so well today.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Thank you. I learned something. Fast is good for running. But for turns, slow and fair is better.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And you can be fast at cheering! You're the fastest cheerer in Honey Hill!"
+    },
+    {
+     "who": "kai",
+     "text": "That's true! Go, friends! Go, sunset! Go, stars!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Waiting for your turn can be hard. But you can count slowly, sing a song, or cheer for your friends. When everybody takes turns, everybody gets to have fun."
+    },
+    {
+     "who": "poko",
+     "text": "Bye, friends! See you next time!",
+     "mood": "happy"
+    }
+   ]
+  }
+ ],
+ "id": "s01e24",
+ "title": "Kai Can't Wait",
+ "lesson": "Waiting for your turn can be hard. Taking turns is fair, and it means everybody gets to have fun.",
+ "cold": {
+  "scene": 4,
+  "from": 0,
+  "to": 5,
+  "teaser": "Will Kai learn to wait his turn? Let's find out!"
+ }
+}

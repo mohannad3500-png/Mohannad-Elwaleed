@@ -1,0 +1,1097 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "It was a beautiful sunny day. Poko, Tiki and Bobo were having a picnic in the park."
+    },
+    {
+     "who": "bobo",
+     "text": "Sandwiches! Apples! Juice boxes! And crisps! This is the best picnic ever!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "And look at the flowers! And the butterflies! The park is so pretty today.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And the birds are singing! That's my cousins. Hello, cousins!",
+     "sfx": "tweet"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends ate, and laughed, and played. And when they were finished, Bobo stood up and stretched."
+    },
+    {
+     "who": "bobo",
+     "text": "That was delicious. Come on, let's go and play on the slide!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "But Bobo left his juice box and his crisp packet on the grass. And he walked away."
+    },
+    {
+     "who": "tiki",
+     "text": "Bobo, wait. You forgot your rubbish.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "Oh, it's only a little bit. Somebody else will pick it up."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.55,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko looked around the park. And for the first time, he noticed something."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, look. There's a lot of rubbish in the park. There's a bottle by the tree. And paper by the bench. And plastic bags in the bushes.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "You're right. I never noticed before. There's rubbish everywhere.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Maybe everybody thinks the same as Bobo. Somebody else will pick it up.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "But if everybody thinks somebody else will do it, then nobody does it.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. That's true.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "surprised",
+     "y": 0.5
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Just then, the friends heard a little sound coming from the pond. Quack, quack. Quack."
+    },
+    {
+     "who": "bobo",
+     "text": "What was that?",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "It's coming from the pond! Let's go and see!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The friends ran to the edge of the pond. And there, in the water, was a little baby duck. And it was stuck."
+    },
+    {
+     "who": "tiki",
+     "text": "Oh no! The little duck is stuck in a plastic ring! It's around her neck! She can't swim properly!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "The plastic ring from a drinks pack! Somebody threw it away, and it ended up in the pond!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "brave",
+     "y": 0.5
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "We have to help her!",
+     "mood": "brave"
+    },
+    {
+     "who": "bobo",
+     "text": "But the pond is deep! We can't go in!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "I can! I'll fly down and help!",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flew down, very gently, and landed on a lily pad next to the little duck."
+    },
+    {
+     "who": "tiki",
+     "text": "Hello, little duck. Don't be scared. I'm going to help you. Hold still."
+    },
+    {
+     "who": "narrator",
+     "text": "The little duck was frightened. But Tiki spoke softly, and slowly, and kindly."
+    },
+    {
+     "who": "tiki",
+     "text": "There, there. Nearly done."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "brave",
+     "y": 0.5
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki pulled at the plastic ring with his beak. But it was too strong. It wouldn't break."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! It's too strong for my little beak! I can't get it off!",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. Tiki, can you bring the duck to the edge? Then I can help!",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Come on, little duck. Follow me. This way. Paddle, paddle."
+    },
+    {
+     "who": "narrator",
+     "text": "Slowly, slowly, the little duck paddled behind Tiki, all the way to the edge of the pond."
+    },
+    {
+     "who": "bobo",
+     "text": "Poko, my paws are big. But they're very gentle. I can hold her still.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Okay, Bobo. Gently. Very gently.",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.5
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "brave"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Bobo held the little duck very gently in his big paws. And Poko carefully, carefully lifted the plastic ring up and over her head."
+    },
+    {
+     "who": "poko",
+     "text": "Nearly. Nearly. Got it!",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "The plastic ring came off. The little duck shook her feathers. And she quacked a very happy quack."
+    },
+    {
+     "who": "tiki",
+     "text": "She's free! We did it!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "bobo",
+     "text": "You're okay, little duck! You're okay!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo set the little duck back in the water. She paddled in a happy circle. Then she swam away to find her mama."
+    },
+    {
+     "who": "poko",
+     "text": "Bye, little duck! Stay safe!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "sad",
+     "y": 0.55
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "sad"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The friends watched the little duck swim away. But Bobo was very quiet."
+    },
+    {
+     "who": "bobo",
+     "text": "Poko. That plastic ring was rubbish. Somebody left it, and thought somebody else would pick it up.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "And it ended up in the pond. And it hurt the little duck.",
+     "mood": "sad"
+    },
+    {
+     "who": "bobo",
+     "text": "Just like I left my juice box and my crisp packet on the grass.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Rubbish can blow away in the wind. Into the pond. Into the trees. Where the animals live."
+    },
+    {
+     "who": "bobo",
+     "text": "I didn't think about that. I didn't think about the animals at all.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "brave",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "brave"
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Bobo walked back to the picnic spot. He picked up his juice box. He picked up his crisp packet. And he put them in the bin."
+    },
+    {
+     "who": "bobo",
+     "text": "There. From now on, I'm always putting my rubbish in the bin. Every single time.",
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "text": "Good job, Bobo!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "But Poko, what about all the other rubbish in the park? The bottle, and the paper, and the bags?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. That's a lot of rubbish. We can't pick it all up by ourselves.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Then let's ask for help! Let's ask everybody in Honey Hill!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Let's have a Great Honey Hill Clean-Up!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "paperStars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko ran home to tell Mama all about it."
+    },
+    {
+     "who": "poko",
+     "text": "Mama! We saved a baby duck! She was stuck in a plastic ring! And now we want to clean up the whole park! So no more animals get hurt!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Oh, Poko! What a wonderful idea. How can I help?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We need to tell everybody. So they can come and help.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "How about making posters? You can put them up around Honey Hill."
+    },
+    {
+     "who": "tiki",
+     "text": "Posters! With big letters! And pictures of ducks!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So Poko and Tiki made posters. They said, Great Honey Hill Clean-Up. Saturday morning. Bring gloves and a bag. Let's look after our park."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "lulu",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "They put the posters up all around Honey Hill. On the trees, on the fences, and in the shop windows."
+    },
+    {
+     "who": "lulu",
+     "text": "A clean-up? I'll come! I love the park!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "I'll come too! I can pick up rubbish super fast! Zoom!"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you! The more helpers, the better!"
+    },
+    {
+     "who": "lulu",
+     "text": "I'll make some bags out of old cloth. So we don't need any plastic bags.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "That's a great idea, Lulu!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And I'll tell all the birds! Birds can spot rubbish from very far away!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.3,
+     "mood": "happy",
+     "y": 0.55
+    },
+    {
+     "who": "lulu",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On Saturday morning, Poko went to the park. And he couldn't believe his eyes. Everybody was there!"
+    },
+    {
+     "who": "teacher",
+     "text": "Good morning, Poko! We saw your posters. We all want to help!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Wow! So many helpers!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "There was Lulu, and Kai, and Bobo, and Nina. The teacher, and Mama, and Grandma and Grandpa. Even Doctor Doc came, with a big pair of gloves."
+    },
+    {
+     "who": "bobo",
+     "text": "Good morning, everybody! I'm the Rubbish Captain today!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Since when?"
+    },
+    {
+     "who": "bobo",
+     "text": "Since right now. I've decided."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Everybody put on gloves and took a bag. And they got to work."
+    },
+    {
+     "who": "kai",
+     "text": "Bottle! Got it! Paper! Got it! Zoom zoom zoom!",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "lulu",
+     "text": "I found a crisp packet under the bench!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And I'll get the bags out of the bushes. My arms are long. Reach, reach! Got it!",
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "text": "Poko! There's rubbish over by the tree! I can see it from up here!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Tiki! I'm on my way!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody worked together. Picking up, and bagging up, and helping each other."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Grandpa had another clever idea."
+    },
+    {
+     "who": "grandpa",
+     "text": "Not all rubbish is the same. Look. We can sort it into three groups."
+    },
+    {
+     "who": "grandpa",
+     "text": "Plastic bottles go here. Paper goes here. And cans go here. Then they can all be recycled, and made into something new."
+    },
+    {
+     "who": "lulu",
+     "text": "Made into something new? Like what?",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandpa",
+     "text": "Old paper can be made into new paper. Old plastic bottles can be made into new things, like benches, or even toys.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Wow! So rubbish can get a second life!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "That's like magic! Rubbish magic!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.5
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "By lunchtime, the park was sparkling clean. There was no rubbish under the benches. No bags in the bushes. And no plastic in the pond."
+    },
+    {
+     "who": "poko",
+     "text": "Look at the park! It's beautiful!",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "The flowers look even brighter!",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And the grass looks even greener!"
+    },
+    {
+     "who": "bobo",
+     "text": "We filled twenty bags! I counted! Well, Kai counted. But I helped.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And look! Look at the pond!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.5
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "surprised"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the pond, there was a mama duck. And behind her, in a little line, were five baby ducks. And the smallest one was the little duck they had saved."
+    },
+    {
+     "who": "poko",
+     "text": "It's our little duck! With her family!",
+     "mood": "surprised"
+    },
+    {
+     "who": "narrator",
+     "text": "The little duck swam right up to the edge of the pond. And she quacked at them. Quack, quack!"
+    },
+    {
+     "who": "tiki",
+     "text": "She says thank you! And she says the pond is so clean now! And her whole family is happy!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "You're welcome, little duck! We'll keep your pond clean forever!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "The mama duck nodded her head. And the whole duck family paddled off in a happy line."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "teacher",
+     "x": 0.92,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "picnic"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "To say thank you, everybody had a big picnic together on the clean grass."
+    },
+    {
+     "who": "teacher",
+     "text": "Thank you, Poko, Tiki and Bobo, for starting the Great Honey Hill Clean-Up!",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "I'm so proud of you all.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "And look, everybody! When I finish my juice box, it goes straight in the recycling bin!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo finished his juice. And he put the box in the recycling bin."
+    },
+    {
+     "who": "lulu",
+     "text": "Well done, Rubbish Captain!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Thank you. Thank you. I'm a changed bear.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "bobo",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "After the picnic, Poko had one more idea."
+    },
+    {
+     "who": "poko",
+     "text": "Every week, let's look after the park. Even just a little bit. If we each pick up one piece of rubbish, the park will always stay clean.",
+     "mood": "thinking"
+    },
+    {
+     "who": "bobo",
+     "text": "One piece each! That's easy!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And I'll keep watch from the sky! Rubbish patrol, reporting for duty!"
+    },
+    {
+     "who": "poko",
+     "text": "And we can tell all our friends. Rubbish goes in the bin. Not on the grass. Not in the pond. In the bin.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "In the bin! Every single time!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, the friends sat together on the hill. Below them, the park was clean and beautiful, and the pond shone in the moonlight."
+    },
+    {
+     "who": "bobo",
+     "text": "You know, before today, I never thought about where my rubbish goes."
+    },
+    {
+     "who": "poko",
+     "text": "Me neither. But now I know. It goes where the animals live. So we have to put it in the bin."
+    },
+    {
+     "who": "lulu",
+     "text": "The park belongs to all of us. Us, and the ducks, and the birds, and the butterflies.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "So we all have to look after it!"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Always put your rubbish in the bin. Recycle when you can. And look after the world around you. It belongs to all of us, and to the animals too."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e25",
+ "title": "The Great Honey Hill Clean-Up",
+ "lesson": "We all share the world around us. When we put rubbish in the bin and look after nature, everybody can enjoy it.",
+ "cold": {
+  "scene": 2,
+  "from": 0,
+  "to": 5,
+  "teaser": "Can the friends help the little duck? Let's find out!"
+ }
+}

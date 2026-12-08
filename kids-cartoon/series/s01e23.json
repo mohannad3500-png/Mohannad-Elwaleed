@@ -1,0 +1,1100 @@
+{
+ "scenes": [
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One Sunday morning, Poko and Tiki went to visit Grandma. They loved visiting Grandma. She always had stories, and hugs, and honey biscuits."
+    },
+    {
+     "who": "poko",
+     "text": "Good morning, Grandma!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Good morning, my little honey bear! And good morning, Tiki!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Good morning, Grandma! Do you have any honey biscuits today?",
+     "sfx": "tweet"
+    },
+    {
+     "who": "grandma",
+     "text": "Of course I do. And I have a new storybook to read to you. It's all about a brave little mouse.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Yay! Can you read it now? Please?",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Let me just find my reading glasses. I can't read without them. The words go all blurry, like they're swimming."
+    },
+    {
+     "who": "narrator",
+     "text": "Grandma looked on the table. She looked on the shelf. She looked on the chair."
+    },
+    {
+     "who": "grandma",
+     "text": "Hmm. That's funny. Where did I put them?",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "grandma",
+     "text": "I had them this morning, when I read the newspaper. And now they've disappeared.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Don't worry, Grandma. We'll help you find them!",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "We're very good at finding things! We found Mister Buttons when he was lost! And we found Mimi in the storm!",
+     "mood": "brave"
+    },
+    {
+     "who": "grandma",
+     "text": "Oh, thank you, my dears. I'd be lost without my glasses. Literally lost. I can't even see the door.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "What do your glasses look like, Grandma?"
+    },
+    {
+     "who": "grandma",
+     "text": "They're round, with gold edges. And they live in a little red case."
+    },
+    {
+     "who": "tiki",
+     "text": "Round. Gold. Red case. Got it! Detective Tiki is on the case!",
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "text": "And Detective Poko!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "First, the detectives searched the kitchen."
+    },
+    {
+     "who": "poko",
+     "text": "Grandma, did you make breakfast this morning?"
+    },
+    {
+     "who": "grandma",
+     "text": "Yes. I made toast and honey, and a cup of tea."
+    },
+    {
+     "who": "tiki",
+     "text": "Then maybe the glasses are by the toaster!",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "They looked by the toaster. They looked in the bread bin. Poko even looked in the fridge."
+    },
+    {
+     "who": "poko",
+     "text": "Grandma, there's a sock in the fridge!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "A sock? Oh! So that's where it went! I've been looking for that sock all week!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "One mystery solved! But still no glasses."
+    }
+   ]
+  },
+  {
+   "bg": "bedroom",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "teddy",
+    "nightlight"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Next, they searched Grandma's bedroom."
+    },
+    {
+     "who": "poko",
+     "text": "Maybe they're under the bed!"
+    },
+    {
+     "who": "narrator",
+     "text": "Poko crawled under the bed. It was dusty down there. Very dusty."
+    },
+    {
+     "who": "poko",
+     "text": "Achoo! I found a slipper! And a button! And a very old biscuit!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "Oh, my blue button! I've missed that button.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Is the biscuit still good? Bobo would want to know."
+    },
+    {
+     "who": "grandma",
+     "text": "I don't think even Bobo would eat that biscuit, Tiki.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "But no glasses.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Grandma sat down in her big armchair. She looked a little bit sad."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh dear. I'm always losing things these days. My glasses, my keys, my socks. When I was young, I never forgot anything.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Grandma, I lose things too. I lost my red crayon yesterday. And my shoe last week.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "And I lose my seeds all the time. Mostly because I eat them."
+    },
+    {
+     "who": "grandma",
+     "text": "You're very kind, both of you. But I feel a bit silly.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "You're not silly, Grandma. Everybody loses things. Even grown-ups. Even Mama. She lost her keys and they were in her hand."
+    },
+    {
+     "who": "grandma",
+     "text": "Ha ha! That's true. Thank you, Poko.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "grandpa",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko and Tiki went out to the garden to think. Just then, Grandpa came walking up the path with his gardening basket."
+    },
+    {
+     "who": "grandpa",
+     "text": "Hello, you two! Why the serious faces?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Grandpa, Grandma lost her glasses. We've looked everywhere. The kitchen, the bedroom, under the bed.",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandpa",
+     "text": "Hmm. Did you ask her what she did this morning? Step by step? Sometimes, if you follow your footsteps backwards, you find what you lost.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Follow the footsteps backwards! That's a real detective trick!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Thank you, Grandpa!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandpa",
+     "text": "And be patient with her, Poko. Remembering things can be harder when you get older. A little patience is the kindest gift you can give."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "brave"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "brave",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "Grandma, let's follow your footsteps backwards! What was the very first thing you did this morning?",
+     "mood": "brave"
+    },
+    {
+     "who": "grandma",
+     "text": "Hmm. Let me think. First, I woke up. Then I put on my dressing gown.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Then what?"
+    },
+    {
+     "who": "grandma",
+     "text": "Then I made my toast and tea. And I read the newspaper, with my glasses on.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "And after the newspaper?"
+    },
+    {
+     "who": "grandma",
+     "text": "After the newspaper. Hmm. Oh! I went out to water the flowers in the garden.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "The garden! We haven't looked in the garden!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "So the three of them went out to the garden. There were roses, and tulips, and a big round watering can."
+    },
+    {
+     "who": "poko",
+     "text": "Let's look carefully. In the flowers, under the leaves, by the watering can."
+    },
+    {
+     "who": "narrator",
+     "text": "They looked in the roses. Ouch! Prickly! They looked in the tulips. They looked under the watering can."
+    },
+    {
+     "who": "tiki",
+     "text": "Nothing. Hmm. Grandma, what did you do after watering the flowers?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "I sat on the bench, and I listened to the birds singing.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Birds singing! Good choice!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Let's look at the bench!"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "surprised",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "They looked on the bench. They looked under the bench. They looked behind the bench."
+    },
+    {
+     "who": "poko",
+     "text": "Not here either.",
+     "mood": "sad"
+    },
+    {
+     "who": "narrator",
+     "text": "Then, Tiki heard a sound. Coming from the tall tree right next to the bench. Caw, caw."
+    },
+    {
+     "who": "tiki",
+     "text": "Poko, look! Up in the tree! There's a magpie! And it's got something shiny in its nest!",
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "text": "Something round! With gold edges!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "My glasses! The magpie took my glasses!",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Magpies love shiny things. My cousin told me. They collect them, like treasure."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "surprised"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "brave",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "poko",
+     "text": "But how do we get them back? The nest is so high up!",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "I'm much too old to climb trees. And you're too little, Poko.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "But I'm not too little! I can fly! Leave it to me!",
+     "mood": "brave"
+    },
+    {
+     "who": "poko",
+     "text": "Be careful, Tiki. Magpies are bigger than you.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "I'll be polite. Grandma says you catch more birds with honey than with grumpiness.",
+     "mood": "brave"
+    },
+    {
+     "who": "grandma",
+     "text": "That's not quite how the saying goes, Tiki. But it's close enough.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki flapped his little wings and flew up, up, up to the top of the tree."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "brave",
+     "y": 0.3
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Excuse me, Mister Magpie. Good morning. Lovely nest you have.",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "The magpie looked at Tiki. Caw."
+    },
+    {
+     "who": "tiki",
+     "text": "Those shiny round things in your nest belong to Grandma. She needs them to read stories. Without them, the words go blurry."
+    },
+    {
+     "who": "narrator",
+     "text": "The magpie looked at the glasses. Then he looked at Tiki. Caw, caw."
+    },
+    {
+     "who": "tiki",
+     "text": "Hmm. He says he likes them because they're shiny. He doesn't want to give them back.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki! Ask him if he would swap! Maybe he would like something else shiny instead!",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Good idea, Poko! Mister Magpie, would you swap?",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "x": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "teddy",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko ran back into the house to find something shiny."
+    },
+    {
+     "who": "poko",
+     "text": "Something shiny, something shiny. Grandma, do you have anything shiny that you don't need?",
+     "mood": "thinking"
+    },
+    {
+     "who": "grandma",
+     "text": "Hmm. Let me see. Oh! What about this? A shiny silver bottle top. And this little piece of tin foil. And a sparkly button from my old coat.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Perfect! Magpie treasure!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Off you go, Detective Poko.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.3
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.8,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko held up the shiny treasures. Tiki carried them up to the nest, one by one."
+    },
+    {
+     "who": "tiki",
+     "text": "Look, Mister Magpie! A silver bottle top! A sparkly button! And shiny foil! Three shiny things, for one pair of glasses. That's a very good swap."
+    },
+    {
+     "who": "narrator",
+     "text": "The magpie looked at the treasures. He tilted his head. He looked at them very carefully. And then, caw! He pushed the glasses towards Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "He said yes! It's a deal!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki carefully carried the glasses down from the tree, holding them tight in his little feet."
+    },
+    {
+     "who": "poko",
+     "text": "Tiki, you did it!",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "flowerGrow",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Here you go, Grandma! Your glasses! A little bit magpie-ish, but they're fine!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Grandma put on her glasses. She blinked. And she smiled the biggest smile."
+    },
+    {
+     "who": "grandma",
+     "text": "Oh! I can see! I can see the flowers, and the tree, and my two wonderful detectives!",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Case closed!",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "Thank you so much, both of you. You were so patient with me. You didn't get cross, even when I couldn't remember.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Grandma, you're always patient with me. When I can't tie my shoes, or when I spill my juice."
+    },
+    {
+     "who": "grandma",
+     "text": "Well, that's what family is for. We help each other.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy",
+    "cookies"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Back inside, Grandma made a plate of honey biscuits. And then she had a clever idea."
+    },
+    {
+     "who": "grandma",
+     "text": "From now on, I'll have a special place for my glasses. A little bowl, right here by my chair. Every time I take them off, they go in the bowl.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "A glasses home! So they never get lost!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And never get stolen by magpies!"
+    },
+    {
+     "who": "grandma",
+     "text": "Exactly. Now, who wants to hear the story about the brave little mouse?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Me!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Me! Me!",
+     "sfx": "tweet"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "grandma",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Poko snuggled up on one side of Grandma. Tiki sat on her shoulder. And Grandma read the story."
+    },
+    {
+     "who": "grandma",
+     "text": "Once upon a time, there was a little mouse who was very small, but very, very brave."
+    },
+    {
+     "who": "tiki",
+     "text": "Like me!"
+    },
+    {
+     "who": "grandma",
+     "text": "Just like you, Tiki. And one day, the little mouse had to climb the tallest tree in the forest.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "Just like Tiki flew up the magpie tree!",
+     "mood": "surprised"
+    },
+    {
+     "who": "grandma",
+     "text": "Exactly. Some stories are in books. And some stories happen in our very own gardens.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.75,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On the way home, Poko and Tiki met Bobo."
+    },
+    {
+     "who": "bobo",
+     "text": "Hi, Poko! Hi, Tiki! What did you do today?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We solved a mystery! Grandma lost her glasses, and a magpie took them, and Tiki did a swap!",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "A magpie? A real one? Wow! Did you get any biscuits?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Lots of honey biscuits."
+    },
+    {
+     "who": "bobo",
+     "text": "Then I'm coming with you next time. I'm a very good detective. Especially for biscuits.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We also found a very old biscuit under Grandma's bed."
+    },
+    {
+     "who": "bobo",
+     "text": "How old?",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Very old."
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. Maybe I'll pass on that one.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "grandpa",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "x": 0.9,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "stars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, Grandma and Grandpa came to Poko's house for dinner."
+    },
+    {
+     "who": "grandpa",
+     "text": "I heard you two solved the mystery of the missing glasses.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We followed Grandma's footsteps backwards. Just like you said, Grandpa.",
+     "mood": "happy"
+    },
+    {
+     "who": "grandma",
+     "text": "And they were so patient with me. That made me feel very loved.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "I love you, Grandma."
+    },
+    {
+     "who": "grandma",
+     "text": "I love you too, my little honey bear. And you, Tiki.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And I love honey biscuits. And Grandma. In that order. No, wait! Grandma first!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. Everybody forgets things sometimes. Be patient and kind with your grandparents. Helping them makes them feel so loved. And it makes you feel good too."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e23",
+ "title": "Grandma's Missing Glasses",
+ "lesson": "Helping others feels wonderful. Being patient and kind with grandparents makes them feel loved.",
+ "cold": {
+  "scene": 8,
+  "from": 0,
+  "to": 5,
+  "teaser": "Where did Grandma's glasses go? Let's find out!"
+ }
+}

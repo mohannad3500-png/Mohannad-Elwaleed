@@ -1,0 +1,186 @@
+id: s01e24
+title: Kai Can't Wait
+lesson: Waiting for your turn can be hard. Taking turns is fair, and it means everybody gets to have fun.
+cold: 4 0-5 | Will Kai learn to wait his turn? Let's find out!
+
+== park | kai 0.3 happy, poko 0.55 happy, tiki 0.75 happy y=0.6 | slide
+narrator: Kai was the fastest bear in Honey Hill. He ran fast. He ate fast. He even talked fast.
+kai (happy) {whoosh}: Good morning, Poko! Good morning, Tiki! Let's go, let's go, let's go! The park is open! The slide is waiting!
+poko (happy): Good morning, Kai! You're very fast today.
+kai: I'm always fast! Fast is the best! Fast, fast, fast!
+tiki: Kai, do you ever do anything slowly?
+kai (thinking): Hmm. Slowly? What's that? Oh! I know! Sleeping. I sleep slowly. Everything else is fast!
+narrator: But there was one thing Kai was not good at. Not good at all. And that was waiting.
+
+== park | kai 0.2 happy, lulu 0.45 happy, nina 0.65 happy, poko 0.85 happy | slide
+narrator: At the park, there was a line of friends waiting for the big slide. Lulu was first. Nina was second. Poko was third.
+kai (happy) {whoosh}: Slide! Slide! Me first!
+narrator: And Kai zoomed straight past everybody and climbed right up the ladder.
+lulu (surprised): Kai! I was first!
+kai (happy): Wheeee! Sorry, Lulu! I was too fast to stop!
+nina (thinking): Kai, there's a line. We're all waiting for our turn.
+kai: But waiting is so boring! And so slow! I don't like waiting!
+poko (thinking): Nobody likes waiting, Kai. But that's how everybody gets a turn.
+
+== park | kai 0.25 happy, bobo 0.5 happy, poko 0.75 thinking | ball
+narrator: Later, Bobo brought his big red ball to the park.
+bobo (happy): Who wants to play catch? We can take turns throwing!
+kai (happy): Me! Me! Throw it to me!
+narrator: Bobo threw the ball to Kai. Kai caught it. And then Kai kept it. He bounced it, and kicked it, and ran around with it.
+kai {whoosh}: Look at me! Bounce, bounce! Kick! Zoom!
+bobo (sad): Kai, it's my turn now. It's my ball.
+kai: Just one more minute! Bounce, bounce!
+poko (thinking): Kai, it's been lots of minutes.
+
+== park | kai 0.2 happy, lulu 0.4 sad, nina 0.6 sad, bobo 0.8 sad, poko 0.95 thinking | slide balloon
+narrator: Then the friends went to the swings. There were only two swings, and five friends.
+lulu: Okay, let's take turns. Ten pushes each, then swap.
+kai (happy) {whoosh}: Me first!
+narrator: Kai jumped on a swing before anybody else could move.
+kai (happy): Higher! Higher! One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen.
+lulu (sad): Kai, that's more than ten.
+kai: I lost count! I'll start again! One, two, three.
+nina (sad): Kai, that's not fair.
+
+== park | kai 0.2 surprised, lulu 0.4 sad, nina 0.6 sad, bobo 0.8 sad, poko 0.95 thinking | slide balloon
+narrator: The friends looked at each other. And slowly, one by one, they walked away.
+lulu (sad): Let's go and play somewhere else.
+bobo (sad): Yes. Somewhere with turns.
+narrator: Kai stopped swinging. He looked around. And everybody was gone.
+kai (surprised): Hey! Where's everybody going? Come back! We're playing!
+narrator: But nobody came back. And the park suddenly felt very, very quiet.
+kai (sad): Oh. Now I have both swings. And nobody to play with.
+
+== park | kai 0.3 sad, tiki 0.6 thinking y=0.55 | slide balloon
+narrator: Tiki flew down and landed on the swing next to Kai.
+tiki (thinking): Kai, you look sad.
+kai (sad): Everybody left. They don't want to play with me.
+tiki (thinking): Hmm. Do you know why?
+kai (sad): Because I'm too fast?
+tiki: Not because you're fast. Because you didn't wait for your turn. On the slide, with the ball, and on the swings.
+kai (sad): But waiting is so hard, Tiki. When I want something, my legs just go! Zoom! I can't stop them!
+tiki (thinking): Hmm. That's a real feeling. Maybe we need a plan.
+
+== park | grandpa 0.75 happy, kai 0.3 sad, tiki 0.55 thinking y=0.55 | flowerGrow
+narrator: On the way to Poko's house, Kai walked past Grandpa's garden. Grandpa was kneeling by his vegetable patch.
+grandpa (happy): Hello, Kai! You're walking very slowly today. That's not like you.
+kai (sad): I'm sad, Grandpa. I didn't wait my turn, and now my friends don't want to play with me.
+grandpa (thinking): Ah. Waiting. Waiting is very hard. Do you know what's very good at waiting?
+kai (thinking): A snail?
+grandpa (happy): A seed. Look here. Last month I planted these tiny carrot seeds. And every day, I water them. And every day, I wait.
+kai (surprised): Every day? For a whole month? I would go crazy!
+grandpa: If I pulled them up early, they would be tiny. No bigger than my little finger. But if I wait, look.
+narrator: Grandpa pulled up a big, bright orange carrot. It was as long as Kai's arm.
+kai (surprised): Whoa! That's a giant carrot!
+grandpa (happy): Good things come to those who wait, Kai. Carrots, cookies, and turns on the swing.
+tiki: And friends! Friends come to those who wait their turn!
+kai (thinking): Hmm. So waiting is like growing a carrot. If you wait, it's better.
+grandpa (happy): That's exactly it. Here. Take this carrot to Poko's house. And give it to Mama Bear for soup.
+
+== home | kai 0.3 sad, poko 0.55 thinking, mama 0.8 happy | toys
+narrator: Kai went to Poko's house to say sorry. Mama Bear was there.
+kai (sad): Poko, I'm sorry. I didn't wait my turn today. And now everybody is cross with me.
+poko: Thank you for saying sorry, Kai.
+mama (thinking): Kai, waiting is hard for lots of people. Even grown-ups. But there are some tricks that can help.
+kai (surprised): Tricks? Like magic tricks?
+mama (happy): A bit like magic. Do you want to learn them?
+kai (happy): Yes! Teach me! Quickly! I mean, slowly! I mean, teach me!
+
+== home | kai 0.3 thinking, poko 0.55 happy, mama 0.8 happy, tiki 0.15 happy y=0.62 | toys
+mama: Trick number one. When you're waiting, you can count. But slowly. Like a sleepy snail. One. Two. Three.
+kai (thinking): One. Two. Three. Hmm. That's very slow.
+mama: Trick number two. You can sing a song while you wait. A song goes by much faster than waiting.
+tiki {tweet}: I can help with that one! I know a hundred songs!
+mama: And trick number three. Watch your friends having their turn, and cheer for them. When you're busy cheering, the waiting goes faster.
+poko (happy): Like when I watch Nina throw the ball. She throws it so far!
+kai (thinking): Counting. Singing. Cheering. Hmm. I can try.
+mama (happy): And remember, Kai. When you wait your turn, everybody gets to play. And everybody wants to play with you.
+
+== park | kai 0.25 thinking, poko 0.45 happy, tiki 0.65 happy y=0.55 | slide
+narrator: The next day, Kai went back to the park. He wanted to try the tricks. And to say sorry to everybody.
+kai (thinking): Poko, I'm a bit nervous. What if they're still cross?
+poko: Just say sorry. And show them you can wait.
+tiki: And if your legs start to zoom, sing a song! I'll sing with you!
+kai (brave): Okay. Here I go. Slowly.
+narrator: Kai walked to the slide. Very slowly. So slowly that a snail overtook him.
+tiki: Kai, not that slowly.
+
+== park | kai 0.2 brave, lulu 0.4 thinking, nina 0.6 thinking, bobo 0.8 thinking | slide
+kai (brave): Lulu, Nina, Bobo. I'm sorry I didn't wait my turn yesterday. I pushed in on the slide. And I kept the ball. And I took too many turns on the swing. That wasn't fair.
+lulu (thinking): Thank you, Kai.
+bobo: You did keep my ball for a very long time.
+kai (sad): I know. I'm sorry, Bobo. Today, I'm going to practise waiting. Can I play with you?
+nina (happy): Of course you can. We missed you yesterday. The park isn't as fun without you.
+kai (happy): Really?
+lulu (happy): Really. Come on. Let's go on the slide. Line up!
+
+== park | lulu 0.2 happy, nina 0.4 happy, bobo 0.6 happy, kai 0.8 thinking, tiki 0.95 happy y=0.5 | slide
+narrator: Everybody lined up for the slide. Lulu was first. Nina was second. Bobo was third. And Kai was fourth.
+kai (thinking): Fourth. That's a lot of waiting. My legs want to zoom.
+tiki: Trick number one! Count like a snail!
+kai (thinking): One. Two. Three. Four. Five.
+narrator: Lulu went down the slide. Wheee!
+kai (happy): Go, Lulu! Great sliding!
+narrator: Nina went down the slide. Wheee!
+kai (happy): Go, Nina! Woo-hoo!
+narrator: Bobo went down the slide. Wheeeee! Bump. He landed on his bottom.
+kai (happy): Go, Bobo! Great landing! Very bouncy!
+
+== park | kai 0.3 happy, lulu 0.55 happy, nina 0.75 happy, bobo 0.9 happy | slide sparkles
+narrator: And then, it was Kai's turn.
+lulu (happy): Your turn, Kai!
+kai (surprised): Already? That was so quick!
+nina (happy): Because you were cheering for everybody!
+narrator: Kai climbed up the ladder, and whoosh, down the slide he went. And it felt even better than yesterday.
+kai (happy) {whoosh}: Wheeeee! That was the best slide ever!
+bobo (happy): Kai, you waited your whole turn! And you cheered for me!
+kai (happy): Cheering is fun! Waiting is still a bit hard. But cheering is fun!
+
+== park | kai 0.25 happy, bobo 0.5 happy, poko 0.75 happy | ball
+narrator: Next, they played catch with Bobo's ball.
+bobo (happy): Kai, catch!
+narrator: Kai caught the ball. He wanted to bounce it, and kick it, and run with it. His legs started to wiggle.
+kai (thinking): Must not zoom. Must not zoom. Trick number two. Sing a song!
+kai (happy): Throw the ball, throw the ball, throw it to my friend!
+narrator: And Kai threw the ball to Poko.
+poko (happy): Great throw, Kai!
+bobo (happy): You passed it! You didn't keep it!
+kai (happy): And it felt good! Because now Poko is happy, and you're happy, and I'm happy!
+
+== park | kai 0.2 happy, lulu 0.4 happy, nina 0.6 happy, bobo 0.8 happy, poko 0.95 happy | slide balloon
+narrator: Then they went to the swings. Two swings, five friends.
+lulu: Ten pushes each, then swap. Who wants to count?
+kai (happy): Me! I'll count! Slowly! One. Two. Three. Four. Five. Six. Seven. Eight. Nine. Ten! Swap!
+nina (happy): Kai, you're a great counter!
+kai: And it's fair! Everybody gets ten!
+narrator: When it was Kai's turn, he swung high, high, high. Exactly ten pushes. Then he jumped off, and gave the swing to Poko.
+kai (happy): Your turn, Poko!
+poko (happy): Thank you, Kai!
+
+== home | kai 0.3 happy, poko 0.55 happy, mama 0.8 happy, tiki 0.15 happy y=0.62 | toys
+narrator: That afternoon, Kai came back to Poko's house.
+kai (happy): Mama Bear! The tricks worked! I counted like a snail, and I sang songs, and I cheered for my friends!
+mama (happy): Oh, Kai! I'm so proud of you.
+kai (happy): And everybody played with me all day! And nobody walked away!
+poko: Kai was the best counter on the swings.
+mama (happy): You see, Kai? When you take turns, everybody wants to play with you.
+kai (thinking): Waiting is still hard. My legs still want to zoom. But it's worth it. Because playing with friends is better than playing alone.
+
+== kitchen | kai 0.3 thinking, poko 0.55 happy, mama 0.8 happy, tiki 0.15 happy y=0.62 | cookies
+narrator: Then Mama put a plate of warm cookies on the table.
+mama (happy): Fresh cookies! But they're very hot. You have to wait five minutes for them to cool down.
+kai (surprised): Five minutes? That's the longest wait of the whole day!
+tiki: Trick number three? Cheering?
+kai (thinking): Hmm. You can't cheer for a cookie.
+poko (happy): Sure you can! Go, cookies! Cool down! You can do it!
+kai (happy): Go, cookies! Cool, cool, cool!
+narrator: And everybody cheered for the cookies until they were cool enough to eat. And they tasted even better, because they had waited.
+
+== sunset | kai 0.2 happy, lulu 0.4 happy, nina 0.6 happy, bobo 0.8 happy, poko 0.95 happy | stars
+narrator: That evening, the friends sat together on the hill.
+lulu (happy): Kai, you did so well today.
+kai (happy): Thank you. I learned something. Fast is good for running. But for turns, slow and fair is better.
+bobo: And you can be fast at cheering! You're the fastest cheerer in Honey Hill!
+kai (happy): That's true! Go, friends! Go, sunset! Go, stars!
+narrator: So remember, friends. Waiting for your turn can be hard. But you can count slowly, sing a song, or cheer for your friends. When everybody takes turns, everybody gets to have fun.
+poko (happy): Bye, friends! See you next time!

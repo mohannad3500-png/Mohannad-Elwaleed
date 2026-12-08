@@ -1,0 +1,162 @@
+id: s01e25
+title: The Great Honey Hill Clean-Up
+lesson: We all share the world around us. When we put rubbish in the bin and look after nature, everybody can enjoy it.
+cold: 2 0-5 | Can the friends help the little duck? Let's find out!
+
+== park | poko 0.25 happy, tiki 0.45 happy y=0.6, bobo 0.7 happy | picnic
+narrator: It was a beautiful sunny day. Poko, Tiki and Bobo were having a picnic in the park.
+bobo (happy): Sandwiches! Apples! Juice boxes! And crisps! This is the best picnic ever!
+poko (happy): And look at the flowers! And the butterflies! The park is so pretty today.
+tiki {tweet}: And the birds are singing! That's my cousins. Hello, cousins!
+narrator: The friends ate, and laughed, and played. And when they were finished, Bobo stood up and stretched.
+bobo (happy): That was delicious. Come on, let's go and play on the slide!
+narrator: But Bobo left his juice box and his crisp packet on the grass. And he walked away.
+tiki (thinking): Bobo, wait. You forgot your rubbish.
+bobo: Oh, it's only a little bit. Somebody else will pick it up.
+
+== park | poko 0.3 thinking, tiki 0.55 thinking y=0.6 | picnic
+narrator: Poko looked around the park. And for the first time, he noticed something.
+poko (thinking): Tiki, look. There's a lot of rubbish in the park. There's a bottle by the tree. And paper by the bench. And plastic bags in the bushes.
+tiki (thinking): You're right. I never noticed before. There's rubbish everywhere.
+poko (thinking): Maybe everybody thinks the same as Bobo. Somebody else will pick it up.
+tiki (sad): But if everybody thinks somebody else will do it, then nobody does it.
+poko (thinking): Hmm. That's true.
+
+== park | poko 0.25 surprised, tiki 0.45 surprised y=0.5, bobo 0.7 surprised | flowerGrow
+narrator: Just then, the friends heard a little sound coming from the pond. Quack, quack. Quack.
+bobo (surprised): What was that?
+poko (surprised): It's coming from the pond! Let's go and see!
+narrator: The friends ran to the edge of the pond. And there, in the water, was a little baby duck. And it was stuck.
+tiki (surprised): Oh no! The little duck is stuck in a plastic ring! It's around her neck! She can't swim properly!
+poko (surprised): The plastic ring from a drinks pack! Somebody threw it away, and it ended up in the pond!
+
+== park | poko 0.3 brave, tiki 0.5 brave y=0.5, bobo 0.7 surprised | flowerGrow
+poko (brave): We have to help her!
+bobo (surprised): But the pond is deep! We can't go in!
+tiki (brave): I can! I'll fly down and help!
+narrator: Tiki flew down, very gently, and landed on a lily pad next to the little duck.
+tiki: Hello, little duck. Don't be scared. I'm going to help you. Hold still.
+narrator: The little duck was frightened. But Tiki spoke softly, and slowly, and kindly.
+tiki: There, there. Nearly done.
+
+== park | poko 0.3 thinking, tiki 0.5 brave y=0.5, bobo 0.7 thinking | flowerGrow
+narrator: Tiki pulled at the plastic ring with his beak. But it was too strong. It wouldn't break.
+tiki (sad): Poko! It's too strong for my little beak! I can't get it off!
+poko (thinking): Hmm. Tiki, can you bring the duck to the edge? Then I can help!
+tiki: Come on, little duck. Follow me. This way. Paddle, paddle.
+narrator: Slowly, slowly, the little duck paddled behind Tiki, all the way to the edge of the pond.
+bobo (thinking): Poko, my paws are big. But they're very gentle. I can hold her still.
+poko (brave): Okay, Bobo. Gently. Very gently.
+
+== park | poko 0.3 brave, tiki 0.5 happy y=0.5, bobo 0.7 brave | flowerGrow
+narrator: Bobo held the little duck very gently in his big paws. And Poko carefully, carefully lifted the plastic ring up and over her head.
+poko (brave): Nearly. Nearly. Got it!
+narrator: The plastic ring came off. The little duck shook her feathers. And she quacked a very happy quack.
+tiki (happy) {tada}: She's free! We did it!
+bobo (happy): You're okay, little duck! You're okay!
+narrator: Bobo set the little duck back in the water. She paddled in a happy circle. Then she swam away to find her mama.
+poko (happy): Bye, little duck! Stay safe!
+
+== park | poko 0.3 sad, tiki 0.5 sad y=0.55, bobo 0.7 sad | flowerGrow
+narrator: The friends watched the little duck swim away. But Bobo was very quiet.
+bobo (sad): Poko. That plastic ring was rubbish. Somebody left it, and thought somebody else would pick it up.
+poko (sad): And it ended up in the pond. And it hurt the little duck.
+bobo (sad): Just like I left my juice box and my crisp packet on the grass.
+tiki: Rubbish can blow away in the wind. Into the pond. Into the trees. Where the animals live.
+bobo (sad): I didn't think about that. I didn't think about the animals at all.
+
+== park | poko 0.25 brave, tiki 0.45 brave y=0.6, bobo 0.7 brave | picnic
+narrator: Bobo walked back to the picnic spot. He picked up his juice box. He picked up his crisp packet. And he put them in the bin.
+bobo (brave): There. From now on, I'm always putting my rubbish in the bin. Every single time.
+poko (happy): Good job, Bobo!
+bobo (thinking): But Poko, what about all the other rubbish in the park? The bottle, and the paper, and the bags?
+poko (thinking): Hmm. That's a lot of rubbish. We can't pick it all up by ourselves.
+tiki (happy): Then let's ask for help! Let's ask everybody in Honey Hill!
+poko (happy): Let's have a Great Honey Hill Clean-Up!
+
+== home | poko 0.3 happy, tiki 0.5 happy y=0.62, mama 0.8 happy | paperStars
+narrator: Poko ran home to tell Mama all about it.
+poko (happy): Mama! We saved a baby duck! She was stuck in a plastic ring! And now we want to clean up the whole park! So no more animals get hurt!
+mama (happy): Oh, Poko! What a wonderful idea. How can I help?
+poko (thinking): We need to tell everybody. So they can come and help.
+mama: How about making posters? You can put them up around Honey Hill.
+tiki (happy): Posters! With big letters! And pictures of ducks!
+narrator: So Poko and Tiki made posters. They said, Great Honey Hill Clean-Up. Saturday morning. Bring gloves and a bag. Let's look after our park.
+
+== street | poko 0.25 happy, tiki 0.45 happy y=0.62, lulu 0.65 happy, kai 0.85 happy | houseNumber
+narrator: They put the posters up all around Honey Hill. On the trees, on the fences, and in the shop windows.
+lulu (happy): A clean-up? I'll come! I love the park!
+kai: I'll come too! I can pick up rubbish super fast! Zoom!
+poko: Thank you! The more helpers, the better!
+lulu (thinking): I'll make some bags out of old cloth. So we don't need any plastic bags.
+poko (happy): That's a great idea, Lulu!
+tiki: And I'll tell all the birds! Birds can spot rubbish from very far away!
+
+== park | poko 0.15 happy, tiki 0.3 happy y=0.55, lulu 0.45 happy, kai 0.6 happy, bobo 0.75 happy, teacher 0.9 happy | flowerGrow
+narrator: On Saturday morning, Poko went to the park. And he couldn't believe his eyes. Everybody was there!
+teacher (happy): Good morning, Poko! We saw your posters. We all want to help!
+poko (surprised): Wow! So many helpers!
+narrator: There was Lulu, and Kai, and Bobo, and Nina. The teacher, and Mama, and Grandma and Grandpa. Even Doctor Doc came, with a big pair of gloves.
+bobo (happy): Good morning, everybody! I'm the Rubbish Captain today!
+kai: Since when?
+bobo: Since right now. I've decided.
+
+== park | poko 0.2 happy, lulu 0.4 happy, kai 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.5 | flowerGrow
+narrator: Everybody put on gloves and took a bag. And they got to work.
+kai {whoosh}: Bottle! Got it! Paper! Got it! Zoom zoom zoom!
+lulu (happy): I found a crisp packet under the bench!
+bobo (brave): And I'll get the bags out of the bushes. My arms are long. Reach, reach! Got it!
+tiki (happy): Poko! There's rubbish over by the tree! I can see it from up here!
+poko (happy): Thank you, Tiki! I'm on my way!
+narrator: Everybody worked together. Picking up, and bagging up, and helping each other.
+
+== park | poko 0.25 thinking, lulu 0.5 thinking, grandpa 0.8 happy | flowerGrow
+narrator: Grandpa had another clever idea.
+grandpa: Not all rubbish is the same. Look. We can sort it into three groups.
+grandpa: Plastic bottles go here. Paper goes here. And cans go here. Then they can all be recycled, and made into something new.
+lulu (surprised): Made into something new? Like what?
+grandpa (happy): Old paper can be made into new paper. Old plastic bottles can be made into new things, like benches, or even toys.
+poko (surprised): Wow! So rubbish can get a second life!
+lulu (happy): That's like magic! Rubbish magic!
+
+== park | poko 0.2 happy, lulu 0.4 happy, kai 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.5 | flowerGrow sparkles
+narrator: By lunchtime, the park was sparkling clean. There was no rubbish under the benches. No bags in the bushes. And no plastic in the pond.
+poko (surprised): Look at the park! It's beautiful!
+lulu (happy): The flowers look even brighter!
+kai: And the grass looks even greener!
+bobo (happy): We filled twenty bags! I counted! Well, Kai counted. But I helped.
+tiki (happy): And look! Look at the pond!
+
+== park | poko 0.25 surprised, tiki 0.45 happy y=0.5, bobo 0.7 surprised | flowerGrow sparkles
+narrator: On the pond, there was a mama duck. And behind her, in a little line, were five baby ducks. And the smallest one was the little duck they had saved.
+poko (surprised): It's our little duck! With her family!
+narrator: The little duck swam right up to the edge of the pond. And she quacked at them. Quack, quack!
+tiki (happy): She says thank you! And she says the pond is so clean now! And her whole family is happy!
+bobo (happy): You're welcome, little duck! We'll keep your pond clean forever!
+narrator: The mama duck nodded her head. And the whole duck family paddled off in a happy line.
+
+== park | poko 0.15 happy, lulu 0.35 happy, bobo 0.55 happy, mama 0.75 happy, teacher 0.92 happy | picnic
+narrator: To say thank you, everybody had a big picnic together on the clean grass.
+teacher (happy): Thank you, Poko, Tiki and Bobo, for starting the Great Honey Hill Clean-Up!
+mama (happy): I'm so proud of you all.
+bobo (happy): And look, everybody! When I finish my juice box, it goes straight in the recycling bin!
+narrator: Bobo finished his juice. And he put the box in the recycling bin.
+lulu (happy): Well done, Rubbish Captain!
+bobo (happy): Thank you. Thank you. I'm a changed bear.
+
+== park | poko 0.25 happy, tiki 0.45 happy y=0.6, bobo 0.7 happy | flowerGrow
+narrator: After the picnic, Poko had one more idea.
+poko (thinking): Every week, let's look after the park. Even just a little bit. If we each pick up one piece of rubbish, the park will always stay clean.
+bobo (happy): One piece each! That's easy!
+tiki: And I'll keep watch from the sky! Rubbish patrol, reporting for duty!
+poko (happy): And we can tell all our friends. Rubbish goes in the bin. Not on the grass. Not in the pond. In the bin.
+bobo (happy): In the bin! Every single time!
+
+== sunset | poko 0.2 happy, lulu 0.4 happy, kai 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.55 | stars
+narrator: That evening, the friends sat together on the hill. Below them, the park was clean and beautiful, and the pond shone in the moonlight.
+bobo: You know, before today, I never thought about where my rubbish goes.
+poko: Me neither. But now I know. It goes where the animals live. So we have to put it in the bin.
+lulu (happy): The park belongs to all of us. Us, and the ducks, and the birds, and the butterflies.
+kai: So we all have to look after it!
+narrator: So remember, friends. Always put your rubbish in the bin. Recycle when you can. And look after the world around you. It belongs to all of us, and to the animals too.
+tiki {tweet}: Bye, friends! See you next time!
