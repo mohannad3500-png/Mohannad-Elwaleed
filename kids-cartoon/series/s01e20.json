@@ -1,0 +1,1152 @@
+{
+ "scenes": [
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.4,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "lulu",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "One morning in the park, Lulu had some very exciting news."
+    },
+    {
+     "who": "lulu",
+     "text": "Everybody, come here! Quick! But be quiet. This is a secret.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "A secret? I love secrets! What is it?",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "lulu",
+     "text": "On Saturday, it's Nina's birthday. And this is her very first birthday in Honey Hill."
+    },
+    {
+     "who": "poko",
+     "text": "Her first birthday since she moved here!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "So I had an idea. Let's have a surprise party for her! With balloons, and cake, and presents. And she won't know anything about it until she walks in.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "A surprise party! I've never been to a surprise party! Do you jump out and shout surprise?",
+     "mood": "surprised",
+     "sfx": "tweet"
+    },
+    {
+     "who": "lulu",
+     "text": "Exactly. But it only works if nobody tells Nina. Not one word. Can everybody keep the secret?"
+    },
+    {
+     "who": "kai",
+     "text": "I can! My lips are zipped!"
+    },
+    {
+     "who": "poko",
+     "text": "Mine too!",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Mine are beaked! Beak zipped! That's the same thing.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "x": 0.45,
+     "mood": "thinking",
+     "y": 0.62
+    },
+    {
+     "who": "mama",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "At home, Poko told Mama all about the plan."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, can we have the surprise party here? At our house?"
+    },
+    {
+     "who": "mama",
+     "text": "What a lovely idea. Of course you can.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "But Mama, is it okay to keep a secret? You always say we should tell the truth.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "That's a very good question, Poko. A surprise is a special kind of secret. It's a happy secret, that we only keep for a little while, to make someone smile. And soon, everybody will know."
+    },
+    {
+     "who": "mama",
+     "text": "But some secrets aren't happy. If anybody ever asks you to keep a secret that makes you feel worried, or scared, or funny inside, you should always tell a grown-up you trust. Always."
+    },
+    {
+     "who": "poko",
+     "text": "So a surprise party is a happy secret. Because Nina will be happy.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "Exactly right.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "A happy secret. Okay. I can keep a happy secret. I think. Probably. Maybe.",
+     "mood": "thinking"
+    }
+   ]
+  },
+  {
+   "bg": "kitchen",
+   "cast": [
+    {
+     "who": "mama",
+     "x": 0.75,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.62
+    },
+    {
+     "who": "bobo",
+     "x": 0.9,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "cake",
+    "breakfast"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Everybody had a job for the party. Bobo was in charge of helping Mama with the cake. Of course."
+    },
+    {
+     "who": "bobo",
+     "text": "A birthday cake! I have been training my whole life for this.",
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "text": "What kind of cake does Nina like, Bobo?"
+    },
+    {
+     "who": "bobo",
+     "text": "Hmm. She told me once. She likes strawberries. And she likes chocolate. And she likes pink.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Then let's make a pink strawberry chocolate cake.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "That's the most beautiful sentence I've ever heard.",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "So they mixed, and they stirred, and they baked. And Bobo only licked the spoon four times. Well, five."
+    }
+   ]
+  },
+  {
+   "bg": "classroom",
+   "cast": [
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.8,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "paperStars"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Lulu and Kai were in charge of decorations. They made a big banner that said Happy Birthday Nina, with paper stars all around it."
+    },
+    {
+     "who": "lulu",
+     "text": "I'll paint the letters. Red, yellow, pink, and blue.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And I'll cut out the stars. Snip, snip, snip! Fastest star cutter in Honey Hill!"
+    },
+    {
+     "who": "poko",
+     "text": "That's beautiful! Nina's going to love it."
+    },
+    {
+     "who": "lulu",
+     "text": "Now we just need someone to keep Nina busy on Saturday afternoon. So she doesn't see us getting ready.",
+     "mood": "thinking"
+    },
+    {
+     "who": "kai",
+     "text": "Who's going to do that?"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. It needs to be someone who's really good at talking. Who can talk for hours and hours and hours.",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody slowly turned and looked at Tiki."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Me? You want me to keep Nina busy?",
+     "mood": "surprised"
+    },
+    {
+     "who": "lulu",
+     "text": "You're the best talker in Honey Hill, Tiki."
+    },
+    {
+     "who": "tiki",
+     "text": "That's true. I once talked to a tree for a whole afternoon. It didn't say anything back, but I think it enjoyed it.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "On Saturday, take Nina for a walk around the park. Then bring her to my house at three o'clock. And whatever you do, don't tell her about the party."
+    },
+    {
+     "who": "tiki",
+     "text": "Leave it to me! I'll be the best secret keeper in the world! My beak is zipped!",
+     "mood": "brave"
+    },
+    {
+     "who": "narrator",
+     "text": "But keeping a secret, as Tiki was about to find out, is not always easy."
+    }
+   ]
+  },
+  {
+   "bg": "street",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "nina",
+     "x": 0.8,
+     "mood": "happy",
+     "toX": 0.95,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    "houseNumber"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The very next day, Tiki was flying down the street when he saw Nina."
+    },
+    {
+     "who": "nina",
+     "text": "Hi, Tiki! Where are you going in such a hurry?",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Me? Nowhere! I'm not going to Poko's house! Definitely not to help with a party! I mean, not a party! There's no party! I said nothing!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "A party?",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Did I say party? I meant, a potty. Poko has a new potty. It's very exciting.",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "Poko is too big for a potty, Tiki.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "It's a very big potty. Bye!"
+    },
+    {
+     "who": "narrator",
+     "text": "And Tiki flew away as fast as he could, before he could say anything else."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "sad",
+     "y": 0.62
+    },
+    {
+     "who": "poko",
+     "x": 0.25,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "toys"
+   ],
+   "lines": [
+    {
+     "who": "tiki",
+     "text": "Poko, I almost told Nina the secret. The words just wanted to jump out of my beak!",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Oh no! Did she guess?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "I told her you had a new potty.",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Tiki!"
+    },
+    {
+     "who": "tiki",
+     "text": "Keeping a secret is so hard! It's like holding a sneeze. Achoo!",
+     "mood": "sad"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. Maybe when you want to talk about the party, you can talk about something else instead. Something you really love.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Something I love. Like singing. Or seeds. Or worms. Worms are very interesting.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Perfect. When you feel the secret coming, start talking about worms.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "thinking",
+     "y": 0.6
+    },
+    {
+     "who": "nina",
+     "x": 0.75,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "On Saturday afternoon, Tiki met Nina in the park, just like the plan."
+    },
+    {
+     "who": "nina",
+     "text": "Hi, Tiki! Do you want to play?",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Yes! Let's go for a walk! A long walk! A very, very long walk!"
+    },
+    {
+     "who": "nina",
+     "text": "Tiki, today is my birthday. But nobody has said happy birthday to me. Not even Lulu. Do you think everybody forgot?",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Tiki felt the secret bubbling up inside him. Up, up, up, right to the top of his beak."
+    },
+    {
+     "who": "tiki",
+     "text": "Worms!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nina",
+     "text": "Worms?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Did you know worms don't have any eyes? And they can grow back their tails? And they wiggle like this? Wiggle, wiggle."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "tiki",
+     "x": 0.5,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "nina",
+     "x": 0.75,
+     "mood": "thinking"
+    }
+   ],
+   "props": [
+    "flowerGrow"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki talked about worms. Then he talked about clouds. Then he talked about his favourite seeds, one by one. Sunflower seeds. Pumpkin seeds. Poppy seeds."
+    },
+    {
+     "who": "nina",
+     "text": "Tiki, you're being a bit funny today.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Am I? I'm always funny. I'm a very funny bird."
+    },
+    {
+     "who": "narrator",
+     "text": "Nina sat down on the bench. She looked a little bit sad."
+    },
+    {
+     "who": "nina",
+     "text": "At my old town, all my friends came to my birthday. But here, I don't think anybody remembered.",
+     "mood": "sad"
+    },
+    {
+     "who": "tiki",
+     "text": "Oh, Nina. Hmm. I can't tell you why. But I promise you, today is going to be a good day. A really good day.",
+     "mood": "thinking"
+    },
+    {
+     "who": "nina",
+     "text": "How do you know?",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "Bird feeling. Birds just know these things. Come on. Let's go to Poko's house. It's almost three o'clock.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.15,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon",
+    "paperStars",
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Meanwhile, at Poko's house, everybody was getting ready. Balloons on the ceiling. The banner on the wall. And a big pink cake on the table."
+    },
+    {
+     "who": "lulu",
+     "text": "She's coming! I can see Tiki and Nina coming up the path!"
+    },
+    {
+     "who": "mama",
+     "text": "Quick, everybody! Hide!"
+    },
+    {
+     "who": "narrator",
+     "text": "Lulu hid behind the sofa. Kai hid under the table. Poko hid behind the curtain."
+    },
+    {
+     "who": "bobo",
+     "text": "Where do I hide? I'm too big for everywhere!",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Behind the door, Bobo!"
+    },
+    {
+     "who": "narrator",
+     "text": "Bobo squeezed behind the door. But his round tummy was still sticking out."
+    },
+    {
+     "who": "bobo",
+     "text": "Shh. I'm invisible."
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "surprised",
+     "toX": 0.05,
+     "action": "walk"
+    },
+    {
+     "who": "tiki",
+     "x": 0.35,
+     "mood": "happy",
+     "y": 0.6
+    },
+    {
+     "who": "poko",
+     "x": 0.55,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    "balloon",
+    "paperStars",
+    "cake",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Tiki opened the door. Nina walked in. The room was very quiet. And very dark."
+    },
+    {
+     "who": "nina",
+     "text": "Poko? Is anybody home?",
+     "mood": "thinking"
+    },
+    {
+     "who": "narrator",
+     "text": "Then, all at once, the lights came on."
+    },
+    {
+     "who": "poko",
+     "text": "Surprise!",
+     "mood": "happy",
+     "action": "jump"
+    },
+    {
+     "who": "lulu",
+     "text": "Surprise! Happy birthday, Nina!",
+     "mood": "happy",
+     "sfx": "tada"
+    },
+    {
+     "who": "kai",
+     "text": "Surprise! Happy birthday!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "A party? For me?",
+     "mood": "surprised"
+    },
+    {
+     "who": "tiki",
+     "text": "Surprise! Surprise! I kept the secret! I kept it the whole time! Phew! Now I can talk about it! Party, party, party!",
+     "mood": "happy",
+     "sfx": "tweet",
+     "action": "fly"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "balloon",
+    "paperStars",
+    "cake"
+   ],
+   "lines": [
+    {
+     "who": "nina",
+     "text": "I thought everybody forgot my birthday! But you were planning a party the whole time!",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "It was hard not to tell you. We wanted it to be a big surprise.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Tiki, is that why you were talking about worms?",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "Yes! Every time I wanted to tell you, I talked about worms instead. I know a lot about worms now."
+    },
+    {
+     "who": "nina",
+     "text": "And the big potty?",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "There is no big potty."
+    },
+    {
+     "who": "bobo",
+     "text": "And I made the cake! Pink strawberry chocolate! With extra strawberries!",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "My favourite! How did you know?",
+     "mood": "happy",
+     "sfx": "sparkle"
+    },
+    {
+     "who": "bobo",
+     "text": "You told me once. I remember everything about cake.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.35,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.5,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.65,
+     "mood": "happy"
+    },
+    {
+     "who": "mama",
+     "x": 0.95,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.8,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "cake",
+    "sparkles"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Mama lit the candles on the cake. One, two, three, four, five, six."
+    },
+    {
+     "who": "mama",
+     "text": "Make a wish, Nina!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "Everybody sang. Happy birthday to you, happy birthday to you, happy birthday, dear Nina, happy birthday to you!"
+    },
+    {
+     "who": "narrator",
+     "text": "Nina closed her eyes. She made a wish. And she blew out all the candles. Whoosh!"
+    },
+    {
+     "who": "nina",
+     "text": "I did it! All of them!",
+     "mood": "happy",
+     "sfx": "whoosh"
+    },
+    {
+     "who": "kai",
+     "text": "What did you wish for?"
+    },
+    {
+     "who": "nina",
+     "text": "I can't tell you. A birthday wish is a secret too."
+    },
+    {
+     "who": "tiki",
+     "text": "Oh no. Another secret! I can't take any more secrets!",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "toys",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "Then it was time for presents. Lulu gave Nina a painting of all the friends together."
+    },
+    {
+     "who": "lulu",
+     "text": "That's you, and that's me, and that's everybody. Your new Honey Hill friends.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "It's beautiful, Lulu. I'll put it on my wall.",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "And this is from me! A ball! So we can play catch. You're the best thrower in Honey Hill."
+    },
+    {
+     "who": "bobo",
+     "text": "And mine is a cookie. Well, it was two cookies. But I got hungry on the way."
+    },
+    {
+     "who": "nina",
+     "text": "Thank you, Bobo. One cookie is perfect.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And my present is a song! I wrote it myself!",
+     "mood": "happy"
+    },
+    {
+     "who": "narrator",
+     "text": "And Tiki sang a birthday song, all about Nina and her new friends. It even had a verse about worms."
+    }
+   ]
+  },
+  {
+   "bg": "park",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.25,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.45,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.65,
+     "mood": "happy",
+     "y": 0.6
+    }
+   ],
+   "props": [
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "The next day, Nina found Poko and Tiki in the park."
+    },
+    {
+     "who": "nina",
+     "text": "Thank you for my party. It was the best birthday ever. Even better than at my old town.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "We're so glad you liked it.",
+     "mood": "happy"
+    },
+    {
+     "who": "nina",
+     "text": "Poko, can I ask something? When Tiki kept the secret, I felt a bit sad. Because I thought everybody forgot.",
+     "mood": "thinking"
+    },
+    {
+     "who": "poko",
+     "text": "Hmm. That's true. Sometimes a surprise can feel a little bit sad, before it becomes happy.",
+     "mood": "thinking"
+    },
+    {
+     "who": "tiki",
+     "text": "But I told you it would be a good day. Remember? Bird feeling."
+    },
+    {
+     "who": "nina",
+     "text": "You did. And it was.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "home",
+   "cast": [
+    {
+     "who": "poko",
+     "x": 0.3,
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "x": 0.7,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.15,
+     "mood": "happy",
+     "y": 0.62
+    }
+   ],
+   "props": [
+    "teddy"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That evening, Poko talked to Mama about secrets."
+    },
+    {
+     "who": "poko",
+     "text": "Mama, the party was a happy secret. Because it made Nina smile. And then everybody knew."
+    },
+    {
+     "who": "mama",
+     "text": "That's right.",
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "text": "And if somebody asks me to keep a secret that makes my tummy feel funny or scared, I tell you. Even if they say not to.",
+     "mood": "thinking"
+    },
+    {
+     "who": "mama",
+     "text": "Always. You can tell me anything, Poko. Or Grandpa, or Grandma, or your teacher. You'll never be in trouble for telling."
+    },
+    {
+     "who": "poko",
+     "text": "Okay, Mama.",
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "text": "And if somebody asks me to keep a secret, I'll talk about worms until I find a grown-up."
+    },
+    {
+     "who": "mama",
+     "text": "That's a very good plan, Tiki.",
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "bg": "sunset",
+   "cast": [
+    {
+     "who": "nina",
+     "x": 0.2,
+     "mood": "happy"
+    },
+    {
+     "who": "poko",
+     "x": 0.4,
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "x": 0.6,
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "x": 0.8,
+     "mood": "happy"
+    },
+    {
+     "who": "tiki",
+     "x": 0.95,
+     "mood": "happy",
+     "y": 0.55
+    }
+   ],
+   "props": [
+    "stars",
+    "balloon"
+   ],
+   "lines": [
+    {
+     "who": "narrator",
+     "text": "That night, the friends sat on the hill, with one last birthday balloon."
+    },
+    {
+     "who": "nina",
+     "text": "When I first moved to Honey Hill, I didn't have any friends. And now I have the best friends in the world.",
+     "mood": "happy"
+    },
+    {
+     "who": "lulu",
+     "text": "We're so happy you came here, Nina.",
+     "mood": "happy"
+    },
+    {
+     "who": "bobo",
+     "text": "Me too. Mostly because of the cake. But also because of you."
+    },
+    {
+     "who": "narrator",
+     "text": "Nina let go of the balloon. And it floated up, up, up into the stars."
+    },
+    {
+     "who": "narrator",
+     "text": "So remember, friends. A happy surprise is a secret we keep for a little while, to make someone smile. But if a secret ever makes you feel worried or scared, tell a grown-up you trust. Always."
+    },
+    {
+     "who": "tiki",
+     "text": "Bye, friends! See you next time!",
+     "sfx": "tweet"
+    }
+   ]
+  }
+ ],
+ "id": "s01e20",
+ "title": "Nina's Surprise Party",
+ "lesson": "A happy surprise is a secret we keep for a short time to make someone smile. Secrets that make us feel worried should always be told to a grown-up.",
+ "cold": {
+  "scene": 7,
+  "from": 0,
+  "to": 5,
+  "teaser": "Will Tiki keep the secret? Let's find out!"
+ }
+}

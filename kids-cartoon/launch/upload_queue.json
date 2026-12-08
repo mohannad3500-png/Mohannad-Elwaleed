@@ -5217,6 +5217,42 @@
       "publishAt": "2027-01-18",
       "publishTime": "17:00",
       "build": "bash scripts/make_series.sh s01e19"
+    },
+    {
+      "label": "s01e20",
+      "postId": null,
+      "createDraft": true,
+      "done": false,
+      "series": true,
+      "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/s01e20.mp4",
+      "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_s01e20.png",
+      "publishAt": "2027-01-20",
+      "publishTime": "17:00",
+      "build": "bash scripts/make_series.sh s01e20"
+    },
+    {
+      "label": "s01e21",
+      "postId": null,
+      "createDraft": true,
+      "done": false,
+      "series": true,
+      "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/s01e21.mp4",
+      "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_s01e21.png",
+      "publishAt": "2027-01-22",
+      "publishTime": "17:00",
+      "build": "bash scripts/make_series.sh s01e21"
+    },
+    {
+      "label": "s01e22",
+      "postId": null,
+      "createDraft": true,
+      "done": false,
+      "series": true,
+      "videoUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/videos/s01e22.mp4",
+      "thumbUrl": "https://raw.githubusercontent.com/mohannad3500-png/Mohannad-Elwaleed/claude/relaxed-einstein-h9jl11/kids-cartoon/launch/thumb_s01e22.png",
+      "publishAt": "2027-01-25",
+      "publishTime": "17:00",
+      "build": "bash scripts/make_series.sh s01e22"
     }
   ]
 }

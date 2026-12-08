@@ -1,0 +1,183 @@
+id: s01e22
+title: Poko Stays Up Too Late
+lesson: Sleep helps our bodies and brains grow strong. A good bedtime routine makes every day better.
+cold: 7 0-5 | Why is Poko so grumpy today? Let's find out!
+
+== home | poko 0.25 happy, tiki 0.45 happy y=0.62, mama 0.8 happy | toys stars
+narrator: It was a Friday night in Honey Hill. And Poko had just built the best block city ever.
+poko (happy): Look, Mama! There's a school, and a park, and a bakery for Bobo, and a tall tower for Tiki!
+mama (happy): That's wonderful, Poko. But it's half past seven. That means it's time for bed.
+poko (sad): But Mama! I'm not tired! Not even a little bit! I want to finish my city!
+mama: Your city will still be here in the morning.
+poko (thinking): Mama, can I stay up late tonight? Just this once? Please? Grown-ups stay up late. Why can't I?
+mama (thinking): Hmm. Because little bodies need lots of sleep to grow.
+poko (sad): But I'm not little. I'm medium!
+
+== home | poko 0.25 thinking, tiki 0.45 thinking y=0.62, mama 0.8 happy | toys stars
+mama (thinking): Okay, Poko. How about this. Tonight, you can stay up a little bit later. But tomorrow, we'll see how you feel.
+poko (surprised) {boing} [jump]: Really? Hooray! I'm staying up late!
+tiki (surprised): How late? Until eight o'clock?
+poko (happy): Later than eight! Until nine! Maybe even ten!
+tiki (surprised): Ten! I've never been awake at ten o'clock. I don't even know what ten o'clock looks like!
+mama: Remember, Poko. Tomorrow is Grandpa's fishing day. You've been looking forward to it all week. You'll need lots of energy.
+poko (happy): I'll be fine, Mama. I've got loads of energy. Look! Jump, jump, jump!
+
+== home | poko 0.25 happy, tiki 0.45 happy y=0.62 | toys nightlight
+narrator: So Poko stayed up. At eight o'clock, he added a bridge to his block city.
+poko (happy): A bridge! Over the river!
+narrator: At half past eight, he built a zoo, with block lions and block giraffes.
+tiki (thinking): Poko, my eyes are getting a little bit heavy.
+poko: Not me! I'm wide awake!
+narrator: At nine o'clock, Poko read three picture books. Then he did a puzzle. Then he counted all of his toy cars. There were forty-two.
+tiki: Yawn. Poko, is it ten o'clock yet? My feathers are falling asleep.
+poko (happy): Almost! Let's keep going!
+
+== bedroom | poko 0.35 happy, tiki 0.6 thinking y=0.55, mama 0.85 happy | nightlight stars
+narrator: At ten o'clock, Mama came in and tucked Poko into bed.
+mama: Ten o'clock. That's very late for a little bear. Goodnight, sweetheart.
+poko (happy): Goodnight, Mama! I stayed up until ten! That's the latest ever!
+narrator: But even in bed, Poko didn't feel sleepy. His brain was buzzing like a bee. Bzzz, bzzz.
+poko (thinking): Tiki, are you awake? I can't sleep. My brain keeps thinking about my block city.
+tiki: Zzzz. Tweet. Zzzz.
+narrator: Poko looked at the ceiling. He counted the stars on his nightlight. He turned left. He turned right. And it was very, very late before he finally fell asleep.
+
+== bedroom | poko 0.35 sad, tiki 0.6 happy y=0.55, mama 0.85 happy | sparkles
+narrator: The next morning, the sun came up bright and early. Mama opened the curtains.
+mama (happy): Good morning, Poko! Time to get up! Grandpa is coming to take you fishing!
+poko (sad): Noooo. Too early. Too bright. Close the curtains.
+tiki (happy) {tweet}: Good morning, Poko! Good morning, sunshine! Good morning, world!
+poko (sad): Tiki, why are you so loud?
+tiki (surprised): I'm always this loud. I'm a bird.
+narrator: Poko pulled the blanket over his head. His eyes felt heavy. His body felt floppy. And his head felt foggy, like a cloudy day.
+
+== kitchen | poko 0.3 sad, mama 0.7 happy, tiki 0.15 happy y=0.62 | breakfast
+narrator: At breakfast, Poko was very grumpy.
+mama: Honey porridge, Poko. Your favourite.
+poko (sad): I don't want honey porridge. It's too hot. And too lumpy. And too porridgey.
+mama: But you love honey porridge.
+poko (sad): Not today.
+narrator: Poko put his head down on the table. Tiki flew down beside him.
+tiki (thinking): Poko, you look like a grumpy cloud.
+poko (sad): I am a grumpy cloud. Leave me alone.
+
+== park | grandpa 0.8 happy, poko 0.3 sad, tiki 0.55 happy y=0.6 | flowerGrow
+narrator: Then Grandpa arrived, with two fishing rods and a big smile.
+grandpa (happy): Good morning, my little fisherman! Are you ready for our big fishing day?
+poko (sad): I'm tired, Grandpa.
+grandpa (thinking): Tired? On fishing day? Oh dear. Well, the fresh air will wake you up. Come on!
+narrator: They walked down to the pond. But Poko walked very slowly. He dragged his feet. Scuff, scuff, scuff.
+poko (sad): Are we there yet? My legs are so heavy.
+grandpa: We're nearly there. It's just around the corner.
+
+== park | grandpa 0.8 happy, poko 0.3 sad, tiki 0.55 thinking y=0.6, bobo 0.15 happy 0.05 walk | flowerGrow
+narrator: At the pond, Bobo came running over.
+bobo (happy): Poko! You're going fishing? Can I come?
+poko (sad): No! Go away, Bobo! You'll scare the fish!
+bobo (surprised): Oh.
+narrator: Bobo's face fell. He walked away slowly, looking very sad.
+tiki (surprised): Poko! That wasn't kind!
+poko (sad): I know. I don't know why I said it. I just feel all prickly and cross. Like a hedgehog.
+grandpa (thinking): Hmm. Poko, what time did you go to sleep last night?
+poko (sad): Ten o'clock. Maybe later. I couldn't stop thinking.
+
+== park | grandpa 0.75 happy, poko 0.35 thinking, tiki 0.55 thinking y=0.6 | flowerGrow
+grandpa: Ah. That explains it. Do you know what sleep does, Poko?
+poko (thinking): It makes you not tired?
+grandpa: It does much more than that. While you sleep, your body grows. Your muscles get stronger. And your brain tidies up everything you learned that day, like putting toys back in the toy box.
+poko (thinking): My brain tidies up?
+grandpa (happy): Every night. And if you don't get enough sleep, your brain is all messy and jumbled in the morning. That's why you feel grumpy, and floppy, and foggy.
+tiki: Like a messy toy box! With all the blocks mixed up with the cars!
+poko (sad): I think my brain is a very messy toy box today.
+
+== park | grandpa 0.75 happy, poko 0.35 sad, tiki 0.55 happy y=0.6 | flowerGrow
+narrator: Grandpa and Poko sat by the pond with their fishing rods. They waited, and waited.
+grandpa: Look, Poko! Your float is bobbing! You've got a fish! Pull, pull!
+narrator: But Poko was so sleepy, his eyes were closing. And by the time he pulled the rod, the fish had swum away.
+poko (sad): Oh no. I missed it. I was too sleepy.
+grandpa: Never mind. There are lots more fish.
+narrator: But Poko's eyes kept closing. And his head kept nodding. And soon, he was fast asleep, right there on the grass.
+tiki: Grandpa, Poko is snoring!
+grandpa (happy): Let him sleep, Tiki. His body needs it.
+
+== home | poko 0.3 sad, mama 0.7 happy, tiki 0.15 happy y=0.62 | teddy
+narrator: When Poko woke up, Grandpa carried him home. Poko had missed the whole fishing trip.
+poko (sad): Mama, I missed fishing with Grandpa. I was so sleepy. And I was grumpy with you. And I was mean to Bobo.
+mama: Oh, sweetheart. That's what happens when we don't get enough sleep.
+poko (sad): Staying up late was fun last night. But today was not fun at all.
+mama (thinking): Hmm. So what do you think? Should you stay up late every night?
+poko (thinking): No. I think I need my sleep. Grandpa said my brain needs to tidy up.
+mama (happy): Grandpa is very wise.
+
+== kitchen | poko 0.3 thinking, mama 0.7 happy, tiki 0.15 happy y=0.62 | veggies
+narrator: At dinner time, Poko had lots of questions about sleep.
+poko (thinking): Mama, how much sleep do bears need?
+mama: Little bears like you need lots. About eleven or twelve hours every night.
+poko (surprised): Twelve hours? That's almost half a whole day!
+mama (happy): That's right. Because you're growing so fast. Babies need even more. And grown-ups need a bit less.
+tiki: How much sleep do birds need?
+mama: Birds go to sleep when the sun goes down, and wake up when the sun comes up.
+tiki (surprised): Oh! So that's why I always wake up so early. The sun tells me to!
+poko (thinking): Mama, what about the buzzing in my brain? Last night it wouldn't stop.
+mama: That happens when we play exciting games right before bed. The brain gets all wound up, like a spinning top. So before bed, we do quiet, calm things. Like a warm bath, and a story, and a cuddle.
+poko (happy): Quiet things. Calm things. So my brain can slow down.
+mama (happy): Exactly. Like a spinning top, slowing down, and down, and down, until it stops.
+
+== street | poko 0.3 sad, tiki 0.5 happy y=0.62, bobo 0.75 sad | houseNumber
+narrator: But first, there was something Poko needed to do. He walked to Bobo's house.
+poko (sad): Bobo, I'm sorry I told you to go away. That wasn't kind. I was so tired and grumpy. But that's not a good reason to be mean.
+bobo (thinking): You were very grumpy. Like a bear with a sore head.
+poko (sad): I was a bear with a sleepy head.
+bobo (happy): That's okay, Poko. When I'm hungry, I get grumpy too. My mama calls it hangry.
+poko (happy): Then I was sleepy-grumpy. Slumpy!
+bobo (happy): Slumpy! That's a good word. Can we go fishing tomorrow? All together?
+poko (happy): Yes! And I'll go to bed early tonight, so I'm not slumpy.
+
+== bedroom | poko 0.35 happy, mama 0.75 happy, tiki 0.15 happy y=0.55 | brushing
+narrator: That evening, Mama helped Poko make a bedtime routine. A list of things to do, every night, in the same order.
+mama: First, a warm bath. Splish splash.
+poko (happy): Bath! Check!
+mama: Then pyjamas, and brush your teeth.
+poko: Pyjamas! Check! Brush, brush, brush! Check!
+mama: Then one story in bed. And a big cuddle.
+tiki: And a goodnight song from me!
+mama (happy): And a goodnight song from Tiki. And then lights out, at half past seven.
+poko (happy): Half past seven. Okay. Because my brain needs time to tidy up.
+
+== bedroom | poko 0.35 happy, mama 0.75 happy, tiki 0.15 happy y=0.55 | nightlight teddy stars
+narrator: Mama read Poko a story about a little owl. Then she gave him a big cuddle.
+mama: Goodnight, Poko.
+poko (happy): Goodnight, Mama.
+tiki (happy): And now, my goodnight song. Twinkle, twinkle, sleepy bear, close your eyes and rest right there.
+narrator: Poko snuggled under his blanket with his teddy. He took a big breath in, and a big breath out. And this time, his brain wasn't buzzing at all.
+poko: Goodnight, Tiki.
+tiki: Goodnight, Poko.
+narrator: And in no time at all, Poko was fast asleep.
+
+== bedroom | poko 0.35 happy, tiki 0.6 happy y=0.55, mama 0.85 happy | sparkles
+narrator: The next morning, the sun came up. And Poko opened his eyes all by himself.
+poko (happy) {boing} [jump]: Good morning, Mama! Good morning, Tiki! Good morning, sunshine!
+tiki (surprised): Poko! You're so happy this morning!
+poko (happy): I feel amazing! My body feels strong, and my head feels clear, like a sunny day!
+mama (happy): Somebody had a good night's sleep.
+poko (happy): My brain tidied up everything! It's the tidiest toy box in the world!
+mama: And are you hungry for honey porridge?
+poko (happy): Yes! The hottest, lumpiest, most porridgey porridge please!
+
+== park | grandpa 0.85 happy, poko 0.25 happy, bobo 0.45 happy, tiki 0.65 happy y=0.6 | flowerGrow
+narrator: That afternoon, Grandpa took Poko and Bobo fishing. And this time, Poko was wide awake.
+grandpa: Look, Poko! Your float is bobbing!
+poko (brave): I see it! Pull! Pull!
+narrator: And Poko pulled, and pulled. And out of the water came a little silver fish, wiggling and shining.
+poko (happy) {tada}: I caught a fish! I caught a fish!
+bobo (happy): Wow! It's beautiful!
+grandpa (happy): Well done, Poko! Now let's put him gently back in the water, so he can swim home to his family.
+narrator: Poko carefully let the little fish go. Splash! And it swam away, flicking its tail.
+
+== sunset | poko 0.25 happy, bobo 0.45 happy, tiki 0.65 happy y=0.6, grandpa 0.85 happy | stars
+narrator: As the sun went down, the friends walked home together.
+bobo: Poko, you were so much fun today. Not slumpy at all.
+poko (happy): That's because I slept. Staying up late sounded fun. But waking up happy is even better.
+grandpa (happy): You learned a very important lesson, Poko.
+tiki: And I learned what ten o'clock looks like. It looks very dark. And very sleepy.
+narrator: So remember, friends. Sleep helps your body grow and your brain tidy up. A good bedtime routine means you wake up happy, and ready for adventures.
+tiki {tweet}: Goodnight, friends! See you next time!

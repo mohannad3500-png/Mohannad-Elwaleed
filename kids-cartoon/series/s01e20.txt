@@ -1,0 +1,174 @@
+id: s01e20
+title: Nina's Surprise Party
+lesson: A happy surprise is a secret we keep for a short time to make someone smile. Secrets that make us feel worried should always be told to a grown-up.
+cold: 7 0-5 | Will Tiki keep the secret? Let's find out!
+
+== park | poko 0.2 happy, tiki 0.4 happy y=0.6, lulu 0.6 happy, kai 0.8 happy | balloon
+narrator: One morning in the park, Lulu had some very exciting news.
+lulu (happy): Everybody, come here! Quick! But be quiet. This is a secret.
+kai {whoosh}: A secret? I love secrets! What is it?
+lulu: On Saturday, it's Nina's birthday. And this is her very first birthday in Honey Hill.
+poko (happy): Her first birthday since she moved here!
+lulu (happy): So I had an idea. Let's have a surprise party for her! With balloons, and cake, and presents. And she won't know anything about it until she walks in.
+tiki (surprised) {tweet}: A surprise party! I've never been to a surprise party! Do you jump out and shout surprise?
+lulu: Exactly. But it only works if nobody tells Nina. Not one word. Can everybody keep the secret?
+kai: I can! My lips are zipped!
+poko (happy): Mine too!
+tiki (happy): Mine are beaked! Beak zipped! That's the same thing.
+
+== home | poko 0.25 thinking, tiki 0.45 thinking y=0.62, mama 0.8 happy | toys
+narrator: At home, Poko told Mama all about the plan.
+poko: Mama, can we have the surprise party here? At our house?
+mama (happy): What a lovely idea. Of course you can.
+poko (thinking): But Mama, is it okay to keep a secret? You always say we should tell the truth.
+mama: That's a very good question, Poko. A surprise is a special kind of secret. It's a happy secret, that we only keep for a little while, to make someone smile. And soon, everybody will know.
+mama: But some secrets aren't happy. If anybody ever asks you to keep a secret that makes you feel worried, or scared, or funny inside, you should always tell a grown-up you trust. Always.
+poko (happy): So a surprise party is a happy secret. Because Nina will be happy.
+mama (happy): Exactly right.
+tiki (thinking): A happy secret. Okay. I can keep a happy secret. I think. Probably. Maybe.
+
+== kitchen | mama 0.75 happy, poko 0.3 happy, tiki 0.5 happy y=0.62, bobo 0.9 happy 0.95 walk | cake breakfast
+narrator: Everybody had a job for the party. Bobo was in charge of helping Mama with the cake. Of course.
+bobo (happy): A birthday cake! I have been training my whole life for this.
+mama: What kind of cake does Nina like, Bobo?
+bobo (thinking): Hmm. She told me once. She likes strawberries. And she likes chocolate. And she likes pink.
+mama (happy): Then let's make a pink strawberry chocolate cake.
+bobo (happy): That's the most beautiful sentence I've ever heard.
+narrator: So they mixed, and they stirred, and they baked. And Bobo only licked the spoon four times. Well, five.
+
+== classroom | lulu 0.3 happy, kai 0.55 happy, poko 0.8 happy | paperStars
+narrator: Lulu and Kai were in charge of decorations. They made a big banner that said Happy Birthday Nina, with paper stars all around it.
+lulu (happy): I'll paint the letters. Red, yellow, pink, and blue.
+kai: And I'll cut out the stars. Snip, snip, snip! Fastest star cutter in Honey Hill!
+poko: That's beautiful! Nina's going to love it.
+lulu (thinking): Now we just need someone to keep Nina busy on Saturday afternoon. So she doesn't see us getting ready.
+kai: Who's going to do that?
+poko (thinking): Hmm. It needs to be someone who's really good at talking. Who can talk for hours and hours and hours.
+narrator: Everybody slowly turned and looked at Tiki.
+
+== park | tiki 0.5 happy y=0.6, poko 0.25 happy, lulu 0.75 happy | flowerGrow
+tiki (surprised): Me? You want me to keep Nina busy?
+lulu: You're the best talker in Honey Hill, Tiki.
+tiki (happy): That's true. I once talked to a tree for a whole afternoon. It didn't say anything back, but I think it enjoyed it.
+poko: On Saturday, take Nina for a walk around the park. Then bring her to my house at three o'clock. And whatever you do, don't tell her about the party.
+tiki (brave): Leave it to me! I'll be the best secret keeper in the world! My beak is zipped!
+narrator: But keeping a secret, as Tiki was about to find out, is not always easy.
+
+== street | tiki 0.5 happy y=0.6, nina 0.8 happy 0.95 walk | houseNumber
+narrator: The very next day, Tiki was flying down the street when he saw Nina.
+nina (happy): Hi, Tiki! Where are you going in such a hurry?
+tiki (surprised): Me? Nowhere! I'm not going to Poko's house! Definitely not to help with a party! I mean, not a party! There's no party! I said nothing!
+nina (thinking): A party?
+tiki (surprised): Did I say party? I meant, a potty. Poko has a new potty. It's very exciting.
+nina (thinking): Poko is too big for a potty, Tiki.
+tiki: It's a very big potty. Bye!
+narrator: And Tiki flew away as fast as he could, before he could say anything else.
+
+== home | tiki 0.5 sad y=0.62, poko 0.25 thinking | toys
+tiki (sad): Poko, I almost told Nina the secret. The words just wanted to jump out of my beak!
+poko (surprised): Oh no! Did she guess?
+tiki (sad): I told her you had a new potty.
+poko: Tiki!
+tiki (sad): Keeping a secret is so hard! It's like holding a sneeze. Achoo!
+poko (thinking): Hmm. Maybe when you want to talk about the party, you can talk about something else instead. Something you really love.
+tiki (thinking): Something I love. Like singing. Or seeds. Or worms. Worms are very interesting.
+poko (happy): Perfect. When you feel the secret coming, start talking about worms.
+
+== park | tiki 0.5 thinking y=0.6, nina 0.75 happy | flowerGrow
+narrator: On Saturday afternoon, Tiki met Nina in the park, just like the plan.
+nina (happy): Hi, Tiki! Do you want to play?
+tiki: Yes! Let's go for a walk! A long walk! A very, very long walk!
+nina (thinking): Tiki, today is my birthday. But nobody has said happy birthday to me. Not even Lulu. Do you think everybody forgot?
+narrator: Tiki felt the secret bubbling up inside him. Up, up, up, right to the top of his beak.
+tiki (surprised): Worms!
+nina (surprised): Worms?
+tiki: Did you know worms don't have any eyes? And they can grow back their tails? And they wiggle like this? Wiggle, wiggle.
+
+== park | tiki 0.5 happy y=0.6, nina 0.75 thinking | flowerGrow
+narrator: Tiki talked about worms. Then he talked about clouds. Then he talked about his favourite seeds, one by one. Sunflower seeds. Pumpkin seeds. Poppy seeds.
+nina (thinking): Tiki, you're being a bit funny today.
+tiki: Am I? I'm always funny. I'm a very funny bird.
+narrator: Nina sat down on the bench. She looked a little bit sad.
+nina (sad): At my old town, all my friends came to my birthday. But here, I don't think anybody remembered.
+tiki (thinking): Oh, Nina. Hmm. I can't tell you why. But I promise you, today is going to be a good day. A really good day.
+nina (thinking): How do you know?
+tiki (happy): Bird feeling. Birds just know these things. Come on. Let's go to Poko's house. It's almost three o'clock.
+
+== home | poko 0.15 happy, lulu 0.3 happy, kai 0.45 happy, bobo 0.6 happy, mama 0.85 happy | balloon paperStars cake
+narrator: Meanwhile, at Poko's house, everybody was getting ready. Balloons on the ceiling. The banner on the wall. And a big pink cake on the table.
+lulu: She's coming! I can see Tiki and Nina coming up the path!
+mama: Quick, everybody! Hide!
+narrator: Lulu hid behind the sofa. Kai hid under the table. Poko hid behind the curtain.
+bobo (thinking): Where do I hide? I'm too big for everywhere!
+mama: Behind the door, Bobo!
+narrator: Bobo squeezed behind the door. But his round tummy was still sticking out.
+bobo: Shh. I'm invisible.
+
+== home | nina 0.2 surprised 0.05 walk, tiki 0.35 happy y=0.6, poko 0.55 happy, lulu 0.7 happy, kai 0.85 happy | balloon paperStars cake sparkles
+narrator: Tiki opened the door. Nina walked in. The room was very quiet. And very dark.
+nina (thinking): Poko? Is anybody home?
+narrator: Then, all at once, the lights came on.
+poko (happy) [jump]: Surprise!
+lulu (happy) {tada}: Surprise! Happy birthday, Nina!
+kai (happy): Surprise! Happy birthday!
+nina (surprised): A party? For me?
+tiki (happy) {tweet} [fly]: Surprise! Surprise! I kept the secret! I kept it the whole time! Phew! Now I can talk about it! Party, party, party!
+
+== home | nina 0.2 happy, lulu 0.4 happy, poko 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.55 | balloon paperStars cake
+nina (happy): I thought everybody forgot my birthday! But you were planning a party the whole time!
+lulu (happy): It was hard not to tell you. We wanted it to be a big surprise.
+nina (happy): Tiki, is that why you were talking about worms?
+tiki: Yes! Every time I wanted to tell you, I talked about worms instead. I know a lot about worms now.
+nina (happy): And the big potty?
+poko: There is no big potty.
+bobo (happy): And I made the cake! Pink strawberry chocolate! With extra strawberries!
+nina (happy) {sparkle}: My favourite! How did you know?
+bobo (happy): You told me once. I remember everything about cake.
+
+== home | nina 0.2 happy, poko 0.35 happy, lulu 0.5 happy, kai 0.65 happy, mama 0.95 happy, tiki 0.8 happy y=0.55 | cake sparkles
+narrator: Mama lit the candles on the cake. One, two, three, four, five, six.
+mama (happy): Make a wish, Nina!
+narrator: Everybody sang. Happy birthday to you, happy birthday to you, happy birthday, dear Nina, happy birthday to you!
+narrator: Nina closed her eyes. She made a wish. And she blew out all the candles. Whoosh!
+nina (happy) {whoosh}: I did it! All of them!
+kai: What did you wish for?
+nina: I can't tell you. A birthday wish is a secret too.
+tiki (surprised): Oh no. Another secret! I can't take any more secrets!
+
+== home | nina 0.2 happy, lulu 0.4 happy, kai 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.55 | toys balloon
+narrator: Then it was time for presents. Lulu gave Nina a painting of all the friends together.
+lulu (happy): That's you, and that's me, and that's everybody. Your new Honey Hill friends.
+nina (happy): It's beautiful, Lulu. I'll put it on my wall.
+kai: And this is from me! A ball! So we can play catch. You're the best thrower in Honey Hill.
+bobo: And mine is a cookie. Well, it was two cookies. But I got hungry on the way.
+nina (happy): Thank you, Bobo. One cookie is perfect.
+tiki (happy): And my present is a song! I wrote it myself!
+narrator: And Tiki sang a birthday song, all about Nina and her new friends. It even had a verse about worms.
+
+== park | nina 0.25 happy, poko 0.45 happy, tiki 0.65 happy y=0.6 | balloon
+narrator: The next day, Nina found Poko and Tiki in the park.
+nina (happy): Thank you for my party. It was the best birthday ever. Even better than at my old town.
+poko (happy): We're so glad you liked it.
+nina (thinking): Poko, can I ask something? When Tiki kept the secret, I felt a bit sad. Because I thought everybody forgot.
+poko (thinking): Hmm. That's true. Sometimes a surprise can feel a little bit sad, before it becomes happy.
+tiki: But I told you it would be a good day. Remember? Bird feeling.
+nina (happy): You did. And it was.
+
+== home | poko 0.3 thinking, mama 0.7 happy, tiki 0.15 happy y=0.62 | teddy
+narrator: That evening, Poko talked to Mama about secrets.
+poko: Mama, the party was a happy secret. Because it made Nina smile. And then everybody knew.
+mama (happy): That's right.
+poko (thinking): And if somebody asks me to keep a secret that makes my tummy feel funny or scared, I tell you. Even if they say not to.
+mama: Always. You can tell me anything, Poko. Or Grandpa, or Grandma, or your teacher. You'll never be in trouble for telling.
+poko (happy): Okay, Mama.
+tiki: And if somebody asks me to keep a secret, I'll talk about worms until I find a grown-up.
+mama (happy): That's a very good plan, Tiki.
+
+== sunset | nina 0.2 happy, poko 0.4 happy, lulu 0.6 happy, bobo 0.8 happy, tiki 0.95 happy y=0.55 | stars balloon
+narrator: That night, the friends sat on the hill, with one last birthday balloon.
+nina (happy): When I first moved to Honey Hill, I didn't have any friends. And now I have the best friends in the world.
+lulu (happy): We're so happy you came here, Nina.
+bobo: Me too. Mostly because of the cake. But also because of you.
+narrator: Nina let go of the balloon. And it floated up, up, up into the stars.
+narrator: So remember, friends. A happy surprise is a secret we keep for a little while, to make someone smile. But if a secret ever makes you feel worried or scared, tell a grown-up you trust. Always.
+tiki {tweet}: Bye, friends! See you next time!
