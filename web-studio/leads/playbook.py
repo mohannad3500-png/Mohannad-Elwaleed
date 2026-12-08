@@ -7,7 +7,7 @@ import os
 import urllib.parse
 
 from build import PREVIEWS, SITE, arabic_first, digits, is_mobile, score, slug, template_for
-from leads_data import LEADS, NEXT10, PIPELINE, TOP10
+from leads_data import BATCH4, LEADS, NEXT10, PIPELINE, TOP10
 
 
 def pipe(name):
@@ -70,6 +70,7 @@ def main():
             'prio': 'A' if sc >= 9 else ('B' if sc >= 5 else 'C'),
             'pst': pst(name),
             'pipe': pipe(name),
+            'fresh': name in {b[0] for b in BATCH4},
         })
     tpl = open(os.path.join(HERE, 'playbook_template.html'), encoding='utf-8').read()
     data = json.dumps(rows, ensure_ascii=False).replace('</', '<\\/')

@@ -17,7 +17,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 
 import json
 
-from leads_data import LEADS, LOST, NEXT10, PIPELINE, TOP10
+from leads_data import BATCH4, LEADS, LOST, NEXT10, PIPELINE, TOP10
 from profiles import SATAY_ITEMS, DENTAL, CAFE_LOCAL, GENERIC_GROUP, GENERIC_REVIEWS, PALETTE, RESTAURANT, palette_css, thai_or_malay_by_name
 
 FIRST20 = TOP10 + NEXT10          # contacted first; ranked higher
@@ -366,6 +366,8 @@ def main():
         prio = 'A' if score(lead) >= 9 else ('B' if score(lead) >= 5 else 'C')
         st = lead_status(name)
         nxt = 'One follow-up with the RM 499 price, then stop' if st == 'Messaged' else ''
+        if name in {b[0] for b in BATCH4}:
+            nxt = 'NEW 8 Dec: matches the businesses that replied. Message first.'
         ws.append([prio, name, kind, area, address, phone, wa, now, pv, maps, message(lead, pv),
                    st, '', nxt, angle(lead)])
         for col in (7, 9, 10):

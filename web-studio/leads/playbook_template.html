@@ -126,6 +126,7 @@ select{padding:7px 10px;border-radius:10px;border:1px solid var(--line);backgrou
       <input id="q" type="search" placeholder="Search name or area" aria-label="Search businesses">
       <div class="filters" id="filters" role="group" aria-label="Filter">
         <button type="button" data-f="talking" aria-pressed="true">Replied to you</button>
+        <button type="button" data-f="fresh" aria-pressed="false">New this week</button>
         <button type="button" data-f="preview" aria-pressed="false">Has preview</button>
         <button type="button" data-f="all" aria-pressed="false">All</button>
         <button type="button" data-f="restaurant" aria-pressed="false">Restaurants</button>
@@ -305,6 +306,7 @@ function visible(){
   return LEADS.filter(function (L) {
     if (state.filter === "preview" && !L.preview) return false;
     if (state.filter === "talking" && !L.pipe) return false;
+    if (state.filter === "fresh" && !L.fresh) return false;
     if (["restaurant","cafe","clinic"].indexOf(state.filter) > -1 && L.t !== state.filter) return false;
     return !q || (L.name + " " + L.area + " " + (L.ar || "")).toLowerCase().indexOf(q) > -1;
   });

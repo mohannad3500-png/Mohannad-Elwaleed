@@ -346,6 +346,71 @@ LEADS += [
 ]
 
 
+# Batch 4 (8 Dec 2026): picked to match who actually replied.
+# Only Arab-run restaurants (Yemeni, Hadrami, Syrian, Sudanese, Palestinian, Lebanese) and independent dentists,
+# each with a WhatsApp mobile and no real website (none, a dead business.site, or a delivery-app page only).
+# Malay-run "nasi arab" stalls, shawarma kiosks, chains and labs were left out.
+BATCH4 = [
+    ("Gate of Yemen Restaurant", "Arab restaurant", "Seri Kembangan", "12 Jalan Subang Perdana 5/3, Taman Serdang Perdana, 43300", "+60 18-351 5137", "weak", "business.site (Google shut these down in 2024)", "مطعم باب اليمن"),
+    ("Mahkota Yemen", "Arab restaurant", "Puchong", "5 Jalan Sri Puchong 5B, Taman Sri Puchong, 47160", "+60 11-2109 5579", "none", "", "مطعم تاج اليمن"),
+    ("Laili Al Yemen Restaurant", "Arab restaurant", "Wangsa Maju Setapak", "Jalan Meranti, Taman Setapak, 53100", "+60 10-716 5171", "none", "", "مطعم ليالي اليمن"),
+    ("Restoran Arab Layali Al Yemen", "Arab restaurant", "Wangsa Maju Setapak", "Jalan Jernai 6, Taman Setapak, 53100", "+60 11-3993 2291", "none", "", "مطعم ليالي اليمن العربي"),
+    ("Al Yemen Alsaeed Restaurant", "Arab restaurant", "Gombak", "Jalan Jernai 10, Taman Setapak, 53100", "+60 11-1154 5176", "weak", "Foodpanda page only", "مطعم اليمن السعيد"),
+    ("Saba'a Kingdom Restaurant", "Arab restaurant", "Puchong", "Jalan Subang Perdana 1/4, Taman Saujana Puchong, 47110", "+60 19-679 8494", "none", "", "مطعم مملكة سبأ"),
+    ("Hadramawt Kitchen", "Arab restaurant", "Bangsar", "50 Jalan Maarof, Bangsar, 59100", "+60 11-5331 2244", "none", "", "مطبخ حضرموت"),
+    ("Hadramawt Plaza Restaurant", "Arab restaurant", "Puchong Kinrara", "5 Jalan BK 5/2, Bandar Kinrara, 47180", "+60 17-660 6730", "weak", "Foodpanda page only", "مطعم حضرموت بلازا"),
+    ("Arab Hadramot Restaurant", "Arab restaurant", "Pudu", "4 Lorong 1/77A, Pudu, 55200", "+60 11-1110 1122", "none", "", "مطعم حضرموت العربي"),
+    ("Restoran Arab Hadramout Southville", "Arab restaurant", "Bangi Southville", "Jalan BBLS 2, Southville City, 43800", "+60 11-5369 9986", "none", "", "مطعم حضرموت العربي"),
+    ("Hadramout Tower Restaurant", "Arab restaurant", "Cheras OUG", "Taman Perindustrian OUG, 47180", "+60 11-6402 3227", "none", "", "مطعم برج حضرموت"),
+    ("Chef Hadramout Bangi", "Arab restaurant", "Bangi", "24 Jalan 15/1F, Seksyen 15, Bandar Baru Bangi, 43650", "+60 17-309 2291", "none", "", "شيف حضرموت"),
+    ("Dar-Hadramout Damansara Perdana", "Arab restaurant", "PJ Damansara Perdana", "Damansara Perdana PJU 8, 47820", "+60 13-989 1051", "none", "", "دار حضرموت"),
+    ("Nasi Arab Al-Hadramy Putra Heights", "Arab restaurant", "Subang Putra Heights", "Jalan Tanjung Rabuk 28/2, Taman Alam Megah, 47650", "+60 19-602 9839", "none", "", "مطعم الحضرمي"),
+    ("Nasi Arab Hadhramaut USJ 1", "Arab restaurant", "USJ 1", "Persiaran Subang Permai, USJ 1, 47500", "+60 18-319 8991", "none", "", "مطعم حضرموت"),
+    ("Nasi Arab Yemeni Kitchen", "Arab restaurant", "Shah Alam Sungai Buloh", "Jalan Industri 7, Kampung Baru Sungai Buloh, 47000", "+60 10-833 0106", "none", "", "المطبخ اليمني"),
+    ("Hadramawt Jenderam", "Arab restaurant", "Cyberjaya Jenderam", "Kampung Jenderam, 43800 Sepang", "+60 17-500 4011", "none", "", "مطعم حضرموت"),
+    ("Tamam Sudanese Restaurant", "Arab restaurant", "Cyberjaya", "Persiaran Multimedia, 63000", "+60 18-201 7663", "none", "", "مطعم تمام السوداني"),
+    ("Delicious Sudanese Restaurant", "Arab restaurant", "Cyberjaya", "Persiaran Bestari, 63000", "+60 18-404 3725", "none", "", "المطعم السوداني"),
+    ("Restaurant Shawarma Mansour", "Arab restaurant", "Cyberjaya", "6 Jalan Teknokrat 4, 63000", "+60 11-1160 3424", "weak", "WhatsApp link only", "مطعم شاورما منصور"),
+    ("Al-Hasib Shawarma", "Arab restaurant", "Cyberjaya", "32G Lingkaran Cyber Point Barat, 63000", "+60 11-3347 2453", "none", "", "شاورما الحاسب"),
+    ("Al Hasan Shawarma", "Arab restaurant", "Cyberjaya", "Jalan Cyberia 1, 63000", "+60 16-824 1840", "weak", "Foodpanda page only", "شاورما الحسن"),
+    ("Al Arz Shawarma", "Arab restaurant", "Cyberjaya Putra Perdana", "7 Jalan Putra Perdana 5C/2, 47130", "+60 11-2817 0643", "none", "", "شاورما الأرز"),
+    ("Reen Al Bawadi Restaurant", "Arab restaurant", "Putrajaya Diplomatik", "20 Jalan Diplomatik, Presint Diplomatik, 62000", "+60 11-2168 3761", "none", "", "مطعم ريم البوادي"),
+    ("Yafa Restaurant", "Arab restaurant", "TTDI KL", "Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000", "+60 12-607 5852", "none", "", "مطعم يافا"),
+    ("Al Arabia Fine Arabian Cuisine", "Arab restaurant", "TTDI KL", "120 Jalan Burhanuddin Helmi, Taman Tun Dr Ismail, 60000", "+60 12-901 3011", "none", "", "مطعم العربية"),
+    ("Ala'Uddin Arabic Cuisine", "Arab restaurant", "Hartamas", "3 Jalan 26/70A, Desa Sri Hartamas, 50480", "+60 11-1100 8700", "none", "", "مطعم علاء الدين"),
+    ("Umm Al Qura Restaurant", "Arab restaurant", "Wangsa Maju Setapak", "11 Jalan Rejang 12, Setapak, 53300", "+60 14-877 7969", "none", "", "مطعم أم القرى"),
+    ("Restoran Al Jazeerah", "Arab restaurant", "Cheras Tasik Damai", "51 Jalan Tasik Utama 4, Medan Niaga Tasik Damai, 57000", "+60 16-206 0327", "none", "", "مطعم الجزيرة"),
+    ("Al Haramain Restaurant", "Arab restaurant", "Cheras Sri Endah", "Jalan 3/149E, Taman Sri Endah, 57000", "+60 17-440 9151", "none", "", "مطعم الحرمين"),
+    ("Restoran Abu Ayyah", "Arab restaurant", "Klang", "Jalan Khamis, Kampung Mashul, 41050", "+60 11-6080 5394", "none", "", "مطعم أبو أيه"),
+    ("Zad Sham Shawarma", "Syrian restaurant", "Klang", "Jalan Klinik, Kampung Bukit Naga, 40470", "+60 11-2897 0671", "none", "", "شاورما زاد الشام"),
+    ("Shawarma Gaza", "Arab restaurant", "Klang Kemuning", "22-G Jalan Kemuning Prima F33/F, Kemuning Utama, 40400", "+60 11-2384 4847", "none", "", "شاورما غزة"),
+    ("Aroos Damascus Restaurant Sentul", "Syrian restaurant", "KL city Sentul", "Jalan Sentul, Sentul, 51100", "+60 17-387 7122", "none", "", "مطعم عروس دمشق"),
+    ("Syrian House Restaurant", "Syrian restaurant", "Kampung Baru", "Lorong Raja Uda 1, Kampung Baru, 50300", "+60 19-308 0178", "none", "", "البيت السوري"),
+    ("Damarose Restaurant", "Syrian restaurant", "Shah Alam Puncak Alam", "Eco Grandeur, Puncak Alam, 42300", "+60 18-212 0075", "none", "", "مطعم دمر روز"),
+    ("Shawarma Al Farouk", "Arab restaurant", "Ampang Shamelin", "Taman Shamelin Perkasa, 56100", "+60 11-3749 4810", "none", "", "شاورما الفاروق"),
+    ("Ghozzah Shawarma", "Arab restaurant", "Wangsa Maju Setiawangsa", "8 Jalan Setiawangsa 3, 54100", "+60 18-208 9054", "none", "", "شاورما غزة"),
+    # Dentists: the Kheng Dental reply showed clinics answer when the site problem is real.
+    ("Lotus Dental Clinic Subang", "Dentist", "SS15 Subang", "8 Jalan SS 15/4D, Subang Jaya, 47500", "+60 16-211 9904", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("The Dental Atelier", "Dentist", "KL Jalan Kuching", "115 Jalan Kepayang, Boulevard Business Park, 52100", "+60 10-205 4884", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("Klinik Pergigian LD Teluk Pulai", "Dentist", "Klang", "1 Jalan Sungai Udang Kertas 1/KS3, 41250", "+60 17-760 9826", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("Klinik Pergigian Dentalmax", "Dentist", "Maluri", "295 Jalan Mahkota, Taman Maluri, 50988", "+60 10-323 3668", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("Tooth Easy Dental Specialist Clinic", "Dentist", "Klang Telok Panglima Garang", "17 Jalan Pulasan 1, Taman Seri Medan Jaya, 42500", "+60 11-1638 8200", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("LJ Lee Dental Clinic Menjalara", "Dentist", "Kepong Menjalara", "65 Jalan 3/62A, Bandar Menjalara, 52200", "+60 17-629 2289", "weak", "business.site (Google shut these down in 2024)", ""),
+    ("Klinik Pergigian Rosni Adam", "Dentist", "Cheras Sri Permaisuri", "1 Jalan Tasik Permaisuri 1, Bandar Sri Permaisuri, 56000", "+60 19-281 7109", "none", "", ""),
+    ("Nadia Dental Clinic", "Dentist", "KL city Brickfields", "Lengkok Tun Sambanthan, 50470", "+60 16-219 3582", "none", "", ""),
+    ("Klinik Pergigian Trubright", "Dentist", "PJ Dataran Mentari", "23 Jalan PJS 8/7, Dataran Mentari, 46150", "+60 18-941 5794", "none", "", ""),
+    ("Klinik Pergigian Opal", "Dentist", "Ampang Melawati", "26 Jalan 1, Taman Nadayu Melawati, 53100", "+60 10-717 0056", "none", "", ""),
+    ("Klinik Pergigian Dr. Karimah", "Dentist", "Cyberjaya", "63000 Cyberjaya", "+60 10-248 2287", "none", "", ""),
+    ("Red Apple Dental Clinic", "Dentist", "KL Danau Desa", "19 Jalan 2/109F, Taman Danau Desa, 58100", "+60 11-2320 0821", "none", "", ""),
+    ("Icare Dental Sri Petaling", "Dentist", "Sri Petaling", "36H-1 Jalan Radin Anum, Taman Seri Petaling, 57000", "+60 11-1309 0198", "none", "", ""),
+    ("Positeeth Dental", "Dentist", "SS15 Subang", "25 Jalan SS 15/8B, Subang Jaya, 47500", "+60 17-304 7760", "none", "", ""),
+    ("Sinaran Dental Clinic", "Dentist", "Wangsa Maju Gombak", "Jalan Umbun 1, Setapak, 53000", "+60 17-327 9626", "none", "", ""),
+    ("Klinik Pergigian Johnson", "Dentist", "Klang Batu Unjur", "32 Jalan Batu Unjur 1, Taman Bayu Perdana, 41200", "+60 11-3107 3102", "none", "", ""),
+    ("Dr. Tooth Dental", "Dentist", "Klang Bukit Raja", "Jalan Rodat 3/KU5, Bandar Bukit Raja, 41050", "+60 17-332 5628", "none", "", ""),
+    ("Klinik Pergigian Kea Smiles", "Dentist", "Klang Bukit Raja", "5 Jalan Astaka 2B/KU2, Bandar Bukit Raja, 40170", "+60 11-1437 1108", "weak", "WhatsApp link only", ""),
+]
+LEADS += BATCH4
+
 
 # Everyone who has actually replied, from the chats shown so far (updated 7 Dec 2026).
 # stage: hot = asked price / interested, warm = replied but not sold yet, cold = went quiet, lost = said no.
